@@ -28,13 +28,13 @@
    ]
   },
   {
-   "say": "1724. Jack Sheppard was a small, skinny thief. He had already escaped jail three times.",
+   "say": "1724. Jack Sheppard had already escaped jail three times.",
    "bg": "cell_block",
    "stamp": "3 ESCAPES",
    "stamp_at": 0.6
   },
   {
-   "say": "So Newgate locked him in a room called the Castle, chained to the floor.",
+   "say": "So Newgate chained him to the floor.",
    "bg": "cell",
    "chars": [
     {
@@ -58,7 +58,7 @@
    }
   },
   {
-   "say": "But Jack picked his handcuffs with a nail, and climbed up the chimney.",
+   "say": "But he picked the cuffs with a nail, and climbed up the chimney.",
    "bg": "roof",
    "props": [
     {
@@ -79,25 +79,13 @@
    ]
   },
   {
-   "say": "Then he broke through six locked doors. Still dragging leg irons.",
+   "say": "Then he broke through six locked doors.",
    "bg": "corridor",
    "shake": true,
    "title": "6 DOORS"
   },
   {
-   "say": "He went back for a blanket, and used it to climb down from the roof.",
-   "bg": "street_night",
-   "chars": [
-    {
-     "outfit": "striped",
-     "x": 0.5,
-     "mood": "sly",
-     "walk": 0.3
-    }
-   ]
-  },
-  {
-   "say": "He was famous. But two weeks later he got drunk and was caught. Two hundred thousand people came to watch his hanging.",
+   "say": "Two weeks later, he was caught drunk. Two hundred thousand people watched his hanging.",
    "bg": "black",
    "title": "200,000"
   }

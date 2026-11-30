@@ -34,7 +34,7 @@
    "title": "$500,000,000"
   },
   {
-   "say": "March 18th, 1990. Boston. 1 a.m. Two police officers knock on the museum door.",
+   "say": "Boston, 1990. 1 a.m. Two officers knock on the museum door.",
    "bg": "street_night",
    "chars": [
     {
@@ -57,7 +57,7 @@
    }
   },
   {
-   "say": "The night guard lets them in. But they're not police.",
+   "say": "The guard lets them in. But they're not police.",
    "bg": "office",
    "chars": [
     {
@@ -73,7 +73,7 @@
    "stamp_at": 0.55
   },
   {
-   "say": "So they handcuff both guards, and tape them up in the basement.",
+   "say": "So they tie up the guards in the basement.",
    "bg": "corridor",
    "chars": [
     {
@@ -91,7 +91,7 @@
    }
   },
   {
-   "say": "Then, for eighty one minutes, they cut masterpieces right out of their frames.",
+   "say": "Then they cut masterpieces right out of their frames.",
    "bg": "office",
    "chars": [
     {
@@ -109,26 +109,7 @@
    }
   },
   {
-   "say": "Thirteen artworks. Rembrandt. Vermeer. Gone.",
-   "bg": "office",
-   "title": "13 GONE"
-  },
-  {
-   "say": "The museum offers a ten million dollar reward.",
-   "bg": "desk",
-   "props": [
-    {
-     "kind": "money",
-     "x": 0.5,
-     "y": 0.45,
-     "scale": 0.9,
-     "wobble": 5
-    }
-   ],
-   "title": "$10,000,000"
-  },
-  {
-   "say": "No one has ever claimed it. And today, the empty frames still hang on the walls... waiting.",
+   "say": "Thirteen artworks. Never found. The empty frames still hang there... waiting.",
    "bg": "office",
    "stamp": "UNSOLVED",
    "stamp_at": 0.6

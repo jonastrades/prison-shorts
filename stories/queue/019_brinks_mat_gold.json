@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "These robbers came for three million in cash. They left with three tons of gold.",
+   "say": "These robbers came for three million in cash. They found three tons of gold.",
    "bg": "vault",
    "title": "3 TONS",
    "props": [
@@ -29,7 +29,7 @@
    ]
   },
   {
-   "say": "1983. A warehouse near Heathrow airport. A security guard secretly helped the gang.",
+   "say": "1983. A warehouse near Heathrow. A guard was secretly helping.",
    "bg": "vault",
    "chars": [
     {
@@ -46,7 +46,7 @@
    ]
   },
   {
-   "say": "They tied up the guards and opened the vault. But there wasn't much cash.",
+   "say": "They opened the vault. But there was barely any cash.",
    "bg": "vault",
    "chars": [
     {
@@ -59,7 +59,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "Instead, there were six thousand eight hundred bars of gold.",
+   "say": "Instead, six thousand eight hundred gold bars.",
    "bg": "vault",
    "props": [
     {
@@ -95,23 +95,12 @@
    ]
   },
   {
-   "say": "Worth twenty six million pounds. So they loaded all of it into a van.",
+   "say": "Twenty six million pounds. So they took all of it.",
    "bg": "street_night",
    "title": "\u00a326,000,000"
   },
   {
-   "say": "Police caught the inside man fast. But most of the gold was melted down and sold.",
-   "bg": "black",
-   "chars": [
-    {
-     "outfit": "police",
-     "x": 0.5,
-     "mood": "worried"
-    }
-   ]
-  },
-  {
-   "say": "Police say much of it was never recovered. Some of it might be in jewelry today.",
+   "say": "Much of it was never recovered. Some might be in jewelry today.",
    "bg": "black",
    "props": [
     {

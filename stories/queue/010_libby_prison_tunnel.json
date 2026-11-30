@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "1864. Libby Prison, Virginia. Over a thousand Union officers packed into one warehouse.",
+   "say": "1864. Libby Prison, Virginia. Over a thousand officers in one warehouse.",
    "bg": "cell_block",
    "chars": [
     {
@@ -46,7 +46,7 @@
    ]
   },
   {
-   "say": "But under the kitchen was a dark cellar, crawling with rats. Guards never went in.",
+   "say": "But guards never entered the rat filled cellar.",
    "bg": "tunnel",
    "chars": [
     {
@@ -63,7 +63,7 @@
    }
   },
   {
-   "say": "So they dug. With a chisel and a few spittoons. In total darkness.",
+   "say": "So they dug. With a chisel and spittoons. In total darkness.",
    "bg": "tunnel",
    "props": [
     {
@@ -84,32 +84,13 @@
    ]
   },
   {
-   "say": "Seventeen days later, the tunnel was fifty feet long. And it came up in a shed outside the walls.",
+   "say": "Seventeen days later, the tunnel came up outside the walls.",
    "bg": "street_night",
    "stamp": "BREAKTHROUGH",
    "stamp_at": 0.6
   },
   {
-   "say": "On February ninth, 109 men crawled out, one by one.",
-   "bg": "street_night",
-   "chars": [
-    {
-     "outfit": "striped",
-     "x": 0.2,
-     "mood": "sly",
-     "walk": 0.5
-    },
-    {
-     "outfit": "striped",
-     "x": 0.4,
-     "skin": 1,
-     "mood": "sly",
-     "walk": 0.5
-    }
-   ]
-  },
-  {
-   "say": "Forty eight were caught. Two drowned. But fifty nine made it all the way home.",
+   "say": "Forty eight were caught. But fifty nine made it home.",
    "bg": "black",
    "title": "59 FREE"
   }

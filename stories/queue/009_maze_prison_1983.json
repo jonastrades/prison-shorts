@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "Thirty eight prisoners escaped... in a food delivery truck.",
+   "say": "Thirty eight prisoners escaped... in a food truck.",
    "bg": "yard",
    "title": "38 ESCAPED",
    "chars": [
@@ -61,7 +61,7 @@
    }
   },
   {
-   "say": "But in September 1983, prisoners in Block Seven had smuggled in pistols.",
+   "say": "But in 1983, prisoners smuggled in pistols.",
    "bg": "cell",
    "chars": [
     {
@@ -75,7 +75,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "So at lunchtime, they took over their entire block. Without firing an alarm.",
+   "say": "So one afternoon, they took over their whole block.",
    "bg": "corridor",
    "chars": [
     {
@@ -95,7 +95,7 @@
    ]
   },
   {
-   "say": "Then a food truck pulled up. They hijacked it.",
+   "say": "Then they hijacked a food truck.",
    "bg": "street_night",
    "chars": [
     {
@@ -113,20 +113,7 @@
    }
   },
   {
-   "say": "Thirty eight men hid in the back, and the truck drove right to the main gate.",
-   "bg": "yard",
-   "shake": true,
-   "chars": [
-    {
-     "outfit": "guard",
-     "x": 0.7,
-     "facing": "left",
-     "mood": "worried"
-    }
-   ]
-  },
-  {
-   "say": "At the gate, guards realized. A fight broke out. But the prisoners ran for the fences.",
+   "say": "At the gate, guards realized. But the prisoners ran for the fences.",
    "bg": "yard",
    "shake": true,
    "stamp": "BREAKOUT",
@@ -149,7 +136,7 @@
    ]
   },
   {
-   "say": "Half were caught within days. The other half? Gone. The biggest jailbreak in British history.",
+   "say": "Half were caught within days. The rest got away. Britain's biggest jailbreak.",
    "bg": "black",
    "title": "19 GOT AWAY"
   }

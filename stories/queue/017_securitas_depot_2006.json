@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "A police car pulled this man over. It wasn't the police. And it cost fifty three million pounds.",
+   "say": "This man got pulled over by fake cops. It cost fifty three million pounds.",
    "bg": "street_night",
    "title": "\u00a353,000,000",
    "chars": [
@@ -32,7 +32,7 @@
    ]
   },
   {
-   "say": "He was the manager of a cash depot in Kent, England.",
+   "say": "He managed a cash depot in England.",
    "bg": "office",
    "chars": [
     {
@@ -43,7 +43,7 @@
    ]
   },
   {
-   "say": "The fake officers handcuffed him, and kidnapped his wife and son too.",
+   "say": "The fake officers kidnapped him, his wife, and his son.",
    "bg": "street_night",
    "chars": [
     {
@@ -64,7 +64,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "Therefore he had no choice. He let the gang into the depot.",
+   "say": "So he had no choice. He let the gang in.",
    "bg": "vault",
    "chars": [
     {
@@ -86,7 +86,7 @@
    }
   },
   {
-   "say": "They filled a truck with cash. They had to leave over a hundred million behind. No space.",
+   "say": "They filled a truck with cash. They left a hundred million behind. No room.",
    "bg": "vault",
    "props": [
     {
@@ -107,18 +107,7 @@
    "title": "TRUCK FULL"
   },
   {
-   "say": "The family was found unharmed. Many of the gang were caught.",
-   "bg": "office",
-   "chars": [
-    {
-     "outfit": "police",
-     "x": 0.5,
-     "mood": "sly"
-    }
-   ]
-  },
-  {
-   "say": "But over thirty million pounds has never been found.",
+   "say": "The family was safe. But over thirty million pounds was never found.",
    "bg": "black",
    "title": "STILL MISSING"
   }

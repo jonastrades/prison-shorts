@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This man jumped out of a plane at night, with two hundred thousand dollars. Nobody knows who he was.",
+   "say": "This man jumped from a plane with two hundred thousand dollars. Nobody knows who he was.",
    "bg": "black",
    "title": "D.B. COOPER",
    "chars": [
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "say": "1971. A calm man in a suit hands a flight attendant a note.",
+   "say": "1971. A calm man hands a flight attendant a note.",
    "bg": "office",
    "props": [
     {
@@ -54,7 +54,7 @@
    ]
   },
   {
-   "say": "It says he has a bomb. He wants money and four parachutes.",
+   "say": "He has a bomb. He wants cash and parachutes.",
    "bg": "office",
    "stamp": "BOMB",
    "stamp_at": 0.4,
@@ -68,7 +68,7 @@
    ]
   },
   {
-   "say": "In Seattle, the FBI hands over the cash. Then the plane takes off again.",
+   "say": "The FBI pays. The plane takes off again.",
    "bg": "street_night",
    "props": [
     {
@@ -88,7 +88,7 @@
    ]
   },
   {
-   "say": "Somewhere over the woods, he opens the back stairs. And jumps into a storm.",
+   "say": "Over the woods, he opens the back stairs, and jumps.",
    "bg": "black",
    "shake": true,
    "chars": [
@@ -102,7 +102,7 @@
    ]
   },
   {
-   "say": "The FBI searched for decades. Then, in 1980, a boy found five thousand eight hundred dollars of the cash by a river.",
+   "say": "Years later, a boy found some of the cash by a river.",
    "bg": "street_night",
    "props": [
     {

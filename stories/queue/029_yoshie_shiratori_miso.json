@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "Japan, 1936. Yoshie Shiratori picked his lock with a piece of wire. Escape one.",
+   "say": "Japan, 1936. He picked his lock with wire.",
    "bg": "cell",
    "props": [
     {
@@ -43,7 +43,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "Next prison, he climbed straight up the walls of his cell and out a skylight. Escape two.",
+   "say": "Next prison, he climbed the walls and out a skylight.",
    "bg": "cell",
    "chars": [
     {
@@ -55,7 +55,7 @@
    ]
   },
   {
-   "say": "So they sent him to Abashiri, the coldest prison in Japan. Chained, with no way out.",
+   "say": "So they sent him to Japan's coldest prison.",
    "bg": "cell_block",
    "chars": [
     {
@@ -73,7 +73,7 @@
    }
   },
   {
-   "say": "But every day, he spat miso soup onto the bolts of his door. Salt made them rust.",
+   "say": "Every day, he spat miso soup on his door bolts until they rusted.",
    "bg": "cell",
    "chars": [
     {
@@ -85,7 +85,7 @@
    "title": "MISO"
   },
   {
-   "say": "Then he dislocated his shoulders, and slid out through the food hatch. Escape three.",
+   "say": "Then he dislocated his shoulders, and slid out the food hatch.",
    "bg": "corridor",
    "chars": [
     {
@@ -99,7 +99,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "After escape four, a police officer offered him a cigarette. He was so moved by the kindness, he turned himself in.",
+   "say": "After escape four, a cop offered him a cigarette. Touched, he turned himself in.",
    "bg": "black",
    "title": "KINDNESS"
   }

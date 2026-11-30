@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Robbers in wigs and dresses walked into a jewelry store... and walked out with eighty five million euros.",
+   "say": "Robbers in wigs and dresses walked out with eighty five million euros of diamonds.",
    "bg": "office",
    "title": "\u20ac85,000,000",
    "chars": [
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "Paris, 2008. Harry Winston, one of the world's most famous diamond shops.",
+   "say": "Paris, 2008. Harry Winston, a famous jewelry store.",
    "bg": "vault",
    "props": [
     {
@@ -41,7 +41,7 @@
    ]
   },
   {
-   "say": "Four people walked in. Three of them were men dressed as women.",
+   "say": "Four people walked in. Three were men dressed as women.",
    "bg": "office",
    "chars": [
     {
@@ -66,7 +66,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "Then they pulled out guns, and called every staff member by name.",
+   "say": "They pulled guns, and called every worker by name.",
    "bg": "office",
    "chars": [
     {
@@ -84,27 +84,7 @@
    }
   },
   {
-   "say": "They knew everything. So it took them only minutes to empty the cases.",
-   "bg": "vault",
-   "props": [
-    {
-     "kind": "diamond",
-     "x": 0.35,
-     "y": 0.4,
-     "scale": 0.8,
-     "wobble": 6
-    },
-    {
-     "kind": "diamond",
-     "x": 0.65,
-     "y": 0.4,
-     "scale": 0.8,
-     "wobble": 6
-    }
-   ]
-  },
-  {
-   "say": "Police were stuck for years. But a security guard had helped them from the inside.",
+   "say": "A guard had helped them from the inside.",
    "bg": "office",
    "chars": [
     {
@@ -117,7 +97,7 @@
    "stamp_at": 0.5
   },
   {
-   "say": "In 2011, police found jewels hidden in a drain pipe in Paris. And the gang was caught.",
+   "say": "Years later, police found jewels in a drain pipe. And the gang was caught.",
    "bg": "black",
    "title": "CAUGHT"
   }

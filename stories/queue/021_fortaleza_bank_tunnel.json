@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This shop sold fake grass. Really, it was digging into a bank vault.",
+   "say": "This shop sold fake grass. Really, it was digging into a bank.",
    "bg": "street_night",
    "title": "FAKE GRASS",
    "chars": [
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "say": "Fortaleza, Brazil, 2005. A new landscaping company opened near the central bank.",
+   "say": "Brazil, 2005. A landscaping company opened near the central bank.",
    "bg": "office",
    "chars": [
     {
@@ -45,7 +45,7 @@
    ]
   },
   {
-   "say": "Neighbors saw trucks hauling dirt out. But that's normal for a grass company, right?",
+   "say": "Trucks hauled out dirt. But that's normal for a grass company, right?",
    "bg": "street_night",
    "props": [
     {
@@ -71,7 +71,7 @@
    ]
   },
   {
-   "say": "For three months, they dug a tunnel the length of a football field. With lights and air conditioning.",
+   "say": "For three months, they dug a tunnel with lights and air conditioning.",
    "bg": "tunnel",
    "chars": [
     {
@@ -84,21 +84,7 @@
    "title": "78 METERS"
   },
   {
-   "say": "Then over a weekend, they cut through concrete into the vault.",
-   "bg": "vault",
-   "shake": true,
-   "props": [
-    {
-     "kind": "drill",
-     "x": 0.5,
-     "y": 0.42,
-     "scale": 0.8,
-     "wobble": 6
-    }
-   ]
-  },
-  {
-   "say": "They carried out three and a half tons of banknotes.",
+   "say": "One weekend, they carried out three and a half tons of cash.",
    "bg": "vault",
    "props": [
     {
@@ -120,7 +106,7 @@
    "stamp_at": 0.5
   },
   {
-   "say": "The bank found out Monday morning. Some were caught. But most of the money was never recovered.",
+   "say": "Most of it was never recovered.",
    "bg": "black",
    "title": "MONDAY"
   }

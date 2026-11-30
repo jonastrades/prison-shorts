@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This man built his own prison. Then he simply walked out of it.",
+   "say": "This man built his own prison. Then he walked out.",
    "bg": "yard",
    "title": "LA CATEDRAL",
    "chars": [
@@ -29,13 +29,13 @@
    ]
   },
   {
-   "say": "1991. Pablo Escobar was the most wanted man in Colombia.",
+   "say": "1991. Pablo Escobar was Colombia's most wanted man.",
    "bg": "office",
    "stamp": "WANTED",
    "stamp_at": 0.5
   },
   {
-   "say": "But he made a deal. He'd surrender, only if he got to build his own prison.",
+   "say": "He'd surrender, but only if he built his own prison.",
    "bg": "office",
    "chars": [
     {
@@ -58,7 +58,7 @@
    }
   },
   {
-   "say": "It had a bar, a football field, and a view of the city. He picked the guards himself.",
+   "say": "It had a bar, a football field, and guards he picked himself.",
    "bg": "yard",
    "chars": [
     {
@@ -70,7 +70,7 @@
    ]
   },
   {
-   "say": "He kept running his empire from inside. So the government decided to move him.",
+   "say": "He kept running his empire. So the government moved in.",
    "bg": "office",
    "chars": [
     {
@@ -82,7 +82,7 @@
    ]
   },
   {
-   "say": "When soldiers came, Escobar slipped out through a gap in the fence.",
+   "say": "Escobar slipped out through the fence.",
    "bg": "street_night",
    "chars": [
     {
@@ -96,7 +96,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "He ran for sixteen months. In 1993, he was found and killed on a rooftop.",
+   "say": "Sixteen months later, he was found and killed on a rooftop.",
    "bg": "roof",
    "title": "1993"
   }

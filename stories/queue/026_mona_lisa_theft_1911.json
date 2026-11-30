@@ -29,7 +29,7 @@
    ]
   },
   {
-   "say": "Paris, 1911. A worker named Vincenzo hid overnight in a Louvre closet.",
+   "say": "1911. A worker hid overnight in a Louvre closet.",
    "bg": "corridor",
    "chars": [
     {
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "say": "In the morning, he wore a white smock, just like the staff. Nobody looked twice.",
+   "say": "In the morning, he wore a white smock like the staff.",
    "bg": "office",
    "chars": [
     {
@@ -58,7 +58,7 @@
    }
   },
   {
-   "say": "He lifted the painting off the wall, hid it under his smock, and walked out.",
+   "say": "He hid the painting under it, and walked out.",
    "bg": "street_night",
    "chars": [
     {
@@ -72,7 +72,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "Nobody noticed for a whole day. Then the whole world went crazy. Police even questioned Picasso.",
+   "say": "Nobody noticed for a day. Police even questioned Picasso.",
    "bg": "office",
    "chars": [
     {
@@ -85,7 +85,7 @@
    ]
   },
   {
-   "say": "For two years, it sat in his apartment. Then he tried to sell it to an art dealer in Florence.",
+   "say": "Two years later, he tried to sell it.",
    "bg": "desk",
    "chars": [
     {
@@ -103,7 +103,7 @@
    ]
   },
   {
-   "say": "The dealer called police. And the Mona Lisa came home more famous than ever.",
+   "say": "The dealer called police. And the Mona Lisa came home, more famous than ever.",
    "bg": "black",
    "title": "FOUND"
   }

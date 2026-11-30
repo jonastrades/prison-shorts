@@ -17,7 +17,7 @@ It also never posts more than 24 a day.
 
 ## Running on GitHub (recommended: your Mac can sleep)
 
-The workflow in `.github/workflows/post.yml` runs on GitHub's free computers at the top of every hour.
+The workflow in `.github/workflows/post.yml` runs on GitHub's free computers 3 times a day (8 AM, 12 PM and 4 PM Pacific).
 Each run makes the next Short from `stories/queue/`, posts it, and saves progress back to this repo
 (the used story moves to `stories/used/`, the YouTube link goes in `posted/`, notes go in `activity.log`).
 
@@ -25,8 +25,9 @@ Each run makes the next Short from `stories/queue/`, posts it, and saves progres
   It is never in the code. `client_secret.json` and `token.json` are never committed.
 - **Safety stop:** if a run fails even once, it commits `STOPPED.txt` with the reason and switches the workflow off.
   To restart: fix the cause, delete `STOPPED.txt`, then re-enable the workflow under the **Actions** tab.
-- **Turn it off:** Actions tab → "Post a Short every hour" → ⋯ → Disable workflow.
-- **Test now:** Actions tab → "Post a Short every hour" → Run workflow (this posts one Short).
+- **Turn it off:** Actions tab → "Post a Short (3 a day)" → ⋯ → Disable workflow.
+- **Test without posting:** Actions tab → "Dry run" → Run workflow. It makes the next video, saves it as a download, and writes `test_result.json`.
+- **Post one now:** Actions tab → "Post a Short (3 a day)" → Run workflow.
 - GitHub can start scheduled runs a few minutes late.
 
 ## One-time setup (Mac)

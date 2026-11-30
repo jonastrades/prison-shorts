@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This man escaped prison over a rope ladder. And stayed free for thirty six years.",
+   "say": "This man climbed out of prison on a rope ladder. And stayed free for thirty six years.",
    "bg": "yard",
    "title": "36 YEARS",
    "chars": [
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "say": "Ronnie Biggs helped rob a mail train in 1963. He got thirty years.",
+   "say": "Ronnie Biggs robbed a train in 1963. He got thirty years.",
    "bg": "cell",
    "chars": [
     {
@@ -40,7 +40,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "But in 1965, a furniture truck parked by the wall. A ladder dropped over.",
+   "say": "But in 1965, a ladder dropped over the wall.",
    "bg": "yard",
    "props": [
     {
@@ -62,20 +62,7 @@
    ]
   },
   {
-   "say": "He climbed over and jumped onto the truck's roof. Gone.",
-   "bg": "street_night",
-   "shake": true,
-   "chars": [
-    {
-     "outfit": "prisoner",
-     "x": 0.5,
-     "mood": "sly",
-     "walk": 0.3
-    }
-   ]
-  },
-  {
-   "say": "He got plastic surgery in Paris, and fled to Australia. Then Brazil.",
+   "say": "He got plastic surgery, and fled to Brazil.",
    "bg": "street_night",
    "chars": [
     {
@@ -87,7 +74,7 @@
    ]
   },
   {
-   "say": "Britain tried to bring him back. But Brazil said no.",
+   "say": "Britain wanted him back. Brazil said no.",
    "bg": "office",
    "chars": [
     {
@@ -110,7 +97,7 @@
    }
   },
   {
-   "say": "Then in 2001, old and sick, he flew home by choice. And went straight back to prison.",
+   "say": "In 2001, old and sick, he flew home. Straight back to prison.",
    "bg": "black",
    "title": "BACK INSIDE"
   }

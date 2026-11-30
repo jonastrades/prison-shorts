@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "A man at home heard a bank robbery live on his radio. But nobody could stop it.",
+   "say": "A man heard a bank robbery live on his radio. Nobody could stop it.",
    "bg": "desk",
    "title": "ON AIR",
    "chars": [
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "say": "London, 1971. A gang rented a leather shop two doors from Lloyds Bank.",
+   "say": "London, 1971. A gang rented a shop two doors from a bank.",
    "bg": "street_night",
    "chars": [
     {
@@ -44,7 +44,7 @@
    ]
   },
   {
-   "say": "Then they dug a tunnel forty feet long, under a restaurant, into the vault.",
+   "say": "They tunneled under a restaurant, into the vault.",
    "bg": "tunnel",
    "props": [
     {
@@ -65,7 +65,7 @@
    ]
   },
   {
-   "say": "A lookout on the roof talked to them by walkie talkie.",
+   "say": "A lookout on the roof used a walkie talkie.",
    "bg": "roof",
    "chars": [
     {
@@ -83,7 +83,7 @@
    }
   },
   {
-   "say": "But a radio fan nearby heard every word. So he called the police.",
+   "say": "But a radio fan heard every word, and called the police.",
    "bg": "desk",
    "chars": [
     {
@@ -97,7 +97,7 @@
    "stamp_at": 0.5
   },
   {
-   "say": "Police checked seven hundred fifty banks. When they reached the right one, the vault door was locked tight.",
+   "say": "Police checked seven hundred fifty banks. But they missed it.",
    "bg": "vault",
    "chars": [
     {
@@ -109,7 +109,7 @@
    "title": "750 BANKS"
   },
   {
-   "say": "Inside, the gang was emptying the boxes. They escaped. Weeks later, four were caught.",
+   "say": "The gang escaped. Four were caught weeks later.",
    "bg": "black",
    "title": "CAUGHT LATER"
   }

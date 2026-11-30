@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This man escaped prison four times. The last time, he faked his own death.",
+   "say": "This man escaped prison four times. Once, by faking his own death.",
    "bg": "cell",
    "title": "4 ESCAPES",
    "chars": [
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "Steven Russell was a con man in Texas. He once walked out dressed as a doctor.",
+   "say": "Steven Russell was a Texas con man. He once walked out dressed as a doctor.",
    "bg": "corridor",
    "chars": [
     {
@@ -46,27 +46,7 @@
    }
   },
   {
-   "say": "He got caught. So he tried something crazier.",
-   "bg": "cell",
-   "chars": [
-    {
-     "outfit": "prisoner",
-     "x": 0.5,
-     "mood": "sly"
-    }
-   ],
-   "props": [
-    {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.35,
-     "scale": 0.8,
-     "wobble": 6
-    }
-   ]
-  },
-  {
-   "say": "He starved himself and faked his medical records, so it looked like he was dying.",
+   "say": "Caught again, he faked his medical records to look like he was dying.",
    "bg": "office",
    "chars": [
     {
@@ -80,7 +60,7 @@
    "stamp_at": 0.55
   },
   {
-   "say": "Therefore the prison released him to a nursing home.",
+   "say": "So the prison released him to a nursing home.",
    "bg": "street_night",
    "chars": [
     {
@@ -92,7 +72,7 @@
    ]
   },
   {
-   "say": "Then he called the prison, pretending to be a doctor, and reported his own death.",
+   "say": "Then he called the prison as a doctor, and reported his own death.",
    "bg": "desk",
    "chars": [
     {
@@ -110,7 +90,7 @@
    }
   },
   {
-   "say": "But he was caught days later. His new sentence? One hundred forty four years.",
+   "say": "He was caught days later. His sentence? A hundred forty four years.",
    "bg": "black",
    "title": "144 YEARS"
   }

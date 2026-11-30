@@ -43,22 +43,7 @@
    ]
   },
   {
-   "say": "2001. Pascal Payet is locked in a French prison for murder.",
-   "bg": "cell",
-   "chars": [
-    {
-     "outfit": "prisoner",
-     "hair": "bald",
-     "skin": 0,
-     "tag": "2007",
-     "x": 0.5,
-     "name": "Pascal Payet",
-     "mood": "sly"
-    }
-   ]
-  },
-  {
-   "say": "But his friends hijack a helicopter, land it inside the prison, and fly him out.",
+   "say": "In 2001, Pascal Payet's friends landed a helicopter inside his French prison.",
    "bg": "yard",
    "props": [
     {
@@ -88,7 +73,7 @@
    }
   },
   {
-   "say": "He's caught. But two years later, another helicopter lands at the same prison, and frees three more prisoners.",
+   "say": "He was caught. But then another helicopter freed three more prisoners. His plan.",
    "bg": "yard",
    "props": [
     {
@@ -117,28 +102,7 @@
    }
   },
   {
-   "say": "Police say Payet planned it. So France moves him to a different prison.",
-   "bg": "cell_block",
-   "chars": [
-    {
-     "outfit": "prisoner",
-     "hair": "bald",
-     "skin": 0,
-     "tag": "2007",
-     "x": 0.5,
-     "mood": "sly",
-     "pose": "hips"
-    }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Who, me?",
-    "at": 0.4,
-    "until": 1.0
-   }
-  },
-  {
-   "say": "July 14th, 2007. Bastille Day. Four men hijack a helicopter, and land it on the roof.",
+   "say": "So France moved him. Then, on Bastille Day 2007, a helicopter landed on the roof.",
    "bg": "roof",
    "title": "BASTILLE DAY",
    "props": [
@@ -156,7 +120,7 @@
    ]
   },
   {
-   "say": "Payet climbs in, and is gone in minutes. Again.",
+   "say": "Gone in minutes. Again.",
    "bg": "roof",
    "chars": [
     {
@@ -186,7 +150,7 @@
    }
   },
   {
-   "say": "So police hunt him across Europe. Weeks later, they find him in Spain... with a brand new face from plastic surgery.",
+   "say": "Police found him in Spain, with a new face from plastic surgery.",
    "bg": "street_night",
    "chars": [
     {
@@ -214,7 +178,7 @@
    }
   },
   {
-   "say": "Since then, France keeps moving him from prison to prison... so no one can plan the next helicopter.",
+   "say": "Now France keeps moving him, so nobody can plan the next ride.",
    "bg": "cell_block",
    "title": "NO MORE RIDES"
   }

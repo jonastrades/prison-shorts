@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This man escaped a jail cell... through a slot made for food trays.",
+   "say": "This man escaped a jail cell... through the food slot.",
    "bg": "cell",
    "title": "15 CM",
    "chars": [
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "say": "South Korea, 2012. Choi was locked in a police station cell.",
+   "say": "South Korea, 2012. Choi was locked in a police cell.",
    "bg": "cell",
    "chars": [
     {
@@ -44,13 +44,13 @@
    ]
   },
   {
-   "say": "The food slot was fifteen centimeters tall. Smaller than a shoebox.",
+   "say": "The slot was fifteen centimeters tall. Smaller than a shoebox.",
    "bg": "cell",
    "stamp": "TOO SMALL",
    "stamp_at": 0.55
   },
   {
-   "say": "But Choi did yoga. And he smeared his whole body with skin ointment.",
+   "say": "But he did yoga. And he covered himself in skin ointment.",
    "bg": "cell",
    "chars": [
     {
@@ -68,7 +68,7 @@
    }
   },
   {
-   "say": "While three officers slept, he squeezed out head first.",
+   "say": "While officers dozed, he squeezed out head first.",
    "bg": "corridor",
    "chars": [
     {
@@ -86,19 +86,7 @@
    ]
   },
   {
-   "say": "Then he went back... and pulled his clothes out through the slot.",
-   "bg": "corridor",
-   "chars": [
-    {
-     "outfit": "prisoner",
-     "x": 0.5,
-     "mood": "sly",
-     "pose": "hold"
-    }
-   ]
-  },
-  {
-   "say": "It took police six days to find him. And they measured the slot in disbelief.",
+   "say": "It took police six days to catch him.",
    "bg": "black",
    "title": "CAUGHT"
   }

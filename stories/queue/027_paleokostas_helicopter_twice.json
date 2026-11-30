@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This man escaped prison by helicopter. Then he did it again. From the same prison.",
+   "say": "This man escaped prison by helicopter. Then he did it again.",
    "bg": "yard",
    "title": "TWICE",
    "props": [
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "Greece, 2006. Vassilis Paleokostas was in the toughest prison in Athens.",
+   "say": "Greece, 2006. Vassilis Paleokostas was in Athens' toughest prison.",
    "bg": "cell_block",
    "chars": [
     {
@@ -39,7 +39,7 @@
    ]
   },
   {
-   "say": "A helicopter swooped over the yard. He grabbed a ladder, and flew away.",
+   "say": "A helicopter swooped in. He grabbed a ladder, and flew away.",
    "bg": "yard",
    "shake": true,
    "props": [
@@ -61,7 +61,7 @@
    ]
   },
   {
-   "say": "He was caught two years later. And sent back to the same prison.",
+   "say": "He was caught weeks later. Sent back to the same prison.",
    "bg": "cell",
    "chars": [
     {
@@ -85,7 +85,7 @@
    }
   },
   {
-   "say": "So guards added more protection. But in 2009, they heard rotors again.",
+   "say": "Guards added security. But in 2009, they heard rotors again.",
    "bg": "yard",
    "props": [
     {
@@ -107,7 +107,7 @@
    ]
   },
   {
-   "say": "Same prison. Same partner. Another helicopter. Another rope ladder.",
+   "say": "Same prison. Same partner. Same trick.",
    "bg": "yard",
    "shake": true,
    "props": [
@@ -121,11 +121,6 @@
    ],
    "stamp": "AGAIN",
    "stamp_at": 0.5
-  },
-  {
-   "say": "Greece had to rethink how prisons guard the sky.",
-   "bg": "black",
-   "title": "2 FOR 2"
   }
  ]
 }

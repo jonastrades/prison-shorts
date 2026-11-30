@@ -37,13 +37,7 @@
    ]
   },
   {
-   "say": "Clinton prison, New York. Nobody had escaped in over a hundred years.",
-   "bg": "cell_block",
-   "stamp": "100+ YEARS",
-   "stamp_at": 0.5
-  },
-  {
-   "say": "But a prison worker fell for one of the inmates. And she smuggled him power tools.",
+   "say": "A prison worker fell for one inmate. So she smuggled in power tools.",
    "bg": "office",
    "chars": [
     {
@@ -69,7 +63,7 @@
    ]
   },
   {
-   "say": "How? Hidden inside frozen hamburger meat.",
+   "say": "Hidden in frozen hamburger meat.",
    "bg": "desk",
    "title": "HAMBURGER",
    "props": [
@@ -83,7 +77,7 @@
    ]
   },
   {
-   "say": "So every night, they cut through their cell walls, and crawled through a steam pipe.",
+   "say": "They cut through their walls, and crawled through a steam pipe.",
    "bg": "tunnel",
    "chars": [
     {
@@ -101,7 +95,7 @@
    ]
   },
   {
-   "say": "They stuffed their beds with sweatshirts so guards saw sleeping bodies.",
+   "say": "Their beds were stuffed to look like sleeping bodies.",
    "bg": "cell",
    "props": [
     {
@@ -116,7 +110,7 @@
    "stamp_at": 0.55
   },
   {
-   "say": "Then they popped out of a manhole, outside the walls. But their getaway driver never showed up.",
+   "say": "But outside, their getaway driver never showed up.",
    "bg": "street_night",
    "chars": [
     {
@@ -135,7 +129,7 @@
    }
   },
   {
-   "say": "Three weeks on foot through the woods. One was shot. One was caught. The worker went to prison too.",
+   "say": "Three weeks later, one was shot. One was caught.",
    "bg": "black",
    "title": "CAUGHT"
   }

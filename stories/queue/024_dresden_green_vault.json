@@ -15,12 +15,12 @@
  ],
  "scenes": [
   {
-   "say": "Thieves set a fire... and the city's lights went out. Then they stole a royal treasure.",
+   "say": "Thieves set a fire... and the lights went out. Then they stole a royal treasure.",
    "bg": "street_night",
    "title": "BLACKOUT"
   },
   {
-   "say": "Dresden, Germany. The Green Vault. Jewels from the seventeen hundreds.",
+   "say": "Dresden, Germany. Jewels from the seventeen hundreds.",
    "bg": "vault",
    "props": [
     {
@@ -40,14 +40,14 @@
    ]
   },
   {
-   "say": "At 4 a.m., they burned a power box. Street lights went dark.",
+   "say": "Before dawn, they burned a power box.",
    "bg": "street_night",
    "shake": true,
    "stamp": "NO POWER",
    "stamp_at": 0.5
   },
   {
-   "say": "Then they cut through a window grill, and smashed a glass case with an axe.",
+   "say": "Then they smashed a glass case with an axe.",
    "bg": "vault",
    "shake": true,
    "chars": [
@@ -60,7 +60,7 @@
    ]
   },
   {
-   "say": "In minutes, they grabbed diamonds worth a hundred thirteen million euros.",
+   "say": "Diamonds worth a hundred thirteen million euros. Gone in minutes.",
    "bg": "vault",
    "props": [
     {
@@ -81,26 +81,7 @@
    "title": "\u20ac113,000,000"
   },
   {
-   "say": "Guards watched it on camera. But they weren't allowed to go in alone.",
-   "bg": "office",
-   "chars": [
-    {
-     "outfit": "guard",
-     "x": 0.5,
-     "mood": "shock",
-     "eyes": "wide",
-     "pose": "up"
-    }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Wait for police!",
-    "at": 0.4,
-    "until": 1.0
-   }
-  },
-  {
-   "say": "Members of a Berlin crime family were caught. And most of the jewels came back. Some, still missing.",
+   "say": "A crime family was caught. Most jewels came back. Some, still missing.",
    "bg": "black",
    "title": "CAUGHT"
   }

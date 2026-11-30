@@ -30,7 +30,7 @@
    ]
   },
   {
-   "say": "1970. Billy Hayes was caught at Istanbul airport with hashish taped to his body.",
+   "say": "1970. Billy Hayes was caught at Istanbul airport with hashish.",
    "bg": "office",
    "chars": [
     {
@@ -49,7 +49,7 @@
    ]
   },
   {
-   "say": "He got four years. But just before release, his sentence was changed to life.",
+   "say": "He got four years. Then it was changed to life.",
    "bg": "cell",
    "stamp": "LIFE",
    "stamp_at": 0.6,
@@ -63,7 +63,7 @@
    ]
   },
   {
-   "say": "So when he was moved to a prison on an island, he made a plan.",
+   "say": "So when he was moved to an island prison, he made a plan.",
    "bg": "island_night",
    "searchlight": true,
    "chars": [
@@ -77,7 +77,7 @@
    ]
   },
   {
-   "say": "During a storm, he stole a small boat and rowed seventeen miles in the dark.",
+   "say": "In a storm, he stole a boat and rowed seventeen miles.",
    "bg": "bay_night",
    "shake": true,
    "props": [
@@ -91,7 +91,7 @@
    ]
   },
   {
-   "say": "Then he walked across Turkey, and swam a river into Greece.",
+   "say": "Then he crossed Turkey, and swam into Greece.",
    "bg": "street_night",
    "chars": [
     {
@@ -103,7 +103,7 @@
    ]
   },
   {
-   "say": "He made it home. His story became the movie Midnight Express.",
+   "say": "His story became the movie Midnight Express.",
    "bg": "black",
    "title": "FREE"
   }

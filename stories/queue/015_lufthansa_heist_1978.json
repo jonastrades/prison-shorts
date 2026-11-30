@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Six men pulled off the biggest cash robbery in America. Then, one by one, they disappeared.",
+   "say": "A gang pulled off America's biggest cash robbery. Then they started disappearing.",
    "bg": "vault",
    "title": "$5,000,000",
    "props": [
@@ -29,7 +29,7 @@
    ]
   },
   {
-   "say": "December 1978. JFK Airport. A Lufthansa cargo vault full of untraceable cash.",
+   "say": "1978. JFK Airport. A cargo vault full of untraceable cash.",
    "bg": "vault",
    "chars": [
     {
@@ -40,30 +40,7 @@
    ]
   },
   {
-   "say": "An inside man told the gang exactly how to get in.",
-   "bg": "office",
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.3,
-     "mood": "sly"
-    },
-    {
-     "outfit": "thief",
-     "x": 0.7,
-     "facing": "left",
-     "mood": "sly"
-    }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Three a.m. Go.",
-    "at": 0.4,
-    "until": 1.0
-   }
-  },
-  {
-   "say": "In about an hour, they loaded the van. Five million cash, plus jewels.",
+   "say": "In about an hour, they took five million dollars, plus jewels.",
    "bg": "vault",
    "chars": [
     {
@@ -97,7 +74,7 @@
    ]
   },
   {
-   "say": "But the boss, Jimmy Burke, got nervous. Everyone who knew could talk.",
+   "say": "But the boss got nervous. Anyone who knew could talk.",
    "bg": "street_night",
    "chars": [
     {
@@ -110,7 +87,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "So within months, most of the crew turned up dead, or were never seen again.",
+   "say": "So within months, most of the crew were dead, or gone.",
    "bg": "black",
    "props": [
     {

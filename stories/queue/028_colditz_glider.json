@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Prisoners built an aircraft inside a castle. And the guards had no idea.",
+   "say": "Prisoners built an aircraft inside a castle. The guards had no idea.",
    "bg": "roof",
    "title": "COLDITZ",
    "chars": [
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "World War Two. Colditz Castle, a fortress on a cliff, held escape experts.",
+   "say": "World War Two. Colditz Castle held the best escape artists.",
    "bg": "cell_block",
    "chars": [
     {
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "say": "So two prisoners had a wild idea. Fly over the walls.",
+   "say": "So two prisoners decided to fly over the walls.",
    "bg": "cell",
    "chars": [
     {
@@ -65,7 +65,7 @@
    }
   },
   {
-   "say": "They built a hidden room in the attic, and made a glider out of bed slats.",
+   "say": "In a hidden attic, they built a glider out of bed slats.",
    "bg": "roof",
    "props": [
     {
@@ -86,13 +86,13 @@
    ]
   },
   {
-   "say": "The wings were covered in sleeping bags. To launch it, they'd drop a bathtub full of concrete.",
+   "say": "To launch it, they'd drop a bathtub full of concrete.",
    "bg": "roof",
    "stamp": "BATHTUB",
    "stamp_at": 0.6
   },
   {
-   "say": "But in April 1945, the castle was freed. The glider never flew.",
+   "say": "But the war ended first. It never flew.",
    "bg": "yard",
    "chars": [
     {
@@ -103,7 +103,7 @@
    ]
   },
   {
-   "say": "Until 2012, when engineers built a copy and launched it off the same roof. It flew.",
+   "say": "Until 2012, when a copy launched from the same roof. It flew.",
    "bg": "roof",
    "title": "IT FLEW"
   }

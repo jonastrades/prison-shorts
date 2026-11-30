@@ -30,8 +30,8 @@ OUT = BASE / "upload_queue"
 WORK = BASE / "work"
 CONFIG = BASE / "config.json"
 SR = 24000
-GAP_SENT = 0.18   # pause between sentences
-GAP_SCENE = 0.30  # pause between scenes
+GAP_SENT = 0.12   # pause between sentences
+GAP_SCENE = 0.22  # pause between scenes
 FRACTION_KEYS = ("at", "until", "exit_at", "enter_at", "stamp_at")
 
 

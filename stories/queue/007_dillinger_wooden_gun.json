@@ -36,7 +36,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "1934. John Dillinger, America's most wanted bank robber, is locked in a jail the newspapers call escape proof.",
+   "say": "1934. John Dillinger is locked in a jail called escape proof.",
    "bg": "cell_block",
    "chars": [
     {
@@ -58,7 +58,7 @@
    "title": "ESCAPE PROOF?"
   },
   {
-   "say": "So he carves a pistol out of wood, and blackens it with shoe polish.",
+   "say": "So he carves a pistol from wood, and blackens it with shoe polish.",
    "bg": "cell",
    "chars": [
     {
@@ -119,7 +119,7 @@
    }
   },
   {
-   "say": "So Dillinger locks the guards in cells, grabs two real machine guns, and walks out the front door.",
+   "say": "He locks the guards up, grabs real guns, and walks out.",
    "bg": "corridor",
    "chars": [
     {
@@ -139,7 +139,7 @@
    ]
   },
   {
-   "say": "But how do you get out of town? He steals the sheriff's own car.",
+   "say": "His getaway car? The sheriff's own.",
    "bg": "street_night",
    "chars": [
     {
@@ -165,34 +165,7 @@
    }
   },
   {
-   "say": "The escape made him a legend. But four months later, FBI agents caught up with him outside a Chicago movie theater.",
-   "bg": "street_night",
-   "chars": [
-    {
-     "outfit": "agent",
-     "x": 0.3,
-     "mood": "angry",
-     "pose": "point"
-    },
-    {
-     "outfit": "suit",
-     "hair": "slick",
-     "hair_color": [
-      60,
-      40,
-      25
-     ],
-     "skin": 0,
-     "tag": "1934",
-     "x": 0.72,
-     "facing": "left",
-     "mood": "shock",
-     "eyes": "wide"
-    }
-   ]
-  },
-  {
-   "say": "It was his last escape.",
+   "say": "Four months later, the FBI caught up with him. It was his last escape.",
    "bg": "office",
    "stamp": "THE END",
    "stamp_at": 0.2

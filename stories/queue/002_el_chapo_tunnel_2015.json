@@ -44,7 +44,7 @@
    ]
   },
   {
-   "say": "His name was El Chapo, and his cell in Mexico's most secure prison was watched by cameras all day and night.",
+   "say": "El Chapo's cell was watched by cameras, day and night.",
    "bg": "cell_block",
    "chars": [
     {
@@ -77,7 +77,7 @@
    }
   },
   {
-   "say": "But the camera had one blind spot. Behind a low wall, in the shower.",
+   "say": "But the camera had one blind spot. The shower.",
    "bg": "cell",
    "zoom": 0.18,
    "pan": 0.1,
@@ -105,7 +105,7 @@
    }
   },
   {
-   "say": "So his men dug a tunnel almost a mile long, straight up to that exact spot.",
+   "say": "So his men dug a tunnel almost a mile long, right to that spot.",
    "bg": "tunnel",
    "zoom": 0.2,
    "props": [
@@ -119,7 +119,7 @@
    ]
   },
   {
-   "say": "It had lights, air pipes... and a motorbike on rails.",
+   "say": "It had lights, air... and a motorbike on rails.",
    "bg": "tunnel",
    "chars": [
     {
@@ -146,27 +146,7 @@
    }
   },
   {
-   "say": "The camera even recorded loud banging. But no one went to check.",
-   "bg": "cell_block",
-   "shake": true,
-   "shake_len": 1.0,
-   "chars": [
-    {
-     "outfit": "guard",
-     "x": 0.5,
-     "mood": "neutral",
-     "eyes": "closed"
-    }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Probably nothing.",
-    "at": 0.5,
-    "until": 1.0
-   }
-  },
-  {
-   "say": "By the time guards opened the shower, he was gone.",
+   "say": "By the time guards checked, he was gone.",
    "bg": "cell",
    "chars": [
     {
@@ -185,86 +165,7 @@
    }
   },
   {
-   "say": "And it wasn't his first time. In 2001, he rolled out of another prison hidden in a laundry cart.",
-   "bg": "cell_block",
-   "stamp": "ESCAPE #2",
-   "stamp_at": 0.15,
-   "chars": [
-    {
-     "outfit": "prisoner",
-     "hair": "short",
-     "hair_color": [
-      30,
-      25,
-      20
-     ],
-     "skin": 2,
-     "tag": "3578",
-     "x": 0.5,
-     "mood": "sly",
-     "pose": "hips"
-    }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "I've done this before.",
-    "at": 0.6,
-    "until": 1.0
-   }
-  },
-  {
-   "say": "So Mexico launched a massive manhunt. Six months later, marines raided his hideout.",
-   "bg": "street_night",
-   "chars": [
-    {
-     "outfit": "police",
-     "x": 0.3,
-     "mood": "angry",
-     "pose": "point"
-    },
-    {
-     "outfit": "police",
-     "x": 0.55,
-     "skin": 2,
-     "mood": "angry"
-    }
-   ]
-  },
-  {
-   "say": "He escaped into the sewers again. But police stopped his getaway car on the highway.",
-   "bg": "street_night",
-   "chars": [
-    {
-     "outfit": "police",
-     "x": 0.3,
-     "mood": "angry",
-     "pose": "point"
-    },
-    {
-     "outfit": "civilian",
-     "hair": "short",
-     "hair_color": [
-      30,
-      25,
-      20
-     ],
-     "skin": 2,
-     "tag": "3578",
-     "x": 0.72,
-     "facing": "left",
-     "mood": "worried",
-     "pose": "up"
-    }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Hands up!",
-    "at": 0.55,
-    "until": 1.0
-   }
-  },
-  {
-   "say": "Today he's serving life in America's most secure prison. No showers with tunnels this time.",
+   "say": "He was caught months later. Today he's serving life. No showers with tunnels.",
    "bg": "cell_block",
    "title": "LIFE SENTENCE",
    "chars": [

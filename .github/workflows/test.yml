@@ -1,0 +1,42 @@
+name: Dry run (make a video, no upload)
+
+on:
+  push:
+    paths: [".github/dry-run"]   # edit this file to start a dry run
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  dry-run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: kokoro-model-v1
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+      - name: Make a video without posting
+        run: python ci_test.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dry-run-video
+          path: upload_queue/*.mp4
+          if-no-files-found: ignore
+      - name: Save the result
+        if: always()
+        run: |
+          git config user.name "prison-shorts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add test_result.json && git commit -qm "Dry run result" && git pull --rebase -q && git push

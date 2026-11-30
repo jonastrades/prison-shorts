@@ -30,28 +30,13 @@
    "stamp_at": 0.6
   },
   {
-   "say": "2003. Antwerp, Belgium. A diamond vault with ten layers of security.",
+   "say": "Antwerp, 2003. A diamond vault with ten layers of security.",
    "bg": "vault",
    "title": "10 LAYERS",
    "zoom": 0.12
   },
   {
-   "say": "So the thief, Leonardo Notarbartolo, rented an office in the building, and studied it for years.",
-   "bg": "office",
-   "chars": [
-    {
-     "outfit": "thief",
-     "hair": "short",
-     "skin": 0,
-     "x": 0.5,
-     "name": "Notarbartolo",
-     "mood": "sly",
-     "pose": "point"
-    }
-   ]
-  },
-  {
-   "say": "One weekend, his crew walks in. Heat sensor? Sprayed with hairspray. Light sensor? Covered with tape.",
+   "say": "Heat sensor? Hairspray. Light sensor? Tape.",
    "bg": "vault",
    "chars": [
     {
@@ -78,7 +63,7 @@
    }
   },
   {
-   "say": "They empty more than a hundred safe deposit boxes. Over one hundred million dollars.",
+   "say": "They emptied over a hundred boxes. A hundred million dollars.",
    "bg": "vault",
    "props": [
     {
@@ -99,7 +84,7 @@
    "title": "$100,000,000+"
   },
   {
-   "say": "But on the way home, they stop in a forest to dump the evidence.",
+   "say": "But on the way home, they dumped the evidence in a forest.",
    "bg": "yard",
    "chars": [
     {
@@ -118,7 +103,7 @@
    }
   },
   {
-   "say": "A farmer finds the bags. Inside: vault tapes, and a half eaten salami sandwich.",
+   "say": "A farmer found it. Including a half eaten salami sandwich.",
    "bg": "yard",
    "chars": [
     {
@@ -143,7 +128,7 @@
    }
   },
   {
-   "say": "Police trace the receipts in the bags... straight to Notarbartolo.",
+   "say": "Police traced it straight to the leader. But most of the diamonds? Still missing.",
    "bg": "office",
    "chars": [
     {
@@ -168,21 +153,6 @@
     "at": 0.5,
     "until": 1.0
    }
-  },
-  {
-   "say": "He got ten years in prison. But most of the diamonds? Still missing today.",
-   "bg": "desk",
-   "stamp": "STILL MISSING",
-   "stamp_at": 0.5,
-   "props": [
-    {
-     "kind": "diamond",
-     "x": 0.5,
-     "y": 0.5,
-     "scale": 0.7,
-     "wobble": 6
-    }
-   ]
   }
  ]
 }
