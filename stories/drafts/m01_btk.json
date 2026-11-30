@@ -1,8 +1,8 @@
 {
  "id": "m01_btk",
  "kind": "murder",
- "title": "He Asked Police One Question. Big Mistake.",
- "description": "Dennis Rader, the BTK killer, taunted Wichita police for decades. In 2005 he asked if a floppy disk could be traced. Police said no. The disk's hidden data led straight to him.",
+ "title": "He Asked Police for Honest Advice. Big Mistake.",
+ "description": "The BTK killer taunted Wichita police for decades. In 2005 he asked them if a floppy disk could be traced, and they said no. Hidden data in the file led straight to Dennis Rader.",
  "tags": [
   "btk",
   "dennis rader",
@@ -17,12 +17,12 @@
  ],
  "scenes": [
   {
-   "say": "Don't let his friendly smile fool you. This church leader was hiding a horrifying secret.",
+   "say": "A serial killer once asked the police for honest advice. Their answer got him caught.",
    "bg": "office",
    "chars": [
     {
      "outfit": "suit",
-     "x": 0.5,
+     "x": 0.3,
      "hair": "short",
      "hair_color": [
       90,
@@ -31,18 +31,33 @@
      ],
      "skin": 0,
      "mood": "sly",
-     "pose": "hips",
+     "pose": "hold",
+     "facing": "right"
+    },
+    {
+     "outfit": "police",
+     "x": 0.72,
+     "mood": "sly",
+     "facing": "left",
      "react": [
       [
        0.6,
        "sly",
        "closed",
-       "hips"
+       "point"
       ]
      ]
     }
    ],
-   "props": [],
+   "props": [
+    {
+     "kind": "floppy",
+     "x": 0.3,
+     "y": 0.55,
+     "scale": 0.35,
+     "at": 0.0
+    }
+   ],
    "cam": [
     [
      0,
@@ -51,101 +66,42 @@
      0.5
     ],
     [
-     0.45,
+     0.55,
      1.0,
      0.5,
      0.5
     ],
     [
-     0.6,
-     1.6,
-     0.5,
-     0.3
+     0.7000000000000001,
+     1.4,
+     0.72,
+     0.4
     ],
     [
      1,
-     1.6,
-     0.5,
-     0.3
+     1.4,
+     0.72,
+     0.4
     ]
    ]
   },
   {
-   "say": "Back in 1974, a killer began terrorizing Wichita, Kansas. He called himself BTK.",
-   "bg": "street_night",
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.3,
-     "skin": 1,
-     "mood": "worried",
-     "freeze": [
-      [
-       0.3,
-       0.8
-      ]
-     ],
-     "alert": [
-      [
-       0.3,
-       0.6
-      ]
-     ]
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.7,
-     "skin": 3,
-     "hair": "long",
-     "hair_color": [
-      60,
-      40,
-      30
-     ],
-     "mood": "shock",
-     "eyes": "wide",
-     "facing": "left"
-    }
-   ],
-   "props": [
-    {
-     "kind": "newspaper",
-     "x": 0.5,
-     "y": 0.3,
-     "scale": 0.55,
-     "at": 0.15,
-     "path": [
-      [
-       0,
-       0.5,
-       -0.2
-      ],
-      [
-       0.3,
-       0.5,
-       0.3
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "say": "He mailed police letters and poems, mocking them. Then the letters stopped.",
+   "say": "Back in the 1970s, a killer in Wichita, Kansas, sent letters to the police, bragging about his crimes. He called himself BTK, and nobody knew who he was.",
    "bg": "office",
    "chars": [
     {
-     "outfit": "agent",
-     "x": 0.55,
-     "skin": 2,
+     "outfit": "police",
+     "x": 0.62,
      "mood": "angry",
      "pose": "hips",
+     "facing": "left",
      "react": [
       [
        0,
        "neutral"
       ],
       [
-       0.45,
+       0.35,
        "angry",
        "open",
        "hips"
@@ -153,8 +109,8 @@
      ],
      "alert": [
       [
-       0.45,
-       0.7
+       0.35,
+       0.55
       ]
      ]
     }
@@ -162,9 +118,9 @@
    "props": [
     {
      "kind": "envelope",
-     "x": 0.15,
-     "y": 0.3,
-     "scale": 0.4,
+     "x": 0.25,
+     "y": 0.35,
+     "scale": 0.45,
      "at": 0.0,
      "path": [
       [
@@ -173,62 +129,35 @@
        0.2
       ],
       [
-       0.3,
-       0.2,
-       0.32
-      ]
-     ]
-    },
-    {
-     "kind": "envelope",
-     "x": 0.85,
-     "y": 0.3,
-     "scale": 0.4,
-     "at": 0.25,
-     "path": [
-      [
        0.25,
-       1.2,
-       0.2
-      ],
-      [
-       0.55,
-       0.8,
-       0.3
+       0.25,
+       0.35
       ]
      ]
     },
     {
      "kind": "question",
-     "x": 0.5,
-     "y": 0.2,
+     "x": 0.62,
+     "y": 0.15,
      "scale": 0.4,
-     "at": 0.65
+     "at": 0.7
     }
-   ],
-   "shake": false
+   ]
   },
   {
-   "say": "For twenty-five years, nothing. Police thought he was dead.",
+   "say": "Then the letters stopped. For about twenty-five years, nothing. Many people thought he was dead.",
    "bg": "office",
    "chars": [
     {
-     "outfit": "agent",
+     "outfit": "police",
      "x": 0.5,
-     "skin": 2,
      "mood": "worried",
-     "pose": "down",
-     "freeze": [
-      [
-       0.2,
-       1.0
-      ]
-     ]
+     "pose": "down"
     }
    ],
    "props": [],
    "stamp": "25 YEARS",
-   "stamp_at": 0.55,
+   "stamp_at": 0.5,
    "cam": [
     [
      0,
@@ -244,25 +173,85 @@
     ],
     [
      0.25,
-     1.3,
+     1.25,
      0.5,
      0.4
     ],
     [
      1,
-     1.3,
+     1.25,
      0.5,
      0.4
     ]
    ]
   },
   {
-   "say": "But in 2004 he came back. He missed the attention.",
+   "say": "But in 2004, a newspaper ran a story about the old case, and BTK couldn't resist. He started writing again.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.7,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up",
+     "facing": "left",
+     "react": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       0.6,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ],
+     "alert": [
+      [
+       0.6,
+       0.85
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "newspaper",
+     "x": 0.3,
+     "y": 0.4,
+     "scale": 0.55,
+     "at": 0.0
+    },
+    {
+     "kind": "envelope",
+     "x": 0.3,
+     "y": 0.35,
+     "scale": 0.35,
+     "at": 0.6,
+     "path": [
+      [
+       0.6,
+       -0.2,
+       0.2
+      ],
+      [
+       0.8,
+       0.35,
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "This time he wanted to send a computer floppy disk. The problem was, he didn't know if it could be traced back to him.",
    "bg": "office",
    "chars": [
     {
      "outfit": "suit",
-     "x": 0.45,
+     "x": 0.4,
      "hair": "short",
      "hair_color": [
       90,
@@ -270,35 +259,30 @@
       50
      ],
      "skin": 0,
-     "mood": "sly",
-     "pose": "up",
-     "react": [
-      [
-       0,
-       "neutral"
-      ],
-      [
-       0.4,
-       "sly",
-       "open",
-       "up"
-      ]
-     ]
+     "mood": "worried",
+     "pose": "hold",
+     "facing": "right"
     }
    ],
    "props": [
     {
-     "kind": "envelope",
-     "x": 0.75,
-     "y": 0.35,
+     "kind": "floppy",
+     "x": 0.4,
+     "y": 0.58,
+     "scale": 0.35,
+     "at": 0.0
+    },
+    {
+     "kind": "question",
+     "x": 0.62,
+     "y": 0.2,
      "scale": 0.4,
-     "at": 0.35,
-     "rattle": true
+     "at": 0.55
     }
    ]
   },
   {
-   "say": "And he asked police one question: if I send a floppy disk, can you trace it? Be honest.",
+   "say": "So he asked the police directly: if I send a disk, can you trace it? Be honest.",
    "bg": "office",
    "chars": [
     {
@@ -328,29 +312,20 @@
    "bubble": {
     "who": 0,
     "text": "Be honest.",
-    "at": 0.6,
+    "at": 0.7,
     "until": 1.0
    }
   },
   {
-   "say": "Police answered him in a newspaper ad: Rex, it will be okay.",
+   "say": "Police answered him with a newspaper ad. It said: Rex, it will be okay.",
    "bg": "office",
    "chars": [
     {
-     "outfit": "agent",
-     "x": 0.65,
-     "skin": 2,
+     "outfit": "police",
+     "x": 0.68,
      "mood": "sly",
      "pose": "point",
-     "facing": "left",
-     "react": [
-      [
-       0.6,
-       "sly",
-       "closed",
-       "point"
-      ]
-     ]
+     "facing": "left"
     }
    ],
    "props": [
@@ -364,13 +339,13 @@
    ],
    "bubble": {
     "who": 0,
-    "text": "Totally safe!",
-    "at": 0.6,
+    "text": "Rex, it will be ok",
+    "at": 0.55,
     "until": 1.0
    }
   },
   {
-   "say": "So he mailed the disk.",
+   "say": "He believed them, and mailed a floppy disk to a TV station.",
    "bg": "street_night",
    "chars": [
     {
@@ -393,10 +368,10 @@
      "x": 0.45,
      "y": 0.5,
      "scale": 0.3,
-     "at": 0.2,
+     "at": 0.15,
      "path": [
       [
-       0.2,
+       0.15,
        0.42,
        0.5
       ],
@@ -410,13 +385,79 @@
    ]
   },
   {
-   "say": "Inside the file was one tiny detail. Christ Lutheran Church. Last edited by: Dennis.",
+   "say": "But here's where he messed up. Computer files quietly save information about who made them.",
    "bg": "office",
    "chars": [
     {
-     "outfit": "agent",
+     "outfit": "police",
      "x": 0.7,
-     "skin": 2,
+     "mood": "sly",
+     "pose": "hold",
+     "facing": "left"
+    }
+   ],
+   "props": [
+    {
+     "kind": "floppy",
+     "x": 0.3,
+     "y": 0.45,
+     "scale": 0.5,
+     "at": 0.0
+    },
+    {
+     "kind": "magnifier",
+     "x": 0.32,
+     "y": 0.42,
+     "scale": 0.5,
+     "at": 0.3,
+     "path": [
+      [
+       0.3,
+       0.1,
+       0.65
+      ],
+      [
+       0.7,
+       0.32,
+       0.42
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.75,
+     1.3,
+     0.32,
+     0.45
+    ],
+    [
+     1,
+     1.3,
+     0.32,
+     0.45
+    ]
+   ]
+  },
+  {
+   "say": "Inside this file, police found two names: Christ Lutheran Church, and Dennis.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.7,
      "mood": "shock",
      "eyes": "wide",
      "pose": "up",
@@ -424,10 +465,77 @@
      "react": [
       [
        0,
-       "neutral",
-       "open",
-       "hold"
+       "neutral"
       ],
+      [
+       0.75,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ],
+     "alert": [
+      [
+       0.75,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "floppy",
+     "x": 0.3,
+     "y": 0.45,
+     "scale": 0.5,
+     "at": 0.0
+    }
+   ],
+   "stamp": "DENNIS",
+   "stamp_at": 0.8,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.7,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.85,
+     1.3,
+     0.4,
+     0.4
+    ],
+    [
+     1,
+     1.3,
+     0.4,
+     0.4
+    ]
+   ]
+  },
+  {
+   "say": "They looked up the church. The president of its council was a man named Dennis Rader.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.4,
+     "hair": "short",
+     "hair_color": [
+      90,
+      70,
+      50
+     ],
+     "skin": 0,
+     "mood": "sly",
+     "react": [
       [
        0.6,
        "shock",
@@ -445,123 +553,56 @@
    ],
    "props": [
     {
-     "kind": "floppy",
-     "x": 0.3,
-     "y": 0.45,
-     "scale": 0.5,
-     "at": 0.0
-    },
-    {
      "kind": "magnifier",
-     "x": 0.32,
-     "y": 0.42,
+     "x": 0.4,
+     "y": 0.3,
      "scale": 0.5,
-     "at": 0.15,
+     "at": 0.2,
      "path": [
       [
-       0.15,
-       0.1,
+       0.2,
+       1.1,
        0.6
       ],
       [
        0.55,
-       0.32,
-       0.42
+       0.42,
+       0.3
       ]
      ]
     }
    ],
-   "stamp": "DENNIS",
-   "stamp_at": 0.7,
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     0.45,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     0.6,
-     1.35,
-     0.32,
-     0.45
-    ],
-    [
-     1,
-     1.35,
-     0.32,
-     0.45
-    ]
+   "flash": [
+    0.6
    ]
   },
   {
-   "say": "Dennis Rader. Church council president. Cub Scout leader. Husband and father.",
+   "say": "To be sure, they tested DNA from an old medical sample of his daughter's. It was a family match.",
    "bg": "office",
    "chars": [
     {
-     "outfit": "suit",
-     "x": 0.4,
-     "hair": "short",
-     "hair_color": [
-      90,
-      70,
-      50
-     ],
-     "skin": 0,
-     "mood": "shock",
-     "eyes": "wide",
-     "pose": "up",
-     "alert": [
-      [
-       0.5,
-       0.9
-      ]
-     ],
-     "react": [
-      [
-       0,
-       "sly"
-      ],
-      [
-       0.5,
-       "shock",
-       "wide",
-       "up"
-      ]
-     ]
-    },
-    {
      "outfit": "police",
-     "x": 1.2,
-     "mood": "angry",
+     "x": 0.68,
+     "mood": "sly",
      "pose": "point",
-     "facing": "left",
-     "path": [
-      [
-       0.2,
-       1.2
-      ],
-      [
-       0.5,
-       0.75
-      ]
-     ]
+     "facing": "left"
     }
    ],
-   "props": [],
-   "flash": [
-    0.5
+   "props": [
+    {
+     "kind": "dna",
+     "x": 0.3,
+     "y": 0.42,
+     "scale": 0.55,
+     "at": 0.0,
+     "rattle": true
+    }
    ],
-   "shake": true
+   "stamp": "MATCH",
+   "stamp_at": 0.75
   },
   {
-   "say": "He got ten life sentences. Thirty years of hiding... undone by one question.",
+   "say": "Rader got ten life sentences. He fooled police for thirty years, and got caught the moment he trusted them.",
    "bg": "cell",
    "chars": [
     {
@@ -584,7 +625,7 @@
      "x": 0.22,
      "y": 0.3,
      "scale": 0.3,
-     "at": 0.5
+     "at": 0.4
     }
    ],
    "stamp": "CAUGHT",
