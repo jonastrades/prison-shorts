@@ -885,7 +885,8 @@ def render(story_path, out_path):
             pops.append(sc["start"] + p.get("at", 0))
         if sc.get("bubble"):
             pops.append(sc["start"] + sc["bubble"].get("at", 0.3))
-    make_bed(duration, [s["start"] for s in scenes[1:]], pops, work / "bed.wav")
+    # Jonas (2026-11-30): keep pops and ticks, but no whoosh on scene changes
+    make_bed(duration, [], pops, work / "bed.wav")
     cmd = [ffmpeg_exe(), "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-i", str(base / st["voice"]), "-i", str(work / "bed.wav"),
