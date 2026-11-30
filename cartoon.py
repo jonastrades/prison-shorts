@@ -90,6 +90,9 @@ def character_sprite(outfit="prisoner", skin=0, hair="short", hair_color=(60, 40
         "point": [((128, 400), (88, 560)), ((272, 400), (380, 330))],
         "hips": [((128, 400), (80, 480), (130, 540)), ((272, 400), (320, 480), (270, 540))],
         "hold": [((128, 400), (150, 520)), ((272, 400), (250, 520))],
+        "dig": [((128, 400), (200, 470), (300, 520)), ((272, 400), (330, 480), (380, 560))],
+        "run": [((128, 400), (60, 330)), ((272, 400), (340, 500))],
+        "cover": [((128, 400), (160, 300), (180, 250)), ((272, 400), (240, 300), (220, 250))],
     }
     arms = arm_sets.get(pose, arm_sets["down"])
     for arm in arms:
@@ -267,6 +270,35 @@ def prop_sprite(kind, scale=1.0):
         d.rectangle([P(210, 225), P(440, 255)], fill=(220, 180, 50))
         d.rectangle([P(380, 255), P(400, 300)], fill=(220, 180, 50))
         d.rectangle([P(420, 255), P(440, 290)], fill=(220, 180, 50))
+    elif kind == "cctv":  # security camera on a wall bracket, lens pointing right
+        d.rectangle([P(20, 200), P(60, 300)], fill=(120, 120, 130), outline=INK, width=lw)
+        d.line([P(60, 250), P(150, 250)], fill=INK, width=14 * s)
+        d.rounded_rectangle([P(140, 190), P(400, 310)], 26 * s, fill=(225, 228, 235), outline=INK, width=lw)
+        d.rectangle([P(400, 210), P(460, 290)], fill=(60, 60, 70), outline=INK, width=lw)
+        d.ellipse([P(410, 225), P(450, 275)], fill=(40, 120, 200), outline=INK, width=4 * s)
+        d.ellipse([P(170, 215), P(200, 245)], fill=(230, 40, 40))
+    elif kind == "motorbike":
+        for cx in (110, 390):
+            d.ellipse([P(cx - 85, 300), P(cx + 85, 470)], fill=(40, 40, 46), outline=INK, width=lw)
+            d.ellipse([P(cx - 35, 350), P(cx + 35, 420)], fill=(170, 175, 185), outline=INK, width=4 * s)
+        d.polygon([P(110, 385), P(200, 250), P(330, 250), P(390, 385)], fill=(220, 60, 50), outline=INK)
+        d.rounded_rectangle([P(160, 215), P(300, 255)], 14 * s, fill=(40, 40, 46), outline=INK, width=5 * s)
+        d.line([P(330, 250), P(370, 170)], fill=INK, width=10 * s)
+        d.line([P(350, 170), P(410, 170)], fill=INK, width=10 * s)
+    elif kind == "bulb":
+        d.ellipse([P(150, 120), P(350, 330)], fill=(255, 235, 120), outline=INK, width=lw)
+        d.rectangle([P(205, 320), P(295, 390)], fill=(170, 175, 185), outline=INK, width=lw)
+        d.line([P(250, 0), P(250, 120)], fill=INK, width=8 * s)
+    elif kind == "dirt":
+        rng_ = random.Random(3)
+        for _ in range(9):
+            cx, cy, r = rng_.randrange(80, 420), rng_.randrange(80, 420), rng_.randrange(25, 60)
+            d.ellipse([P(cx - r, cy - r), P(cx + r, cy + r)], fill=(120, 85, 50), outline=INK, width=4 * s)
+    elif kind == "hole":
+        d.ellipse([P(30, 200), P(470, 330)], fill=(20, 16, 14), outline=INK, width=lw)
+        d.ellipse([P(80, 225), P(420, 300)], fill=(8, 6, 6))
+    elif kind == "exclaim":
+        d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
         d.text(P(250, 250), "?", font=font(F_HEAVY, 420 * s), fill=(255, 200, 40), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     out = down(im)
@@ -392,13 +424,19 @@ def background(kind):
         d.rectangle([w * 0.80, h * 0.40, w * 0.84, h], fill=(90, 90, 96), outline=INK, width=5 * SS)
         d.rounded_rectangle([w * 0.10, h * 0.56, w * 0.30, h * 0.66], 10 * SS, fill=(140, 134, 124), outline=INK, width=6 * SS)
         return down(im)
-    if kind == "office":
+    if kind in ("office", "fbi_office"):
         im = Image.new("RGB", (w, h), (176, 160, 130))
         d = ImageDraw.Draw(im)
         for x in range(0, w, 90 * SS):
             d.line([x, 0, x, h * 0.80], fill=(160, 144, 116), width=6 * SS)
-        d.rectangle([w * 0.10, h * 0.12, w * 0.48, h * 0.34], fill=(240, 236, 220), outline=INK, width=6 * SS)
-        d.text((w * 0.29, h * 0.23), "FBI", font=font(F_HEAVY, 120 * SS), fill=(30, 50, 110), anchor="mm")
+        if kind == "fbi_office":
+            d.rectangle([w * 0.10, h * 0.12, w * 0.48, h * 0.34], fill=(240, 236, 220), outline=INK, width=6 * SS)
+            d.text((w * 0.29, h * 0.23), "FBI", font=font(F_HEAVY, 120 * SS), fill=(30, 50, 110), anchor="mm")
+        else:  # wall clock
+            cx_, cy_, r_ = w * 0.29, h * 0.22, 110 * SS
+            d.ellipse([cx_ - r_, cy_ - r_, cx_ + r_, cy_ + r_], fill=(245, 242, 230), outline=INK, width=8 * SS)
+            d.line([cx_, cy_, cx_, cy_ - r_ * 0.7], fill=INK, width=8 * SS)
+            d.line([cx_, cy_, cx_ + r_ * 0.5, cy_ + r_ * 0.2], fill=INK, width=8 * SS)
         d.rectangle([w * 0.62, h * 0.30, w * 0.88, h * 0.80], fill=(110, 116, 120), outline=INK, width=6 * SS)
         for y in np.linspace(h * 0.34, h * 0.62, 4):
             d.rectangle([w * 0.66, y, w * 0.84, y + 50 * SS], fill=(140, 146, 150), outline=INK, width=4 * SS)
@@ -466,6 +504,63 @@ def background(kind):
                         d.rectangle([wx, wy, wx + 28 * SS, wy + 36 * SS], fill=(255, 215, 120))
             x += bw_ + 10 * SS
         d.rectangle([0, h * 0.80, w, h], fill=(50, 50, 56))
+        return down(im)
+    if kind == "shower":
+        im = Image.new("RGB", (w, h), (200, 214, 214))
+        d = ImageDraw.Draw(im)
+        t_ = 120 * SS
+        for y in range(0, int(h * 0.80), t_):
+            for x in range(0, w, t_):
+                d.rectangle([x + 3 * SS, y + 3 * SS, x + t_ - 3 * SS, y + t_ - 3 * SS], fill=(214, 228, 228), outline=(170, 186, 186), width=3 * SS)
+        d.rectangle([0, h * 0.80, w, h], fill=(150, 165, 168))
+        d.line([0, h * 0.80, w, h * 0.80], fill=INK, width=8 * SS)
+        # shower pipe + head
+        d.line([w * 0.62, h * 0.10, w * 0.62, h * 0.28], fill=(150, 150, 160), width=18 * SS)
+        d.line([w * 0.62, h * 0.28, w * 0.70, h * 0.30], fill=(150, 150, 160), width=18 * SS)
+        d.ellipse([w * 0.66, h * 0.28, w * 0.78, h * 0.33], fill=(180, 180, 190), outline=INK, width=6 * SS)
+        # low half wall (the blind spot)
+        d.rectangle([w * 0.02, h * 0.62, w * 0.36, h * 0.80], fill=(170, 186, 188), outline=INK, width=8 * SS)
+        # drain
+        d.ellipse([w * 0.62, h * 0.86, w * 0.74, h * 0.90], fill=(90, 96, 100), outline=INK, width=5 * SS)
+        return down(im)
+    if kind == "earth":  # cross-section: surface with prison (left) and house (right), soil below
+        im = Image.new("RGB", (w, h), (120, 84, 52))
+        d = ImageDraw.Draw(im)
+        gy = int(h * 0.30)
+        d.rectangle([0, 0, w, gy], fill=(28, 34, 66))
+        _stars(d, w, gy * 2, 60, seed=4)
+        d.rectangle([0, gy, w, gy + 26 * SS], fill=(70, 120, 60))
+        for i, (c1, y0) in enumerate([((132, 94, 58), 0.36), ((110, 76, 46), 0.52), ((96, 66, 40), 0.70), ((82, 56, 34), 0.86)]):
+            d.rectangle([0, h * y0, w, h], fill=c1)
+        rng = random.Random(9)
+        for _ in range(140):
+            x, y, r = rng.randrange(w), rng.randrange(gy + 40 * SS, h), rng.randrange(4, 14) * SS
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(150, 110, 70))
+        # prison on the left
+        d.rectangle([w * 0.03, gy - 260 * SS, w * 0.36, gy], fill=(150, 150, 140), outline=INK, width=8 * SS)
+        for xx in np.linspace(w * 0.06, w * 0.30, 5):
+            d.rectangle([xx, gy - 200 * SS, xx + 40 * SS, gy - 140 * SS], fill=(60, 60, 70), outline=INK, width=4 * SS)
+            for bx in range(3):
+                d.line([xx + (10 + bx * 10) * SS, gy - 200 * SS, xx + (10 + bx * 10) * SS, gy - 140 * SS], fill=(160, 160, 160), width=3 * SS)
+        d.rectangle([w * 0.33, gy - 360 * SS, w * 0.38, gy], fill=(120, 120, 112), outline=INK, width=6 * SS)
+        # house on the right
+        d.rectangle([w * 0.74, gy - 170 * SS, w * 0.96, gy], fill=(200, 170, 120), outline=INK, width=8 * SS)
+        d.polygon([(w * 0.72, gy - 170 * SS), (w * 0.85, gy - 280 * SS), (w * 0.98, gy - 170 * SS)], fill=(150, 60, 50), outline=INK)
+        d.rectangle([w * 0.83, gy - 100 * SS, w * 0.87, gy], fill=(90, 60, 40), outline=INK, width=4 * SS)
+        return down(im)
+    if kind == "security_room":
+        im = Image.new("RGB", (w, h), (46, 52, 64))
+        d = ImageDraw.Draw(im)
+        for r in range(3):
+            for cidx in range(3):
+                x0, y0 = w * (0.08 + cidx * 0.29), h * (0.08 + r * 0.17)
+                d.rectangle([x0, y0, x0 + w * 0.26, y0 + h * 0.15], fill=(30, 34, 40), outline=INK, width=8 * SS)
+                d.rectangle([x0 + 14 * SS, y0 + 14 * SS, x0 + w * 0.26 - 14 * SS, y0 + h * 0.15 - 14 * SS], fill=(70, 120, 110))
+                for k in range(6):
+                    yy = y0 + 30 * SS + k * 40 * SS
+                    d.line([x0 + 30 * SS, yy, x0 + w * 0.22, yy], fill=(90, 150, 135), width=6 * SS)
+        d.rectangle([0, h * 0.66, w, h * 0.72], fill=(120, 100, 80), outline=INK, width=8 * SS)  # desk
+        d.rectangle([0, h * 0.72, w, h], fill=(36, 40, 50))
         return down(im)
     if kind == "black":
         return Image.new("RGB", WORLD, (10, 10, 14))
@@ -694,20 +789,89 @@ def back_out(x):
     return 1 + (c1 + 1) * (x - 1) ** 3 + c1 * (x - 1) ** 2
 
 
-def draw_scene(sc, t, fi):
-    """Return world-size RGBA frame for scene `sc` at absolute time t."""
-    lt = t - sc["start"]
-    dur = sc["end"] - sc["start"]
-    frame = background(sc.get("bg", "black")).convert("RGBA")
-    if sc.get("searchlight"):
-        sl = searchlight_layer(t)
-        frame.alpha_composite(Image.new("RGBA", WORLD, (255, 250, 210, 0)) if False else Image.merge("RGBA", (
-            Image.new("L", WORLD, 255), Image.new("L", WORLD, 250), Image.new("L", WORLD, 210), sl)))
-    ox = (WORLD[0] - W) // 2
-    oy = (WORLD[1] - H) // 2
-    # props
-    for p in sc.get("props", []):
+def keyval(keys, f, default=None):
+    """Interpolate keyframes [[frac, v1, v2, ...], ...] at scene fraction f (numbers lerp, others step)."""
+    if not keys:
+        return default
+    keys = sorted(keys, key=lambda k: k[0])
+    if f <= keys[0][0]:
+        return keys[0][1:]
+    for a, b in zip(keys, keys[1:]):
+        if a[0] <= f < b[0]:
+            u = ease((f - a[0]) / max(1e-6, b[0] - a[0]))
+            return [x + (y - x) * u if isinstance(x, (int, float)) and isinstance(y, (int, float)) else x
+                    for x, y in zip(a[1:], b[1:])]
+    return keys[-1][1:]
+
+
+def step(keys, f, default=None):
+    """Last keyframe at or before f, no interpolation (for moods, poses)."""
+    cur = default
+    for k in sorted(keys or [], key=lambda k: k[0]):
+        if f >= k[0]:
+            cur = k[1:]
+    return cur
+
+
+def draw_bore(frame, sc, lt, dur, ox, oy):
+    """Tunnel being dug: a dark tube that grows across the screen, optional daylight at the end."""
+    b = sc["bore"]
+    f = min(1, lt / dur)
+    x0, y, x1 = b["x0"], b["y"], b["x1"]
+    k = ease(min(1, f / b.get("until", 0.85)))
+    xe = x0 + (x1 - x0) * k
+    d = ImageDraw.Draw(frame)
+    hh = b.get("h", 0.09) * H
+    X0, X1, Y = ox + min(x0, xe) * W, ox + max(x0, xe) * W, oy + y * H
+    d.rounded_rectangle([X0, Y - hh, X1, Y + hh], int(hh), fill=(40, 28, 20), outline=INK, width=8)
+    for i in range(int((X1 - X0) / 90)):
+        bx = X0 + 45 + i * 90
+        d.line([bx, Y - hh + 6, bx, Y + hh - 6], fill=(110, 80, 45), width=6)
+    if b.get("daylight") and f > b.get("until", 0.85):
+        g = min(1, (f - b.get("until", 0.85)) / 0.1)
+        r = hh * (1.2 + 0.4 * g)
+        glow = Image.new("RGBA", frame.size, (0, 0, 0, 0))
+        ImageDraw.Draw(glow).ellipse([ox + xe * W - r, Y - r, ox + xe * W + r, Y + r], fill=(255, 245, 190, int(230 * g)))
+        frame.alpha_composite(glow.filter(ImageFilter.GaussianBlur(18)))
+    return ox + xe * W, Y
+
+
+def draw_dirt(frame, x, y, t, rate=1.0):
+    """Clods of dirt flying up and back from a digging point."""
+    d = ImageDraw.Draw(frame)
+    for i in range(int(10 * rate)):
+        ph = (t * 1.8 + i * 0.137) % 1.0
+        ang = math.radians(200 + (i * 47) % 70)
+        sp_ = 420 + (i * 83) % 260
+        px = x + math.cos(ang) * sp_ * ph
+        py = y - 480 * ph + 900 * ph * ph
+        r = 10 + (i * 7) % 14
+        d.ellipse([px - r, py - r, px + r, py + r], fill=(120, 85, 50), outline=INK, width=3)
+
+
+def _draw_props(frame, props, lt, dur, fdur, t, ox, oy):
+    for p in props:
         if lt < p.get("at", 0):
+            continue
+        if p.get("path") or p.get("rot_keys"):
+            sp = prop_sprite(p["kind"], p.get("scale", 1.0))
+            if p.get("flip"):
+                sp = sp.transpose(Image.FLIP_LEFT_RIGHT)
+            px, py = keyval(p.get("path"), fdur, [p["x"], p["y"]])[:2]
+            rot = keyval(p.get("rot_keys"), fdur, [0])[0]
+            if p.get("rattle"):
+                px += math.sin(t * 60) * 0.004
+            if rot:
+                sp = sp.rotate(rot, expand=True, resample=Image.BICUBIC)
+            frame.alpha_composite(sp, (int(ox + px * W - sp.width / 2), int(oy + py * H - sp.height / 2)))
+            if p.get("beam"):  # camera view cone
+                cone = Image.new("RGBA", frame.size, (0, 0, 0, 0))
+                a = math.radians(-rot) + (math.pi if p.get("flip") else 0)
+                cx_, cy_ = ox + px * W, oy + py * H
+                L = p["beam"] * W
+                pts = [(cx_, cy_)] + [(cx_ + L * math.cos(a + da), cy_ + L * math.sin(a + da)) for da in (-0.28, 0.28)]
+                ImageDraw.Draw(cone).polygon(pts, fill=(255, 250, 170, 70))
+                frame.alpha_composite(cone)
             continue
         k = back_out((lt - p.get("at", 0)) / 0.35)
         sp = prop_sprite(p["kind"], p.get("scale", 1.0))
@@ -725,6 +889,25 @@ def draw_scene(sc, t, fi):
         if rot:
             sp = sp.rotate(rot, expand=True, resample=Image.BICUBIC)
         frame.alpha_composite(sp, (int(x - sp.width / 2), int(y - sp.height / 2)))
+
+
+def draw_scene(sc, t, fi):
+    """Return world-size RGBA frame for scene `sc` at absolute time t."""
+    lt = t - sc["start"]
+    dur = sc["end"] - sc["start"]
+    frame = background(sc.get("bg", "black")).convert("RGBA")
+    if sc.get("searchlight"):
+        sl = searchlight_layer(t)
+        frame.alpha_composite(Image.new("RGBA", WORLD, (255, 250, 210, 0)) if False else Image.merge("RGBA", (
+            Image.new("L", WORLD, 255), Image.new("L", WORLD, 250), Image.new("L", WORLD, 210), sl)))
+    ox = (WORLD[0] - W) // 2
+    oy = (WORLD[1] - H) // 2
+    fdur = lt / max(0.01, dur)
+    dig_pt = None
+    if sc.get("bore"):
+        dig_pt = draw_bore(frame, sc, lt, dur, ox, oy)
+    props_all = sc.get("props", [])
+    _draw_props(frame, [q for q in props_all if q.get("layer") != "front"], lt, dur, fdur, t, ox, oy)
     # characters
     bub = sc.get("bubble")
     talking = bub and bub.get("at", 0.3) <= lt <= bub.get("until", dur)
@@ -736,13 +919,33 @@ def draw_scene(sc, t, fi):
             continue
         if lt < c.get("enter_at", 0):
             continue
-        blink = "closed" if ((fi + ci * 37) % 110) < 4 else c.get("eyes", "open")
+        mood, eyes, pose, facing = c.get("mood", "neutral"), c.get("eyes", "open"), c.get("pose", "down"), c.get("facing", "right")
+        r_ = step(c.get("react"), fdur)  # [[frac, mood, eyes, pose], ...]
+        if r_:
+            mood, eyes, pose = (list(r_) + [mood, eyes, pose][len(r_):])[:3]
+        fc = step(c.get("face_keys"), fdur)
+        if fc:
+            facing = fc[0]
+        frozen = any(a <= fdur < b for a, b in c.get("freeze", []))
+        if c.get("dig") and not frozen:
+            pose = "dig" if (fi // 6) % 2 == 0 else "hold"
+        blink = "closed" if (not frozen and ((fi + ci * 37) % 110) < 4) else eyes
         is_talker = talking and bub.get("who") == ci
         mouth = "open" if (is_talker and (fi // 4) % 2 == 0) else c.get("mouth", "closed")
         sp = character_sprite(c.get("outfit", "prisoner"), c.get("skin", 0), c.get("hair", "short"),
-                              tuple(c.get("hair_color", (60, 40, 30))), c.get("mood", "neutral"),
-                              mouth, blink, c.get("pose", "down"), c.get("tag", ""), c.get("scale", 1.25), c.get("facing", "right"))
+                              tuple(c.get("hair_color", (60, 40, 30))), mood,
+                              mouth, blink, pose, c.get("tag", ""), c.get("scale", 1.25), facing)
         x = c["x"] * W
+        moving = False
+        if c.get("path"):  # [[frac, x], ...] or [[frac, x, y]]
+            kv = keyval(c["path"], fdur)
+            prev = keyval(c["path"], max(0, fdur - 0.02))
+            moving = abs(kv[0] - prev[0]) > 1e-4
+            x = kv[0] * W
+            if len(kv) > 1:
+                c = dict(c, y=kv[1])
+        if c.get("follow_bore") and dig_pt is not None:
+            x = dig_pt[0] - ox + (-70 if facing == "right" else 70)
         if c.get("walk"):
             x += c["walk"] * W * ease(lt / dur)
         ein = lt - c.get("enter_at", 0)
@@ -752,8 +955,10 @@ def draw_scene(sc, t, fi):
         if c.get("enter") == "slide" and ein < 0.5:
             x += (1 - ease(ein / 0.5)) * (-0.6 if c["x"] < 0.5 else 0.6) * W
         # breathing squash + bob (hop when walking)
-        breath = 1 + 0.012 * math.sin(t * 3 + ci)
-        hop = abs(math.sin(t * 9 + ci)) * 18 if c.get("walk") else 0
+        breath = 1 if frozen else 1 + 0.012 * math.sin(t * 3 + ci)
+        hop = abs(math.sin(t * 9 + ci)) * 18 if (c.get("walk") or moving) else 0
+        if frozen:
+            x += math.sin(t * 70) * 4  # trembling
         if breath != 1:
             sp = sp.resize((sp.width, max(1, int(sp.height * breath))), Image.BILINEAR)
         fx = ox + x - sp.width / 2
@@ -763,9 +968,21 @@ def draw_scene(sc, t, fi):
         ImageDraw.Draw(sh).ellipse([0, 0, sh.width, 40], fill=(0, 0, 0, 70))
         frame.alpha_composite(sh, (int(ox + x - sh.width / 2), int(oy + c.get("y", 0.82) * H + 10)))
         frame.alpha_composite(sp, (int(fx), int(fy)))
+        if any(a <= fdur < b for a, b in c.get("alert", [])):
+            ex = prop_sprite("exclaim", 0.5)
+            frame.alpha_composite(ex, (int(ox + x - ex.width / 2 + 60), int(fy - ex.height + 40)))
+        if c.get("dig") and not frozen and dig_pt is None:
+            draw_dirt(frame, ox + x + (90 if facing == "right" else -90), fy + sp.height * 0.7, t)
         if c.get("name"):
             nt = nametag_sprite(c["name"])
             frame.alpha_composite(nt, (int(ox + x - nt.width / 2), int(fy - 40)))
+    for fr in sc.get("front", []):  # foreground rectangles drawn over characters: [x0, y0, x1, y1, [r,g,b]]
+        ImageDraw.Draw(frame).rectangle([ox + fr[0] * W, oy + fr[1] * H, ox + fr[2] * W, oy + fr[3] * H],
+                                        fill=tuple(fr[4]) if len(fr) > 4 else (170, 186, 188),
+                                        outline=None if len(fr) > 5 else INK, width=8)
+    _draw_props(frame, [q for q in props_all if q.get("layer") == "front"], lt, dur, fdur, t, ox, oy)
+    if dig_pt is not None and sc.get("dirt", True):
+        draw_dirt(frame, dig_pt[0], dig_pt[1], t, 1.2)
     # bubble
     if talking:
         who = sc["chars"][bub.get("who", 0)]
@@ -775,7 +992,8 @@ def draw_scene(sc, t, fi):
             bs = bs.resize((max(1, int(bs.width * k)), max(1, int(bs.height * k))), Image.BICUBIC)
         sc_ = who.get("scale", 1.25)
         head_top = oy + who.get("y", 0.82) * H - 900 * sc_ + 40
-        bx = ox + min(max(who["x"] * W + (who.get("walk", 0) * W * ease(lt / dur)), bs.width / 2 + 30), W - bs.width / 2 - 30)
+        wx = keyval(who["path"], fdur)[0] if who.get("path") else who["x"]
+        bx = ox + min(max(wx * W + (who.get("walk", 0) * W * ease(lt / dur)), bs.width / 2 + 30), W - bs.width / 2 - 30)
         frame.alpha_composite(bs, (int(bx - bs.width / 2), int(max(oy + 140, head_top - bs.height + 30))))
     # title
     if sc.get("title"):
@@ -802,6 +1020,10 @@ def draw_scene(sc, t, fi):
             ly += 72
         card = card.rotate(-3, expand=True, resample=Image.BICUBIC)
         frame.alpha_composite(card, (int(ox + W / 2 - card.width / 2), int(oy + 330)))
+    for fa in sc.get("flash", []):  # white flash at a fraction
+        if fa <= fdur < fa + 0.12 * (1 / max(0.1, dur)) * 3:
+            a = 1 - (fdur - fa) / (0.36 / max(0.1, dur))
+            frame.alpha_composite(Image.new("RGBA", frame.size, (255, 255, 255, int(200 * max(0, a)))))
     return frame
 
 
@@ -885,6 +1107,10 @@ def render(story_path, out_path):
             pops.append(sc["start"] + p.get("at", 0))
         if sc.get("bubble"):
             pops.append(sc["start"] + sc["bubble"].get("at", 0.3))
+        d_ = sc["end"] - sc["start"]
+        for c in sc.get("chars", []):
+            for a in c.get("alert", []):
+                pops.append(sc["start"] + a[0] * d_)
     # Jonas (2026-11-30): keep pops and ticks, but no whoosh on scene changes
     make_bed(duration, [], pops, work / "bed.wav")
     cmd = [ffmpeg_exe(), "-y", "-loglevel", "error",
@@ -909,9 +1135,14 @@ def render(story_path, out_path):
         lt = t - sc["start"]
         p = lt / max(0.01, sc["end"] - sc["start"])
         z = 1.0 + sc.get("zoom", 0.06) * ease(p) + 0.04 * max(0, 1 - lt / 0.25)
-        cw, ch = W / z, H / z
         cx = WORLD[0] / 2 + sc.get("pan", 0) * W * (ease(p) - 0.5)
         cy = WORLD[1] / 2 + sc.get("tilt", 0) * H * (ease(p) - 0.5)
+        if sc.get("cam"):  # [[frac, zoom, fx, fy], ...] punch-ins on a screen point
+            kz, kx, ky = keyval(sc["cam"], p)
+            z *= kz
+            cx += (kx - 0.5) * W * (1 - 1 / kz)
+            cy += (ky - 0.5) * H * (1 - 1 / kz)
+        cw, ch = W / z, H / z
         if sc.get("shake") and lt < sc.get("shake_len", 0.4):
             cx += random.uniform(-14, 14)
             cy += random.uniform(-14, 14)
