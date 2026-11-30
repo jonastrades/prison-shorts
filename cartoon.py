@@ -59,6 +59,8 @@ OUTFITS = {
     "thief": {"body": (36, 36, 40), "stripe": None, "hat": "beanie"},
     "civilian": {"body": (110, 140, 90), "stripe": None, "hat": None},
     "suit": {"body": (70, 60, 90), "stripe": None, "hat": None},
+    "dress": {"body": (200, 80, 120), "stripe": None, "hat": None},
+    "captain": {"body": (30, 40, 70), "stripe": None, "hat": "police"},
 }
 
 
@@ -130,6 +132,10 @@ def character_sprite(outfit="prisoner", skin=0, hair="short", hair_color=(60, 40
         d.arc([P(hx - 60, hy - 100), P(hx + 80, hy - 30)], 200, 340, fill=mix(hc, (255, 255, 255), 0.3), width=5 * s)
     elif hair == "bald":
         d.arc([P(hx - 60, hy - 90), P(hx - 10, hy - 50)], 200, 300, fill=(255, 255, 255), width=5 * s)
+    elif hair == "long":
+        d.chord([P(hx - r + 2, hy - r + 2), P(hx + r - 2, hy + r - 10)], 180, 360, fill=hc)
+        d.rounded_rectangle([P(hx - r - 14, hy - 40), P(hx - r + 34, hy + 150)], 24 * s, fill=hc)
+        d.rounded_rectangle([P(hx + r - 34, hy - 40), P(hx + r + 14, hy + 150)], 24 * s, fill=hc)
     elif hair == "curly":
         for a in range(190, 350, 20):
             ax = hx + (r - 10) * math.cos(math.radians(a))
@@ -297,6 +303,62 @@ def prop_sprite(kind, scale=1.0):
     elif kind == "hole":
         d.ellipse([P(30, 200), P(470, 330)], fill=(20, 16, 14), outline=INK, width=lw)
         d.ellipse([P(80, 225), P(420, 300)], fill=(8, 6, 6))
+    elif kind == "floppy":
+        d.rectangle([P(80, 80), P(420, 420)], fill=(40, 60, 120), outline=INK, width=lw)
+        d.rectangle([P(160, 80), P(340, 190)], fill=(190, 195, 205), outline=INK, width=5 * s)
+        d.rectangle([P(280, 100), P(320, 175)], fill=(40, 60, 120))
+        d.rectangle([P(130, 260), P(370, 420)], fill=(245, 245, 240), outline=INK, width=5 * s)
+        for y in (300, 340, 380):
+            d.line([P(160, y), P(340, y)], fill=(120, 120, 140), width=4 * s)
+    elif kind == "ticket":
+        d.polygon([P(110, 40), P(390, 60), P(380, 460), P(100, 440)], fill=(255, 240, 150), outline=INK)
+        d.text(P(245, 120), "TICKET", font=font(F_HEAVY, 64 * s), fill=(200, 40, 40), anchor="mm")
+        for y in range(190, 420, 45):
+            d.line([P(140, y), P(350, y + 4)], fill=(90, 90, 110), width=5 * s)
+    elif kind == "newspaper":
+        d.rectangle([P(40, 60), P(460, 440)], fill=(240, 236, 224), outline=INK, width=lw)
+        d.rectangle([P(70, 90), P(430, 160)], fill=(30, 30, 36))
+        d.rectangle([P(70, 190), P(230, 320)], fill=(170, 170, 170), outline=INK, width=4 * s)
+        for y in range(195, 420, 32):
+            d.line([P(250, y), P(430, y)], fill=(110, 110, 120), width=5 * s)
+        for y in range(345, 420, 32):
+            d.line([P(70, y), P(230, y)], fill=(110, 110, 120), width=5 * s)
+    elif kind == "car":
+        d.rounded_rectangle([P(20, 230), P(480, 380)], 40 * s, fill=(70, 110, 170), outline=INK, width=lw)
+        d.polygon([P(110, 230), P(170, 140), P(340, 140), P(400, 230)], fill=(70, 110, 170), outline=INK)
+        d.polygon([P(140, 225), P(185, 160), P(250, 160), P(250, 225)], fill=(180, 220, 240), outline=INK)
+        d.polygon([P(265, 225), P(265, 160), P(330, 160), P(375, 225)], fill=(180, 220, 240), outline=INK)
+        for cx in (120, 380):
+            d.ellipse([P(cx - 60, 320), P(cx + 60, 440)], fill=(40, 40, 46), outline=INK, width=lw)
+            d.ellipse([P(cx - 22, 358), P(cx + 22, 402)], fill=(170, 175, 185))
+    elif kind == "ship":
+        d.polygon([P(20, 300), P(480, 300), P(420, 420), P(70, 420)], fill=(40, 44, 60), outline=INK)
+        d.rectangle([P(120, 220), P(380, 300)], fill=(240, 240, 235), outline=INK, width=lw)
+        d.rectangle([P(180, 120), P(230, 220)], fill=(200, 60, 50), outline=INK, width=lw)
+        d.rectangle([P(270, 120), P(320, 220)], fill=(200, 60, 50), outline=INK, width=lw)
+        for x in range(140, 380, 45):
+            d.ellipse([P(x, 245), P(x + 22, 267)], fill=(120, 170, 220), outline=INK, width=3 * s)
+    elif kind == "magnifier":
+        d.line([P(320, 320), P(450, 450)], fill=(120, 80, 50), width=40 * s)
+        d.ellipse([P(60, 60), P(350, 350)], fill=(200, 230, 245), outline=INK, width=22 * s)
+    elif kind == "dna":
+        for i in range(12):
+            y = 40 + i * 36
+            a = math.sin(i * 0.7)
+            x1, x2 = 250 - 150 * a, 250 + 150 * a
+            d.line([P(x1, y), P(x2, y)], fill=(150, 150, 170), width=6 * s)
+            d.ellipse([P(x1 - 18, y - 18), P(x1 + 18, y + 18)], fill=(80, 160, 240), outline=INK, width=4 * s)
+            d.ellipse([P(x2 - 18, y - 18), P(x2 + 18, y + 18)], fill=(240, 90, 120), outline=INK, width=4 * s)
+    elif kind == "telegraph":
+        d.rectangle([P(60, 300), P(440, 400)], fill=(120, 80, 50), outline=INK, width=lw)
+        d.line([P(150, 300), P(150, 200), P(330, 250)], fill=INK, width=12 * s)
+        d.ellipse([P(300, 220), P(360, 280)], fill=(30, 30, 36))
+        for i, r in enumerate((60, 100, 140)):
+            d.arc([P(380 - r, 120 - r), P(380 + r, 120 + r)], 300, 360, fill=(255, 200, 40), width=10 * s)
+    elif kind == "envelope":
+        d.rectangle([P(50, 120), P(450, 390)], fill=(245, 238, 220), outline=INK, width=lw)
+        d.line([P(50, 120), P(250, 270), P(450, 120)], fill=INK, width=6 * s)
+        d.rectangle([P(370, 140), P(430, 200)], fill=(200, 60, 50), outline=INK, width=4 * s)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -1117,7 +1179,7 @@ def render(story_path, out_path):
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-i", str(base / st["voice"]), "-i", str(work / "bed.wav"),
            "-filter_complex",
-           "[1:a]aresample=44100,apad[a1];[2:a]volume=0.35[a2];"
+           "[1:a]aresample=44100,apad[a1];[2:a]volume=0.2[a2];"
            "[a1][a2]amix=inputs=2:duration=shortest:normalize=0,alimiter=limit=0.95[a]",
            "-map", "0:v", "-map", "[a]", "-t", f"{duration:.2f}",
            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
