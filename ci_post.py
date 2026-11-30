@@ -19,7 +19,7 @@ BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE))
 POSTED, QUEUE = BASE / "posted", BASE / "upload_queue"
 STOP, LOG = BASE / "STOPPED.txt", BASE / "activity.log"
-MAX_PER_DAY = 24  # far below YouTube's 100/day API limit
+MAX_PER_DAY = 3  # Jonas: 3 strong posts a day beats a flood
 
 
 def log(msg):
