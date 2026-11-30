@@ -17,12 +17,12 @@
  ],
  "scenes": [
   {
-   "say": "A serial killer asked the police one question. Their answer caught him.",
+   "say": "Don't let his friendly smile fool you. This church leader was hiding a horrifying secret.",
    "bg": "office",
    "chars": [
     {
      "outfit": "suit",
-     "x": 0.3,
+     "x": 0.5,
      "hair": "short",
      "hair_color": [
       90,
@@ -31,35 +31,18 @@
      ],
      "skin": 0,
      "mood": "sly",
-     "pose": "hold",
-     "facing": "right"
-    },
-    {
-     "outfit": "agent",
-     "x": 0.72,
-     "skin": 2,
-     "mood": "sly",
-     "facing": "left",
+     "pose": "hips",
      "react": [
       [
-       0.55,
+       0.6,
        "sly",
-       "open",
-       "point"
+       "closed",
+       "hips"
       ]
      ]
     }
    ],
-   "props": [
-    {
-     "kind": "floppy",
-     "x": 0.3,
-     "y": 0.55,
-     "scale": 0.35,
-     "at": 0.1,
-     "wobble": 0
-    }
-   ],
+   "props": [],
    "cam": [
     [
      0,
@@ -68,27 +51,27 @@
      0.5
     ],
     [
-     0.5,
+     0.45,
      1.0,
      0.5,
      0.5
     ],
     [
-     0.65,
-     1.4,
-     0.72,
-     0.4
+     0.6,
+     1.6,
+     0.5,
+     0.3
     ],
     [
      1,
-     1.4,
-     0.72,
-     0.4
+     1.6,
+     0.5,
+     0.3
     ]
    ]
   },
   {
-   "say": "For thirty years, the BTK killer haunted Wichita, Kansas.",
+   "say": "Back in 1974, a killer began terrorizing Wichita, Kansas. He called himself BTK.",
    "bg": "street_night",
    "chars": [
     {
@@ -147,8 +130,8 @@
    ]
   },
   {
-   "say": "Worse, he mailed police letters and puzzles, mocking them.",
-   "bg": "fbi_office",
+   "say": "He mailed police letters and poems, mocking them. Then the letters stopped.",
+   "bg": "office",
    "chars": [
     {
      "outfit": "agent",
@@ -226,8 +209,8 @@
    "shake": false
   },
   {
-   "say": "Then... he went silent. For thirteen years.",
-   "bg": "fbi_office",
+   "say": "For twenty-five years, nothing. Police thought he was dead.",
+   "bg": "office",
    "chars": [
     {
      "outfit": "agent",
@@ -244,7 +227,7 @@
     }
    ],
    "props": [],
-   "stamp": "13 YEARS",
+   "stamp": "25 YEARS",
    "stamp_at": 0.55,
    "cam": [
     [
@@ -315,7 +298,7 @@
    ]
   },
   {
-   "say": "So he asked police: if I send a floppy disk, can you trace it? Be honest.",
+   "say": "And he asked police one question: if I send a floppy disk, can you trace it? Be honest.",
    "bg": "office",
    "chars": [
     {
@@ -351,7 +334,7 @@
   },
   {
    "say": "Police answered him in a newspaper ad: Rex, it will be okay.",
-   "bg": "fbi_office",
+   "bg": "office",
    "chars": [
     {
      "outfit": "agent",
@@ -387,7 +370,7 @@
    }
   },
   {
-   "say": "He believed them. He mailed the disk.",
+   "say": "So he mailed the disk.",
    "bg": "street_night",
    "chars": [
     {
@@ -427,8 +410,8 @@
    ]
   },
   {
-   "say": "Hidden inside the file: Christ Lutheran Church. Last edited by... Dennis.",
-   "bg": "fbi_office",
+   "say": "Inside the file was one tiny detail. Christ Lutheran Church. Last edited by: Dennis.",
+   "bg": "office",
    "chars": [
     {
      "outfit": "agent",
@@ -518,7 +501,7 @@
    ]
   },
   {
-   "say": "One search later: Dennis Rader. The church council president.",
+   "say": "Dennis Rader. Church council president. Cub Scout leader. Husband and father.",
    "bg": "office",
    "chars": [
     {
@@ -578,7 +561,7 @@
    "shake": true
   },
   {
-   "say": "Ten life sentences. He fooled police for thirty years. Then he trusted them once.",
+   "say": "He got ten life sentences. Thirty years of hiding... undone by one question.",
    "bg": "cell",
    "chars": [
     {

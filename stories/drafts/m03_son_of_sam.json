@@ -17,12 +17,12 @@
  ],
  "scenes": [
   {
-   "say": "The most wanted man in New York got caught... by a parking ticket.",
+   "say": "Don't let his shy smile fool you. This mailman was hiding a horrifying secret.",
    "bg": "street_night",
    "chars": [
     {
      "outfit": "civilian",
-     "x": 0.75,
+     "x": 0.5,
      "hair": "curly",
      "hair_color": [
       40,
@@ -30,25 +30,25 @@
       25
      ],
      "skin": 0,
-     "mood": "angry",
-     "facing": "left"
+     "mood": "sly",
+     "pose": "hold",
+     "react": [
+      [
+       0.6,
+       "sly",
+       "closed",
+       "hold"
+      ]
+     ]
     }
    ],
    "props": [
     {
-     "kind": "car",
-     "x": 0.35,
-     "y": 0.72,
-     "scale": 0.9,
-     "at": 0.0
-    },
-    {
-     "kind": "ticket",
-     "x": 0.35,
-     "y": 0.5,
+     "kind": "envelope",
+     "x": 0.5,
+     "y": 0.55,
      "scale": 0.3,
-     "at": 0.35,
-     "rattle": true
+     "at": 0.0
     }
    ],
    "cam": [
@@ -59,27 +59,27 @@
      0.5
     ],
     [
-     0.4,
+     0.45,
      1.0,
      0.5,
      0.5
     ],
     [
-     0.55,
-     1.45,
-     0.35,
-     0.5
+     0.6,
+     1.6,
+     0.5,
+     0.3
     ],
     [
      1,
-     1.45,
-     0.35,
-     0.5
+     1.6,
+     0.5,
+     0.3
     ]
    ]
   },
   {
-   "say": "1977. A killer calling himself Son of Sam had the whole city terrified.",
+   "say": "Back in 1977, a killer calling himself Son of Sam had all of New York terrified.",
    "bg": "street_night",
    "chars": [
     {
@@ -145,8 +145,8 @@
    ]
   },
   {
-   "say": "Worse, he mailed letters taunting the police.",
-   "bg": "fbi_office",
+   "say": "He even mailed letters taunting the police.",
+   "bg": "office",
    "chars": [
     {
      "outfit": "police",
@@ -198,7 +198,7 @@
   },
   {
    "say": "Hundreds of detectives hunted him. They found nothing.",
-   "bg": "fbi_office",
+   "bg": "office",
    "chars": [
     {
      "outfit": "police",
@@ -234,7 +234,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "But one night, in a hurry, he parked next to a fire hydrant.",
+   "say": "Then came one tiny mistake. In a hurry, he parked next to a fire hydrant.",
    "bg": "street_night",
    "chars": [
     {
@@ -385,7 +385,7 @@
   },
   {
    "say": "Days later she told police. So they checked every ticket written that night.",
-   "bg": "fbi_office",
+   "bg": "office",
    "chars": [
     {
      "outfit": "police",
@@ -440,7 +440,7 @@
   },
   {
    "say": "One car belonged to David Berkowitz. A quiet mailman from Yonkers.",
-   "bg": "fbi_office",
+   "bg": "office",
    "chars": [
     {
      "outfit": "police",

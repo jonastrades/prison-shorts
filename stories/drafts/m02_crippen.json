@@ -17,38 +17,27 @@
  ],
  "scenes": [
   {
-   "say": "This man ran across an ocean to escape. A brand new invention caught him first.",
-   "bg": "bay_night",
-   "chars": [],
-   "props": [
+   "say": "Don't let his polite little smile fool you. This doctor was hiding a horrifying secret.",
+   "bg": "office",
+   "chars": [
     {
-     "kind": "ship",
+     "outfit": "suit",
      "x": 0.5,
-     "y": 0.62,
-     "scale": 1.1,
-     "at": 0.0,
-     "rattle": true,
-     "path": [
+     "hair": "bald",
+     "skin": 0,
+     "mood": "sly",
+     "pose": "hips",
+     "react": [
       [
-       0,
-       0.3,
-       0.62
-      ],
-      [
-       1,
-       0.7,
-       0.62
+       0.6,
+       "sly",
+       "closed",
+       "hips"
       ]
      ]
-    },
-    {
-     "kind": "telegraph",
-     "x": 0.8,
-     "y": 0.25,
-     "scale": 0.4,
-     "at": 0.55
     }
    ],
+   "props": [],
    "cam": [
     [
      0,
@@ -57,22 +46,22 @@
      0.5
     ],
     [
-     0.5,
+     0.45,
      1.0,
      0.5,
      0.5
     ],
     [
-     0.65,
-     1.3,
-     0.7,
-     0.4
+     0.6,
+     1.6,
+     0.5,
+     0.3
     ],
     [
      1,
-     1.3,
-     0.7,
-     0.4
+     1.6,
+     0.5,
+     0.3
     ]
    ]
   },
@@ -233,7 +222,7 @@
    ]
   },
   {
-   "say": "Friends went to Scotland Yard. A detective questioned Crippen. And left.",
+   "say": "Suspicious friends went to Scotland Yard. A detective questioned Crippen... and believed him.",
    "bg": "office",
    "chars": [
     {
@@ -265,7 +254,7 @@
    "props": []
   },
   {
-   "say": "But Crippen panicked. He fled on a ship to Canada. His girlfriend dressed as a boy.",
+   "say": "Yet Crippen panicked. He fled on a ship to Canada, his girlfriend disguised as a boy.",
    "bg": "bay_night",
    "chars": [],
    "props": [
@@ -294,7 +283,7 @@
    "stamp_at": 0.3
   },
   {
-   "say": "So the detective returned... and found remains under the cellar floor.",
+   "say": "The detective came back to an empty house. Under the cellar floor, he found remains.",
    "bg": "tunnel",
    "chars": [
     {
@@ -347,7 +336,7 @@
    "shake": true
   },
   {
-   "say": "Meanwhile at sea, the captain noticed Mister Robinson and his son... holding hands.",
+   "say": "Meanwhile at sea, the captain noticed one odd detail. Mister Robinson and his son... were holding hands.",
    "bg": "corridor",
    "chars": [
     {
@@ -429,7 +418,7 @@
    }
   },
   {
-   "say": "Therefore he used the ship's new wireless to message London.",
+   "say": "So he used the ship's brand new wireless to message London.",
    "bg": "corridor",
    "chars": [
     {
