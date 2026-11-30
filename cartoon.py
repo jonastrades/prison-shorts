@@ -645,9 +645,6 @@ def make_bed(duration, hits, pops, path, sr=44100):
         x = np.arange(L) / sr
         env = np.exp(-x * 6)
         out[i0:i0 + L] += 0.22 * env * (np.sin(2 * np.pi * f0 * x) + 0.4 * np.sin(2 * np.pi * 2 * f0 * x))
-        if i % 2 == 1:  # soft tick
-            Lk = min(int(0.03 * sr), n - i0)
-            out[i0:i0 + Lk] += 0.04 * np.random.default_rng(i).normal(0, 1, Lk) * np.linspace(1, 0, Lk)
         tt += beat / 2
         i += 1
     pad = 0.05 * (np.sin(2 * np.pi * 110 * t) + np.sin(2 * np.pi * 130.8 * t) + np.sin(2 * np.pi * 164.8 * t))
@@ -885,7 +882,8 @@ def render(story_path, out_path):
             pops.append(sc["start"] + p.get("at", 0))
         if sc.get("bubble"):
             pops.append(sc["start"] + sc["bubble"].get("at", 0.3))
-    make_bed(duration, [s["start"] for s in scenes[1:]], pops, work / "bed.wav")
+    # Jonas (2026-11-30): no whooshes or pops on scene changes, just the music bed
+    make_bed(duration, [], [], work / "bed.wav")
     cmd = [ffmpeg_exe(), "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
            "-i", str(base / st["voice"]), "-i", str(work / "bed.wav"),
