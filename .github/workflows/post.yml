@@ -2,7 +2,7 @@ name: Post a Short (3 a day)
 
 on:
   schedule:
-    - cron: "0 0,16,20 * * *"   # 3 a day: 8 AM, 12 PM, 4 PM Pacific (GitHub may start a few minutes late)
+    - cron: "7 0,16,20 * * *"   # 3 a day: ~8 AM, 12 PM, 4 PM Pacific (off the top of the hour, when GitHub drops runs)
   workflow_dispatch: {}    # "Run workflow" button for a manual test
 
 permissions:
