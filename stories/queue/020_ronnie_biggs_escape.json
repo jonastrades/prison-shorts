@@ -1,0 +1,118 @@
+{
+ "id": "020_ronnie_biggs_escape",
+ "title": "He Escaped Prison and Partied for 36 Years",
+ "description": "Great Train Robber Ronnie Biggs escaped Wandsworth Prison over a wall in 1965 and lived as a fugitive for 36 years, mostly in Brazil.",
+ "tags": [
+  "ronnie biggs",
+  "great train robbery",
+  "prison escape",
+  "true story"
+ ],
+ "sources": [
+  "BBC News: Ronnie Biggs obituary",
+  "National Archives"
+ ],
+ "scenes": [
+  {
+   "say": "This man escaped prison over a rope ladder. And stayed free for thirty six years.",
+   "bg": "yard",
+   "title": "36 YEARS",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Ronnie Biggs helped rob a mail train in 1963. He got thirty years.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried"
+    }
+   ],
+   "stamp": "30 YEARS",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "But in 1965, a furniture truck parked by the wall. A ladder dropped over.",
+   "bg": "yard",
+   "props": [
+    {
+     "kind": "key",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "He climbed over and jumped onto the truck's roof. Gone.",
+   "bg": "street_night",
+   "shake": true,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly",
+     "walk": 0.3
+    }
+   ]
+  },
+  {
+   "say": "He got plastic surgery in Paris, and fled to Australia. Then Brazil.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ]
+  },
+  {
+   "say": "Britain tried to bring him back. But Brazil said no.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.35,
+     "mood": "angry"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "sly"
+    }
+   ],
+   "bubble": {
+    "who": 1,
+    "text": "Bye bye!",
+    "at": 0.5,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "Then in 2001, old and sick, he flew home by choice. And went straight back to prison.",
+   "bg": "black",
+   "title": "BACK INSIDE"
+  }
+ ]
+}

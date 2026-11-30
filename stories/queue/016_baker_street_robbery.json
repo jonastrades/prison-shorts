@@ -1,0 +1,117 @@
+{
+ "id": "016_baker_street_robbery",
+ "title": "A Radio Fan Heard Bank Robbers in Real Time",
+ "description": "In September 1971, a gang tunneled into Lloyds Bank on Baker Street, London. An amateur radio operator overheard their walkie-talkies, but police couldn't find which bank.",
+ "tags": [
+  "baker street robbery",
+  "london",
+  "bank heist",
+  "true story"
+ ],
+ "sources": [
+  "The Guardian archive",
+  "Metropolitan Police history"
+ ],
+ "scenes": [
+  {
+   "say": "A man at home heard a bank robbery live on his radio. But nobody could stop it.",
+   "bg": "desk",
+   "title": "ON AIR",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "say": "London, 1971. A gang rented a leather shop two doors from Lloyds Bank.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.4,
+     "mood": "sly"
+    },
+    {
+     "outfit": "thief",
+     "x": 0.6,
+     "skin": 1,
+     "mood": "sly"
+    }
+   ]
+  },
+  {
+   "say": "Then they dug a tunnel forty feet long, under a restaurant, into the vault.",
+   "bg": "tunnel",
+   "props": [
+    {
+     "kind": "shovel",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.5,
+     "mood": "angry",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "A lookout on the roof talked to them by walkie talkie.",
+   "bg": "roof",
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "All clear.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "But a radio fan nearby heard every word. So he called the police.",
+   "bg": "desk",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "shock",
+     "pose": "point"
+    }
+   ],
+   "stamp": "LISTENING",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Police checked seven hundred fifty banks. When they reached the right one, the vault door was locked tight.",
+   "bg": "vault",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.5,
+     "mood": "worried"
+    }
+   ],
+   "title": "750 BANKS"
+  },
+  {
+   "say": "Inside, the gang was emptying the boxes. They escaped. Weeks later, four were caught.",
+   "bg": "black",
+   "title": "CAUGHT LATER"
+  }
+ ]
+}

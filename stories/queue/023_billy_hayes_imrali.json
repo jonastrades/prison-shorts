@@ -1,0 +1,111 @@
+{
+ "id": "023_billy_hayes_imrali",
+ "title": "He Rowed Off a Prison Island in a Storm",
+ "description": "In October 1975, American Billy Hayes escaped the Imrali island prison in Turkey by rowing a dinghy through a storm, then reached Greece. His story became Midnight Express.",
+ "tags": [
+  "billy hayes",
+  "midnight express",
+  "turkey",
+  "prison escape",
+  "true story"
+ ],
+ "sources": [
+  "Billy Hayes, Midnight Express (1977)",
+  "New York Times coverage, 1975"
+ ],
+ "scenes": [
+  {
+   "say": "This man escaped a prison island by rowing through a storm.",
+   "bg": "bay_night",
+   "title": "ISLAND",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 0.9,
+     "mood": "worried",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "1970. Billy Hayes was caught at Istanbul airport with hashish taped to his body.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "angry",
+     "pose": "point"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "say": "He got four years. But just before release, his sentence was changed to life.",
+   "bg": "cell",
+   "stamp": "LIFE",
+   "stamp_at": 0.6,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "say": "So when he was moved to a prison on an island, he made a plan.",
+   "bg": "island_night",
+   "searchlight": true,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "y": 0.86,
+     "scale": 0.75,
+     "mood": "sly"
+    }
+   ]
+  },
+  {
+   "say": "During a storm, he stole a small boat and rowed seventeen miles in the dark.",
+   "bg": "bay_night",
+   "shake": true,
+   "props": [
+    {
+     "kind": "raft",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "Then he walked across Turkey, and swam a river into Greece.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "sly",
+     "walk": 0.3
+    }
+   ]
+  },
+  {
+   "say": "He made it home. His story became the movie Midnight Express.",
+   "bg": "black",
+   "title": "FREE"
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "id": "005_great_escape_1944",
+ "title": "76 Men Crawled Out. Only 3 Made It Home.",
+ "description": "In March 1944, Allied airmen escaped the German camp Stalag Luft III through a tunnel they called Harry.",
+ "tags": [
+  "great escape",
+  "stalag luft iii",
+  "ww2",
+  "tunnel escape",
+  "true story"
+ ],
+ "sources": [
+  "Imperial War Museums: The real Great Escape",
+  "Royal Air Force Museum: The Great Escape"
+ ],
+ "scenes": [
+  {
+   "say": "Six hundred prisoners helped dig this tunnel. Only three made it home.",
+   "bg": "tunnel",
+   "title": "ONLY 3",
+   "zoom": 0.15
+  },
+  {
+   "say": "1944. A Nazi prison camp for Allied airmen, built on sand, so any tunnel would collapse.",
+   "bg": "yard",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Dig all you want.",
+    "at": 0.5,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "So the prisoners held up the walls with boards from their own beds.",
+   "bg": "tunnel",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "hair": "short",
+     "hair_color": [
+      180,
+      130,
+      60
+     ],
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "But where do you hide tons of yellow sand? In bags inside your trousers, shaken out while walking in the yard.",
+   "bg": "yard",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.25,
+     "walk": 0.3,
+     "hair": "slick",
+     "mood": "sly"
+    },
+    {
+     "outfit": "guard",
+     "x": 0.8,
+     "facing": "left",
+     "mood": "neutral"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Lovely day for a walk.",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "Their tunnel, Harry, ran thirty feet underground, and over three hundred feet long.",
+   "bg": "tunnel",
+   "zoom": 0.2
+  },
+  {
+   "say": "On March 24th, they start crawling out. But the tunnel is too short. It comes up before the trees, right near a guard tower.",
+   "bg": "roof",
+   "searchlight": true,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.3,
+     "mood": "worried",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "We're short!",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "Seventy six men get out. Then a guard spots number seventy seven.",
+   "bg": "yard",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "point"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "HALT!",
+    "at": 0.55,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "So a massive manhunt begins. Seventy three are caught. Fifty are executed.",
+   "bg": "office",
+   "stamp": "73 CAUGHT",
+   "stamp_at": 0.4
+  },
+  {
+   "say": "Only three reach freedom. Two Norwegians... and one Dutchman.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.25,
+     "hair": "short",
+     "hair_color": [
+      220,
+      190,
+      120
+     ],
+     "mood": "happy",
+     "enter": "pop",
+     "enter_at": 0.2
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "hair": "slick",
+     "mood": "happy",
+     "enter": "pop",
+     "enter_at": 0.4
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.75,
+     "hair": "curly",
+     "mood": "happy",
+     "enter": "pop",
+     "enter_at": 0.75
+    }
+   ]
+  }
+ ]
+}

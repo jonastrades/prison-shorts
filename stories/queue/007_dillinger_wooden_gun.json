@@ -1,0 +1,201 @@
+{
+ "id": "007_dillinger_wooden_gun",
+ "title": "His Gun Was Made of Wood. The Guards Never Knew.",
+ "description": "In March 1934, bank robber John Dillinger broke out of the 'escape-proof' Crown Point jail in Indiana with a fake wooden gun.",
+ "tags": [
+  "john dillinger",
+  "crown point",
+  "wooden gun",
+  "jailbreak",
+  "true story"
+ ],
+ "sources": [
+  "FBI: John Dillinger (fbi.gov/history/famous-cases/john-dillinger)"
+ ],
+ "scenes": [
+  {
+   "say": "This man broke out of jail... with a gun made of wood.",
+   "bg": "cell_block",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "slick",
+     "hair_color": [
+      60,
+      40,
+      25
+     ],
+     "skin": 0,
+     "tag": "1934",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "point"
+    }
+   ],
+   "stamp": "FAKE GUN",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "1934. John Dillinger, America's most wanted bank robber, is locked in a jail the newspapers call escape proof.",
+   "bg": "cell_block",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "slick",
+     "hair_color": [
+      60,
+      40,
+      25
+     ],
+     "skin": 0,
+     "tag": "1934",
+     "x": 0.5,
+     "name": "John Dillinger",
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "title": "ESCAPE PROOF?"
+  },
+  {
+   "say": "So he carves a pistol out of wood, and blackens it with shoe polish.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "slick",
+     "hair_color": [
+      60,
+      40,
+      25
+     ],
+     "skin": 0,
+     "tag": "1934",
+     "x": 0.4,
+     "pose": "hold",
+     "mood": "sly"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Looks real enough.",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "He points it at a guard. And the guard believes it.",
+   "bg": "cell_block",
+   "shake": true,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "slick",
+     "hair_color": [
+      60,
+      40,
+      25
+     ],
+     "skin": 0,
+     "tag": "1934",
+     "x": 0.3,
+     "pose": "point",
+     "mood": "angry"
+    },
+    {
+     "outfit": "guard",
+     "x": 0.72,
+     "facing": "left",
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Open up. Now.",
+    "at": 0.2,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "So Dillinger locks the guards in cells, grabs two real machine guns, and walks out the front door.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "slick",
+     "hair_color": [
+      60,
+      40,
+      25
+     ],
+     "skin": 0,
+     "tag": "1934",
+     "x": 0.15,
+     "walk": 0.55,
+     "mood": "happy"
+    }
+   ]
+  },
+  {
+   "say": "But how do you get out of town? He steals the sheriff's own car.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "slick",
+     "hair_color": [
+      60,
+      40,
+      25
+     ],
+     "skin": 0,
+     "tag": "1934",
+     "x": 0.1,
+     "walk": 0.7,
+     "mood": "happy"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Thanks, sheriff!",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "The escape made him a legend. But four months later, FBI agents caught up with him outside a Chicago movie theater.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "agent",
+     "x": 0.3,
+     "mood": "angry",
+     "pose": "point"
+    },
+    {
+     "outfit": "suit",
+     "hair": "slick",
+     "hair_color": [
+      60,
+      40,
+      25
+     ],
+     "skin": 0,
+     "tag": "1934",
+     "x": 0.72,
+     "facing": "left",
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "say": "It was his last escape.",
+   "bg": "office",
+   "stamp": "THE END",
+   "stamp_at": 0.2
+  }
+ ]
+}

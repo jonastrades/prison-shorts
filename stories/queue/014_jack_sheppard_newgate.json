@@ -1,0 +1,105 @@
+{
+ "id": "014_jack_sheppard_newgate",
+ "title": "Chained to the Floor. He Still Got Out.",
+ "description": "In 1724, thief Jack Sheppard escaped London jails four times, including from a locked room in Newgate Prison while chained to the floor.",
+ "tags": [
+  "jack sheppard",
+  "newgate prison",
+  "london",
+  "history",
+  "true story"
+ ],
+ "sources": [
+  "Old Bailey Online",
+  "Oxford Dictionary of National Biography: Jack Sheppard"
+ ],
+ "scenes": [
+  {
+   "say": "This thief was chained to the floor of London's worst prison. He still escaped.",
+   "bg": "cell",
+   "title": "NEWGATE",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "sly",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "say": "1724. Jack Sheppard was a small, skinny thief. He had already escaped jail three times.",
+   "bg": "cell_block",
+   "stamp": "3 ESCAPES",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "So Newgate locked him in a room called the Castle, chained to the floor.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "hips"
+    },
+    {
+     "outfit": "striped",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "worried"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Try now, Jack.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "But Jack picked his handcuffs with a nail, and climbed up the chimney.",
+   "bg": "roof",
+   "props": [
+    {
+     "kind": "key",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "Then he broke through six locked doors. Still dragging leg irons.",
+   "bg": "corridor",
+   "shake": true,
+   "title": "6 DOORS"
+  },
+  {
+   "say": "He went back for a blanket, and used it to climb down from the roof.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "sly",
+     "walk": 0.3
+    }
+   ]
+  },
+  {
+   "say": "He was famous. But two weeks later he got drunk and was caught. Two hundred thousand people came to watch his hanging.",
+   "bg": "black",
+   "title": "200,000"
+  }
+ ]
+}

@@ -1,0 +1,133 @@
+{
+ "id": "018_db_cooper_1971",
+ "title": "He Jumped From a Plane With $200,000",
+ "description": "On 24 November 1971, a man known as D.B. Cooper hijacked a Northwest Orient flight, collected $200,000 ransom and parachuted into the night. He was never identified.",
+ "tags": [
+  "db cooper",
+  "hijacking",
+  "unsolved mystery",
+  "fbi",
+  "true story"
+ ],
+ "sources": [
+  "FBI: D.B. Cooper Hijacking (fbi.gov/history/famous-cases/db-cooper-hijacking)"
+ ],
+ "scenes": [
+  {
+   "say": "This man jumped out of a plane at night, with two hundred thousand dollars. Nobody knows who he was.",
+   "bg": "black",
+   "title": "D.B. COOPER",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "sly",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "say": "1971. A calm man in a suit hands a flight attendant a note.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "letter",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.3,
+     "mood": "sly"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "say": "It says he has a bomb. He wants money and four parachutes.",
+   "bg": "office",
+   "stamp": "BOMB",
+   "stamp_at": 0.4,
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "In Seattle, the FBI hands over the cash. Then the plane takes off again.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "agent",
+     "x": 0.5,
+     "mood": "worried"
+    }
+   ]
+  },
+  {
+   "say": "Somewhere over the woods, he opens the back stairs. And jumps into a storm.",
+   "bg": "black",
+   "shake": true,
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "The FBI searched for decades. Then, in 1980, a boy found five thousand eight hundred dollars of the cash by a river.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "title": "$5,800"
+  },
+  {
+   "say": "The rest? Never found. Neither was he.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "title": "UNSOLVED"
+  }
+ ]
+}

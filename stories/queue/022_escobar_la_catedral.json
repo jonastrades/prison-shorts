@@ -1,0 +1,104 @@
+{
+ "id": "022_escobar_la_catedral",
+ "title": "He Built His Own Prison. Then Walked Out.",
+ "description": "In 1991, drug lord Pablo Escobar surrendered on the condition he serve time in La Catedral, a prison he built himself. In July 1992 he walked out.",
+ "tags": [
+  "pablo escobar",
+  "la catedral",
+  "colombia",
+  "prison escape",
+  "true story"
+ ],
+ "sources": [
+  "Encyclopaedia Britannica: Pablo Escobar",
+  "Colombian government records"
+ ],
+ "scenes": [
+  {
+   "say": "This man built his own prison. Then he simply walked out of it.",
+   "bg": "yard",
+   "title": "LA CATEDRAL",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "say": "1991. Pablo Escobar was the most wanted man in Colombia.",
+   "bg": "office",
+   "stamp": "WANTED",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "But he made a deal. He'd surrender, only if he got to build his own prison.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.35,
+     "mood": "sly"
+    },
+    {
+     "outfit": "agent",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "worried"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "My rules.",
+    "at": 0.5,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "It had a bar, a football field, and a view of the city. He picked the guards himself.",
+   "bg": "yard",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ]
+  },
+  {
+   "say": "He kept running his empire from inside. So the government decided to move him.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "agent",
+     "x": 0.5,
+     "mood": "angry",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "say": "When soldiers came, Escobar slipped out through a gap in the fence.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "sly",
+     "walk": 0.3
+    }
+   ],
+   "stamp": "GONE",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "He ran for sixteen months. In 1993, he was found and killed on a rooftop.",
+   "bg": "roof",
+   "title": "1993"
+  }
+ ]
+}

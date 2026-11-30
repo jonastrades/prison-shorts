@@ -1,0 +1,131 @@
+{
+ "id": "015_lufthansa_heist_1978",
+ "title": "$5 Million Stolen. Then the Robbers Vanished.",
+ "description": "On 11 December 1978, robbers took about $5 million in cash and $875,000 in jewelry from a Lufthansa cargo vault at JFK Airport. Most of those involved were later killed.",
+ "tags": [
+  "lufthansa heist",
+  "jfk airport",
+  "goodfellas",
+  "heist",
+  "true story"
+ ],
+ "sources": [
+  "FBI records",
+  "New York Times coverage, 1978-1979"
+ ],
+ "scenes": [
+  {
+   "say": "Six men pulled off the biggest cash robbery in America. Then, one by one, they disappeared.",
+   "bg": "vault",
+   "title": "$5,000,000",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "December 1978. JFK Airport. A Lufthansa cargo vault full of untraceable cash.",
+   "bg": "vault",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "neutral"
+    }
+   ]
+  },
+  {
+   "say": "An inside man told the gang exactly how to get in.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "mood": "sly"
+    },
+    {
+     "outfit": "thief",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "sly"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Three a.m. Go.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "In about an hour, they loaded the van. Five million cash, plus jewels.",
+   "bg": "vault",
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.4,
+     "mood": "sly",
+     "pose": "hold"
+    },
+    {
+     "outfit": "thief",
+     "x": 0.65,
+     "skin": 1,
+     "mood": "sly"
+    }
+   ],
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.8,
+     "wobble": 6
+    },
+    {
+     "kind": "diamond",
+     "x": 0.75,
+     "y": 0.35,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "But the boss, Jimmy Burke, got nervous. Everyone who knew could talk.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "angry"
+    }
+   ],
+   "stamp": "LOOSE ENDS",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "So within months, most of the crew turned up dead, or were never seen again.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "The money? Almost none was ever found.",
+   "bg": "black",
+   "title": "NEVER FOUND"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "013_choi_gap_bok_food_slot",
+ "title": "He Escaped Through a Food Slot 15cm Tall",
+ "description": "In September 2012, Choi Gap-bok greased himself with skin ointment and slipped out of a South Korean police cell through a tiny food slot.",
+ "tags": [
+  "choi gap bok",
+  "south korea",
+  "prison escape",
+  "true story"
+ ],
+ "sources": [
+  "The Korea Herald, September 2012",
+  "BBC News: Korean suspect escapes through food slot"
+ ],
+ "scenes": [
+  {
+   "say": "This man escaped a jail cell... through a slot made for food trays.",
+   "bg": "cell",
+   "title": "15 CM",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "say": "South Korea, 2012. Choi was locked in a police station cell.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.25,
+     "mood": "neutral"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "sly"
+    }
+   ]
+  },
+  {
+   "say": "The food slot was fifteen centimeters tall. Smaller than a shoebox.",
+   "bg": "cell",
+   "stamp": "TOO SMALL",
+   "stamp_at": 0.55
+  },
+  {
+   "say": "But Choi did yoga. And he smeared his whole body with skin ointment.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "up"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Slippery.",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "While three officers slept, he squeezed out head first.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "neutral",
+     "eyes": "closed"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.7,
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "say": "Then he went back... and pulled his clothes out through the slot.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "It took police six days to find him. And they measured the slot in disbelief.",
+   "bg": "black",
+   "title": "CAUGHT"
+  }
+ ]
+}

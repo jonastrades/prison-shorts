@@ -1,0 +1,118 @@
+{
+ "id": "012_steven_russell_fake_death",
+ "title": "He Escaped Prison by Faking His Own Death",
+ "description": "Steven Jay Russell escaped Texas prisons four times, including in 1996 by faking a terminal illness and then his own death.",
+ "tags": [
+  "steven russell",
+  "texas",
+  "con man",
+  "prison escape",
+  "true story"
+ ],
+ "sources": [
+  "Houston Chronicle coverage",
+  "Texas Department of Criminal Justice records"
+ ],
+ "scenes": [
+  {
+   "say": "This man escaped prison four times. The last time, he faked his own death.",
+   "bg": "cell",
+   "title": "4 ESCAPES",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Steven Russell was a con man in Texas. He once walked out dressed as a doctor.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Doctor Russell.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "He got caught. So he tried something crazier.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly"
+    }
+   ],
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "He starved himself and faked his medical records, so it looked like he was dying.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "eyes": "closed"
+    }
+   ],
+   "stamp": "DYING?",
+   "stamp_at": 0.55
+  },
+  {
+   "say": "Therefore the prison released him to a nursing home.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "sly",
+     "walk": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Then he called the prison, pretending to be a doctor, and reported his own death.",
+   "bg": "desk",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Sadly, he passed.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "But he was caught days later. His new sentence? One hundred forty four years.",
+   "bg": "black",
+   "title": "144 YEARS"
+  }
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "id": "021_fortaleza_bank_tunnel",
+ "title": "A Fake Grass Company Dug Into a Bank Vault",
+ "description": "In August 2005, thieves posing as a landscaping company dug a 78-metre tunnel into the Banco Central in Fortaleza, Brazil and stole about 165 million reais.",
+ "tags": [
+  "fortaleza bank robbery",
+  "brazil",
+  "tunnel heist",
+  "true story"
+ ],
+ "sources": [
+  "BBC News, August 2005",
+  "Banco Central do Brasil"
+ ],
+ "scenes": [
+  {
+   "say": "This shop sold fake grass. Really, it was digging into a bank vault.",
+   "bg": "street_night",
+   "title": "FAKE GRASS",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "sly",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Fortaleza, Brazil, 2005. A new landscaping company opened near the central bank.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.35,
+     "mood": "sly"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.65,
+     "skin": 1,
+     "facing": "left",
+     "mood": "sly"
+    }
+   ]
+  },
+  {
+   "say": "Neighbors saw trucks hauling dirt out. But that's normal for a grass company, right?",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "shovel",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Just landscaping.",
+    "at": 0.5,
+    "until": 1.0
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "sly"
+    }
+   ]
+  },
+  {
+   "say": "For three months, they dug a tunnel the length of a football field. With lights and air conditioning.",
+   "bg": "tunnel",
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.5,
+     "mood": "angry",
+     "pose": "hold"
+    }
+   ],
+   "title": "78 METERS"
+  },
+  {
+   "say": "Then over a weekend, they cut through concrete into the vault.",
+   "bg": "vault",
+   "shake": true,
+   "props": [
+    {
+     "kind": "drill",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "They carried out three and a half tons of banknotes.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.35,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    },
+    {
+     "kind": "money",
+     "x": 0.65,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "stamp": "3.5 TONS",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "The bank found out Monday morning. Some were caught. But most of the money was never recovered.",
+   "bg": "black",
+   "title": "MONDAY"
+  }
+ ]
+}

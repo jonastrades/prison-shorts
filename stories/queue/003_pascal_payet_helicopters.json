@@ -1,0 +1,222 @@
+{
+ "id": "003_pascal_payet_helicopters",
+ "title": "Why France Keeps Moving This Prisoner Around",
+ "description": "French criminal Pascal Payet used hijacked helicopters to break out of prison, and to break his friends out too.",
+ "tags": [
+  "pascal payet",
+  "helicopter escape",
+  "france",
+  "prison break",
+  "true story"
+ ],
+ "sources": [
+  "The Guardian: Helicopter escape prisoner recaptured (2007)",
+  "BBC News: Pascal Payet escape (2007)"
+ ],
+ "scenes": [
+  {
+   "say": "This prisoner's ride out of jail... was a helicopter.",
+   "bg": "yard",
+   "props": [
+    {
+     "kind": "helicopter",
+     "x": 0.3,
+     "y": 0.2,
+     "move": [
+      0.4,
+      0.05
+     ],
+     "scale": 1.3,
+     "bob": 18
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "bald",
+     "skin": 0,
+     "tag": "2007",
+     "x": 0.6,
+     "mood": "happy",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "2001. Pascal Payet is locked in a French prison for murder.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "bald",
+     "skin": 0,
+     "tag": "2007",
+     "x": 0.5,
+     "name": "Pascal Payet",
+     "mood": "sly"
+    }
+   ]
+  },
+  {
+   "say": "But his friends hijack a helicopter, land it inside the prison, and fly him out.",
+   "bg": "yard",
+   "props": [
+    {
+     "kind": "helicopter",
+     "x": 0.75,
+     "y": 0.22,
+     "scale": 1.2,
+     "bob": 18
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "bald",
+     "skin": 0,
+     "tag": "2007",
+     "x": 0.3,
+     "walk": 0.3,
+     "mood": "happy"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "My ride is here!",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "He's caught. But two years later, another helicopter lands at the same prison, and frees three more prisoners.",
+   "bg": "yard",
+   "props": [
+    {
+     "kind": "helicopter",
+     "x": 0.75,
+     "y": 0.18,
+     "scale": 1.1,
+     "bob": 18,
+     "at": 0.4
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.3,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "NOT AGAIN!",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "Police say Payet planned it. So France moves him to a different prison.",
+   "bg": "cell_block",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "bald",
+     "skin": 0,
+     "tag": "2007",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Who, me?",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "July 14th, 2007. Bastille Day. Four men hijack a helicopter, and land it on the roof.",
+   "bg": "roof",
+   "title": "BASTILLE DAY",
+   "props": [
+    {
+     "kind": "helicopter",
+     "x": 0.85,
+     "y": 0.3,
+     "move": [
+      -0.35,
+      0.05
+     ],
+     "scale": 1.2,
+     "bob": 15
+    }
+   ]
+  },
+  {
+   "say": "Payet climbs in, and is gone in minutes. Again.",
+   "bg": "roof",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "bald",
+     "skin": 0,
+     "tag": "2007",
+     "x": 0.2,
+     "walk": 0.35,
+     "mood": "happy"
+    }
+   ],
+   "props": [
+    {
+     "kind": "helicopter",
+     "x": 0.75,
+     "y": 0.4,
+     "scale": 1.2,
+     "bob": 15
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Au revoir!",
+    "at": 0.3,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "So police hunt him across Europe. Weeks later, they find him in Spain... with a brand new face from plastic surgery.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "angry",
+     "pose": "point"
+    },
+    {
+     "outfit": "civilian",
+     "hair": "short",
+     "skin": 0,
+     "tag": "2007",
+     "x": 0.72,
+     "facing": "left",
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Nice new face.",
+    "at": 0.7,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "Since then, France keeps moving him from prison to prison... so no one can plan the next helicopter.",
+   "bg": "cell_block",
+   "title": "NO MORE RIDES"
+  }
+ ]
+}

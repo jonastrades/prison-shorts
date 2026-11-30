@@ -1,0 +1,8 @@
+.venv/
+work/
+upload_queue/
+token.json
+client_secret*.json
+samples/
+__pycache__/
+.running

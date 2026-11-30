@@ -1,0 +1,126 @@
+{
+ "id": "017_securitas_depot_2006",
+ "title": "Fake Cops Pulled Over the Wrong Man",
+ "description": "In February 2006, robbers posing as police kidnapped the manager of the Securitas depot in Tonbridge, Kent, and stole \u00a353 million, the largest cash robbery in British history.",
+ "tags": [
+  "securitas robbery",
+  "tonbridge",
+  "uk heist",
+  "true story"
+ ],
+ "sources": [
+  "BBC News: Securitas depot robbery",
+  "Kent Police"
+ ],
+ "scenes": [
+  {
+   "say": "A police car pulled this man over. It wasn't the police. And it cost fifty three million pounds.",
+   "bg": "street_night",
+   "title": "\u00a353,000,000",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "sly"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "worried"
+    }
+   ]
+  },
+  {
+   "say": "He was the manager of a cash depot in Kent, England.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "neutral"
+    }
+   ]
+  },
+  {
+   "say": "The fake officers handcuffed him, and kidnapped his wife and son too.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.4,
+     "mood": "angry",
+     "pose": "point"
+    },
+    {
+     "outfit": "suit",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ],
+   "stamp": "KIDNAPPED",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "Therefore he had no choice. He let the gang into the depot.",
+   "bg": "vault",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.4,
+     "mood": "worried"
+    },
+    {
+     "outfit": "thief",
+     "x": 0.65,
+     "mood": "sly"
+    }
+   ],
+   "bubble": {
+    "who": 1,
+    "text": "Open it.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "They filled a truck with cash. They had to leave over a hundred million behind. No space.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.35,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    },
+    {
+     "kind": "money",
+     "x": 0.65,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "title": "TRUCK FULL"
+  },
+  {
+   "say": "The family was found unharmed. Many of the gang were caught.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.5,
+     "mood": "sly"
+    }
+   ]
+  },
+  {
+   "say": "But over thirty million pounds has never been found.",
+   "bg": "black",
+   "title": "STILL MISSING"
+  }
+ ]
+}

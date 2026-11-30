@@ -1,0 +1,111 @@
+{
+ "id": "028_colditz_glider",
+ "title": "Prisoners Secretly Built a Glider in the Attic",
+ "description": "In 1944-45, British prisoners at Colditz Castle secretly built a two-man glider in the attic from bed slats and sleeping bags. The war ended before it flew.",
+ "tags": [
+  "colditz",
+  "colditz cock",
+  "ww2",
+  "pow escape",
+  "true story"
+ ],
+ "sources": [
+  "Imperial War Museums: Colditz",
+  "Channel 4 documentary: Escape from Colditz (2012)"
+ ],
+ "scenes": [
+  {
+   "say": "Prisoners built an aircraft inside a castle. And the guards had no idea.",
+   "bg": "roof",
+   "title": "COLDITZ",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "sly",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "say": "World War Two. Colditz Castle, a fortress on a cliff, held escape experts.",
+   "bg": "cell_block",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ]
+  },
+  {
+   "say": "So two prisoners had a wild idea. Fly over the walls.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.4,
+     "mood": "sly"
+    },
+    {
+     "outfit": "striped",
+     "x": 0.65,
+     "skin": 1,
+     "facing": "left",
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "We fly.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "They built a hidden room in the attic, and made a glider out of bed slats.",
+   "bg": "roof",
+   "props": [
+    {
+     "kind": "shovel",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "angry",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "The wings were covered in sleeping bags. To launch it, they'd drop a bathtub full of concrete.",
+   "bg": "roof",
+   "stamp": "BATHTUB",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "But in April 1945, the castle was freed. The glider never flew.",
+   "bg": "yard",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "worried"
+    }
+   ]
+  },
+  {
+   "say": "Until 2012, when engineers built a copy and launched it off the same roof. It flew.",
+   "bg": "roof",
+   "title": "IT FLEW"
+  }
+ ]
+}

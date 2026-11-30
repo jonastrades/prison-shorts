@@ -1,0 +1,125 @@
+{
+ "id": "030_harry_winston_disguise",
+ "title": "Robbers in Dresses Stole \u20ac85M of Diamonds",
+ "description": "On 4 December 2008, robbers, several disguised as women, stole about \u20ac85 million in jewels from the Harry Winston store in Paris.",
+ "tags": [
+  "harry winston robbery",
+  "paris",
+  "pink panthers",
+  "jewel heist",
+  "true story"
+ ],
+ "sources": [
+  "BBC News: Paris jewel robbery 2008",
+  "Le Monde coverage, 2011 arrests"
+ ],
+ "scenes": [
+  {
+   "say": "Robbers in wigs and dresses walked into a jewelry store... and walked out with eighty five million euros.",
+   "bg": "office",
+   "title": "\u20ac85,000,000",
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.5,
+     "mood": "sly",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Paris, 2008. Harry Winston, one of the world's most famous diamond shops.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "diamond",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "Four people walked in. Three of them were men dressed as women.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "mood": "sly"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "skin": 1,
+     "mood": "sly"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7,
+     "skin": 2,
+     "mood": "sly"
+    }
+   ],
+   "stamp": "DISGUISED",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "Then they pulled out guns, and called every staff member by name.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.5,
+     "mood": "angry",
+     "pose": "point"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "We know you.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "They knew everything. So it took them only minutes to empty the cases.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "diamond",
+     "x": 0.35,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    },
+    {
+     "kind": "diamond",
+     "x": 0.65,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "Police were stuck for years. But a security guard had helped them from the inside.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "worried"
+    }
+   ],
+   "stamp": "INSIDE JOB",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "In 2011, police found jewels hidden in a drain pipe in Paris. And the gang was caught.",
+   "bg": "black",
+   "title": "CAUGHT"
+  }
+ ]
+}

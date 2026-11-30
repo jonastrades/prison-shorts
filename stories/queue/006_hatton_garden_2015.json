@@ -1,0 +1,172 @@
+{
+ "id": "006_hatton_garden_2015",
+ "title": "How Did a Gang of Grandpas Rob a £14M Vault?",
+ "description": "In 2015, a gang of men mostly in their 60s and 70s drilled into a London safe deposit vault over Easter weekend.",
+ "tags": [
+  "hatton garden heist",
+  "london",
+  "heist",
+  "true story"
+ ],
+ "sources": [
+  "BBC News: Hatton Garden raid (2015-2016)",
+  "Metropolitan Police: Hatton Garden investigation"
+ ],
+ "scenes": [
+  {
+   "say": "These grandpas pulled off one of the biggest burglaries in British history.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "thief",
+     "hair": "bald",
+     "skin": 0,
+     "x": 0.3,
+     "mood": "sly",
+     "enter": "pop"
+    },
+    {
+     "outfit": "thief",
+     "x": 0.7,
+     "hair": "curly",
+     "hair_color": [
+      200,
+      200,
+      200
+     ],
+     "skin": 1,
+     "facing": "left",
+     "mood": "sly",
+     "enter": "pop",
+     "enter_at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "Easter weekend, 2015. London. They climb down an elevator shaft to a vault.",
+   "bg": "corridor",
+   "title": "EASTER 2015",
+   "chars": [
+    {
+     "outfit": "thief",
+     "hair": "bald",
+     "skin": 0,
+     "x": 0.5,
+     "mood": "sly"
+    }
+   ]
+  },
+  {
+   "say": "They drill three holes through half a meter of concrete.",
+   "bg": "vault",
+   "shake": true,
+   "shake_len": 99,
+   "props": [
+    {
+     "kind": "drill",
+     "x": 0.5,
+     "y": 0.5,
+     "wobble": 5
+    }
+   ]
+  },
+  {
+   "say": "But behind the wall, there's a metal cabinet, bolted to the floor. They're stuck.",
+   "bg": "vault",
+   "chars": [
+    {
+     "outfit": "thief",
+     "hair": "bald",
+     "skin": 0,
+     "x": 0.5,
+     "mood": "angry",
+     "pose": "up"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "You're kidding me.",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "So they go home, buy new tools, and come back two nights later.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "thief",
+     "hair": "bald",
+     "skin": 0,
+     "x": 0.1,
+     "walk": 0.55,
+     "mood": "sly"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Round two.",
+    "at": 0.5,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "This time, they get in, and empty seventy three boxes of gold, gems, and cash.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "diamond",
+     "x": 0.3,
+     "y": 0.4,
+     "at": 0.2,
+     "scale": 0.5
+    },
+    {
+     "kind": "money",
+     "x": 0.65,
+     "y": 0.5,
+     "at": 0.4,
+     "scale": 0.7
+    }
+   ]
+  },
+  {
+   "say": "But they're old school. Police track their cars, and secretly record them bragging in a pub.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "thief",
+     "hair": "bald",
+     "skin": 0,
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "outfit": "thief",
+     "x": 0.7,
+     "hair": "curly",
+     "hair_color": [
+      200,
+      200,
+      200
+     ],
+     "skin": 1,
+     "facing": "left",
+     "mood": "happy"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Biggest job ever!",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "They all went to prison. But some of the loot? Never found.",
+   "bg": "office",
+   "stamp": "NEVER FOUND",
+   "stamp_at": 0.5
+  }
+ ]
+}

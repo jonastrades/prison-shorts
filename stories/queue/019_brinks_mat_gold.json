@@ -1,0 +1,128 @@
+{
+ "id": "019_brinks_mat_gold",
+ "title": "Robbers Expected Cash. They Found 3 Tons of Gold.",
+ "description": "On 26 November 1983, robbers broke into the Brink's-Mat warehouse at Heathrow expecting about \u00a33 million in cash and found \u00a326 million in gold bullion.",
+ "tags": [
+  "brinks mat",
+  "heathrow",
+  "gold heist",
+  "uk heist",
+  "true story"
+ ],
+ "sources": [
+  "BBC News: Brink's-Mat robbery",
+  "Metropolitan Police"
+ ],
+ "scenes": [
+  {
+   "say": "These robbers came for three million in cash. They left with three tons of gold.",
+   "bg": "vault",
+   "title": "3 TONS",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "1983. A warehouse near Heathrow airport. A security guard secretly helped the gang.",
+   "bg": "vault",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.4,
+     "mood": "sly"
+    },
+    {
+     "outfit": "thief",
+     "x": 0.65,
+     "facing": "left",
+     "mood": "sly"
+    }
+   ]
+  },
+  {
+   "say": "They tied up the guards and opened the vault. But there wasn't much cash.",
+   "bg": "vault",
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.5,
+     "mood": "worried"
+    }
+   ],
+   "stamp": "NO CASH?",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "Instead, there were six thousand eight hundred bars of gold.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "diamond",
+     "x": 0.3,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    },
+    {
+     "kind": "diamond",
+     "x": 0.5,
+     "y": 0.38,
+     "scale": 0.8,
+     "wobble": 6
+    },
+    {
+     "kind": "diamond",
+     "x": 0.7,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.5,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "Worth twenty six million pounds. So they loaded all of it into a van.",
+   "bg": "street_night",
+   "title": "\u00a326,000,000"
+  },
+  {
+   "say": "Police caught the inside man fast. But most of the gold was melted down and sold.",
+   "bg": "black",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.5,
+     "mood": "worried"
+    }
+   ]
+  },
+  {
+   "say": "Police say much of it was never recovered. Some of it might be in jewelry today.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "title": "LOST GOLD"
+  }
+ ]
+}

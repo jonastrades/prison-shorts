@@ -1,0 +1,131 @@
+{
+ "id": "027_paleokostas_helicopter_twice",
+ "title": "Same Prison. Same Helicopter Trick. Twice.",
+ "description": "Greek robber Vassilis Paleokostas escaped Korydallos prison in Athens by helicopter in 2006, then did it again from the same prison in 2009.",
+ "tags": [
+  "vassilis paleokostas",
+  "greece",
+  "helicopter escape",
+  "true story"
+ ],
+ "sources": [
+  "BBC News: Greek prisoner escapes by helicopter again (2009)",
+  "Kathimerini coverage"
+ ],
+ "scenes": [
+  {
+   "say": "This man escaped prison by helicopter. Then he did it again. From the same prison.",
+   "bg": "yard",
+   "title": "TWICE",
+   "props": [
+    {
+     "kind": "helicopter",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "Greece, 2006. Vassilis Paleokostas was in the toughest prison in Athens.",
+   "bg": "cell_block",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly"
+    }
+   ]
+  },
+  {
+   "say": "A helicopter swooped over the yard. He grabbed a ladder, and flew away.",
+   "bg": "yard",
+   "shake": true,
+   "props": [
+    {
+     "kind": "helicopter",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "He was caught two years later. And sent back to the same prison.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "hips"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "worried"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Not again.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "So guards added more protection. But in 2009, they heard rotors again.",
+   "bg": "yard",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "Same prison. Same partner. Another helicopter. Another rope ladder.",
+   "bg": "yard",
+   "shake": true,
+   "props": [
+    {
+     "kind": "helicopter",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "stamp": "AGAIN",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Greece had to rethink how prisons guard the sky.",
+   "bg": "black",
+   "title": "2 FOR 2"
+  }
+ ]
+}

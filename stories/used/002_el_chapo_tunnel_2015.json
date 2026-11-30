@@ -1,0 +1,287 @@
+{
+ "id": "002_el_chapo_tunnel_2015",
+ "title": "He Stepped Into the Shower... and Vanished",
+ "description": "In July 2015, Joaquin 'El Chapo' Guzman vanished from Mexico's most secure prison through a hole in his shower floor.",
+ "tags": [
+  "el chapo",
+  "tunnel escape",
+  "altiplano",
+  "prison escape",
+  "true story"
+ ],
+ "sources": [
+  "BBC News: El Chapo escape tunnel (July 2015)",
+  "US Department of Justice: Guzman sentencing (2019)"
+ ],
+ "scenes": [
+  {
+   "say": "This man walked into his prison shower... and never came out.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "short",
+     "hair_color": [
+      30,
+      25,
+      20
+     ],
+     "skin": 2,
+     "tag": "3578",
+     "x": 0.5,
+     "mood": "sly",
+     "exit_at": 0.7
+    }
+   ],
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.4,
+     "at": 0.8,
+     "scale": 0.6
+    }
+   ]
+  },
+  {
+   "say": "His name was El Chapo, and his cell in Mexico's most secure prison was watched by cameras all day and night.",
+   "bg": "cell_block",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "short",
+     "hair_color": [
+      30,
+      25,
+      20
+     ],
+     "skin": 2,
+     "tag": "3578",
+     "x": 0.3,
+     "name": "El Chapo",
+     "mood": "sly"
+    },
+    {
+     "outfit": "guard",
+     "x": 0.75,
+     "facing": "left",
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "bubble": {
+    "who": 1,
+    "text": "We see everything.",
+    "at": 0.45,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "But the camera had one blind spot. Behind a low wall, in the shower.",
+   "bg": "cell",
+   "zoom": 0.18,
+   "pan": 0.1,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "short",
+     "hair_color": [
+      30,
+      25,
+      20
+     ],
+     "skin": 2,
+     "tag": "3578",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "point"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Right here.",
+    "at": 0.5,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "So his men dug a tunnel almost a mile long, straight up to that exact spot.",
+   "bg": "tunnel",
+   "zoom": 0.2,
+   "props": [
+    {
+     "kind": "shovel",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 0.8,
+     "wobble": 15
+    }
+   ]
+  },
+  {
+   "say": "It had lights, air pipes... and a motorbike on rails.",
+   "bg": "tunnel",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "short",
+     "hair_color": [
+      30,
+      25,
+      20
+     ],
+     "skin": 2,
+     "tag": "3578",
+     "x": 0.15,
+     "walk": 0.6,
+     "scale": 0.85,
+     "mood": "happy"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Next stop: freedom.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "The camera even recorded loud banging. But no one went to check.",
+   "bg": "cell_block",
+   "shake": true,
+   "shake_len": 1.0,
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "neutral",
+     "eyes": "closed"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Probably nothing.",
+    "at": 0.5,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "By the time guards opened the shower, he was gone.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "WHERE IS HE?!",
+    "at": 0.3,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "And it wasn't his first time. In 2001, he rolled out of another prison hidden in a laundry cart.",
+   "bg": "cell_block",
+   "stamp": "ESCAPE #2",
+   "stamp_at": 0.15,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "short",
+     "hair_color": [
+      30,
+      25,
+      20
+     ],
+     "skin": 2,
+     "tag": "3578",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "I've done this before.",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "So Mexico launched a massive manhunt. Six months later, marines raided his hideout.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "angry",
+     "pose": "point"
+    },
+    {
+     "outfit": "police",
+     "x": 0.55,
+     "skin": 2,
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "say": "He escaped into the sewers again. But police stopped his getaway car on the highway.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "angry",
+     "pose": "point"
+    },
+    {
+     "outfit": "civilian",
+     "hair": "short",
+     "hair_color": [
+      30,
+      25,
+      20
+     ],
+     "skin": 2,
+     "tag": "3578",
+     "x": 0.72,
+     "facing": "left",
+     "mood": "worried",
+     "pose": "up"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Hands up!",
+    "at": 0.55,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "Today he's serving life in America's most secure prison. No showers with tunnels this time.",
+   "bg": "cell_block",
+   "title": "LIFE SENTENCE",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "short",
+     "hair_color": [
+      30,
+      25,
+      20
+     ],
+     "skin": 2,
+     "tag": "3578",
+     "x": 0.5,
+     "mood": "worried"
+    }
+   ]
+  }
+ ]
+}

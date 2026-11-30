@@ -1,0 +1,107 @@
+{
+ "id": "029_yoshie_shiratori_miso",
+ "title": "He Escaped Prison Using Miso Soup",
+ "description": "Japanese prisoner Yoshie Shiratori escaped four prisons between 1936 and 1947, including Abashiri, where he rusted the bolts of his cell with miso soup.",
+ "tags": [
+  "yoshie shiratori",
+  "japan",
+  "abashiri prison",
+  "prison escape",
+  "true story"
+ ],
+ "sources": [
+  "Abashiri Prison Museum",
+  "Japan Times coverage"
+ ],
+ "scenes": [
+  {
+   "say": "This man escaped four prisons. One time, using miso soup.",
+   "bg": "cell",
+   "title": "4 PRISONS",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "sly",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Japan, 1936. Yoshie Shiratori picked his lock with a piece of wire. Escape one.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "key",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "stamp": "ESCAPE 1",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "Next prison, he climbed straight up the walls of his cell and out a skylight. Escape two.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "So they sent him to Abashiri, the coldest prison in Japan. Chained, with no way out.",
+   "bg": "cell_block",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Not here.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "But every day, he spat miso soup onto the bolts of his door. Salt made them rust.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "sly"
+    }
+   ],
+   "title": "MISO"
+  },
+  {
+   "say": "Then he dislocated his shoulders, and slid out through the food hatch. Escape three.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ],
+   "stamp": "ESCAPE 3",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "After escape four, a police officer offered him a cigarette. He was so moved by the kindness, he turned himself in.",
+   "bg": "black",
+   "title": "KINDNESS"
+  }
+ ]
+}

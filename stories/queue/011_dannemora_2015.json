@@ -1,0 +1,143 @@
+{
+ "id": "011_dannemora_2015",
+ "title": "They Left a Note: Have a Nice Day",
+ "description": "In June 2015, Richard Matt and David Sweat cut their way out of Clinton Correctional Facility in Dannemora, New York using tools smuggled in hamburger meat.",
+ "tags": [
+  "dannemora escape",
+  "richard matt",
+  "david sweat",
+  "prison escape",
+  "true story"
+ ],
+ "sources": [
+  "New York State Inspector General report (2016)",
+  "NY Times coverage, June 2015"
+ ],
+ "scenes": [
+  {
+   "say": "Two killers escaped prison... and left a note saying, have a nice day.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "letter",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "Clinton prison, New York. Nobody had escaped in over a hundred years.",
+   "bg": "cell_block",
+   "stamp": "100+ YEARS",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "But a prison worker fell for one of the inmates. And she smuggled him power tools.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.35,
+     "mood": "worried"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "sly"
+    }
+   ],
+   "props": [
+    {
+     "kind": "drill",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "How? Hidden inside frozen hamburger meat.",
+   "bg": "desk",
+   "title": "HAMBURGER",
+   "props": [
+    {
+     "kind": "drill",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "So every night, they cut through their cell walls, and crawled through a steam pipe.",
+   "bg": "tunnel",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.4,
+     "mood": "angry",
+     "pose": "hold"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.65,
+     "skin": 1,
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "say": "They stuffed their beds with sweatshirts so guards saw sleeping bodies.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "dummy_head",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "stamp": "FAKE",
+   "stamp_at": 0.55
+  },
+  {
+   "say": "Then they popped out of a manhole, outside the walls. But their getaway driver never showed up.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Where is she?!",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "Three weeks on foot through the woods. One was shot. One was caught. The worker went to prison too.",
+   "bg": "black",
+   "title": "CAUGHT"
+  }
+ ]
+}

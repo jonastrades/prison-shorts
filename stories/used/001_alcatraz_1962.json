@@ -1,0 +1,512 @@
+{
+ "id": "001_alcatraz_1962",
+ "title": "3 Men Vanished From Alcatraz. Then a Letter Came.",
+ "description": "In June 1962, Frank Morris and brothers John and Clarence Anglin broke out of Alcatraz using spoons, fake heads and a raincoat raft. They were never found.",
+ "tags": [
+  "alcatraz",
+  "frank morris",
+  "anglin brothers",
+  "prison escape",
+  "true story"
+ ],
+ "sources": [
+  "FBI: Alcatraz Escape (fbi.gov/history/famous-cases/alcatraz-escape)",
+  "US Marshals Service: Alcatraz escape case"
+ ],
+ "scenes": [
+  {
+   "say": "These three men escaped Alcatraz... using spoons.",
+   "bg": "island_night",
+   "searchlight": true,
+   "title": "ALCATRAZ",
+   "zoom": 0.06,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "slick",
+     "hair_color": [
+      50,
+      35,
+      25
+     ],
+     "tag": "1441",
+     "x": 0.22,
+     "y": 0.86,
+     "scale": 0.8,
+     "pose": "hold",
+     "mood": "sly",
+     "enter": "pop",
+     "enter_at": 0.0
+    },
+    {
+     "outfit": "prisoner",
+     "hair": "short",
+     "hair_color": [
+      150,
+      100,
+      50
+     ],
+     "skin": 1,
+     "tag": "1476",
+     "x": 0.5,
+     "y": 0.86,
+     "scale": 0.8,
+     "pose": "hold",
+     "mood": "sly",
+     "enter": "pop",
+     "enter_at": 0.1
+    },
+    {
+     "outfit": "prisoner",
+     "hair": "curly",
+     "hair_color": [
+      110,
+      70,
+      40
+     ],
+     "skin": 1,
+     "tag": "1485",
+     "x": 0.78,
+     "y": 0.86,
+     "scale": 0.8,
+     "pose": "hold",
+     "mood": "sly",
+     "enter": "pop",
+     "enter_at": 0.2
+    }
+   ],
+   "props": [
+    {
+     "kind": "spoon",
+     "x": 0.5,
+     "y": 0.42,
+     "at": 0.55,
+     "scale": 0.7,
+     "wobble": 10
+    }
+   ]
+  },
+  {
+   "say": "Thirty six men had tried before them. Every one was caught, shot, or drowned.",
+   "bg": "cell_block",
+   "stamp": "0 FOR 36",
+   "stamp_at": 0.55,
+   "chars": [
+    {
+     "outfit": "guard",
+     "skin": 2,
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Nobody leaves my island.",
+    "at": 0.05,
+    "until": 0.5
+   }
+  },
+  {
+   "say": "So Frank Morris and the Anglin brothers didn't run. They dug.",
+   "bg": "cell",
+   "shake": true,
+   "shake_len": 0.4,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "slick",
+     "hair_color": [
+      50,
+      35,
+      25
+     ],
+     "tag": "1441",
+     "x": 0.22,
+     "scale": 1.05,
+     "name": "Frank Morris",
+     "mood": "sly",
+     "enter": "pop",
+     "enter_at": 0.0
+    },
+    {
+     "outfit": "prisoner",
+     "hair": "short",
+     "hair_color": [
+      150,
+      100,
+      50
+     ],
+     "skin": 1,
+     "tag": "1476",
+     "x": 0.5,
+     "scale": 1.05,
+     "name": "John Anglin",
+     "mood": "sly",
+     "enter": "pop",
+     "enter_at": 0.2
+    },
+    {
+     "outfit": "prisoner",
+     "hair": "curly",
+     "hair_color": [
+      110,
+      70,
+      40
+     ],
+     "skin": 1,
+     "tag": "1485",
+     "x": 0.78,
+     "scale": 1.05,
+     "name": "Clarence Anglin",
+     "mood": "sly",
+     "enter": "pop",
+     "enter_at": 0.35
+    }
+   ]
+  },
+  {
+   "say": "Every night, they scraped at the concrete behind their sinks, with sharpened spoons.",
+   "bg": "cell",
+   "zoom": 0.16,
+   "pan": 0.1,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "slick",
+     "hair_color": [
+      50,
+      35,
+      25
+     ],
+     "tag": "1441",
+     "x": 0.45,
+     "pose": "hold",
+     "mood": "angry"
+    }
+   ],
+   "props": [
+    {
+     "kind": "spoon",
+     "x": 0.72,
+     "y": 0.62,
+     "at": 0.1,
+     "scale": 0.5,
+     "wobble": 25
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Scrape. Scrape. Scrape.",
+    "at": 0.3,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "But guards checked every bed, every night.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "guard",
+     "skin": 2,
+     "x": 0.75,
+     "facing": "left",
+     "mood": "angry",
+     "pose": "point"
+    },
+    {
+     "outfit": "prisoner",
+     "hair": "slick",
+     "hair_color": [
+      50,
+      35,
+      25
+     ],
+     "tag": "1441",
+     "x": 0.28,
+     "mood": "worried",
+     "eyes": "wide"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Lights out! Head count!",
+    "at": 0.1,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "So they built fake heads. Out of soap, toilet paper, and real human hair from the prison barbershop.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "dummy_head",
+     "x": 0.25,
+     "y": 0.66,
+     "at": 0.15,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "short",
+     "hair_color": [
+      150,
+      100,
+      50
+     ],
+     "skin": 1,
+     "tag": "1476",
+     "x": 0.72,
+     "facing": "left",
+     "mood": "sly",
+     "pose": "point"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Meet the new me.",
+    "at": 0.55,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "But Alcatraz is surrounded by freezing water. They needed a boat.",
+   "bg": "bay_night",
+   "searchlight": true,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "curly",
+     "hair_color": [
+      110,
+      70,
+      40
+     ],
+     "skin": 1,
+     "tag": "1485",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 0.9,
+     "mood": "worried",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "We can't swim that!",
+    "at": 0.35,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "So they stole more than fifty raincoats, and glued them into a raft.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "curly",
+     "hair_color": [
+      110,
+      70,
+      40
+     ],
+     "skin": 1,
+     "tag": "1485",
+     "x": 0.22,
+     "mood": "sly",
+     "pose": "hips"
+    },
+    {
+     "outfit": "prisoner",
+     "hair": "slick",
+     "hair_color": [
+      50,
+      35,
+      25
+     ],
+     "tag": "1441",
+     "x": 0.78,
+     "facing": "left",
+     "mood": "sly"
+    }
+   ],
+   "props": [
+    {
+     "kind": "raincoat",
+     "x": 0.3,
+     "y": 0.28,
+     "at": 0.1,
+     "scale": 0.5
+    },
+    {
+     "kind": "raincoat",
+     "x": 0.5,
+     "y": 0.25,
+     "at": 0.2,
+     "scale": 0.5
+    },
+    {
+     "kind": "raincoat",
+     "x": 0.7,
+     "y": 0.28,
+     "at": 0.3,
+     "scale": 0.5
+    },
+    {
+     "kind": "raft",
+     "x": 0.5,
+     "y": 0.58,
+     "at": 0.6,
+     "scale": 1.2
+    }
+   ]
+  },
+  {
+   "say": "June 11th, 1962. Lights out. They crawl through the walls, climb to the roof, and paddle into the dark.",
+   "bg": "bay_night",
+   "searchlight": true,
+   "title": "JUNE 11, 1962",
+   "props": [
+    {
+     "kind": "raft",
+     "x": 0.15,
+     "y": 0.62,
+     "move": [
+      0.7,
+      0
+     ],
+     "scale": 1.2,
+     "bob": 14
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "hair": "slick",
+     "hair_color": [
+      50,
+      35,
+      25
+     ],
+     "tag": "1441",
+     "x": 0.08,
+     "y": 0.61,
+     "walk": 0.7,
+     "scale": 0.55,
+     "mood": "worried"
+    },
+    {
+     "outfit": "prisoner",
+     "hair": "short",
+     "hair_color": [
+      150,
+      100,
+      50
+     ],
+     "skin": 1,
+     "tag": "1476",
+     "x": 0.16,
+     "y": 0.61,
+     "walk": 0.7,
+     "scale": 0.55,
+     "mood": "worried"
+    },
+    {
+     "outfit": "prisoner",
+     "hair": "curly",
+     "hair_color": [
+      110,
+      70,
+      40
+     ],
+     "skin": 1,
+     "tag": "1485",
+     "x": 0.24,
+     "y": 0.61,
+     "walk": 0.7,
+     "scale": 0.55,
+     "mood": "worried"
+    }
+   ]
+  },
+  {
+   "say": "The next morning, a guard reaches in to wake one of them... and his head rolls onto the floor.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "dummy_head",
+     "x": 0.25,
+     "y": 0.66,
+     "bob": 0,
+     "move": [
+      0.18,
+      0.12
+     ],
+     "wobble": 40
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "skin": 2,
+     "x": 0.78,
+     "facing": "left",
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "AAAAH!",
+    "at": 0.75,
+    "until": 1.0
+   },
+   "shake": true,
+   "shake_len": 99
+  },
+  {
+   "say": "The FBI said they drowned. But no bodies were ever found.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "agent",
+     "x": 0.5,
+     "mood": "angry",
+     "pose": "hips"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "They drowned. Case closed.",
+    "at": 0.05,
+    "until": 0.45
+   },
+   "stamp": "NO BODIES FOUND",
+   "stamp_at": 0.55
+  },
+  {
+   "say": "Then in 2013, police got a letter, signed John Anglin. It said: we all made it that night. But barely.",
+   "bg": "desk",
+   "letter_text": "\"We all made it that night, but barely.\"  Signed: John Anglin"
+  },
+  {
+   "say": "Less than a year after the escape, Alcatraz closed for good.",
+   "bg": "island_night",
+   "searchlight": true,
+   "title": "CLOSED FOREVER",
+   "props": [
+    {
+     "kind": "raft",
+     "x": 0.8,
+     "y": 0.66,
+     "scale": 0.4,
+     "bob": 10
+    }
+   ]
+  }
+ ]
+}

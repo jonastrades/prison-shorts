@@ -1,0 +1,111 @@
+{
+ "id": "026_mona_lisa_theft_1911",
+ "title": "The Mona Lisa Wasn't Famous Until It Was Stolen",
+ "description": "On 21 August 1911, Louvre worker Vincenzo Peruggia walked out with the Mona Lisa under his smock. It was recovered in Florence in 1913, and the theft made it world famous.",
+ "tags": [
+  "mona lisa theft",
+  "louvre",
+  "vincenzo peruggia",
+  "art heist",
+  "true story"
+ ],
+ "sources": [
+  "Louvre Museum",
+  "Smithsonian Magazine: The theft that made the Mona Lisa a masterpiece"
+ ],
+ "scenes": [
+  {
+   "say": "The Mona Lisa wasn't world famous... until someone stole it.",
+   "bg": "office",
+   "title": "STOLEN",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "Paris, 1911. A worker named Vincenzo hid overnight in a Louvre closet.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "sly"
+    }
+   ]
+  },
+  {
+   "say": "In the morning, he wore a white smock, just like the staff. Nobody looked twice.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Just working.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "He lifted the painting off the wall, hid it under his smock, and walked out.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "sly",
+     "walk": 0.3
+    }
+   ],
+   "stamp": "WALKED OUT",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "Nobody noticed for a whole day. Then the whole world went crazy. Police even questioned Picasso.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.5,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "For two years, it sat in his apartment. Then he tried to sell it to an art dealer in Florence.",
+   "bg": "desk",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.35,
+     "mood": "sly"
+    },
+    {
+     "outfit": "suit",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "say": "The dealer called police. And the Mona Lisa came home more famous than ever.",
+   "bg": "black",
+   "title": "FOUND"
+  }
+ ]
+}

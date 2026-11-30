@@ -1,0 +1,157 @@
+{
+ "id": "009_maze_prison_1983",
+ "title": "38 Prisoners Escaped in a Food Truck",
+ "description": "On 25 September 1983, 38 prisoners broke out of HMP Maze in Northern Ireland, the biggest prison escape in UK history.",
+ "tags": [
+  "maze prison escape",
+  "northern ireland",
+  "prison break",
+  "true story"
+ ],
+ "sources": [
+  "BBC News: Maze escape 1983",
+  "Hennessy Report (1984)"
+ ],
+ "scenes": [
+  {
+   "say": "Thirty eight prisoners escaped... in a food delivery truck.",
+   "bg": "yard",
+   "title": "38 ESCAPED",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.25,
+     "mood": "sly",
+     "enter": "pop"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "skin": 1,
+     "mood": "sly",
+     "enter": "pop",
+     "enter_at": 0.1
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.75,
+     "skin": 2,
+     "mood": "sly",
+     "enter": "pop",
+     "enter_at": 0.2
+    }
+   ]
+  },
+  {
+   "say": "The Maze was called the most secure prison in Europe.",
+   "bg": "cell_block",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Nobody gets out.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "But in September 1983, prisoners in Block Seven had smuggled in pistols.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ],
+   "stamp": "SMUGGLED",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "So at lunchtime, they took over their entire block. Without firing an alarm.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.3,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "angry",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "say": "Then a food truck pulled up. They hijacked it.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "point"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Drive. Normally.",
+    "at": 0.4,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "Thirty eight men hid in the back, and the truck drove right to the main gate.",
+   "bg": "yard",
+   "shake": true,
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "worried"
+    }
+   ]
+  },
+  {
+   "say": "At the gate, guards realized. A fight broke out. But the prisoners ran for the fences.",
+   "bg": "yard",
+   "shake": true,
+   "stamp": "BREAKOUT",
+   "stamp_at": 0.4,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.3,
+     "mood": "angry",
+     "pose": "up",
+     "walk": 0.3
+    },
+    {
+     "outfit": "guard",
+     "x": 0.75,
+     "facing": "left",
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ]
+  },
+  {
+   "say": "Half were caught within days. The other half? Gone. The biggest jailbreak in British history.",
+   "bg": "black",
+   "title": "19 GOT AWAY"
+  }
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "id": "010_libby_prison_tunnel",
+ "title": "109 Officers Crawled Out Through Rat Hell",
+ "description": "In February 1864, 109 Union officers escaped Libby Prison in Richmond, Virginia through a tunnel dug from a rat-infested cellar.",
+ "tags": [
+  "libby prison",
+  "civil war",
+  "tunnel escape",
+  "true story"
+ ],
+ "sources": [
+  "American Battlefield Trust: Libby Prison escape",
+  "Encyclopedia Virginia: Libby Prison"
+ ],
+ "scenes": [
+  {
+   "say": "A hundred and nine prisoners escaped... through a cellar called Rat Hell.",
+   "bg": "tunnel",
+   "title": "RAT HELL",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "shock",
+     "eyes": "wide",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "say": "1864. Libby Prison, Virginia. Over a thousand Union officers packed into one warehouse.",
+   "bg": "cell_block",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.3,
+     "mood": "worried"
+    },
+    {
+     "outfit": "striped",
+     "x": 0.7,
+     "skin": 1,
+     "mood": "worried",
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "say": "But under the kitchen was a dark cellar, crawling with rats. Guards never went in.",
+   "bg": "tunnel",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "sly"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Perfect.",
+    "at": 0.5,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "So they dug. With a chisel and a few spittoons. In total darkness.",
+   "bg": "tunnel",
+   "props": [
+    {
+     "kind": "shovel",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "angry",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "Seventeen days later, the tunnel was fifty feet long. And it came up in a shed outside the walls.",
+   "bg": "street_night",
+   "stamp": "BREAKTHROUGH",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "On February ninth, 109 men crawled out, one by one.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.2,
+     "mood": "sly",
+     "walk": 0.5
+    },
+    {
+     "outfit": "striped",
+     "x": 0.4,
+     "skin": 1,
+     "mood": "sly",
+     "walk": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Forty eight were caught. Two drowned. But fifty nine made it all the way home.",
+   "bg": "black",
+   "title": "59 FREE"
+  }
+ ]
+}

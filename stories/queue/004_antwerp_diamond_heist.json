@@ -1,0 +1,188 @@
+{
+ "id": "004_antwerp_diamond_heist",
+ "title": "A Half-Eaten Sandwich Ruined a $100M Heist",
+ "description": "In 2003, thieves beat ten layers of security at the Antwerp Diamond Centre. They were caught because of a half-eaten sandwich.",
+ "tags": [
+  "antwerp diamond heist",
+  "notarbartolo",
+  "heist",
+  "diamonds",
+  "true story"
+ ],
+ "sources": [
+  "Wired: The Untold Story of the World's Biggest Diamond Heist (2009)",
+  "BBC News: Antwerp diamond heist convictions"
+ ],
+ "scenes": [
+  {
+   "say": "This heist was perfect... until a sandwich ruined it.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "diamond",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 0.8,
+     "wobble": 8
+    }
+   ],
+   "stamp": "RUINED",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "2003. Antwerp, Belgium. A diamond vault with ten layers of security.",
+   "bg": "vault",
+   "title": "10 LAYERS",
+   "zoom": 0.12
+  },
+  {
+   "say": "So the thief, Leonardo Notarbartolo, rented an office in the building, and studied it for years.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "thief",
+     "hair": "short",
+     "skin": 0,
+     "x": 0.5,
+     "name": "Notarbartolo",
+     "mood": "sly",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "say": "One weekend, his crew walks in. Heat sensor? Sprayed with hairspray. Light sensor? Covered with tape.",
+   "bg": "vault",
+   "chars": [
+    {
+     "outfit": "thief",
+     "hair": "short",
+     "skin": 0,
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "hold"
+    },
+    {
+     "outfit": "thief",
+     "x": 0.7,
+     "skin": 1,
+     "facing": "left",
+     "mood": "sly"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Shhh.",
+    "at": 0.3,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "They empty more than a hundred safe deposit boxes. Over one hundred million dollars.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "diamond",
+     "x": 0.3,
+     "y": 0.4,
+     "at": 0.1,
+     "scale": 0.6
+    },
+    {
+     "kind": "money",
+     "x": 0.65,
+     "y": 0.5,
+     "at": 0.3,
+     "scale": 0.7
+    }
+   ],
+   "title": "$100,000,000+"
+  },
+  {
+   "say": "But on the way home, they stop in a forest to dump the evidence.",
+   "bg": "yard",
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.5,
+     "skin": 1,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "No one will look here.",
+    "at": 0.5,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "A farmer finds the bags. Inside: vault tapes, and a half eaten salami sandwich.",
+   "bg": "yard",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "hair": "curly",
+     "hair_color": [
+      120,
+      120,
+      120
+     ],
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "A SANDWICH?",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "Police trace the receipts in the bags... straight to Notarbartolo.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "angry",
+     "pose": "point"
+    },
+    {
+     "outfit": "thief",
+     "hair": "short",
+     "skin": 0,
+     "x": 0.72,
+     "facing": "left",
+     "mood": "worried",
+     "eyes": "wide"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Nice sandwich.",
+    "at": 0.5,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "He got ten years in prison. But most of the diamonds? Still missing today.",
+   "bg": "desk",
+   "stamp": "STILL MISSING",
+   "stamp_at": 0.5,
+   "props": [
+    {
+     "kind": "diamond",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 0.7,
+     "wobble": 6
+    }
+   ]
+  }
+ ]
+}

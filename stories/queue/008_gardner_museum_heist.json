@@ -1,0 +1,137 @@
+{
+ "id": "008_gardner_museum_heist",
+ "title": "Two 'Cops' Stole $500M of Art. It's Never Been Found.",
+ "description": "In March 1990, two men dressed as police tricked their way into Boston's Isabella Stewart Gardner Museum. The 13 artworks are still missing.",
+ "tags": [
+  "gardner museum heist",
+  "art heist",
+  "boston",
+  "unsolved",
+  "true story"
+ ],
+ "sources": [
+  "FBI: Isabella Stewart Gardner Museum Theft",
+  "Isabella Stewart Gardner Museum: The Theft"
+ ],
+ "scenes": [
+  {
+   "say": "Two cops walked into a museum... and stole five hundred million dollars of art.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "sly"
+    },
+    {
+     "outfit": "police",
+     "x": 0.7,
+     "skin": 1,
+     "facing": "left",
+     "mood": "sly"
+    }
+   ],
+   "title": "$500,000,000"
+  },
+  {
+   "say": "March 18th, 1990. Boston. 1 a.m. Two police officers knock on the museum door.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "neutral"
+    },
+    {
+     "outfit": "police",
+     "x": 0.55,
+     "skin": 1,
+     "mood": "neutral"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Police. Open up.",
+    "at": 0.6,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "The night guard lets them in. But they're not police.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.7,
+     "facing": "left",
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ],
+   "stamp": "FAKE COPS",
+   "stamp_at": 0.55
+  },
+  {
+   "say": "So they handcuff both guards, and tape them up in the basement.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "worried",
+     "eyes": "wide"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Mmmph!",
+    "at": 0.5,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "Then, for eighty one minutes, they cut masterpieces right out of their frames.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Don't need the frame.",
+    "at": 0.5,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "Thirteen artworks. Rembrandt. Vermeer. Gone.",
+   "bg": "office",
+   "title": "13 GONE"
+  },
+  {
+   "say": "The museum offers a ten million dollar reward.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 0.9,
+     "wobble": 5
+    }
+   ],
+   "title": "$10,000,000"
+  },
+  {
+   "say": "No one has ever claimed it. And today, the empty frames still hang on the walls... waiting.",
+   "bg": "office",
+   "stamp": "UNSOLVED",
+   "stamp_at": 0.6
+  }
+ ]
+}

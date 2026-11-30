@@ -1,0 +1,130 @@
+{
+ "id": "025_louvre_jewels_2025",
+ "title": "They Robbed the Louvre in 7 Minutes",
+ "description": "On 19 October 2025, thieves used a truck-mounted lift to reach a window of the Louvre's Apollo Gallery and stole French crown jewels worth an estimated \u20ac88 million.",
+ "tags": [
+  "louvre heist",
+  "paris",
+  "crown jewels",
+  "heist",
+  "true story"
+ ],
+ "sources": [
+  "Louvre Museum statement, October 2025",
+  "Paris prosecutor statements, October 2025"
+ ],
+ "scenes": [
+  {
+   "say": "Thieves robbed the most famous museum on Earth... in seven minutes. In daylight.",
+   "bg": "office",
+   "title": "LOUVRE",
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.5,
+     "mood": "sly",
+     "enter": "pop"
+    }
+   ]
+  },
+  {
+   "say": "Paris, October 2025. The Louvre had just opened. Visitors everywhere.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "mood": "neutral"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7,
+     "skin": 1,
+     "facing": "left",
+     "mood": "neutral"
+    }
+   ]
+  },
+  {
+   "say": "Outside, a truck with a furniture lift raised two men to a balcony window.",
+   "bg": "roof",
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "up"
+    }
+   ],
+   "bubble": {
+    "who": 0,
+    "text": "Going up.",
+    "at": 0.5,
+    "until": 1.0
+   }
+  },
+  {
+   "say": "They cut the glass with a power tool, and walked into the room of the crown jewels.",
+   "bg": "vault",
+   "shake": true,
+   "props": [
+    {
+     "kind": "drill",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ]
+  },
+  {
+   "say": "They smashed two cases and grabbed necklaces, earrings, and a tiara. Worth eighty eight million euros.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "diamond",
+     "x": 0.35,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    },
+    {
+     "kind": "diamond",
+     "x": 0.65,
+     "y": 0.4,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "title": "\u20ac88,000,000"
+  },
+  {
+   "say": "Then they rode back down, and escaped on scooters.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.5,
+     "mood": "sly",
+     "walk": 0.4
+    }
+   ],
+   "stamp": "7 MINUTES",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "But in the rush, they dropped one thing on the street. An empress's crown.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "diamond",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 0.8,
+     "wobble": 6
+    }
+   ],
+   "title": "DROPPED"
+  }
+ ]
+}
