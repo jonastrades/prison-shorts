@@ -1,8 +1,8 @@
 {
  "id": "m03_son_of_sam",
  "kind": "murder",
- "title": "New York's Most Wanted Man... vs a Parking Ticket",
- "description": "In 1977 the 'Son of Sam' killer terrorized New York while hundreds of detectives hunted him. He was finally traced through a parking ticket written near a fire hydrant.",
+ "title": "New York's Biggest Manhunt Came Down to a Parking Ticket",
+ "description": "In 1976-77 the 'Son of Sam' killer terrorized New York while hundreds of detectives hunted him. He was finally traced through a parking ticket written near a fire hydrant.",
  "tags": [
   "son of sam",
   "david berkowitz",
@@ -17,38 +17,24 @@
  ],
  "scenes": [
   {
-   "say": "Don't let his shy smile fool you. This mailman was hiding a horrifying secret.",
+   "say": "The biggest manhunt in New York history came down to a parking ticket.",
    "bg": "street_night",
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.5,
-     "hair": "curly",
-     "hair_color": [
-      40,
-      30,
-      25
-     ],
-     "skin": 0,
-     "mood": "sly",
-     "pose": "hold",
-     "react": [
-      [
-       0.6,
-       "sly",
-       "closed",
-       "hold"
-      ]
-     ]
-    }
-   ],
+   "chars": [],
    "props": [
     {
-     "kind": "envelope",
-     "x": 0.5,
-     "y": 0.55,
-     "scale": 0.3,
+     "kind": "car",
+     "x": 0.4,
+     "y": 0.72,
+     "scale": 0.9,
      "at": 0.0
+    },
+    {
+     "kind": "ticket",
+     "x": 0.4,
+     "y": 0.5,
+     "scale": 0.3,
+     "at": 0.35,
+     "rattle": true
     }
    ],
    "cam": [
@@ -59,98 +45,109 @@
      0.5
     ],
     [
-     0.45,
+     0.4,
      1.0,
      0.5,
      0.5
     ],
     [
-     0.6,
-     1.6,
-     0.5,
-     0.3
+     0.55,
+     1.45,
+     0.4,
+     0.5
     ],
     [
      1,
-     1.6,
-     0.5,
-     0.3
+     1.45,
+     0.4,
+     0.5
     ]
    ]
   },
   {
-   "say": "Back in 1977, a killer calling himself Son of Sam had all of New York terrified.",
+   "say": "In 1976, someone started attacking people in New York City. He'd sneak up on people at night, often young couples sitting in parked cars, and shoot them with a big revolver.",
    "bg": "street_night",
    "chars": [
     {
      "outfit": "civilian",
-     "x": 0.25,
-     "skin": 1,
-     "mood": "worried",
-     "freeze": [
-      [
-       0.2,
-       1.0
-      ]
-     ]
-    },
-    {
-     "outfit": "dress",
-     "x": 0.5,
-     "skin": 3,
-     "hair": "long",
+     "x": 0.15,
+     "hair": "curly",
      "hair_color": [
+      40,
       30,
-      20,
-      20
+      25
      ],
-     "mood": "shock",
-     "eyes": "wide",
-     "alert": [
+     "skin": 0,
+     "mood": "angry",
+     "path": [
       [
-       0.4,
-       0.7
+       0.1,
+       -0.1
+      ],
+      [
+       0.45,
+       0.28
       ]
      ]
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.75,
-     "skin": 2,
-     "mood": "worried",
-     "pose": "cover",
-     "facing": "left"
     }
    ],
    "props": [
     {
+     "kind": "car",
+     "x": 0.62,
+     "y": 0.72,
+     "scale": 0.9,
+     "at": 0.0
+    }
+   ],
+   "lights_out": {
+    "at": 0.62,
+    "until": 1.0,
+    "door": [
+     0.62,
+     0.86
+    ],
+    "pose": "point"
+   },
+   "scream": [
+    0.7
+   ]
+  },
+  {
+   "say": "Over the next year, he killed six people and wounded seven more.",
+   "bg": "street_night",
+   "chars": [],
+   "props": [
+    {
      "kind": "newspaper",
      "x": 0.5,
-     "y": 0.25,
-     "scale": 0.5,
+     "y": 0.38,
+     "scale": 0.75,
      "at": 0.0,
      "path": [
       [
        0,
        0.5,
-       -0.2
+       -0.3
       ],
       [
-       0.25,
+       0.2,
        0.5,
-       0.25
+       0.38
       ]
      ]
     }
-   ]
+   ],
+   "stamp": "6 KILLED",
+   "stamp_at": 0.6
   },
   {
-   "say": "He even mailed letters taunting the police.",
+   "say": "Then he started writing letters to the police and to a newspaper writer. He signed them: Son of Sam.",
    "bg": "office",
    "chars": [
     {
      "outfit": "police",
-     "x": 0.6,
+     "x": 0.62,
      "mood": "angry",
      "pose": "hips",
      "facing": "left",
@@ -169,7 +166,7 @@
      "alert": [
       [
        0.5,
-       0.8
+       0.7
       ]
      ]
     }
@@ -188,7 +185,7 @@
        0.2
       ],
       [
-       0.35,
+       0.3,
        0.25,
        0.35
       ]
@@ -197,7 +194,7 @@
    ]
   },
   {
-   "say": "Hundreds of detectives hunted him. They found nothing.",
+   "say": "The whole city panicked. Couples stopped going out at night. Hundreds of detectives hunted him, but they had no idea who he was.",
    "bg": "office",
    "chars": [
     {
@@ -231,10 +228,10 @@
     }
    ],
    "stamp": "NO LEADS",
-   "stamp_at": 0.6
+   "stamp_at": 0.75
   },
   {
-   "say": "Then came one tiny mistake. In a hurry, he parked next to a fire hydrant.",
+   "say": "But in July 1977, he made one tiny mistake. He was in a hurry, so he parked next to a fire hydrant, and his car got a parking ticket.",
    "bg": "street_night",
    "chars": [
     {
@@ -250,11 +247,11 @@
      "mood": "sly",
      "path": [
       [
-       0.4,
+       0.3,
        0.45
       ],
       [
-       0.9,
+       0.6,
        0.8
       ]
      ]
@@ -274,21 +271,73 @@
        0.72
       ],
       [
-       0.35,
+       0.3,
        0.3,
        0.72
       ]
      ]
+    },
+    {
+     "kind": "ticket",
+     "x": 0.3,
+     "y": 0.52,
+     "scale": 0.25,
+     "at": 0.75,
+     "rattle": true
     }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.75,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.9,
+     1.35,
+     0.3,
+     0.55
+    ],
+    [
+     1,
+     1.35,
+     0.3,
+     0.55
+    ]
    ]
   },
   {
-   "say": "So a cop wrote him a ticket. A woman walking her dog saw him rip it off, furious.",
+   "say": "That same night, nearby, he shot a young couple. One of them died.",
+   "bg": "house_night",
+   "chars": [],
+   "props": [],
+   "lights_out": {
+    "at": 0.15,
+    "until": 1.0,
+    "door": [
+     0.5,
+     0.86
+    ],
+    "pose": "point"
+   },
+   "scream": [
+    0.3
+   ]
+  },
+  {
+   "say": "A woman walking her dog had seen a man rip a ticket off his car and walk away. Days later, she told the police.",
    "bg": "street_night",
    "chars": [
     {
      "outfit": "civilian",
-     "x": 0.55,
+     "x": 0.5,
      "hair": "curly",
      "hair_color": [
       40,
@@ -300,14 +349,14 @@
      "pose": "up",
      "alert": [
       [
-       0.55,
-       0.8
+       0.3,
+       0.5
       ]
      ]
     },
     {
      "outfit": "dress",
-     "x": 0.88,
+     "x": 0.85,
      "skin": 0,
      "hair": "curly",
      "hair_color": [
@@ -320,7 +369,7 @@
      "facing": "left",
      "react": [
       [
-       0.55,
+       0.3,
        "shock",
        "wide",
        "cover"
@@ -331,60 +380,34 @@
    "props": [
     {
      "kind": "car",
-     "x": 0.25,
+     "x": 0.2,
      "y": 0.72,
      "scale": 0.9,
      "at": 0.0
     },
     {
      "kind": "ticket",
-     "x": 0.5,
+     "x": 0.45,
      "y": 0.45,
      "scale": 0.25,
-     "at": 0.3,
+     "at": 0.1,
      "path": [
       [
-       0.55,
-       0.5,
+       0.3,
+       0.45,
        0.45
       ],
       [
-       1,
-       0.4,
+       0.7,
+       0.35,
        1.2
       ]
      ]
     }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     0.5,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     0.65,
-     1.3,
-     0.6,
-     0.45
-    ],
-    [
-     1,
-     1.3,
-     0.6,
-     0.45
-    ]
    ]
   },
   {
-   "say": "Days later she told police. So they checked every ticket written that night.",
+   "say": "So police checked every parking ticket written in that area that night.",
    "bg": "office",
    "chars": [
     {
@@ -439,7 +462,7 @@
    ]
   },
   {
-   "say": "One car belonged to David Berkowitz. A quiet mailman from Yonkers.",
+   "say": "One car belonged to David Berkowitz, a twenty-four-year-old postal worker from Yonkers.",
    "bg": "office",
    "chars": [
     {
@@ -485,7 +508,7 @@
    ]
   },
   {
-   "say": "Detectives waited by his car. He walked out and said: Well, you got me.",
+   "say": "Detectives found his car outside his apartment, with a rifle on the back seat. When he walked out, they arrested him. And he said: Well, you got me.",
    "bg": "street_night",
    "chars": [
     {
@@ -502,11 +525,11 @@
      "pose": "up",
      "path": [
       [
-       0,
+       0.35,
        -0.2
       ],
       [
-       0.4,
+       0.6,
        0.3
       ]
      ]
@@ -539,7 +562,7 @@
    "bubble": {
     "who": 0,
     "text": "Well, you got me.",
-    "at": 0.55,
+    "at": 0.75,
     "until": 1.0
    },
    "cam": [
@@ -550,13 +573,13 @@
      0.5
     ],
     [
-     0.5,
+     0.7,
      1.0,
      0.5,
      0.5
     ],
     [
-     0.65,
+     0.85,
      1.35,
      0.3,
      0.4
@@ -570,7 +593,7 @@
    ]
   },
   {
-   "say": "The biggest manhunt in New York history... ended with a thirty-five dollar ticket.",
+   "say": "He got six life sentences. A whole city hunted him for a year, and he got caught because he parked next to a fire hydrant.",
    "bg": "cell",
    "chars": [
     {

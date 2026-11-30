@@ -1,8 +1,8 @@
 {
  "id": "m02_crippen",
  "kind": "murder",
- "title": "He Escaped Across the Ocean. A Telegram Beat Him.",
- "description": "In 1910 Dr Hawley Crippen fled London by ship after his wife vanished, with his lover disguised as a boy. The captain got suspicious and sent a wireless message, the first time wireless helped catch a murder suspect.",
+ "title": "He Escaped Across the Ocean. A Telegram Was Faster.",
+ "description": "In 1910 Dr Hawley Crippen fled London by ship after police found remains under his cellar floor. The captain recognised him and sent a wireless message, making Crippen the first suspect caught with the help of wireless.",
  "tags": [
   "dr crippen",
   "1910",
@@ -13,31 +13,42 @@
  "sources": [
   "The Times, July 1910",
   "UK National Archives, Crippen case files",
-  "Old Bailey trial, October 1910"
+  "Old Bailey Proceedings, October 1910"
  ],
  "scenes": [
   {
-   "say": "Don't let his polite little smile fool you. This doctor was hiding a horrifying secret.",
-   "bg": "office",
-   "chars": [
+   "say": "In 1910, a murderer fled across the ocean to escape the police. He got caught by an invention most people had never heard of.",
+   "bg": "bay_night",
+   "chars": [],
+   "props": [
     {
-     "outfit": "suit",
+     "kind": "ship",
      "x": 0.5,
-     "hair": "bald",
-     "skin": 0,
-     "mood": "sly",
-     "pose": "hips",
-     "react": [
+     "y": 0.62,
+     "scale": 1.1,
+     "at": 0.0,
+     "rattle": true,
+     "path": [
       [
-       0.6,
-       "sly",
-       "closed",
-       "hips"
+       0,
+       0.3,
+       0.62
+      ],
+      [
+       1,
+       0.7,
+       0.62
       ]
      ]
+    },
+    {
+     "kind": "telegraph",
+     "x": 0.8,
+     "y": 0.25,
+     "scale": 0.4,
+     "at": 0.6
     }
    ],
-   "props": [],
    "cam": [
     [
      0,
@@ -46,40 +57,39 @@
      0.5
     ],
     [
-     0.45,
+     0.6,
      1.0,
      0.5,
      0.5
     ],
     [
-     0.6,
-     1.6,
-     0.5,
-     0.3
+     0.75,
+     1.3,
+     0.7,
+     0.35
     ],
     [
      1,
-     1.6,
-     0.5,
-     0.3
+     1.3,
+     0.7,
+     0.35
     ]
    ]
   },
   {
-   "say": "London, 1910. Doctor Crippen's wife suddenly vanished.",
+   "say": "Doctor Hawley Crippen lived in London with his wife, Cora. One night, after a dinner party, Cora disappeared.",
    "bg": "office",
    "chars": [
     {
      "outfit": "suit",
-     "x": 0.4,
+     "x": 0.35,
      "hair": "bald",
      "skin": 0,
-     "mood": "sly",
-     "pose": "hips"
+     "mood": "neutral"
     },
     {
      "outfit": "dress",
-     "x": 0.75,
+     "x": 0.7,
      "skin": 1,
      "hair": "curly",
      "hair_color": [
@@ -91,11 +101,11 @@
      "facing": "left",
      "path": [
       [
-       0.4,
-       0.75
+       0.55,
+       0.7
       ],
       [
-       0.7,
+       0.9,
        1.4
       ]
      ]
@@ -107,12 +117,12 @@
      "x": 0.75,
      "y": 0.25,
      "scale": 0.45,
-     "at": 0.75
+     "at": 0.85
     }
    ]
   },
   {
-   "say": "He told friends she moved to America... and died there.",
+   "say": "Crippen told her friends she'd gone to America. A few weeks later, he told them she'd died there.",
    "bg": "office",
    "chars": [
     {
@@ -132,16 +142,10 @@
      "facing": "left"
     }
    ],
-   "props": [],
-   "bubble": {
-    "who": 0,
-    "text": "So sad. Anyway...",
-    "at": 0.6,
-    "until": 1.0
-   }
+   "props": []
   },
   {
-   "say": "But then his girlfriend moved in. Wearing the wife's jewelry.",
+   "say": "But her friends noticed something strange. Crippen's young girlfriend had moved in, and she was wearing Cora's jewelry.",
    "bg": "office",
    "chars": [
     {
@@ -171,7 +175,7 @@
        "neutral"
       ],
       [
-       0.5,
+       0.6,
        "shock",
        "wide",
        "up"
@@ -179,8 +183,8 @@
      ],
      "alert": [
       [
-       0.5,
-       0.8
+       0.6,
+       0.85
       ]
      ]
     }
@@ -191,7 +195,7 @@
      "x": 0.4,
      "y": 0.42,
      "scale": 0.25,
-     "at": 0.3
+     "at": 0.45
     }
    ],
    "cam": [
@@ -202,13 +206,13 @@
      0.5
     ],
     [
-     0.45,
+     0.5,
      1.0,
      0.5,
      0.5
     ],
     [
-     0.6,
+     0.65,
      1.35,
      0.4,
      0.45
@@ -222,7 +226,7 @@
    ]
   },
   {
-   "say": "Suspicious friends went to Scotland Yard. A detective questioned Crippen... and believed him.",
+   "say": "So they went to Scotland Yard. A detective questioned Crippen, and Crippen admitted he'd lied. He said Cora had really run off with another man.",
    "bg": "office",
    "chars": [
     {
@@ -230,7 +234,7 @@
      "x": 0.3,
      "hair": "bald",
      "skin": 0,
-     "mood": "sly",
+     "mood": "worried",
      "pose": "hips"
     },
     {
@@ -238,52 +242,63 @@
      "x": 0.72,
      "skin": 0,
      "mood": "neutral",
-     "facing": "left",
-     "path": [
-      [
-       0.6,
-       0.72
-      ],
-      [
-       1,
-       1.3
-      ]
-     ]
+     "pose": "hold",
+     "facing": "left"
     }
    ],
    "props": []
   },
   {
-   "say": "Yet Crippen panicked. He fled on a ship to Canada, his girlfriend disguised as a boy.",
-   "bg": "bay_night",
-   "chars": [],
-   "props": [
+   "say": "The detective searched the house, found nothing, and left. But Crippen panicked. The next day, he and his girlfriend were gone.",
+   "bg": "office",
+   "chars": [
     {
-     "kind": "ship",
-     "x": 0.5,
-     "y": 0.62,
-     "scale": 1.1,
-     "at": 0.0,
-     "rattle": true,
+     "outfit": "suit",
+     "x": 0.3,
+     "hair": "bald",
+     "skin": 0,
+     "mood": "shock",
+     "eyes": "wide",
      "path": [
       [
-       0,
-       0.2,
-       0.62
+       0.55,
+       0.3
       ],
       [
-       1,
-       0.8,
-       0.62
+       0.9,
+       -0.4
+      ]
+     ]
+    },
+    {
+     "outfit": "dress",
+     "x": 0.45,
+     "hair": "long",
+     "hair_color": [
+      70,
+      45,
+      30
+     ],
+     "skin": 0,
+     "mood": "worried",
+     "path": [
+      [
+       0.6,
+       0.45
+      ],
+      [
+       0.95,
+       -0.3
       ]
      ]
     }
    ],
-   "stamp": "RUN",
-   "stamp_at": 0.3
+   "props": [],
+   "stamp": "GONE",
+   "stamp_at": 0.85
   },
   {
-   "say": "The detective came back to an empty house. Under the cellar floor, he found remains.",
+   "say": "That made the detective suspicious. He came back, dug under the cellar floor, and found human remains.",
    "bg": "tunnel",
    "chars": [
     {
@@ -295,7 +310,7 @@
      "pose": "up",
      "freeze": [
       [
-       0.5,
+       0.75,
        1.0
       ]
      ],
@@ -307,7 +322,7 @@
        "dig"
       ],
       [
-       0.5,
+       0.75,
        "shock",
        "wide",
        "up"
@@ -315,8 +330,8 @@
      ],
      "alert": [
       [
-       0.5,
-       0.8
+       0.75,
+       0.95
       ]
      ]
     }
@@ -331,12 +346,59 @@
     }
    ],
    "flash": [
-    0.5
+    0.75
    ],
    "shake": true
   },
   {
-   "say": "Meanwhile at sea, the captain noticed one odd detail. Mister Robinson and his son... were holding hands.",
+   "say": "Investigators believed Crippen had poisoned Cora with a drug he'd bought weeks earlier, then buried her under his own house.",
+   "bg": "house_night",
+   "chars": [],
+   "props": [],
+   "lights_out": {
+    "at": 0.25,
+    "until": 1.0,
+    "door": [
+     0.5,
+     0.86
+    ],
+    "pose": "hold"
+   },
+   "scream": [
+    0.4
+   ]
+  },
+  {
+   "say": "Meanwhile, Crippen was on a ship to Canada. He'd shaved off his mustache, and his girlfriend was dressed as a boy. They called themselves Mister Robinson and son.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.35,
+     "hair": "bald",
+     "skin": 0,
+     "mood": "sly",
+     "pose": "hold"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.55,
+     "hair": "long",
+     "hair_color": [
+      70,
+      45,
+      30
+     ],
+     "skin": 0,
+     "scale": 0.8,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ],
+   "props": []
+  },
+  {
+   "say": "But here's where they slipped up. The captain noticed the father and son squeezing hands, and the boy's trousers were held up with safety pins.",
    "bg": "corridor",
    "chars": [
     {
@@ -369,7 +431,7 @@
      "facing": "left",
      "react": [
       [
-       0.55,
+       0.45,
        "shock",
        "wide",
        "down"
@@ -377,8 +439,8 @@
      ],
      "alert": [
       [
-       0.55,
-       0.85
+       0.45,
+       0.7
       ]
      ]
     }
@@ -392,13 +454,13 @@
      0.5
     ],
     [
-     0.5,
+     0.4,
      1.0,
      0.5,
      0.5
     ],
     [
-     0.65,
+     0.55,
      1.4,
      0.4,
      0.5
@@ -409,16 +471,10 @@
      0.4,
      0.5
     ]
-   ],
-   "bubble": {
-    "who": 2,
-    "text": "Hmm.",
-    "at": 0.7,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "So he used the ship's brand new wireless to message London.",
+   "say": "The captain had read about the case. And his ship had something brand new: a wireless telegraph. So he sent a message to London.",
    "bg": "corridor",
    "chars": [
     {
@@ -436,13 +492,13 @@
      "x": 0.3,
      "y": 0.5,
      "scale": 0.6,
-     "at": 0.0,
+     "at": 0.3,
      "rattle": true
     }
    ]
   },
   {
-   "say": "The detective jumped on a faster ship. And overtook them.",
+   "say": "The detective jumped on a faster ship, reached Canada first, and boarded Crippen's ship dressed as a river pilot.",
    "bg": "bay_night",
    "chars": [],
    "props": [
@@ -488,7 +544,7 @@
    ]
   },
   {
-   "say": "He came aboard dressed as a river pilot. Good morning, Doctor Crippen.",
+   "say": "He walked up and said: Good morning, Doctor Crippen. Do you know me?",
    "bg": "corridor",
    "chars": [
     {
@@ -505,7 +561,7 @@
        "sly"
       ],
       [
-       0.6,
+       0.75,
        "shock",
        "wide",
        "up"
@@ -513,8 +569,8 @@
      ],
      "alert": [
       [
-       0.6,
-       0.9
+       0.75,
+       1.0
       ]
      ]
     },
@@ -530,7 +586,7 @@
        1.3
       ],
       [
-       0.4,
+       0.3,
        0.75
       ]
      ]
@@ -540,7 +596,7 @@
    "bubble": {
     "who": 1,
     "text": "Good morning, Dr Crippen.",
-    "at": 0.45,
+    "at": 0.35,
     "until": 1.0
    },
    "cam": [
@@ -551,13 +607,13 @@
      0.5
     ],
     [
-     0.6,
+     0.7,
      1.0,
      0.5,
      0.5
     ],
     [
-     0.75,
+     0.85,
      1.4,
      0.3,
      0.4
@@ -571,7 +627,7 @@
    ]
   },
   {
-   "say": "The first killer ever caught by wireless. He outran Scotland Yard... but not a telegram.",
+   "say": "Crippen was found guilty and hanged. He ran across an ocean, but a message traveled faster.",
    "bg": "cell",
    "chars": [
     {
