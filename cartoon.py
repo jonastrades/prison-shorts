@@ -550,6 +550,22 @@ def background(kind):
             d.line([cx - w * 0.5, y, cx + w * 0.5, y], fill=(90, 70, 50), width=3 * SS)
         d.rectangle([0, h * 0.80, w, h], fill=(80, 60, 40))
         return down(im)
+    if kind == "house_night":  # quiet suburban house at night, front door centered
+        im = vgrad(w, h, (16, 20, 44), (50, 52, 84))
+        d = ImageDraw.Draw(im)
+        _stars(d, w, h, 50, 5)
+        d.rectangle([0, h * 0.80, w, h], fill=(40, 60, 40))
+        hx0, hx1, hy0 = w * 0.18, w * 0.82, h * 0.40
+        d.rectangle([hx0, hy0, hx1, h * 0.80], fill=(120, 96, 80), outline=INK, width=6 * SS)
+        d.polygon([(hx0 - 40 * SS, hy0), (hx1 + 40 * SS, hy0), (w * 0.5, h * 0.24)], fill=(70, 40, 40), outline=INK)
+        for wx in (0.27, 0.73):
+            d.rectangle([w * wx - 70 * SS, h * 0.48, w * wx + 70 * SS, h * 0.58], fill=(40, 44, 70), outline=INK, width=5 * SS)
+        d.rectangle([w * 0.5 - 95 * SS, h * 0.80 - 0.30 * h, w * 0.5 + 95 * SS, h * 0.80], fill=(70, 46, 36), outline=INK, width=6 * SS)
+        d.ellipse([w * 0.5 + 55 * SS, h * 0.66, w * 0.5 + 75 * SS, h * 0.66 + 20 * SS], fill=(230, 200, 90))
+        # phone line to the house
+        d.line([(0, h * 0.30), (hx0, h * 0.44)], fill=INK, width=4 * SS)
+        d.rectangle([0, h * 0.26, 14 * SS, h * 0.80], fill=(80, 60, 40))
+        return down(im)
     if kind == "street_night":
         im = vgrad(w, h, (20, 24, 50), (60, 60, 90))
         d = ImageDraw.Draw(im)
@@ -837,6 +853,52 @@ def make_bed(duration, hits, pops, path, sr=44100):
         wf.writeframes(pcm.tobytes())
 
 
+def make_sfx(duration, screams, path, sr=44100):
+    """Horror stingers: low boom + dissonant swell + a distant, muffled scream (implied violence only)."""
+    n = int(duration * sr) + sr
+    out = np.zeros(n)
+    rng = np.random.default_rng(7)
+    for s0 in screams:
+        i0 = int(s0 * sr)
+        # low boom
+        L = min(int(1.6 * sr), n - i0)
+        x = np.arange(L) / sr
+        out[i0:i0 + L] += 0.7 * np.sin(2 * np.pi * (55 - 15 * x) * x) * np.exp(-x * 2.5)
+        # dissonant string swell (minor second cluster)
+        for f in (311.1, 329.6, 349.2):
+            out[i0:i0 + L] += 0.06 * np.sin(2 * np.pi * f * x + rng.uniform(0, 6)) * np.exp(-x * 1.5)
+        # distant scream: vowel-like voice with rising then falling pitch, vibrato, formant filtering
+        j0 = i0 + int(0.08 * sr)
+        Ls = min(int(1.1 * sr), n - j0)
+        if Ls <= 0:
+            continue
+        y = np.arange(Ls) / sr
+        f0 = 620 + 380 * np.sin(np.pi * np.clip(y / 1.1, 0, 1)) ** 0.6 + 18 * np.sin(2 * np.pi * 7 * y)
+        ph = 2 * np.pi * np.cumsum(f0) / sr
+        v = sum((1 / k) * np.sin(k * ph) for k in range(1, 12))
+        v += 0.25 * rng.normal(0, 1, Ls)  # breath
+        # formants around "ah" (800, 1200, 2500 Hz) via simple resonators
+        def reso(sig, fc, bw):
+            r = math.exp(-math.pi * bw / sr)
+            a1, a2 = -2 * r * math.cos(2 * math.pi * fc / sr), r * r
+            o = np.zeros_like(sig)
+            for i in range(2, len(sig)):
+                o[i] = sig[i] - a1 * o[i - 1] - a2 * o[i - 2]
+            return o
+        sc_ = reso(v, 850, 160) + 0.6 * reso(v, 1250, 200) + 0.3 * reso(v, 2600, 300)
+        sc_ /= (np.max(np.abs(sc_)) + 1e-9)
+        env = np.clip(y / 0.06, 0, 1) * np.exp(-np.clip(y - 0.55, 0, None) * 6)
+        # "behind the wall": low-pass so it sounds muffled and far away
+        sc_ = np.convolve(sc_, np.ones(6) / 6, mode="same")
+        out[j0:j0 + Ls] += 0.45 * sc_ * env
+    pcm = (np.clip(out[:int(duration * sr)], -1, 1) * 32767).astype(np.int16)
+    with wave.open(str(path), "wb") as wf:
+        wf.setnchannels(1)
+        wf.setsampwidth(2)
+        wf.setframerate(sr)
+        wf.writeframes(pcm.tobytes())
+
+
 # =====================================================================
 # Scene rendering
 # =====================================================================
@@ -1045,6 +1107,29 @@ def draw_scene(sc, t, fi):
     _draw_props(frame, [q for q in props_all if q.get("layer") == "front"], lt, dur, fdur, t, ox, oy)
     if dig_pt is not None and sc.get("dirt", True):
         draw_dirt(frame, dig_pt[0], dig_pt[1], t, 1.2)
+    # lights out: the room goes dark, a lit doorway shows a shadow (implied, never shown)
+    lo = sc.get("lights_out")
+    if lo and fdur >= lo.get("at", 0.3):
+        k = min(1.0, (fdur - lo.get("at", 0.3)) / 0.06)
+        if fdur > lo.get("until", 1.0):
+            k = max(0.0, 1 - (fdur - lo.get("until", 1.0)) / 0.06)
+        flick = 1.0 if (fdur - lo.get("at", 0.3)) > 0.08 else (0.4 if int(t * 30) % 2 else 1.0)
+        ov = Image.new("RGBA", WORLD, (8, 6, 14, int(225 * k * flick)))
+        frame.alpha_composite(ov)
+        dx, dy = lo.get("door", [0.5, 0.86])
+        cxw, fy = ox + dx * W, oy + dy * H
+        dw, dh = 0.36 * W, 0.60 * H
+        door = Image.new("RGBA", WORLD, (0, 0, 0, 0))
+        dd = ImageDraw.Draw(door)
+        dd.rectangle([cxw - dw / 2, fy - dh, cxw + dw / 2, fy], fill=(255, 214, 140, int(255 * k)))
+        frame.alpha_composite(door)
+        for (oxs, pose, scl, ph) in ((-0.085, lo.get("pose", "up"), 0.85, 0.0), (0.095, "cover", 0.7, 1.7)):
+            sh = character_sprite("suit", 0, "short", (0, 0, 0), "neutral", "closed", "open", pose, "", scl)
+            a = sh.split()[-1]
+            blk = Image.new("RGBA", sh.size, (12, 10, 16, 255))
+            blk.putalpha(a.point(lambda v: int(v * k)))
+            sway = math.sin(t * 9 + ph) * 8
+            frame.alpha_composite(blk, (int(cxw + oxs * W - sh.width / 2 + sway), int(fy - sh.height)))
     # bubble
     if talking:
         who = sc["chars"][bub.get("who", 0)]
@@ -1175,12 +1260,14 @@ def render(story_path, out_path):
                 pops.append(sc["start"] + a[0] * d_)
     # Jonas (2026-11-30): keep pops and ticks, but no whoosh on scene changes
     make_bed(duration, [], pops, work / "bed.wav")
+    screams = [sc["start"] + f * (sc["end"] - sc["start"]) for sc in scenes for f in sc.get("scream", [])]
+    make_sfx(duration, screams, work / "sfx.wav")
     cmd = [ffmpeg_exe(), "-y", "-loglevel", "error",
            "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
-           "-i", str(base / st["voice"]), "-i", str(work / "bed.wav"),
+           "-i", str(base / st["voice"]), "-i", str(work / "bed.wav"), "-i", str(work / "sfx.wav"),
            "-filter_complex",
-           "[1:a]aresample=44100,apad[a1];[2:a]volume=0.2[a2];"
-           "[a1][a2]amix=inputs=2:duration=shortest:normalize=0,alimiter=limit=0.95[a]",
+           "[1:a]aresample=44100,apad[a1];[2:a]volume=0.2[a2];[3:a]volume=0.55[a3];"
+           "[a1][a2][a3]amix=inputs=3:duration=first:normalize=0,alimiter=limit=0.95[a]",
            "-map", "0:v", "-map", "[a]", "-t", f"{duration:.2f}",
            "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
            "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out_path)]
