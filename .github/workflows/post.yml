@@ -60,7 +60,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           rm -f token.json
           git add -A stories posted
-          git add -A activity.log STOPPED.txt 2>/dev/null || true
+          for f in activity.log STOPPED.txt; do if [ -e "$f" ]; then git add "$f"; fi; done
           git diff --cached --quiet || git commit -qm "Post $(date -u +%FT%H:%MZ)"
           git stash -q --include-untracked || true
           git pull --rebase -q && git push
