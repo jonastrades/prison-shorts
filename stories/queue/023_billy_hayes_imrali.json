@@ -15,105 +15,347 @@
  ],
  "scenes": [
   {
-   "say": "A prisoner reached the end of a four-year sentence, only to be told he might spend the rest of his life behind bars. So he escaped an island prison during a storm.",
-   "bg": "bay_night",
-   "title": "ISLAND",
-   "chars": [
+   "say": "A prisoner reached the end of a four-year sentence, only to be told he might spend the rest of his life behind bars.",
+   "bg": "office",
+   "props": [
     {
-     "outfit": "prisoner",
+     "kind": "chart",
      "x": 0.5,
-     "y": 0.62,
+     "y": 0.42,
+     "scale": 1.0,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "4 YEARS"
+      ],
+      [
+       0.55,
+       "LIFE"
+      ]
+     ]
+    }
+   ],
+   "stamp": "LIFE",
+   "stamp_at": 0.6,
+   "shake": false,
+   "animation": "Open on a sentence document changing from four years to life, then a tiny boat on rough, dark water."
+  },
+  {
+   "say": "So he escaped an island prison during a storm.",
+   "bg": "sea_storm",
+   "props": [
+    {
+     "kind": "rowboat",
+     "x": 0.2,
+     "y": 0.55,
      "scale": 0.9,
-     "mood": "worried",
-     "pose": "up"
+     "at": 0.0,
+     "bob": 0,
+     "rattle": true,
+     "wobble": 8,
+     "path": [
+      [
+       0,
+       0.18,
+       0.5
+      ],
+      [
+       1,
+       0.82,
+       0.48
+      ]
+     ]
     }
    ],
    "animation": "Open on a sentence document changing from four years to life, then a tiny boat on rough, dark water."
   },
   {
    "say": "In 1970, American Billy Hayes was caught at Istanbul airport trying to smuggle hashish.",
-   "bg": "office",
-   "chars": [
+   "bg": "airport_night",
+   "props": [
     {
-     "outfit": "police",
-     "x": 0.3,
-     "mood": "angry",
-     "pose": "point"
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.7,
-     "facing": "left",
-     "mood": "shock",
-     "eyes": "wide"
+     "kind": "suitcase",
+     "x": 0.42,
+     "y": 0.72,
+     "scale": 0.35,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
     }
    ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "hair": "short",
+     "hair_color": [
+      130,
+      95,
+      60
+     ],
+     "skin": 0,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up",
+     "react": [
+      [
+       0,
+       "neutral",
+       "open",
+       "down"
+      ],
+      [
+       0.4,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ]
+    },
+    {
+     "outfit": "police",
+     "x": 0.72,
+     "mood": "angry",
+     "facing": "left",
+     "pose": "point",
+     "show_at": 0.3
+    }
+   ],
+   "stamp": "1970",
+   "stamp_at": 0.0,
    "animation": "Show an airport security stop, a courtroom calendar counting toward the end of four years, and a judge\u2019s decision changing the timeline."
   },
   {
-   "say": "He was sentenced to four years. But near the end of that term, a court increased the sentence to life.",
+   "say": "He was sentenced to four years.",
    "bg": "cell",
-   "stamp": "LIFE",
-   "stamp_at": 0.6,
    "chars": [
     {
      "outfit": "prisoner",
      "x": 0.5,
-     "mood": "shock",
-     "eyes": "wide"
+     "hair": "short",
+     "hair_color": [
+      130,
+      95,
+      60
+     ],
+     "skin": 0,
+     "mood": "worried"
     }
    ],
+   "stamp": "4 YEARS",
+   "stamp_at": 0.3,
+   "animation": "Show an airport security stop, a courtroom calendar counting toward the end of four years, and a judge\u2019s decision changing the timeline."
+  },
+  {
+   "say": "But near the end of that term, a court increased the sentence to life.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.3,
+     "y": 0.3,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "YEAR 1"
+      ],
+      [
+       0.2,
+       "YEAR 2"
+      ],
+      [
+       0.4,
+       "YEAR 3"
+      ]
+     ]
+    },
+    {
+     "kind": "chart",
+     "x": 0.68,
+     "y": 0.42,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "4 YEARS"
+      ],
+      [
+       0.65,
+       "LIFE"
+      ]
+     ]
+    }
+   ],
+   "stamp": "LIFE",
+   "stamp_at": 0.7,
    "animation": "Show an airport security stop, a courtroom calendar counting toward the end of four years, and a judge\u2019s decision changing the timeline."
   },
   {
    "say": "After being moved to a prison on an island, Hayes began planning to escape.",
-   "bg": "island_night",
-   "searchlight": true,
-   "chars": [
-    {
-     "outfit": "prisoner",
-     "x": 0.5,
-     "y": 0.86,
-     "scale": 0.75,
-     "mood": "sly"
-    }
+   "bg": "sea_storm",
+   "cam": [
+    [
+     0,
+     1.8,
+     0.1,
+     0.4
+    ],
+    [
+     1,
+     1.5,
+     0.15,
+     0.4
+    ]
    ],
    "animation": "Show the isolated prison surrounded by water, a storm arriving, and Hayes rowing against waves in a wide map-style scene."
   },
   {
    "say": "During a storm, he took a small boat and rowed about seventeen miles to the mainland.",
-   "bg": "bay_night",
-   "shake": true,
+   "bg": "sea_storm",
    "props": [
     {
-     "kind": "raft",
-     "x": 0.5,
+     "kind": "rowboat",
+     "x": 0.2,
      "y": 0.55,
-     "scale": 0.8,
-     "wobble": 6
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "rattle": true,
+     "wobble": 8,
+     "path": [
+      [
+       0,
+       0.18,
+       0.5
+      ],
+      [
+       1,
+       0.82,
+       0.48
+      ]
+     ]
     }
    ],
+   "stamp": "17 MILES",
+   "stamp_at": 0.7,
    "animation": "Show the isolated prison surrounded by water, a storm arriving, and Hayes rowing against waves in a wide map-style scene."
   },
   {
    "say": "He then crossed Turkey and swam across a river into Greece.",
-   "bg": "street_night",
+   "bg": "river_day",
+   "props": [
+    {
+     "kind": "map",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
    "chars": [
     {
      "outfit": "civilian",
-     "x": 0.5,
-     "mood": "sly",
-     "walk": 0.3
+     "x": 0.3,
+     "hair": "short",
+     "hair_color": [
+      130,
+      95,
+      60
+     ],
+     "skin": 0,
+     "silhouette": true,
+     "y": 0.55,
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.1,
+       0.5
+      ],
+      [
+       0.7,
+       0.6,
+       0.55
+      ],
+      [
+       1,
+       0.7,
+       0.85
+      ]
+     ]
     }
    ],
    "animation": "Show a simple route map across Turkey and the border river, with a final silhouette emerging onto shore."
   },
   {
-   "say": "His story later inspired the film Midnight Express. He had been surrounded by water, but used the storm as his chance to get away.",
-   "bg": "black",
-   "title": "FREE",
+   "say": "His story later inspired the film Midnight Express.",
+   "bg": "theater_night",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.2,
+     "scale": 0.01,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "MIDNIGHT EXPRESS",
+   "stamp_at": 0.4,
+   "animation": "Show a simple route map across Turkey and the border river, with a final silhouette emerging onto shore."
+  },
+  {
+   "say": "He had been surrounded by water, but used the storm as his chance to get away.",
+   "bg": "sea_storm",
+   "props": [
+    {
+     "kind": "rowboat",
+     "x": 0.7,
+     "y": 0.5,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "rattle": true,
+     "wobble": 8,
+     "path": [
+      [
+       0,
+       0.6,
+       0.5
+      ],
+      [
+       1,
+       0.9,
+       0.47
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.2,
+     0.6,
+     0.45
+    ]
+   ],
    "animation": "Show a simple route map across Turkey and the border river, with a final silhouette emerging onto shore."
   }
  ],
- "script_by": "Jonas"
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
 }

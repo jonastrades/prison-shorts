@@ -733,6 +733,49 @@ def prop_sprite(kind, scale=1.0):
             x = 250 + 120 * math.cos(math.radians(a - 90))
             y = 250 + 120 * math.sin(math.radians(a - 90))
             d.regular_polygon((x * s, y * s, 30 * s), 5, fill=INK)
+    elif kind == "rowboat":
+        d.polygon([P(30, 280), P(470, 280), P(410, 380), P(90, 380)], fill=(140, 90, 50), outline=INK)
+        d.line([P(40, 300), P(460, 300)], fill=(110, 70, 40), width=8 * s)
+        d.ellipse([P(215, 160), P(285, 230)], fill=(14, 12, 20))
+        d.rounded_rectangle([P(210, 220), P(290, 290)], 20 * s, fill=(14, 12, 20))
+        d.line([P(120, 200), P(380, 400)], fill=(160, 120, 70), width=12 * s)
+        d.line([P(380, 200), P(120, 400)], fill=(160, 120, 70), width=12 * s)
+    elif kind == "crown":
+        d.polygon([P(70, 380), P(60, 170), P(150, 260), P(250, 120), P(350, 260), P(440, 170), P(430, 380)], fill=(235, 190, 60), outline=INK)
+        d.rectangle([P(70, 360), P(430, 410)], fill=(220, 175, 50), outline=INK, width=lw)
+        for x, c in ((140, (60, 150, 230)), (250, (220, 50, 70)), (360, (60, 150, 230))):
+            d.ellipse([P(x - 22, 300), P(x + 22, 344)], fill=c, outline=INK, width=4 * s)
+        for x, y in ((60, 170), (250, 120), (440, 170)):
+            d.ellipse([P(x - 18, y - 18), P(x + 18, y + 18)], fill=(250, 250, 255), outline=INK, width=4 * s)
+    elif kind == "jewels":  # diamond necklace
+        d.arc([P(80, 40), P(420, 380)], 20, 160, fill=(230, 190, 60), width=10 * s)
+        for i in range(9):
+            a = math.radians(25 + i * 16.25)
+            x, y = 250 + 170 * math.cos(a), 210 + 170 * math.sin(a)
+            d.polygon([P(x, y - 24), P(x + 18, y), P(x, y + 24), P(x - 18, y)], fill=(200, 240, 255), outline=INK)
+        d.polygon([P(250, 380), P(290, 430), P(250, 490), P(210, 430)], fill=(200, 240, 255), outline=INK)
+    elif kind == "display":  # glass display case on a stand
+        d.rectangle([P(80, 300), P(420, 480)], fill=(90, 60, 50), outline=INK, width=lw)
+        d.rectangle([P(60, 60), P(440, 300)], fill=(200, 230, 245), outline=INK, width=lw)
+        d.line([P(90, 90), P(160, 160)], fill=(255, 255, 255), width=10 * s)
+        d.rectangle([P(120, 230), P(380, 290)], fill=(120, 40, 60))
+    elif kind == "axe":
+        d.line([P(120, 440), P(330, 120)], fill=(140, 100, 60), width=26 * s)
+        d.polygon([P(290, 70), P(430, 120), P(400, 230), P(320, 170)], fill=(170, 175, 185), outline=INK)
+    elif kind == "fire":
+        for i, (x, h_) in enumerate(((180, 260), (260, 340), (330, 240))):
+            d.polygon([P(x - 70, 460), P(x, 460 - h_), P(x + 70, 460)], fill=(250, 120, 40), outline=INK)
+            d.polygon([P(x - 35, 460), P(x, 460 - h_ * 0.55), P(x + 35, 460)], fill=(255, 220, 80))
+    elif kind == "lift_truck":  # truck with a furniture lift (ladder ramp) raised to the right
+        d.rectangle([P(20, 360), P(300, 440)], fill=(230, 230, 225), outline=INK, width=lw)
+        d.polygon([P(20, 380), P(20, 300), P(90, 300), P(110, 360)], fill=(230, 230, 225), outline=INK)
+        for cx in (70, 250):
+            d.ellipse([P(cx - 35, 410), P(cx + 35, 480)], fill=(40, 40, 46), outline=INK, width=5 * s)
+        d.polygon([P(150, 360), P(470, 20), P(495, 40), P(185, 370)], fill=(200, 205, 215), outline=INK)
+        for t in range(1, 8):
+            x0, y0 = 150 + 320 * t / 8, 360 - 340 * t / 8
+            d.line([P(x0, y0), P(x0 + 30, y0 + 12)], fill=INK, width=4 * s)
+        d.rectangle([P(430, 0), P(495, 40)], fill=(240, 200, 60), outline=INK, width=4 * s)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -1226,6 +1269,41 @@ def background(kind):
         for x in range(0, w, 50 * SS):
             d.line([x, h * 0.47, x, h * 0.53], fill=(90, 90, 96), width=4 * SS)
         d.rectangle([0, h * 0.80, w, h], fill=(120, 100, 70))
+        return down(im)
+    if kind == "sea_storm":  # stormy night sea, island prison far left, mainland far right
+        im = vgrad(w, h, (20, 24, 36), (50, 56, 70))
+        d = ImageDraw.Draw(im)
+        for cx in np.linspace(0, w, 7):
+            d.ellipse([cx - 220 * SS, h * 0.02, cx + 220 * SS, h * 0.2], fill=(40, 44, 56))
+        d.line([w * 0.62, h * 0.05, w * 0.58, h * 0.16, w * 0.64, h * 0.17, w * 0.58, h * 0.30], fill=(255, 250, 200), width=8 * SS)
+        d.rectangle([0, h * 0.40, w, h], fill=(26, 50, 74))
+        _waves(d, w, int(h * 0.42), h, (90, 130, 160), 7)
+        d.ellipse([-w * 0.1, h * 0.34, w * 0.25, h * 0.46], fill=(70, 80, 60), outline=INK, width=6 * SS)
+        d.rectangle([w * 0.02, h * 0.31, w * 0.14, h * 0.38], fill=(140, 140, 130), outline=INK, width=5 * SS)
+        d.ellipse([w * 0.80, h * 0.36, w * 1.2, h * 0.46], fill=(60, 90, 60), outline=INK, width=6 * SS)
+        rng = random.Random(9)
+        for _ in range(160):
+            x, y = rng.randrange(w), rng.randrange(h)
+            d.line([x, y, x - 14 * SS, y + 50 * SS], fill=(150, 170, 190), width=3 * SS)
+        return down(im)
+    if kind in ("museum_ext_night", "museum_ext_day"):  # grand palace-style museum front, big upper window
+        night = kind.endswith("night")
+        im = vgrad(w, h, (16, 20, 44) if night else (140, 185, 230), (50, 54, 84) if night else (205, 220, 235))
+        d = ImageDraw.Draw(im)
+        if night:
+            _stars(d, w, h, 60, 23)
+        wall = (170, 160, 140) if night else (225, 210, 175)
+        d.rectangle([w * 0.04, h * 0.24, w * 0.96, h * 0.80], fill=wall, outline=INK, width=8 * SS)
+        d.rectangle([w * 0.04, h * 0.20, w * 0.96, h * 0.25], fill=mix(wall, (0, 0, 0), 0.2), outline=INK, width=6 * SS)
+        for x in np.linspace(w * 0.10, w * 0.82, 5):
+            d.rectangle([x, h * 0.30, x + w * 0.08, h * 0.44], fill=(40, 50, 70) if night else (120, 160, 200), outline=INK, width=5 * SS)
+            d.rectangle([x, h * 0.54, x + w * 0.08, h * 0.70], fill=(40, 50, 70) if night else (120, 160, 200), outline=INK, width=5 * SS)
+        d.rectangle([w * 0.40, h * 0.62, w * 0.60, h * 0.80], fill=(90, 70, 50), outline=INK, width=6 * SS)
+        if night:
+            for x in (0.02, 0.98):
+                d.line([w * x, h * 0.50, w * x, h * 0.80], fill=(60, 60, 66), width=10 * SS)
+                d.ellipse([w * x - 26 * SS, h * 0.48, w * x + 26 * SS, h * 0.52], fill=(255, 220, 120))
+        d.rectangle([0, h * 0.80, w, h], fill=(60, 60, 66) if night else (170, 165, 155))
         return down(im)
     if kind == "shower":
         im = Image.new("RGB", (w, h), (200, 214, 214))
@@ -1869,6 +1947,10 @@ def draw_scene(sc, t, fi):
     _draw_props(frame, [q for q in props_all if q.get("layer") == "front"], lt, dur, fdur, t, ox, oy)
     if dig_pt is not None and sc.get("dirt", True):
         draw_dirt(frame, dig_pt[0], dig_pt[1], t, 1.2)
+    dm = sc.get("dim")  # fraction after which the scene goes dark (power cut)
+    if dm is not None and fdur >= dm:
+        k_ = min(1.0, (fdur - dm) / 0.05)
+        frame.alpha_composite(Image.new("RGBA", WORLD, (6, 6, 12, int(150 * k_))))
     al = sc.get("alarm")
     if al and al[0] <= fdur <= al[1]:
         a_ = int(70 + 60 * math.sin(t * 14))
