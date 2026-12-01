@@ -578,6 +578,33 @@ def prop_sprite(kind, scale=1.0):
         for cx in (110, 390):
             d.ellipse([P(cx - 55, 330), P(cx + 55, 440)], fill=(40, 40, 46), outline=INK, width=lw)
             d.ellipse([P(cx - 20, 365), P(cx + 20, 405)], fill=(170, 175, 185))
+    elif kind == "door_slot":  # steel cell door with a see-through meal slot
+        d.rectangle([P(40, 0), P(460, 500)], fill=(120, 130, 140), outline=INK, width=lw)
+        d.rectangle([P(80, 40), P(420, 250)], fill=(135, 145, 155), outline=INK, width=5 * s)
+        for x in (110, 390):
+            for y in (20, 480):
+                d.ellipse([P(x - 10, y - 10), P(x + 10, y + 10)], fill=(90, 96, 104))
+        d.rectangle([P(140, 300), P(360, 345)], fill=INK)
+        d.rectangle([P(146, 306), P(354, 339)], fill=(0, 0, 0, 0))
+    elif kind == "stretch":  # bendy silhouette sliding sideways, head first (to the right)
+        d.rounded_rectangle([P(0, 300), P(420, 345)], 22 * s, fill=(240, 120, 40), outline=INK, width=4 * s)
+        d.ellipse([P(400, 290), P(470, 355)], fill=(240, 200, 170), outline=INK, width=4 * s)
+        d.chord([P(400, 290), P(470, 355)], 270, 90, fill=(25, 22, 20))
+    elif kind == "tray":
+        d.rounded_rectangle([P(30, 290), P(470, 340)], 12 * s, fill=(170, 175, 185), outline=INK, width=5 * s)
+        d.ellipse([P(90, 250), P(220, 310)], fill=(250, 250, 245), outline=INK, width=4 * s)
+        d.ellipse([P(260, 255), P(400, 310)], fill=(220, 120, 60), outline=INK, width=4 * s)
+    elif kind == "ruler":  # vertical ruler (label via text_keys)
+        d.rectangle([P(190, 20), P(310, 480)], fill=(250, 220, 90), outline=INK, width=lw)
+        for i, y in enumerate(range(40, 470, 28)):
+            d.line([P(190, y), P(190 + (50 if i % 5 == 0 else 25), y)], fill=INK, width=4 * s)
+    elif kind == "ointment":  # tube of skin cream
+        d.polygon([P(80, 200), P(380, 220), P(380, 300), P(80, 320)], fill=(240, 240, 250), outline=INK)
+        d.rectangle([P(380, 225), P(440, 295)], fill=(60, 140, 220), outline=INK, width=5 * s)
+        d.rectangle([P(150, 235), P(320, 285)], fill=(60, 140, 220))
+    elif kind == "zzz":
+        for i, (x, y, f_) in enumerate(((120, 380, 90), (230, 260, 120), (360, 120, 150))):
+            d.text(P(x, y), "Z", font=font(F_HEAVY, f_ * s), fill=(250, 250, 255), anchor="mm", stroke_width=6 * s, stroke_fill=INK)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
