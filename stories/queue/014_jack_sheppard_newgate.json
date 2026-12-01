@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a thief who was chained to the floor of London's worst prison still managed to escape.",
+   "say": "Prison guards chained a repeat escapee to the floor. Somehow, that still wasn\u2019t enough to keep him locked up.",
    "bg": "cell",
    "title": "NEWGATE",
    "chars": [
@@ -25,16 +25,18 @@
      "mood": "sly",
      "enter": "pop"
     }
-   ]
+   ],
+   "animation": "Open on an ankle chain bolted to stone, then reveal the cell empty except for the chain."
   },
   {
-   "say": "In 1724, a young thief named Jack Sheppard had already broken out of jail three times.",
+   "say": "In 1724, a young English thief named Jack Sheppard had already escaped from jail three times.",
    "bg": "cell_block",
    "stamp": "3 ESCAPES",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Show three small escape icons on a record, guards securing chains, and a locked cell door."
   },
   {
-   "say": "So when Newgate Prison caught him, they didn't just lock him up. They chained him to the floor.",
+   "say": "When he was caught again, Newgate Prison decided to take no chances. They chained him to the floor.",
    "bg": "cell",
    "chars": [
     {
@@ -49,10 +51,11 @@
      "facing": "left",
      "mood": "worried"
     }
-   ]
+   ],
+   "animation": "Show three small escape icons on a record, guards securing chains, and a locked cell door."
   },
   {
-   "say": "But he picked the locks on his handcuffs with a small nail, then climbed up the chimney.",
+   "say": "But Sheppard picked the locks on his restraints with a small nail.",
    "bg": "roof",
    "props": [
     {
@@ -70,18 +73,22 @@
      "mood": "sly",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show a stylized prison cross-section with a dotted path rising through a chimney, six doors unlocking in sequence, and a silhouette descending the outer wall."
   },
   {
-   "say": "From there he broke through six locked doors and climbed down from the roof using a blanket.",
+   "say": "Then he climbed up the chimney, broke through six locked doors, and reached the roof. From there, he climbed down using a blanket. He was free again, though not for long.",
    "bg": "corridor",
    "shake": true,
-   "title": "6 DOORS"
+   "title": "6 DOORS",
+   "animation": "Show a stylized prison cross-section with a dotted path rising through a chimney, six doors unlocking in sequence, and a silhouette descending the outer wall."
   },
   {
-   "say": "Two weeks later he was caught drunk. When he was hanged, around two hundred thousand people came to watch.",
+   "say": "Two weeks later he was caught drunk. When he was later hanged, a huge crowd gathered to watch. Chaining him to the floor had only made his escape more extraordinary.",
    "bg": "black",
-   "title": "200,000"
+   "title": "200,000",
+   "animation": "Show a two-week calendar flip, a busy tavern exterior, and a historical crowd seen from a distance. Avoid depicting the execution."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

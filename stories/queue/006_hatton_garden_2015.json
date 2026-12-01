@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a gang of grandpas broke into a London vault, stole about fourteen million pounds, and got caught because they couldn't stop bragging.",
+   "say": "A group of older thieves finally drilled through a bank vault wall. Then they discovered something so frustrating, they went home and came back later.",
    "bg": "street_night",
    "chars": [
     {
@@ -40,10 +40,11 @@
      "enter": "pop",
      "enter_at": 0.2
     }
-   ]
+   ],
+   "animation": "Open on a drill breaking through concrete, followed by the reveal of an enormous cabinet blocking the hole."
   },
   {
-   "say": "Over Easter weekend in 2015, they snuck into a building in London's jewelry district and climbed down an elevator shaft to the vault.",
+   "say": "Over Easter weekend in 2015, the gang entered a building in London\u2019s jewelry district, climbed down an elevator shaft, and drilled toward the vault.",
    "bg": "corridor",
    "title": "EASTER 2015",
    "chars": [
@@ -54,10 +55,11 @@
      "x": 0.5,
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Show the team descending, drilling, and peering through the hole. Tilt to show the immovable cabinet and their disappointed reactions."
   },
   {
-   "say": "They drilled a hole straight through the concrete wall. But on the other side, a heavy metal cabinet was bolted to the floor, and they couldn't push it out of the way.",
+   "say": "But a heavy metal cabinet stood directly behind the wall, bolted to the floor. They couldn\u2019t move it.",
    "bg": "vault",
    "chars": [
     {
@@ -68,10 +70,11 @@
      "mood": "angry",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show the team descending, drilling, and peering through the hole. Tilt to show the immovable cabinet and their disappointed reactions."
   },
   {
-   "say": "So they gave up, went home, bought new equipment, and came back two nights later.",
+   "say": "So they left, bought better equipment, and returned two nights later.",
    "bg": "street_night",
    "chars": [
     {
@@ -82,10 +85,11 @@
      "walk": 0.55,
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Animate a hardware-store purchase, a nighttime return, the cabinet sliding aside, and deposit boxes being opened. Keep the sequence quick and clear."
   },
   {
-   "say": "This time the cabinet moved. They broke open seventy-three safety deposit boxes full of gold, jewels and cash.",
+   "say": "This time, they shifted the cabinet and opened seventy-three safety deposit boxes, taking roughly fourteen million pounds in gold, cash, and jewels.",
    "bg": "vault",
    "props": [
     {
@@ -102,10 +106,11 @@
      "at": 0.4,
      "scale": 0.7
     }
-   ]
+   ],
+   "animation": "Animate a hardware-store purchase, a nighttime return, the cabinet sliding aside, and deposit boxes being opened. Keep the sequence quick and clear."
   },
   {
-   "say": "But one of them had driven his own car, and cameras caught it. Police secretly bugged the gang's cars and heard them bragging about the job.",
+   "say": "But one thief had driven his own car, and the cameras recorded it. Police secretly placed listening devices in the gang\u2019s cars. Then the thieves started bragging about the robbery.",
    "bg": "street_night",
    "chars": [
     {
@@ -128,13 +133,16 @@
      "facing": "left",
      "mood": "happy"
     }
-   ]
+   ],
+   "animation": "Show CCTV catching a license plate, officers installing a discreet audio bug, speech bubbles of bragging, and detectives listening. Finish with unopened mystery boxes."
   },
   {
-   "say": "They all went to prison. But a lot of the loot has never been found.",
+   "say": "Investigators listened, and the gang went to prison. Much of the loot was never recovered.",
    "bg": "office",
    "stamp": "NEVER FOUND",
-   "stamp_at": 0.5
+   "stamp_at": 0.5,
+   "animation": "Show CCTV catching a license plate, officers installing a discreet audio bug, speech bubbles of bragging, and detectives listening. Finish with unopened mystery boxes."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

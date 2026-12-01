@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a gang pulled off the biggest cash robbery in American history at the time, and then started disappearing one by one.",
+   "say": "A gang stole millions from an airport vault. But afterward, people connected to the robbery began disappearing.",
    "bg": "vault",
    "title": "$5,000,000",
    "props": [
@@ -26,10 +26,11 @@
      "scale": 0.8,
      "wobble": 6
     }
-   ]
+   ],
+   "animation": "Open on a money-filled cargo vault, then a crime-board photograph fading to black."
   },
   {
-   "say": "In 1978, at JFK Airport in New York, a cargo vault held millions in cash that couldn't be traced.",
+   "say": "In 1978, a cargo building at New York\u2019s JFK Airport held millions of dollars in cash.",
    "bg": "vault",
    "chars": [
     {
@@ -37,10 +38,11 @@
      "x": 0.5,
      "mood": "neutral"
     }
-   ]
+   ],
+   "animation": "Show JFK cargo buildings, a vault, a clock spinning through one hour, and heavy bags leaving the building."
   },
   {
-   "say": "In about an hour, a gang broke in and took around five million dollars in cash, plus jewelry.",
+   "say": "A group of thieves broke in and escaped with around five million dollars, plus jewelry, in roughly an hour. At first, it seemed like a spectacular success.",
    "bg": "vault",
    "chars": [
     {
@@ -71,10 +73,11 @@
      "scale": 0.8,
      "wobble": 6
     }
-   ]
+   ],
+   "animation": "Show JFK cargo buildings, a vault, a clock spinning through one hour, and heavy bags leaving the building."
   },
   {
-   "say": "But the boss got nervous. Anyone who knew about the job could talk to the police.",
+   "say": "But the man behind the robbery began worrying that anyone who knew about it might talk to police.",
    "bg": "street_night",
    "chars": [
     {
@@ -84,10 +87,11 @@
     }
    ],
    "stamp": "LOOSE ENDS",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Show the organizer studying a wall of crew photographs, with shadows lengthening across the room."
   },
   {
-   "say": "Over the next months, many of the people connected to the robbery were found dead or simply vanished.",
+   "say": "In the months that followed, several people tied to the robbery were found dead or vanished.",
    "bg": "black",
    "props": [
     {
@@ -97,12 +101,15 @@
      "scale": 0.8,
      "wobble": 6
     }
-   ]
+   ],
+   "animation": "Show photographs being removed from the board one by one, an abandoned suitcase, and a stack of missing cash dissolving into darkness. Keep deaths non-graphic."
   },
   {
-   "say": "Almost none of the money was ever found.",
+   "say": "Almost none of the stolen money was ever recovered. What began as a huge payday became a story of suspicion and fear.",
    "bg": "black",
-   "title": "NEVER FOUND"
+   "title": "NEVER FOUND",
+   "animation": "Show photographs being removed from the board one by one, an abandoned suitcase, and a stack of missing cash dissolving into darkness. Keep deaths non-graphic."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how an American prisoner escaped a Turkish prison island by stealing a boat and rowing through a storm.",
+   "say": "A prisoner reached the end of a four-year sentence, only to be told he might spend the rest of his life behind bars. So he escaped an island prison during a storm.",
    "bg": "bay_night",
    "title": "ISLAND",
    "chars": [
@@ -27,10 +27,11 @@
      "mood": "worried",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Open on a sentence document changing from four years to life, then a tiny boat on rough, dark water."
   },
   {
-   "say": "In 1970, Billy Hayes was caught at Istanbul airport trying to smuggle hashish.",
+   "say": "In 1970, American Billy Hayes was caught at Istanbul airport trying to smuggle hashish.",
    "bg": "office",
    "chars": [
     {
@@ -46,10 +47,11 @@
      "mood": "shock",
      "eyes": "wide"
     }
-   ]
+   ],
+   "animation": "Show an airport security stop, a courtroom calendar counting toward the end of four years, and a judge\u2019s decision changing the timeline."
   },
   {
-   "say": "He was sentenced to four years. But near the end of it, a court changed his sentence to life.",
+   "say": "He was sentenced to four years. But near the end of that term, a court increased the sentence to life.",
    "bg": "cell",
    "stamp": "LIFE",
    "stamp_at": 0.6,
@@ -60,10 +62,11 @@
      "mood": "shock",
      "eyes": "wide"
     }
-   ]
+   ],
+   "animation": "Show an airport security stop, a courtroom calendar counting toward the end of four years, and a judge\u2019s decision changing the timeline."
   },
   {
-   "say": "So when he was moved to a prison on an island, he started planning his escape.",
+   "say": "After being moved to a prison on an island, Hayes began planning to escape.",
    "bg": "island_night",
    "searchlight": true,
    "chars": [
@@ -74,10 +77,11 @@
      "scale": 0.75,
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Show the isolated prison surrounded by water, a storm arriving, and Hayes rowing against waves in a wide map-style scene."
   },
   {
-   "say": "During a storm, he stole a small boat and rowed about seventeen miles to the mainland.",
+   "say": "During a storm, he took a small boat and rowed about seventeen miles to the mainland.",
    "bg": "bay_night",
    "shake": true,
    "props": [
@@ -88,10 +92,11 @@
      "scale": 0.8,
      "wobble": 6
     }
-   ]
+   ],
+   "animation": "Show the isolated prison surrounded by water, a storm arriving, and Hayes rowing against waves in a wide map-style scene."
   },
   {
-   "say": "Then he crossed Turkey and swam across a river into Greece.",
+   "say": "He then crossed Turkey and swam across a river into Greece.",
    "bg": "street_night",
    "chars": [
     {
@@ -100,12 +105,15 @@
      "mood": "sly",
      "walk": 0.3
     }
-   ]
+   ],
+   "animation": "Show a simple route map across Turkey and the border river, with a final silhouette emerging onto shore."
   },
   {
-   "say": "His story became the famous movie Midnight Express.",
+   "say": "His story later inspired the film Midnight Express. He had been surrounded by water, but used the storm as his chance to get away.",
    "bg": "black",
-   "title": "FREE"
+   "title": "FREE",
+   "animation": "Show a simple route map across Turkey and the border river, with a final silhouette emerging onto shore."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

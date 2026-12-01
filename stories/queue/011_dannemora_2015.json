@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how two killers cut their way out of a New York prison with tools hidden in hamburger meat, and left a note that said: have a nice day.",
+   "say": "Two convicted killers escaped from a New York prison using tools smuggled inside hamburger meat. But the moment they got outside, their plan fell apart.",
    "bg": "cell",
    "props": [
     {
@@ -34,10 +34,11 @@
      "eyes": "wide",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Open on a package of frozen hamburger meat, then a quick cut to an empty prison bed and a dark wooded road."
   },
   {
-   "say": "A prison worker had grown close to the two inmates. So she agreed to help them escape.",
+   "say": "A prison employee had grown close to the inmates and agreed to help them.",
    "bg": "office",
    "chars": [
     {
@@ -60,10 +61,11 @@
      "scale": 0.8,
      "wobble": 6
     }
-   ]
+   ],
+   "animation": "Show a sealed food package moving through a prison kitchen, then a restrained glimpse of hidden metal tools. Avoid procedural detail."
   },
   {
-   "say": "She hid hacksaw blades and drill bits inside frozen hamburger meat, and it got passed into the prison.",
+   "say": "Hacksaw blades and drill bits were hidden inside frozen meat and passed into the prison.",
    "bg": "desk",
    "title": "HAMBURGER",
    "props": [
@@ -74,10 +76,11 @@
      "scale": 0.8,
      "wobble": 6
     }
-   ]
+   ],
+   "animation": "Show a sealed food package moving through a prison kitchen, then a restrained glimpse of hidden metal tools. Avoid procedural detail."
   },
   {
-   "say": "At night they cut holes in the backs of their cells, crawled through the walls, and cut into a steam pipe that led outside.",
+   "say": "At night, the men cut through the backs of their cells and moved through utility spaces until they reached the outside.",
    "bg": "tunnel",
    "chars": [
     {
@@ -92,10 +95,11 @@
      "skin": 1,
      "mood": "angry"
     }
-   ]
+   ],
+   "animation": "Use a simplified cutaway diagram of the escape route, an empty cell, and a guard briefly passing a bed stuffed with clothes."
   },
   {
-   "say": "To fool the night checks, they stuffed their beds with clothes so it looked like they were sleeping.",
+   "say": "They stuffed their beds with clothing to make it look as though they were still asleep.",
    "bg": "cell",
    "props": [
     {
@@ -107,10 +111,11 @@
     }
    ],
    "stamp": "FAKE",
-   "stamp_at": 0.55
+   "stamp_at": 0.55,
+   "animation": "Use a simplified cutaway diagram of the escape route, an empty cell, and a guard briefly passing a bed stuffed with clothes."
   },
   {
-   "say": "But outside, the worker who'd promised to drive them never showed up. So they were stuck on foot in the woods.",
+   "say": "But the employee who\u2019d promised to collect them never arrived. Suddenly, they were on foot in the woods, with no getaway car.",
    "bg": "street_night",
    "chars": [
     {
@@ -120,12 +125,15 @@
      "eyes": "wide",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show an empty roadside pickup spot and the prisoners looking down the road, then a calendar advancing three weeks and distant police lights. Avoid graphic violence."
   },
   {
-   "say": "Three weeks later, police shot and killed one of them. Two days after that, they shot and caught the other.",
+   "say": "After three weeks, police shot and killed one escapee. Two days later, officers shot and captured the other.",
    "bg": "black",
-   "title": "CAUGHT"
+   "title": "CAUGHT",
+   "animation": "Show an empty roadside pickup spot and the prisoners looking down the road, then a calendar advancing three weeks and distant police lights. Avoid graphic violence."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

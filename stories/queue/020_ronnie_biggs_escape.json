@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a train robber climbed out of prison on a rope ladder, and stayed free for thirty-six years.",
+   "say": "A train robber climbed over a prison wall on a rope ladder. He stayed out of British custody for thirty-six years.",
    "bg": "yard",
    "title": "36 YEARS",
    "chars": [
@@ -24,10 +24,11 @@
      "mood": "sly",
      "enter": "pop"
     }
-   ]
+   ],
+   "animation": "Open with a rope ladder falling over a high prison wall, then flip quickly through decades on a calendar."
   },
   {
-   "say": "Ronnie Biggs helped rob a mail train in England in 1963, and was sentenced to thirty years.",
+   "say": "Ronnie Biggs helped rob a mail train in England in 1963. He was caught and sentenced to thirty years in prison.",
    "bg": "cell",
    "chars": [
     {
@@ -37,10 +38,11 @@
     }
    ],
    "stamp": "30 YEARS",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Show a mail train, the sentencing, then a prison yard where a ladder drops from above. Follow a silhouette climbing over."
   },
   {
-   "say": "But just over a year later, during exercise time, his friends threw a rope ladder over the prison wall, and he climbed out.",
+   "say": "But during exercise time the following year, friends threw a rope ladder over the wall. Biggs climbed it and disappeared.",
    "bg": "yard",
    "props": [
     {
@@ -59,10 +61,11 @@
      "eyes": "wide",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show a mail train, the sentencing, then a prison yard where a ladder drops from above. Follow a silhouette climbing over."
   },
   {
-   "say": "He had plastic surgery to change his face, and eventually moved to Brazil.",
+   "say": "He changed his appearance with plastic surgery and eventually moved to Brazil.",
    "bg": "street_night",
    "chars": [
     {
@@ -71,10 +74,11 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ]
+   ],
+   "animation": "Show his face changing in a stylized montage, a map tracing his journey to Brazil, and extradition paperwork stamped as unsuccessful."
   },
   {
-   "say": "Britain wanted him back. But Brazil wouldn't send him, partly because he had a Brazilian son.",
+   "say": "British authorities wanted him returned, but Brazil wouldn\u2019t extradite him, partly because he had a Brazilian son.",
    "bg": "office",
    "chars": [
     {
@@ -88,12 +92,15 @@
      "facing": "left",
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Show his face changing in a stylized montage, a map tracing his journey to Brazil, and extradition paperwork stamped as unsuccessful."
   },
   {
-   "say": "In 2001, old and sick, he flew back to England by choice. Police arrested him the moment he landed.",
+   "say": "Then, in 2001, Biggs made a surprising decision. Old and unwell, he flew back to England voluntarily. Police arrested him as soon as he landed. After decades avoiding capture, he finally came home by choice.",
    "bg": "black",
-   "title": "BACK INSIDE"
+   "title": "BACK INSIDE",
+   "animation": "Show an older Biggs boarding an airplane, landing in England, and officers waiting at the arrival gate."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

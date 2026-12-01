@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how robbers wearing wigs and dresses walked into a famous jewelry store, and walked out with eighty-five million euros in diamonds.",
+   "say": "Four people walked into a luxury jewelry store in Paris. Three were men disguised as women. But the disguises weren\u2019t the only secret the robbers had. In 2008, the Harry Winston store held millions of euros in diamonds and other jewelry. Four robbers entered, and some were wearing wigs and dresses.",
    "bg": "office",
    "title": "\u20ac85,000,000",
    "chars": [
@@ -25,48 +25,11 @@
      "mood": "sly",
      "enter": "pop"
     }
-   ]
-  },
-  {
-   "say": "In 2008, the Harry Winston store in Paris was full of priceless jewelry.",
-   "bg": "vault",
-   "props": [
-    {
-     "kind": "diamond",
-     "x": 0.5,
-     "y": 0.42,
-     "scale": 0.8,
-     "wobble": 6
-    }
-   ]
-  },
-  {
-   "say": "Four people walked in. Three of them were men disguised as women.",
-   "bg": "office",
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.3,
-     "mood": "sly"
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.5,
-     "skin": 1,
-     "mood": "sly"
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.7,
-     "skin": 2,
-     "mood": "sly"
-    }
    ],
-   "stamp": "DISGUISED",
-   "stamp_at": 0.6
+   "animation": "Open on four figures entering a jewelry store, then reveal a hidden connection to a store employee."
   },
   {
-   "say": "They pulled out guns, and they called the workers by their names.",
+   "say": "They pulled out guns and began calling employees by their actual names.",
    "bg": "office",
    "chars": [
     {
@@ -75,10 +38,11 @@
      "mood": "angry",
      "pose": "point"
     }
-   ]
+   ],
+   "animation": "Show employees surprised to hear their names, then a cut to a security guard\u2019s shadowed face. Depict the robbery without violence or detailed tactics."
   },
   {
-   "say": "That's because a security guard had been secretly helping them from the inside.",
+   "say": "That was no lucky guess: a security guard had been secretly helping the gang. The robbers left with jewelry worth about eighty-five million euros.",
    "bg": "office",
    "chars": [
     {
@@ -88,12 +52,15 @@
     }
    ],
    "stamp": "INSIDE JOB",
-   "stamp_at": 0.5
+   "stamp_at": 0.5,
+   "animation": "Show employees surprised to hear their names, then a cut to a security guard\u2019s shadowed face. Depict the robbery without violence or detailed tactics."
   },
   {
-   "say": "Years later, police found some of the jewels hidden in a drain pipe, and the gang was arrested.",
+   "say": "Years later, police recovered some of the jewels hidden inside a drainpipe and arrested members of the gang. The disguises helped them enter, but an insider had given them something even more valuable: information.",
    "bg": "black",
-   "title": "CAUGHT"
+   "title": "CAUGHT",
+   "animation": "Show detectives opening an evidence container holding recovered jewels, then return to the knowing security guard as the final reveal."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

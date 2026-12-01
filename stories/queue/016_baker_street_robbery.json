@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a man heard a bank robbery happening live on his radio, and the police still couldn't stop it.",
+   "say": "A man sitting at home accidentally heard robbers talking inside a bank vault. He called the police. But they still couldn\u2019t find the right bank.",
    "bg": "desk",
    "title": "ON AIR",
    "chars": [
@@ -24,10 +24,11 @@
      "mood": "shock",
      "eyes": "wide"
     }
-   ]
+   ],
+   "animation": "Open on a radio dial picking up crackling voices. Cut to a maze of bank locations lighting up across London."
   },
   {
-   "say": "In London in 1971, a gang rented a shop just two doors away from a bank.",
+   "say": "In 1971, a gang rented a shop in London, two doors from a bank.",
    "bg": "street_night",
    "chars": [
     {
@@ -41,10 +42,11 @@
      "skin": 1,
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Show a row of three storefronts, then an animated underground cross-section tracing the tunnel from shop to bank."
   },
   {
-   "say": "From the shop, they dug a tunnel under the restaurant next door and up into the bank's vault.",
+   "say": "From that shop, they dug a tunnel beneath the neighboring restaurant and into the bank\u2019s vault.",
    "bg": "tunnel",
    "props": [
     {
@@ -62,10 +64,11 @@
      "mood": "angry",
      "pose": "hold"
     }
-   ]
+   ],
+   "animation": "Show a row of three storefronts, then an animated underground cross-section tracing the tunnel from shop to bank."
   },
   {
-   "say": "A lookout on a rooftop talked to them with a walkie-talkie.",
+   "say": "A lookout on a nearby roof communicated with the thieves over a walkie-talkie.",
    "bg": "roof",
    "chars": [
     {
@@ -74,10 +77,11 @@
      "mood": "sly",
      "pose": "hold"
     }
-   ]
+   ],
+   "animation": "Show the rooftop lookout, radio waves spreading, the listener leaning toward his radio in surprise, and a police telephone ringing."
   },
   {
-   "say": "But a man listening on his home radio picked up their conversation by accident, and called the police.",
+   "say": "Somehow, a man listening to his home radio picked up their conversation. He alerted police immediately.",
    "bg": "desk",
    "chars": [
     {
@@ -88,10 +92,11 @@
     }
    ],
    "stamp": "LISTENING",
-   "stamp_at": 0.5
+   "stamp_at": 0.5,
+   "animation": "Show the rooftop lookout, radio waves spreading, the listener leaning toward his radio in surprise, and a police telephone ringing."
   },
   {
-   "say": "Police checked hundreds of banks across London that night, but they didn't find the right one in time.",
+   "say": "Officers raced around London checking hundreds of banks. But they couldn\u2019t locate the robbery in time.",
    "bg": "vault",
    "chars": [
     {
@@ -100,12 +105,15 @@
      "mood": "worried"
     }
    ],
-   "title": "750 BANKS"
+   "title": "750 BANKS",
+   "animation": "Show an urgent map search with bank pins, police cars moving between locations, then the tunnel emptying. End on the little home radio."
   },
   {
-   "say": "The gang got away with the loot. Four of them were caught weeks later.",
+   "say": "The gang escaped with the loot, though four members were arrested weeks later. The most remarkable part? Someone had overheard the crime while it was happening.",
    "bg": "black",
-   "title": "CAUGHT LATER"
+   "title": "CAUGHT LATER",
+   "animation": "Show an urgent map search with bank pins, police cars moving between locations, then the tunnel emptying. End on the little home radio."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how prisoners of war secretly built a plane inside a castle, right under the guards' noses.",
+   "say": "Prisoners secretly built an airplane inside a castle. Their escape plan was almost ready, until the war ended before they could try it.",
    "bg": "roof",
    "title": "COLDITZ",
    "chars": [
@@ -25,10 +25,11 @@
      "mood": "sly",
      "enter": "pop"
     }
-   ]
+   ],
+   "animation": "Open on a handmade glider hidden under a castle roof, then pull out to reveal the fortress."
   },
   {
-   "say": "During World War Two, Colditz Castle in Germany held prisoners who were famous for escaping.",
+   "say": "During World War Two, Colditz Castle in Germany held Allied prisoners who had repeatedly attempted escapes.",
    "bg": "cell_block",
    "chars": [
     {
@@ -37,10 +38,11 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ]
+   ],
+   "animation": "Show the castle on a steep hill, locked gates, and two prisoners studying the roofline."
   },
   {
-   "say": "Since the castle was surrounded by walls and guards, two prisoners decided the only way out was to fly.",
+   "say": "The walls and guards made getting out extremely difficult. Two prisoners decided they needed to fly over them.",
    "bg": "cell",
    "chars": [
     {
@@ -56,10 +58,11 @@
      "mood": "shock",
      "eyes": "wide"
     }
-   ]
+   ],
+   "animation": "Show the castle on a steep hill, locked gates, and two prisoners studying the roofline."
   },
   {
-   "say": "In a hidden attic room, they built a glider out of bed boards and sleeping bags.",
+   "say": "In a hidden attic, they constructed a glider using wooden bed boards and sleeping bags.",
    "bg": "roof",
    "props": [
     {
@@ -77,16 +80,18 @@
      "mood": "angry",
      "pose": "hold"
     }
-   ]
+   ],
+   "animation": "Show a broad, non-technical construction montage, the glider taking shape, and a simple conceptual illustration of the proposed launch."
   },
   {
-   "say": "To launch it off the roof, they planned to drop a bathtub full of concrete as a weight.",
+   "say": "To launch it, they planned to use a bathtub filled with concrete as a counterweight.",
    "bg": "roof",
    "stamp": "BATHTUB",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Show a broad, non-technical construction montage, the glider taking shape, and a simple conceptual illustration of the proposed launch."
   },
   {
-   "say": "But the war ended before they could try. The glider never flew.",
+   "say": "But the war ended before they could test their creation. The glider never flew.",
    "bg": "yard",
    "chars": [
     {
@@ -94,12 +99,15 @@
      "x": 0.5,
      "mood": "worried"
     }
-   ]
+   ],
+   "animation": "Show the wartime glider sitting unused, a calendar jumping to 2012, and a replica gliding beyond the castle walls."
   },
   {
-   "say": "Then in 2012, a copy was launched from the same roof, and it flew.",
+   "say": "Decades later, in 2012, a replica was launched from the same roof, and it worked. The prisoners\u2019 wild idea had been possible after all.",
    "bg": "roof",
-   "title": "IT FLEW"
+   "title": "IT FLEW",
+   "animation": "Show the wartime glider sitting unused, a calendar jumping to 2012, and a replica gliding beyond the castle walls."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

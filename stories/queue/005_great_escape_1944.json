@@ -15,13 +15,14 @@
  ],
  "scenes": [
   {
-   "say": "This is how seventy-six prisoners escaped a Nazi prison camp through a secret tunnel, and why only three of them made it home.",
+   "say": "After a year of secret digging, prisoners finally reached the end of their escape tunnel. Then they realized it stopped in the wrong place.",
    "bg": "tunnel",
    "title": "ONLY 3",
-   "zoom": 0.15
+   "zoom": 0.15,
+   "animation": "Open inside a tunnel as a prisoner peeks out and freezes. Pull back to reveal the nearby guard tower."
   },
   {
-   "say": "It was 1944. The camp was built on soft, yellow sand, so tunnels would collapse, and the guards could spot the sand on anyone who'd been digging.",
+   "say": "It was 1944. The Nazi prison camp sat on soft yellow sand. Tunnels could collapse, and the guards could spot the sand on anyone\u2019s clothes.",
    "bg": "yard",
    "chars": [
     {
@@ -30,10 +31,11 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ]
+   ],
+   "animation": "Show unstable sand falling from tunnel walls. Cut to trouser bags releasing small streams of yellow sand as prisoners walk and casually kick it into the ground."
   },
   {
-   "say": "So the prisoners hid the sand in little bags inside their trousers. While walking around the yard, they quietly let it trickle out and kicked it into the ground.",
+   "say": "So prisoners hid dirt in little bags inside their trousers and scattered it while walking around the yard.",
    "bg": "yard",
    "chars": [
     {
@@ -49,10 +51,11 @@
      "facing": "left",
      "mood": "neutral"
     }
-   ]
+   ],
+   "animation": "Show unstable sand falling from tunnel walls. Cut to trouser bags releasing small streams of yellow sand as prisoners walk and casually kick it into the ground."
   },
   {
-   "say": "Over a year, about six hundred men worked on the tunnel. But when they finally broke through, it came up short. Instead of reaching the trees, it ended near a guard tower.",
+   "say": "About six hundred men worked on the tunnel. But when it finally broke through, the exit didn\u2019t reach the trees. It opened dangerously close to a guard tower.",
    "bg": "roof",
    "searchlight": true,
    "chars": [
@@ -63,10 +66,11 @@
      "eyes": "wide",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show months turning on a calendar, the tunnel slowly growing on a simple side-view diagram, then a reveal of how short the tunnel ends."
   },
   {
-   "say": "They went anyway. One by one, seventy-six men crawled out. Then a guard spotted the seventy-seventh, and the alarm went off.",
+   "say": "With everything ready, they chose to go anyway. One by one, seventy-six men crawled out. Then a guard spotted the next prisoner, and the alarm sounded.",
    "bg": "yard",
    "chars": [
     {
@@ -77,16 +81,18 @@
      "eyes": "wide",
      "pose": "point"
     }
-   ]
+   ],
+   "animation": "Show months turning on a calendar, the tunnel slowly growing on a simple side-view diagram, then a reveal of how short the tunnel ends."
   },
   {
-   "say": "A huge manhunt followed, and seventy-three of them were caught. Fifty were executed on Hitler's orders.",
+   "say": "Seventy-three were caught, and fifty were executed on Hitler\u2019s orders.",
    "bg": "office",
    "stamp": "73 CAUGHT",
-   "stamp_at": 0.4
+   "stamp_at": 0.4,
+   "animation": "Show silhouettes exiting in sequence. A searchlight swings onto the next man, an alarm flashes, and a restrained map/count graphic shows 76 escaped and 3 reached safety. Avoid depicting executions."
   },
   {
-   "say": "Only three made it to freedom. The tunnel was almost perfect. It was just a few meters too short.",
+   "say": "Only three reached freedom. After all that work, the tunnel was just a few meters too short.",
    "bg": "street_night",
    "chars": [
     {
@@ -118,7 +124,9 @@
      "enter": "pop",
      "enter_at": 0.75
     }
-   ]
+   ],
+   "animation": "Show silhouettes exiting in sequence. A searchlight swings onto the next man, an alarm flashes, and a restrained map/count graphic shows 76 escaped and 3 reached safety. Avoid depicting executions."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

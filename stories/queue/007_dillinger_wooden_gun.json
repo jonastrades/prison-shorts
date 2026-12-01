@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how America's most wanted bank robber broke out of an escape-proof jail with a fake gun, and drove away in the sheriff's own car.",
+   "say": "A notorious bank robber walked out of a supposedly escape-proof jail with a gun. There was just one problem with the gun: it wasn\u2019t real.",
    "bg": "cell_block",
    "chars": [
     {
@@ -33,10 +33,11 @@
     }
    ],
    "stamp": "FAKE GUN",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Open on a threatening gun silhouette; rotate it to reveal carved wood grain."
   },
   {
-   "say": "In 1934, John Dillinger was locked up in a small-town jail in Indiana that people said was impossible to escape.",
+   "say": "In 1934, John Dillinger was locked in a small-town Indiana jail.",
    "bg": "cell_block",
    "chars": [
     {
@@ -55,10 +56,11 @@
      "pose": "hips"
     }
    ],
-   "title": "ESCAPE PROOF?"
+   "title": "ESCAPE PROOF?",
+   "animation": "Show Dillinger in a cell, carving a crude wooden pistol, applying dark polish, and a guard reacting to it. Do not turn the sequence into step-by-step instructions."
   },
   {
-   "say": "Dillinger said he carved a pistol out of wood and blackened it with shoe polish, so it would look real.",
+   "say": "He later said he\u2019d carved a pistol from wood and darkened it with shoe polish.",
    "bg": "cell",
    "chars": [
     {
@@ -75,10 +77,11 @@
      "pose": "hold",
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Show Dillinger in a cell, carving a crude wooden pistol, applying dark polish, and a guard reacting to it. Do not turn the sequence into step-by-step instructions."
   },
   {
-   "say": "He pointed it at a guard, and the guard believed it was real. So he did what Dillinger said.",
+   "say": "When he pointed it at a guard, the guard believed it was genuine.",
    "bg": "cell_block",
    "shake": true,
    "chars": [
@@ -104,10 +107,11 @@
      "eyes": "wide",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show Dillinger in a cell, carving a crude wooden pistol, applying dark polish, and a guard reacting to it. Do not turn the sequence into step-by-step instructions."
   },
   {
-   "say": "Dillinger locked the guards in cells, grabbed two real machine guns, and walked out.",
+   "say": "Dillinger forced the guards into cells, took two real machine guns, and headed for the exit.",
    "bg": "corridor",
    "chars": [
     {
@@ -124,10 +128,11 @@
      "walk": 0.55,
      "mood": "happy"
     }
-   ]
+   ],
+   "animation": "Show doors shutting behind guards, a quick non-detailed weapons silhouette, keys taken from a hook, and a car marked as the sheriff\u2019s pulling away."
   },
   {
-   "say": "His getaway car belonged to the sheriff in charge of the jail.",
+   "say": "And his choice of getaway vehicle made the whole escape even more outrageous: he drove off in the sheriff\u2019s own car.",
    "bg": "street_night",
    "chars": [
     {
@@ -144,13 +149,16 @@
      "walk": 0.7,
      "mood": "happy"
     }
-   ]
+   ],
+   "animation": "Show doors shutting behind guards, a quick non-detailed weapons silhouette, keys taken from a hook, and a car marked as the sheriff\u2019s pulling away."
   },
   {
-   "say": "But his freedom didn't last. Four months later, FBI agents shot him outside a movie theater in Chicago.",
+   "say": "But his freedom didn\u2019t last. Four months later, FBI agents shot him outside a Chicago movie theater. The fake-gun escape became one of the most famous moments of his criminal career.",
    "bg": "office",
    "stamp": "THE END",
-   "stamp_at": 0.2
+   "stamp_at": 0.2,
+   "animation": "Show a calendar advancing four months and the outside of a period movie theater, ending on a newspaper headline. No graphic shooting."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

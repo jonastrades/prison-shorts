@@ -14,20 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a gang pretended to run a fake grass company, and secretly tunneled into a bank vault.",
-   "bg": "street_night",
-   "title": "FAKE GRASS",
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.5,
-     "mood": "sly",
-     "enter": "pop"
-    }
-   ]
-  },
-  {
-   "say": "In 2005, in Brazil, a company that sold artificial lawns opened in a house near the central bank.",
+   "say": "A lawn company kept hauling dirt away from a house for months. It looked like ordinary business. In reality, the workers were digging into a bank. In 2005, a business selling artificial lawns opened near Brazil\u2019s central bank.",
    "bg": "office",
    "chars": [
     {
@@ -42,10 +29,11 @@
      "facing": "left",
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Open on a truck full of dirt leaving a house with an artificial-grass sign; pan underground to reveal a long tunnel."
   },
   {
-   "say": "Trucks kept carrying dirt away from the house. But for a lawn company, that didn't look strange.",
+   "say": "Trucks regularly carried soil away from the property, which seemed reasonable for a landscaping business. But beneath the house, a gang was secretly digging.",
    "bg": "street_night",
    "props": [
     {
@@ -62,10 +50,11 @@
      "x": 0.5,
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Show a storefront with rolls of artificial turf, workers moving soil, and neighbors walking past without concern."
   },
   {
-   "say": "For three months, they dug a tunnel under the street, with lights and even air conditioning.",
+   "say": "Over three months, they built a long tunnel beneath the street, complete with lights and air conditioning.",
    "bg": "tunnel",
    "chars": [
     {
@@ -75,10 +64,11 @@
      "pose": "hold"
     }
    ],
-   "title": "78 METERS"
+   "title": "78 METERS",
+   "animation": "Use a clean underground cutaway showing the tunnel extending beneath the road. Add a calendar turning through three months."
   },
   {
-   "say": "One weekend, they broke into the vault and carried out three and a half tons of cash.",
+   "say": "It led directly toward the bank vault. One weekend, the thieves broke into the vault and carried out roughly three and a half tons of cash.",
    "bg": "vault",
    "props": [
     {
@@ -97,12 +87,15 @@
     }
    ],
    "stamp": "3.5 TONS",
-   "stamp_at": 0.5
+   "stamp_at": 0.5,
+   "animation": "Use a clean underground cutaway showing the tunnel extending beneath the road. Add a calendar turning through three months."
   },
   {
-   "say": "Some of the gang were caught later, but most of the money was never recovered.",
+   "say": "Some were later arrested, but most of the money was never recovered. The fake lawn business had been hiding one of Brazil\u2019s most extraordinary bank robberies.",
    "bg": "black",
-   "title": "MONDAY"
+   "title": "MONDAY",
+   "animation": "Show the bank vault opening, cash leaving through the tunnel, a later police investigation, and the turf storefront dissolving into a tunnel diagram."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how two men dressed as police officers stole half a billion dollars of art from a museum in Boston, and why nobody has found it since.",
+   "say": "Two police officers knocked on a museum door in the middle of the night. By morning, thirteen masterpieces were gone. The officers weren\u2019t officers at all. It was 1990, just after one in the morning, at a Boston museum.",
    "bg": "office",
    "chars": [
     {
@@ -31,10 +31,11 @@
      "mood": "sly"
     }
    ],
-   "title": "$500,000,000"
+   "title": "$500,000,000",
+   "animation": "Open on a museum security monitor showing two uniformed figures at the door, then empty frames on the wall."
   },
   {
-   "say": "It was one in the morning in 1990. Two men in police uniforms knocked on the museum's side door and said they were answering a call.",
+   "say": "The men claimed they were responding to a call.",
    "bg": "street_night",
    "chars": [
     {
@@ -48,10 +49,11 @@
      "skin": 1,
      "mood": "neutral"
     }
-   ]
+   ],
+   "animation": "Show the guard watching the intercom, hesitating, then opening the door. Frame the uniforms without implying they are real police."
   },
   {
-   "say": "The young guard on duty broke the rules and let them in. But they weren't police.",
+   "say": "A young security guard let them inside, even though doing so broke the rules.",
    "bg": "office",
    "chars": [
     {
@@ -64,10 +66,11 @@
     }
    ],
    "stamp": "FAKE COPS",
-   "stamp_at": 0.55
+   "stamp_at": 0.55,
+   "animation": "Show the guard watching the intercom, hesitating, then opening the door. Frame the uniforms without implying they are real police."
   },
   {
-   "say": "They handcuffed both guards and tied them up in the basement, where nobody could see them.",
+   "say": "The men handcuffed both guards and left them tied up in the basement.",
    "bg": "corridor",
    "chars": [
     {
@@ -76,10 +79,11 @@
      "mood": "worried",
      "eyes": "wide"
     }
-   ]
+   ],
+   "animation": "Show guards being led away without violence. Cut to a clock accelerating as gloved hands remove canvases from frames."
   },
   {
-   "say": "Then they spent over an hour in the galleries, cutting famous paintings right out of their frames.",
+   "say": "Then they spent more than an hour moving through the galleries, cutting paintings out of their frames.",
    "bg": "office",
    "chars": [
     {
@@ -88,13 +92,16 @@
      "mood": "sly",
      "pose": "hold"
     }
-   ]
+   ],
+   "animation": "Show guards being led away without violence. Cut to a clock accelerating as gloved hands remove canvases from frames."
   },
   {
-   "say": "They took thirteen works of art. None have ever been found, and the empty frames still hang on the museum walls today.",
+   "say": "They carried away thirteen works of art. Decades later, none had been recovered, and the empty frames still hung on the museum walls. The most haunting part of the robbery is what the thieves left behind: spaces where irreplaceable art should be.",
    "bg": "office",
    "stamp": "UNSOLVED",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Show a getaway silhouette, then slow pan across the empty museum frames. End on one empty frame held for a beat."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

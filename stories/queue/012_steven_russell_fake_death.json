@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a con man escaped prison by convincing everyone that he was dead.",
+   "say": "A prisoner convinced the authorities he was dying. Then he made a phone call claiming he was already dead.",
    "bg": "cell",
    "title": "4 ESCAPES",
    "chars": [
@@ -25,10 +25,11 @@
      "mood": "sly",
      "enter": "pop"
     }
-   ]
+   ],
+   "animation": "Open with a medical chart stamped \u201cdeceased,\u201d followed by a living man holding a telephone."
   },
   {
-   "say": "Steven Russell was a Texas con man who kept escaping. Once, he walked out of jail wearing scrubs he'd dyed to look like a doctor's.",
+   "say": "Steven Russell was a Texas con man known for repeatedly escaping custody. During one earlier escape, he walked out wearing medical scrubs he\u2019d dyed to resemble a doctor\u2019s uniform.",
    "bg": "corridor",
    "chars": [
     {
@@ -37,10 +38,11 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ]
+   ],
+   "animation": "Show Russell passing through a corridor in scrubs and a quick cut to him being returned to custody."
   },
   {
-   "say": "When he was caught again, he faked his medical records to make it look like he was dying of a serious illness.",
+   "say": "When he was locked up again, he falsified medical records to make it look as if he had a terminal illness.",
    "bg": "office",
    "chars": [
     {
@@ -51,10 +53,11 @@
     }
    ],
    "stamp": "DYING?",
-   "stamp_at": 0.55
+   "stamp_at": 0.55,
+   "animation": "Show a stack of altered medical paperwork, a hospital-style bed, and a transfer vehicle arriving at a nursing home."
   },
   {
-   "say": "Because he seemed close to death, the prison moved him to a nursing home.",
+   "say": "Officials moved him to a nursing home because they believed he was close to death.",
    "bg": "street_night",
    "chars": [
     {
@@ -63,10 +66,11 @@
      "mood": "sly",
      "walk": 0.3
     }
-   ]
+   ],
+   "animation": "Show a stack of altered medical paperwork, a hospital-style bed, and a transfer vehicle arriving at a nursing home."
   },
   {
-   "say": "Then he called the prison, pretended to be a doctor, and told them that Steven Russell had died.",
+   "say": "Then Russell called the prison, posed as a doctor, and reported that Steven Russell had died. For a time, the story worked.",
    "bg": "desk",
    "chars": [
     {
@@ -75,12 +79,15 @@
      "mood": "sly",
      "pose": "hold"
     }
-   ]
+   ],
+   "animation": "Show a phone call with the prison official taking notes, a death notice stamped on a file, then the file being reopened when officers find him."
   },
   {
-   "say": "But it fell apart. He was caught soon after and sentenced to a hundred and forty-four years.",
+   "say": "But he was soon caught again and eventually received a 144-year sentence. His strangest escape involved convincing the prison he no longer existed.",
    "bg": "black",
-   "title": "144 YEARS"
+   "title": "144 YEARS",
+   "animation": "Show a phone call with the prison official taking notes, a death notice stamped on a file, then the file being reopened when officers find him."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

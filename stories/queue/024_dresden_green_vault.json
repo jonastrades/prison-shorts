@@ -15,12 +15,13 @@
  ],
  "scenes": [
   {
-   "say": "This is how thieves cut the power to a German museum, and stole royal jewels worth a hundred and thirteen million euros in minutes.",
+   "say": "A museum held jewels worth more than a hundred million euros. One morning, thieves made the streetlights go dark and smashed their way inside.",
    "bg": "street_night",
-   "title": "BLACKOUT"
+   "title": "BLACKOUT",
+   "animation": "Open with glittering royal jewels in a display, then cut to a dark street and a shattered museum window."
   },
   {
-   "say": "The Green Vault in Dresden holds treasures from the seventeen hundreds, covered in diamonds.",
+   "say": "The Green Vault museum in Dresden, Germany, displayed centuries-old treasures covered in diamonds.",
    "bg": "vault",
    "props": [
     {
@@ -37,17 +38,19 @@
      "x": 0.5,
      "mood": "neutral"
     }
-   ]
+   ],
+   "animation": "Show the museum exterior, the display cases, then a non-instructional distant view of a power-box fire and lights going out."
   },
   {
-   "say": "Before dawn in 2019, the thieves set fire to a power box nearby, and the street lights went dark.",
+   "say": "Before dawn in 2019, thieves set fire to an electrical box nearby, cutting power to streetlights in the area.",
    "bg": "street_night",
    "shake": true,
    "stamp": "NO POWER",
-   "stamp_at": 0.5
+   "stamp_at": 0.5,
+   "animation": "Show the museum exterior, the display cases, then a non-instructional distant view of a power-box fire and lights going out."
   },
   {
-   "say": "Then they climbed through a window and smashed a glass display case with an axe.",
+   "say": "They climbed through a window, used an axe to smash a display case, and grabbed diamond-covered royal jewelry.",
    "bg": "vault",
    "shake": true,
    "chars": [
@@ -57,10 +60,11 @@
      "mood": "angry",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show a masked silhouette entering through a window, an axe striking glass from a wide shot, and hands lifting jewelry. Use fast but readable cuts."
   },
   {
-   "say": "In just a few minutes, they grabbed priceless diamond jewelry and escaped.",
+   "say": "In just minutes, they were gone.",
    "bg": "vault",
    "props": [
     {
@@ -78,12 +82,15 @@
      "wobble": 6
     }
    ],
-   "title": "\u20ac113,000,000"
+   "title": "\u20ac113,000,000",
+   "animation": "Show a masked silhouette entering through a window, an axe striking glass from a wide shot, and hands lifting jewelry. Use fast but readable cuts."
   },
   {
-   "say": "Members of a crime family were caught, and most of the jewels came back. Some are still missing.",
+   "say": "Several members of a crime family were later caught. Much of the jewelry was returned, although some pieces remained missing. A few minutes in a darkened museum had become one of Germany\u2019s most spectacular jewel thefts.",
    "bg": "black",
-   "title": "CAUGHT"
+   "title": "CAUGHT",
+   "animation": "Show investigators examining the display, jewelry being returned in sealed evidence boxes, and a few empty spaces left behind."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

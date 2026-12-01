@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a gang broke into a warehouse expecting a few million in cash, and drove away with three tons of gold.",
+   "say": "A gang broke into a warehouse expecting to steal cash. Instead, they discovered something far heavier, and far more valuable.",
    "bg": "vault",
    "title": "3 TONS",
    "props": [
@@ -26,10 +26,11 @@
      "scale": 0.8,
      "wobble": 6
     }
-   ]
+   ],
+   "animation": "Open with thieves opening a vault and freezing at rows of glowing gold bars."
   },
   {
-   "say": "In 1983, near London's Heathrow Airport, a security guard at the warehouse was secretly helping the robbers.",
+   "say": "In 1983, near Heathrow Airport in London, a security guard secretly helped robbers get inside a warehouse. They expected a few million pounds in banknotes.",
    "bg": "vault",
    "chars": [
     {
@@ -43,10 +44,11 @@
      "facing": "left",
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Show an industrial warehouse, a guard discreetly opening access, and robbers entering with bags meant for cash."
   },
   {
-   "say": "They got into the vault. But there was barely any cash inside.",
+   "say": "But when they reached the vault, they found hardly any cash.",
    "bg": "vault",
    "chars": [
     {
@@ -56,51 +58,17 @@
     }
    ],
    "stamp": "NO CASH?",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Contrast a nearly empty cash shelf with enormous stacks of gold. Show the van sagging slightly under the weight in a stylized visual, without suggesting specific mechanics."
   },
   {
-   "say": "Instead there were six thousand eight hundred bars of gold.",
-   "bg": "vault",
-   "props": [
-    {
-     "kind": "diamond",
-     "x": 0.3,
-     "y": 0.42,
-     "scale": 0.8,
-     "wobble": 6
-    },
-    {
-     "kind": "diamond",
-     "x": 0.5,
-     "y": 0.38,
-     "scale": 0.8,
-     "wobble": 6
-    },
-    {
-     "kind": "diamond",
-     "x": 0.7,
-     "y": 0.42,
-     "scale": 0.8,
-     "wobble": 6
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "thief",
-     "x": 0.5,
-     "mood": "shock",
-     "eyes": "wide",
-     "pose": "up"
-    }
-   ]
-  },
-  {
-   "say": "It was worth twenty-six million pounds. So they loaded all of it into a van.",
+   "say": "There were thousands of gold bars instead: about three tons of gold, worth twenty-six million pounds. So they loaded the bars into a van.",
    "bg": "street_night",
-   "title": "\u00a326,000,000"
+   "title": "\u00a326,000,000",
+   "animation": "Contrast a nearly empty cash shelf with enormous stacks of gold. Show the van sagging slightly under the weight in a stylized visual, without suggesting specific mechanics."
   },
   {
-   "say": "Much of it was never recovered. Some of it was probably melted down and sold, and may be in people's jewelry today.",
+   "say": "Much of the gold was never recovered. Investigators believed some had been melted down and sold, meaning pieces of the stolen gold may eventually have ended up in ordinary jewelry. The thieves came for cash and left with an entirely different kind of fortune.",
    "bg": "black",
    "props": [
     {
@@ -111,7 +79,9 @@
      "wobble": 6
     }
    ],
-   "title": "LOST GOLD"
+   "title": "LOST GOLD",
+   "animation": "Show gold bars melting abstractly into anonymous jewelry silhouettes, then fade to a single gold ring with a question mark."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

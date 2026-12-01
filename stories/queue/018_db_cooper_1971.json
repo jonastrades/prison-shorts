@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a man hijacked a plane, jumped out with two hundred thousand dollars, and was never seen again.",
+   "say": "A man boarded a passenger plane carrying a briefcase. Hours later, he jumped from that same plane into the darkness with two hundred thousand dollars. Nobody knows for certain what happened to him.",
    "bg": "black",
    "title": "D.B. COOPER",
    "chars": [
@@ -24,10 +24,11 @@
      "mood": "sly",
      "enter": "pop"
     }
-   ]
+   ],
+   "animation": "Open on a silhouette falling away from the rear of a plane at night, then cut to a calm passenger entering the cabin."
   },
   {
-   "say": "In 1971, a calm man in a suit handed a flight attendant a note.",
+   "say": "In 1971, a man in a suit handed a flight attendant a note claiming he had a bomb.",
    "bg": "office",
    "props": [
     {
@@ -51,10 +52,11 @@
      "mood": "shock",
      "eyes": "wide"
     }
-   ]
+   ],
+   "animation": "Show the note passed across an airplane seat, the attendant\u2019s startled look, and a simple graphic of the demand."
   },
   {
-   "say": "The note said he had a bomb. He wanted two hundred thousand dollars and four parachutes.",
+   "say": "He demanded two hundred thousand dollars and four parachutes.",
    "bg": "office",
    "stamp": "BOMB",
    "stamp_at": 0.4,
@@ -65,10 +67,11 @@
      "mood": "sly",
      "pose": "hold"
     }
-   ]
+   ],
+   "animation": "Show the note passed across an airplane seat, the attendant\u2019s startled look, and a simple graphic of the demand."
   },
   {
-   "say": "When the plane landed, the FBI gave him what he wanted, and the plane took off again with him on board.",
+   "say": "The plane landed, and authorities supplied the money and parachutes. It took off again with the hijacker on board.",
    "bg": "street_night",
    "props": [
     {
@@ -85,10 +88,11 @@
      "x": 0.5,
      "mood": "worried"
     }
-   ]
+   ],
+   "animation": "Show an airport exchange, the plane climbing into a dark sky, a close-up of the rear stairs opening, and the figure vanishing into clouds."
   },
   {
-   "say": "Somewhere over the forests, he opened the back stairs of the plane and jumped out into the dark.",
+   "say": "Over the dark forests below, he opened the rear stairs and jumped out.",
    "bg": "black",
    "shake": true,
    "chars": [
@@ -99,10 +103,11 @@
      "eyes": "wide",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show an airport exchange, the plane climbing into a dark sky, a close-up of the rear stairs opening, and the figure vanishing into clouds."
   },
   {
-   "say": "Nine years later, a boy found some of the cash buried by a river.",
+   "say": "Nine years later, a boy discovered some of the money buried beside a river.",
    "bg": "street_night",
    "props": [
     {
@@ -113,10 +118,11 @@
      "wobble": 6
     }
    ],
-   "title": "$5,800"
+   "title": "$5,800",
+   "animation": "Show a child finding weathered bills in sand, then a map fading into unanswered question marks over the forest."
   },
   {
-   "say": "But the rest of the money was never found, and neither was he.",
+   "say": "But neither the man nor the rest of the cash was found. The hijacker became known as D.B. Cooper, and his fate remains a mystery.",
    "bg": "black",
    "props": [
     {
@@ -127,7 +133,9 @@
      "wobble": 6
     }
    ],
-   "title": "UNSOLVED"
+   "title": "UNSOLVED",
+   "animation": "Show a child finding weathered bills in sand, then a map fading into unanswered question marks over the forest."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

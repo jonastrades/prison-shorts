@@ -17,7 +17,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how one man terrorized New York City for a whole year, and got caught because of a parking ticket.",
+   "say": "For a year, New York detectives hunted a killer they couldn\u2019t identify. The clue that helped lead them to him? A parking ticket.",
    "bg": "street_night",
    "chars": [],
    "props": [
@@ -62,10 +62,11 @@
      0.4,
      0.5
     ]
-   ]
+   ],
+   "animation": "Open with a parking ticket fluttering under a windshield wiper, then cut to a wall of unsolved case notes."
   },
   {
-   "say": "It started in 1976. He'd sneak up on people at night, often young couples sitting in parked cars, and shoot them with a big revolver.",
+   "say": "Starting in 1976, someone attacked people at night, often couples sitting in parked cars.",
    "bg": "street_night",
    "chars": [
     {
@@ -111,10 +112,11 @@
    },
    "scream": [
     0.7
-   ]
+   ],
+   "animation": "Use non-graphic night street scenes, police cars, a letter signed Son of Sam, newspaper headlines, and a growing investigation board."
   },
   {
-   "say": "Over the next year, he killed six people and wounded seven more.",
+   "say": "Six people were killed and seven were wounded.",
    "bg": "street_night",
    "chars": [],
    "props": [
@@ -139,10 +141,11 @@
     }
    ],
    "stamp": "6 KILLED",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Use non-graphic night street scenes, police cars, a letter signed Son of Sam, newspaper headlines, and a growing investigation board."
   },
   {
-   "say": "Then he started writing letters to the police and to a newspaper writer. He signed them: Son of Sam.",
+   "say": "The attacker sent letters to police and a newspaper, signing them \u201cSon of Sam.\u201d The city was frightened, and hundreds of detectives searched for him.",
    "bg": "office",
    "chars": [
     {
@@ -191,47 +194,11 @@
       ]
      ]
     }
-   ]
+   ],
+   "animation": "Use non-graphic night street scenes, police cars, a letter signed Son of Sam, newspaper headlines, and a growing investigation board."
   },
   {
-   "say": "The whole city panicked. Couples stopped going out at night. Hundreds of detectives hunted him, but they had no idea who he was.",
-   "bg": "office",
-   "chars": [
-    {
-     "outfit": "police",
-     "x": 0.3,
-     "mood": "worried",
-     "pose": "cover"
-    },
-    {
-     "outfit": "agent",
-     "x": 0.55,
-     "skin": 2,
-     "mood": "worried"
-    },
-    {
-     "outfit": "police",
-     "x": 0.8,
-     "skin": 1,
-     "mood": "worried",
-     "pose": "hips",
-     "facing": "left"
-    }
-   ],
-   "props": [
-    {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.2,
-     "scale": 0.45,
-     "at": 0.5
-    }
-   ],
-   "stamp": "NO LEADS",
-   "stamp_at": 0.75
-  },
-  {
-   "say": "But in July 1977, he made one tiny mistake. He was in a hurry, so he parked next to a fire hydrant, and his car got a parking ticket.",
+   "say": "In July 1977, a car was ticketed near a fire hydrant.",
    "bg": "street_night",
    "chars": [
     {
@@ -311,10 +278,11 @@
      0.3,
      0.55
     ]
-   ]
+   ],
+   "animation": "Show the car beside a hydrant, an officer writing a ticket, the dog walker noticing a man, then a detective comparing ticket records."
   },
   {
-   "say": "That same night, nearby, he shot a young couple. One of them died.",
+   "say": "That same night, a young couple was shot nearby.",
    "bg": "house_night",
    "chars": [],
    "props": [],
@@ -329,10 +297,11 @@
    },
    "scream": [
     0.3
-   ]
+   ],
+   "animation": "Show the car beside a hydrant, an officer writing a ticket, the dog walker noticing a man, then a detective comparing ticket records."
   },
   {
-   "say": "A woman walking her dog had seen a man rip a ticket off his car and walk away. Days later, she told the police.",
+   "say": "A woman walking her dog had noticed a man removing a ticket from his car, and she later told police.",
    "bg": "street_night",
    "chars": [
     {
@@ -404,10 +373,11 @@
       ]
      ]
     }
-   ]
+   ],
+   "animation": "Show the car beside a hydrant, an officer writing a ticket, the dog walker noticing a man, then a detective comparing ticket records."
   },
   {
-   "say": "So police checked every parking ticket written in that area that night.",
+   "say": "Detectives checked the tickets issued in that area.",
    "bg": "office",
    "chars": [
     {
@@ -459,10 +429,11 @@
       ]
      ]
     }
-   ]
+   ],
+   "animation": "Show the car beside a hydrant, an officer writing a ticket, the dog walker noticing a man, then a detective comparing ticket records."
   },
   {
-   "say": "One car belonged to David Berkowitz, a twenty-four-year-old postal worker from Yonkers.",
+   "say": "One car was registered to David Berkowitz, a postal worker from Yonkers.",
    "bg": "office",
    "chars": [
     {
@@ -505,10 +476,11 @@
    "stamp_at": 0.45,
    "flash": [
     0.4
-   ]
+   ],
+   "animation": "Show a name highlighted in records, parked car and a non-detailed rifle silhouette, then officers approaching the suspect. End on the parking ticket as the central clue."
   },
   {
-   "say": "Detectives found his car outside his apartment, with a rifle on the back seat. When he walked out, they arrested him. And he said: Well, you got me.",
+   "say": "Detectives located his car and spotted a rifle inside. When he came out of his apartment, they arrested him. After a massive manhunt, an ordinary parking violation had helped crack the case.",
    "bg": "street_night",
    "chars": [
     {
@@ -559,12 +531,6 @@
      "at": 0.0
     }
    ],
-   "bubble": {
-    "who": 0,
-    "text": "Well, you got me.",
-    "at": 0.75,
-    "until": 1.0
-   },
    "cam": [
     [
      0,
@@ -590,57 +556,9 @@
      0.3,
      0.4
     ]
-   ]
-  },
-  {
-   "say": "He got six life sentences. A whole city hunted him for a year, and he got caught because he parked next to a fire hydrant.",
-   "bg": "cell",
-   "chars": [
-    {
-     "outfit": "prisoner",
-     "x": 0.5,
-     "hair": "curly",
-     "hair_color": [
-      40,
-      30,
-      25
-     ],
-     "skin": 0,
-     "mood": "worried",
-     "tag": "1977"
-    }
    ],
-   "props": [
-    {
-     "kind": "ticket",
-     "x": 0.22,
-     "y": 0.3,
-     "scale": 0.3,
-     "at": 0.4
-    }
-   ],
-   "stamp": "CAUGHT",
-   "stamp_at": 0.2,
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     0.6,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.6,
-     0.22,
-     0.3
-    ]
-   ]
+   "animation": "Show a name highlighted in records, parked car and a non-detailed rifle silhouette, then officers approaching the suspect. End on the parking ticket as the central clue."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

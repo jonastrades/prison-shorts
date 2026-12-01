@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a gang dressed as police pulled over one man, and walked away with fifty-three million pounds.",
+   "say": "A man was pulled over by what looked like the police. By the next day, thieves had taken fifty-three million pounds from the place he managed.",
    "bg": "street_night",
    "title": "\u00a353,000,000",
    "chars": [
@@ -29,10 +29,11 @@
      "facing": "left",
      "mood": "worried"
     }
-   ]
+   ],
+   "animation": "Open with flashing lights in a rearview mirror, then smash-cut to stacks of banknotes being loaded into a truck."
   },
   {
-   "say": "He was the manager of a cash depot in Kent, England, where huge amounts of banknotes were stored.",
+   "say": "The man managed a cash depot in Kent, England.",
    "bg": "office",
    "chars": [
     {
@@ -40,10 +41,11 @@
      "x": 0.5,
      "mood": "neutral"
     }
-   ]
+   ],
+   "animation": "Show the roadside stop, a fake police insignia, and a restrained silhouette of the family being taken. Keep the family\u2019s distress non-graphic."
   },
   {
-   "say": "Driving home one night, he was pulled over by men he thought were police. They kidnapped him, and then took his wife and young son too.",
+   "say": "One evening, men pretending to be police stopped him on his way home and kidnapped him. They also took his wife and young son hostage.",
    "bg": "street_night",
    "chars": [
     {
@@ -61,10 +63,11 @@
     }
    ],
    "stamp": "KIDNAPPED",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Show the roadside stop, a fake police insignia, and a restrained silhouette of the family being taken. Keep the family\u2019s distress non-graphic."
   },
   {
-   "say": "With his family held hostage, he had no choice. He helped the gang get inside the depot.",
+   "say": "With his family threatened, the manager helped the gang enter the depot. Inside, they loaded a truck with bundles of cash.",
    "bg": "vault",
    "chars": [
     {
@@ -77,10 +80,11 @@
      "x": 0.65,
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Show the depot doors opening, bundles stacked into the truck, and the vehicle filling until there is no space left."
   },
   {
-   "say": "They filled a truck with fifty-three million pounds. They left behind over a hundred million more because the truck was full.",
+   "say": "They took fifty-three million pounds and left more than a hundred million behind because the vehicle was full.",
    "bg": "vault",
    "props": [
     {
@@ -98,12 +102,15 @@
      "wobble": 6
     }
    ],
-   "title": "TRUCK FULL"
+   "title": "TRUCK FULL",
+   "animation": "Show the depot doors opening, bundles stacked into the truck, and the vehicle filling until there is no space left."
   },
   {
-   "say": "The family came home safe, and many of the gang were caught. But over thirty million pounds was never found.",
+   "say": "The family returned safely, and police eventually caught several members of the gang. But more than thirty million pounds was never recovered. The robbers got into a high-security cash depot by first targeting the one person who could open it.",
    "bg": "black",
-   "title": "STILL MISSING"
+   "title": "STILL MISSING",
+   "animation": "Show the family safely reunited, officers following clues on a board, and a final graphic showing the unrecovered amount."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

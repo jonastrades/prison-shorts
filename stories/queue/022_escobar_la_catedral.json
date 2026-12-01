@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how the world's most powerful drug lord built his own prison, and then simply walked out of it.",
+   "say": "A drug lord agreed to go to prison, but only after the government let him build it himself. You can probably guess how that went.",
    "bg": "yard",
    "title": "LA CATEDRAL",
    "chars": [
@@ -26,16 +26,18 @@
      "pose": "hips",
      "enter": "pop"
     }
-   ]
+   ],
+   "animation": "Open on a luxury-looking prison compound with a soccer field and bar, then reveal walls and guard posts."
   },
   {
-   "say": "In 1991, Pablo Escobar was Colombia's most wanted man.",
+   "say": "In 1991, Pablo Escobar was Colombia\u2019s most wanted man.",
    "bg": "office",
    "stamp": "WANTED",
-   "stamp_at": 0.5
+   "stamp_at": 0.5,
+   "animation": "Show negotiations represented by papers on a desk, followed by a construction montage of the compound."
   },
   {
-   "say": "He agreed to surrender, but only if he could build his own prison.",
+   "say": "He negotiated his surrender on the condition that he could build the prison where he would be held.",
    "bg": "office",
    "chars": [
     {
@@ -49,10 +51,11 @@
      "facing": "left",
      "mood": "worried"
     }
-   ]
+   ],
+   "animation": "Show negotiations represented by papers on a desk, followed by a construction montage of the compound."
   },
   {
-   "say": "It had a bar, a soccer field, and guards he picked himself.",
+   "say": "Inside, he had a bar, a soccer field, and guards he had chosen.",
    "bg": "yard",
    "chars": [
     {
@@ -61,10 +64,11 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ]
+   ],
+   "animation": "Tour the unusual prison amenities, then show government officials reviewing reports and ordering a transfer."
   },
   {
-   "say": "He kept running his drug business from inside. So the government decided to move him to a real prison.",
+   "say": "He even continued operating his drug business. Eventually, the government decided he needed to be moved to a real prison.",
    "bg": "office",
    "chars": [
     {
@@ -73,10 +77,11 @@
      "mood": "angry",
      "pose": "point"
     }
-   ]
+   ],
+   "animation": "Tour the unusual prison amenities, then show government officials reviewing reports and ordering a transfer."
   },
   {
-   "say": "When soldiers came, Escobar slipped out through the fence and disappeared.",
+   "say": "When soldiers arrived, Escobar slipped out through the fence and vanished.",
    "bg": "street_night",
    "chars": [
     {
@@ -87,12 +92,15 @@
     }
    ],
    "stamp": "GONE",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Show troops approaching, an empty compound, a figure slipping beyond the perimeter, then an exterior rooftop scene and a concluding newspaper headline. No graphic death."
   },
   {
-   "say": "About a year and a half later, police found him and he was shot dead on a rooftop.",
+   "say": "About a year and a half later, police found him, and he was shot dead on a rooftop. The prison built to hold him had been one he controlled all along.",
    "bg": "roof",
-   "title": "1993"
+   "title": "1993",
+   "animation": "Show troops approaching, an empty compound, a figure slipping beyond the perimeter, then an exterior rooftop scene and a concluding newspaper headline. No graphic death."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

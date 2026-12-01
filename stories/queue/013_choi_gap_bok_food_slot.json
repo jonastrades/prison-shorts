@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a prisoner escaped a police cell by squeezing through a food slot smaller than a shoebox.",
+   "say": "A prisoner escaped from a police cell through a gap barely tall enough for a dinner tray. The opening was only fifteen centimeters high.",
    "bg": "cell",
    "title": "15 CM",
    "chars": [
@@ -24,10 +24,11 @@
      "mood": "sly",
      "enter": "pop"
     }
-   ]
+   ],
+   "animation": "Open on a tiny food slot with a ruler indicating 15 cm, then cut to an empty cell."
   },
   {
-   "say": "It was 2012, in South Korea. A man named Choi was locked in a police station cell while waiting for trial.",
+   "say": "In 2012, a man named Choi was being held in a South Korean police station while awaiting trial. His cell door had a narrow slot for meals. Most people would never consider it a way out.",
    "bg": "cell",
    "chars": [
     {
@@ -41,16 +42,11 @@
      "facing": "left",
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Show the station, Choi in his cell, and a close-up of the food slot as a meal tray passes through."
   },
   {
-   "say": "The only opening was the slot used to pass in food. It was just fifteen centimeters tall.",
-   "bg": "cell",
-   "stamp": "TOO SMALL",
-   "stamp_at": 0.55
-  },
-  {
-   "say": "But Choi practiced yoga and was very flexible. So he covered his body in skin ointment to make himself slippery.",
+   "say": "But Choi practiced yoga and was unusually flexible. He covered his body with skin ointment and, while officers were dozing, slowly squeezed headfirst through the opening.",
    "bg": "cell",
    "chars": [
     {
@@ -59,10 +55,11 @@
      "mood": "sly",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show an exaggerated yet clear silhouette animation depicting flexibility, then focus on officers dozing and the surprising moment Choi emerges. Avoid anatomical gore."
   },
   {
-   "say": "While the officers on duty were dozing, he squeezed through the slot head first and walked out of the station.",
+   "say": "He stood up on the other side and simply walked out of the station.",
    "bg": "corridor",
    "chars": [
     {
@@ -77,12 +74,15 @@
      "mood": "shock",
      "eyes": "wide"
     }
-   ]
+   ],
+   "animation": "Show the empty cell, a bewildered officer, a calendar flipping six days, and the tiny slot again as the last image."
   },
   {
-   "say": "It took police six days to find him and lock him up again.",
+   "say": "It took police six days to track him down and lock him up again. A door built to keep him inside had one very unexpected weakness.",
    "bg": "black",
-   "title": "CAUGHT"
+   "title": "CAUGHT",
+   "animation": "Show the empty cell, a bewildered officer, a calendar flipping six days, and the tiny slot again as the last image."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

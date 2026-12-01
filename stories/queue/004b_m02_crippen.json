@@ -17,7 +17,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a London doctor killed his wife, escaped across the ocean in disguise, and got caught by a brand new invention: the wireless telegraph.",
+   "say": "A London doctor thought he could escape a murder investigation by crossing the ocean. But he had no idea the police could beat him to Canada.",
    "bg": "bay_night",
    "chars": [],
    "props": [
@@ -74,10 +74,11 @@
      0.7,
      0.35
     ]
-   ]
+   ],
+   "animation": "Open with a ship cutting across the Atlantic. Superimpose a fast-moving wireless signal racing past it; cut to a worried doctor on deck."
   },
   {
-   "say": "Doctor Hawley Crippen lived in London with his wife, Cora. One night, after a dinner party, Cora disappeared.",
+   "say": "In 1910, Doctor Hawley Crippen\u2019s wife, Cora, disappeared after a dinner party.",
    "bg": "office",
    "chars": [
     {
@@ -119,10 +120,11 @@
      "scale": 0.45,
      "at": 0.85
     }
-   ]
+   ],
+   "animation": "Show a dinner table, Cora fading from the scene, two contradictory messages from Crippen, then a close-up of jewelry on the girlfriend. Friends exchange suspicious looks and visit police."
   },
   {
-   "say": "Crippen told her friends she'd gone to America. A few weeks later, he told them she'd died there.",
+   "say": "He told her friends she\u2019d gone to America. Later, he claimed she\u2019d died there.",
    "bg": "office",
    "chars": [
     {
@@ -142,10 +144,11 @@
      "facing": "left"
     }
    ],
-   "props": []
+   "props": [],
+   "animation": "Show a dinner table, Cora fading from the scene, two contradictory messages from Crippen, then a close-up of jewelry on the girlfriend. Friends exchange suspicious looks and visit police."
   },
   {
-   "say": "But her friends noticed something strange. Crippen's young girlfriend had moved in, and she was wearing Cora's jewelry.",
+   "say": "But his young girlfriend moved into the house and began wearing Cora\u2019s jewelry.",
    "bg": "office",
    "chars": [
     {
@@ -223,10 +226,11 @@
      0.4,
      0.45
     ]
-   ]
+   ],
+   "animation": "Show a dinner table, Cora fading from the scene, two contradictory messages from Crippen, then a close-up of jewelry on the girlfriend. Friends exchange suspicious looks and visit police."
   },
   {
-   "say": "So they went to Scotland Yard. A detective questioned Crippen, and Crippen admitted he'd lied. He said Cora had really run off with another man.",
+   "say": "Her friends went straight to Scotland Yard.",
    "bg": "office",
    "chars": [
     {
@@ -246,10 +250,11 @@
      "facing": "left"
     }
    ],
-   "props": []
+   "props": [],
+   "animation": "Show a dinner table, Cora fading from the scene, two contradictory messages from Crippen, then a close-up of jewelry on the girlfriend. Friends exchange suspicious looks and visit police."
   },
   {
-   "say": "The detective searched the house, found nothing, and left. But Crippen panicked. The next day, he and his girlfriend were gone.",
+   "say": "A detective searched the house but found nothing. Then Crippen panicked and fled with his girlfriend.",
    "bg": "office",
    "chars": [
     {
@@ -295,10 +300,11 @@
    ],
    "props": [],
    "stamp": "GONE",
-   "stamp_at": 0.85
+   "stamp_at": 0.85,
+   "animation": "Show an unsuccessful search; Crippen quietly packs. Cut to a shovel breaking through the cellar floor, with the discovery suggested by the detective\u2019s reaction rather than graphic imagery."
   },
   {
-   "say": "That made the detective suspicious. He came back, dug under the cellar floor, and found human remains.",
+   "say": "When police returned, they dug beneath the cellar floor and discovered human remains.",
    "bg": "tunnel",
    "chars": [
     {
@@ -348,28 +354,11 @@
    "flash": [
     0.75
    ],
-   "shake": true
+   "shake": true,
+   "animation": "Show an unsuccessful search; Crippen quietly packs. Cut to a shovel breaking through the cellar floor, with the discovery suggested by the detective\u2019s reaction rather than graphic imagery."
   },
   {
-   "say": "Investigators believed Crippen had poisoned Cora with a drug he'd bought weeks earlier, then buried her under his own house.",
-   "bg": "house_night",
-   "chars": [],
-   "props": [],
-   "lights_out": {
-    "at": 0.25,
-    "until": 1.0,
-    "door": [
-     0.5,
-     0.86
-    ],
-    "pose": "hold"
-   },
-   "scream": [
-    0.4
-   ]
-  },
-  {
-   "say": "Meanwhile, Crippen was on a ship to Canada. He'd shaved off his mustache, and his girlfriend was dressed as a boy. They called themselves Mister Robinson and son.",
+   "say": "Crippen was already sailing toward Canada. He\u2019d shaved his mustache, and his girlfriend was disguised as his son.",
    "bg": "corridor",
    "chars": [
     {
@@ -395,10 +384,11 @@
      "pose": "hold"
     }
    ],
-   "props": []
+   "props": [],
+   "animation": "Show disguise details; captain notices their hands, looks at a newspaper, taps out a wireless message. Animate two ships on a simple map, with the detective arriving first and meeting Crippen at the gangway."
   },
   {
-   "say": "But here's where they slipped up. The captain noticed the father and son squeezing hands, and the boy's trousers were held up with safety pins.",
+   "say": "But the captain noticed the supposed father and son holding hands.",
    "bg": "corridor",
    "chars": [
     {
@@ -471,10 +461,11 @@
      0.4,
      0.5
     ]
-   ]
+   ],
+   "animation": "Show disguise details; captain notices their hands, looks at a newspaper, taps out a wireless message. Animate two ships on a simple map, with the detective arriving first and meeting Crippen at the gangway."
   },
   {
-   "say": "The captain had read about the case. And his ship had something brand new: a wireless telegraph. So he sent a message to London.",
+   "say": "He recognized them and sent a message by wireless telegraph.",
    "bg": "corridor",
    "chars": [
     {
@@ -495,10 +486,11 @@
      "at": 0.3,
      "rattle": true
     }
-   ]
+   ],
+   "animation": "Show disguise details; captain notices their hands, looks at a newspaper, taps out a wireless message. Animate two ships on a simple map, with the detective arriving first and meeting Crippen at the gangway."
   },
   {
-   "say": "The detective jumped on a faster ship, reached Canada first, and boarded Crippen's ship dressed as a river pilot.",
+   "say": "A detective caught a faster ship, arrived first, and confronted Crippen on board.",
    "bg": "bay_night",
    "chars": [],
    "props": [
@@ -541,93 +533,11 @@
       ]
      ]
     }
-   ]
-  },
-  {
-   "say": "He walked up and said: Good morning, Doctor Crippen. Do you know me?",
-   "bg": "corridor",
-   "chars": [
-    {
-     "outfit": "suit",
-     "x": 0.3,
-     "hair": "bald",
-     "skin": 0,
-     "mood": "shock",
-     "eyes": "wide",
-     "pose": "up",
-     "react": [
-      [
-       0,
-       "sly"
-      ],
-      [
-       0.75,
-       "shock",
-       "wide",
-       "up"
-      ]
-     ],
-     "alert": [
-      [
-       0.75,
-       1.0
-      ]
-     ]
-    },
-    {
-     "outfit": "captain",
-     "x": 0.75,
-     "skin": 0,
-     "mood": "sly",
-     "facing": "left",
-     "path": [
-      [
-       0,
-       1.3
-      ],
-      [
-       0.3,
-       0.75
-      ]
-     ]
-    }
    ],
-   "props": [],
-   "bubble": {
-    "who": 1,
-    "text": "Good morning, Dr Crippen.",
-    "at": 0.35,
-    "until": 1.0
-   },
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     0.7,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     0.85,
-     1.4,
-     0.3,
-     0.4
-    ],
-    [
-     1,
-     1.4,
-     0.3,
-     0.4
-    ]
-   ]
+   "animation": "Show disguise details; captain notices their hands, looks at a newspaper, taps out a wireless message. Animate two ships on a simple map, with the detective arriving first and meeting Crippen at the gangway."
   },
   {
-   "say": "Crippen was found guilty and hanged. He ran across an ocean, but a message traveled faster.",
+   "say": "He had escaped London, but he couldn\u2019t outrun a message.",
    "bg": "cell",
    "chars": [
     {
@@ -669,7 +579,9 @@
      0.22,
      0.3
     ]
-   ]
+   ],
+   "animation": "Show disguise details; captain notices their hands, looks at a newspaper, taps out a wireless message. Animate two ships on a simple map, with the detective arriving first and meeting Crippen at the gangway."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

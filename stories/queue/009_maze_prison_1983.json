@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how thirty-eight prisoners broke out of the most secure prison in Europe by hijacking a food truck.",
+   "say": "Thirty-eight prisoners planned to escape one of Europe\u2019s most secure prisons. Instead of digging a tunnel, they waited for a food truck.",
    "bg": "yard",
    "title": "38 ESCAPED",
    "chars": [
@@ -40,10 +40,11 @@
      "enter": "pop",
      "enter_at": 0.2
     }
-   ]
+   ],
+   "animation": "Open with a delivery truck rolling toward a heavily guarded gate. Cut to prisoners watching from behind bars."
   },
   {
-   "say": "The Maze prison in Northern Ireland held prisoners from the Irish Republican Army, and it was built so nobody could get out.",
+   "say": "In 1983, the Maze prison in Northern Ireland held members of the Irish Republican Army.",
    "bg": "cell_block",
    "chars": [
     {
@@ -52,10 +53,11 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ]
+   ],
+   "animation": "Show an exterior establishing shot, a simple diagram of the cell block, and a quick, non-graphic takeover. Avoid instruction-level security detail."
   },
   {
-   "say": "But in 1983, prisoners managed to get six pistols smuggled inside.",
+   "say": "Six pistols had been smuggled into the prison.",
    "bg": "cell",
    "chars": [
     {
@@ -66,10 +68,11 @@
     }
    ],
    "stamp": "SMUGGLED",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Show an exterior establishing shot, a simple diagram of the cell block, and a quick, non-graphic takeover. Avoid instruction-level security detail."
   },
   {
-   "say": "So one afternoon, they used them to take over their entire cell block and the guards inside it.",
+   "say": "One afternoon, inmates used them to seize control of their cell block and overpower the guards.",
    "bg": "corridor",
    "chars": [
     {
@@ -86,10 +89,11 @@
      "mood": "angry",
      "pose": "point"
     }
-   ]
+   ],
+   "animation": "Show an exterior establishing shot, a simple diagram of the cell block, and a quick, non-graphic takeover. Avoid instruction-level security detail."
   },
   {
-   "say": "Then they waited for the food delivery truck, took it over, and drove it toward the main gate.",
+   "say": "Then they waited for the delivery vehicle. When the food truck arrived, the prisoners took control of it and drove toward the main gate.",
    "bg": "street_night",
    "chars": [
     {
@@ -98,10 +102,11 @@
      "mood": "sly",
      "pose": "point"
     }
-   ]
+   ],
+   "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
   },
   {
-   "say": "At the gate, guards realized what was happening. So the prisoners jumped out and ran for the fences.",
+   "say": "For a moment, it looked as if they might simply drive out. But the guards realized something was wrong. Prisoners jumped from the truck and ran toward the fences.",
    "bg": "yard",
    "shake": true,
    "stamp": "BREAKOUT",
@@ -121,12 +126,15 @@
      "mood": "shock",
      "eyes": "wide"
     }
-   ]
+   ],
+   "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
   },
   {
-   "say": "About half were caught within days, but the rest got away. It became the biggest prison escape in British history.",
+   "say": "About half were caught within days; the others escaped. It became the largest prison break in British history.",
    "bg": "black",
-   "title": "19 GOT AWAY"
+   "title": "19 GOT AWAY",
+   "animation": "Show alarms and running silhouettes, then a simple split graphic showing those recaptured and those who got away. End with the empty food truck."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

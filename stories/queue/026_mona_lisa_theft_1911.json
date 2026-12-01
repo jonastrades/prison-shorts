@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a museum worker walked out with the Mona Lisa, and accidentally made it the most famous painting in the world.",
+   "say": "One man stole the Mona Lisa by walking out of the Louvre with it hidden under his clothes. The theft helped turn the painting into a worldwide obsession.",
    "bg": "office",
    "title": "STOLEN",
    "props": [
@@ -26,10 +26,11 @@
      "scale": 0.8,
      "wobble": 6
     }
-   ]
+   ],
+   "animation": "Open on the Mona Lisa disappearing from a gallery wall, followed by crowds and headlines."
   },
   {
-   "say": "In 1911, a worker named Vincenzo Peruggia hid overnight in a closet at the Louvre in Paris.",
+   "say": "In 1911, former museum worker Vincenzo Peruggia hid inside the Louvre overnight.",
    "bg": "corridor",
    "chars": [
     {
@@ -37,10 +38,11 @@
      "x": 0.5,
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Show a dark museum corridor, then Peruggia appearing in a white work smock among other staff."
   },
   {
-   "say": "In the morning, he wore the same white smock as the museum staff, so nobody looked twice.",
+   "say": "The next morning, he wore a white smock like the museum staff.",
    "bg": "office",
    "chars": [
     {
@@ -49,10 +51,11 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ]
+   ],
+   "animation": "Show a dark museum corridor, then Peruggia appearing in a white work smock among other staff."
   },
   {
-   "say": "He took the painting off the wall, hid it under his smock, and walked out.",
+   "say": "He removed the painting from the wall, concealed it under his smock, and walked outside.",
    "bg": "street_night",
    "chars": [
     {
@@ -63,10 +66,11 @@
     }
    ],
    "stamp": "WALKED OUT",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Show the empty wall unnoticed, a clock advancing a day, then detectives studying a growing list of leads."
   },
   {
-   "say": "Nobody noticed it was gone for a whole day. Police even questioned the painter Pablo Picasso.",
+   "say": "Remarkably, the museum didn\u2019t realize it was missing for a full day. Police even questioned Pablo Picasso during the investigation.",
    "bg": "office",
    "chars": [
     {
@@ -76,7 +80,8 @@
      "eyes": "wide",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show the empty wall unnoticed, a clock advancing a day, then detectives studying a growing list of leads."
   },
   {
    "say": "Two years later, Peruggia tried to sell the painting to an art dealer in Italy.",
@@ -94,12 +99,15 @@
      "mood": "shock",
      "eyes": "wide"
     }
-   ]
+   ],
+   "animation": "Show a meeting with an Italian art dealer, a police phone call, then the painting returning to a crowded gallery."
   },
   {
-   "say": "The dealer called the police. The Mona Lisa went home, more famous than ever.",
+   "say": "The dealer contacted police, and the Mona Lisa returned to Paris. By then, news of the theft had made it even more famous.",
    "bg": "black",
-   "title": "FOUND"
+   "title": "FOUND",
+   "animation": "Show a meeting with an Italian art dealer, a police phone call, then the painting returning to a crowded gallery."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

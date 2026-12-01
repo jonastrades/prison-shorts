@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how one man escaped four Japanese prisons, once by using miso soup to rust his door.",
+   "say": "A Japanese prisoner escaped four times. On one occasion, his most unlikely escape tool was something served with dinner: miso soup.",
    "bg": "cell",
    "title": "4 PRISONS",
    "chars": [
@@ -25,10 +25,11 @@
      "mood": "sly",
      "enter": "pop"
     }
-   ]
+   ],
+   "animation": "Open with a bowl of miso soup beside a locked prison door, then show the door swinging open."
   },
   {
-   "say": "In 1936, Yoshie Shiratori picked the lock of his cell with a piece of wire, and escaped.",
+   "say": "In 1936, Yoshie Shiratori escaped his first prison after picking a cell lock with wire.",
    "bg": "cell",
    "props": [
     {
@@ -40,10 +41,11 @@
     }
    ],
    "stamp": "ESCAPE 1",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Show two fast, simplified escape vignettes separated by calendar flips."
   },
   {
-   "say": "At his next prison, he climbed the walls and got out through a skylight.",
+   "say": "At another prison, he climbed a wall and got out through a skylight.",
    "bg": "cell",
    "chars": [
     {
@@ -52,10 +54,11 @@
      "mood": "sly",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show two fast, simplified escape vignettes separated by calendar flips."
   },
   {
-   "say": "So they sent him to the coldest prison in Japan, with special handcuffs.",
+   "say": "Authorities then sent him to an extremely cold prison, where they used special restraints.",
    "bg": "cell_block",
    "chars": [
     {
@@ -64,10 +67,11 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ]
+   ],
+   "animation": "Show the snowy prison exterior, Shiratori observing the door, a soup bowl, and a time-lapse of rust spreading. Avoid procedural close-up details."
   },
   {
-   "say": "Every day, he spat miso soup onto the bolts of his door until the salt made them rust.",
+   "say": "But Shiratori noticed the bolts on his door. Every day, he put salty miso soup on them until they corroded.",
    "bg": "cell",
    "chars": [
     {
@@ -76,10 +80,11 @@
      "mood": "sly"
     }
    ],
-   "title": "MISO"
+   "title": "MISO",
+   "animation": "Show the snowy prison exterior, Shiratori observing the door, a soup bowl, and a time-lapse of rust spreading. Avoid procedural close-up details."
   },
   {
-   "say": "Then he dislocated his shoulders and slid out through the small food hatch.",
+   "say": "Then he slipped out through the narrow food hatch.",
    "bg": "corridor",
    "chars": [
     {
@@ -90,12 +95,15 @@
     }
    ],
    "stamp": "ESCAPE 3",
-   "stamp_at": 0.6
+   "stamp_at": 0.6,
+   "animation": "Show a symbolic silhouette squeezing through the hatch, then a quiet meeting with an officer offering a cigarette. End with Shiratori surrendering."
   },
   {
-   "say": "After his fourth escape, a police officer offered him a cigarette. He was so touched, he turned himself in.",
+   "say": "After his fourth escape, a police officer offered him a cigarette, and Shiratori reportedly turned himself in. Four escapes, and a surprising moment of kindness helped bring them to an end.",
    "bg": "black",
-   "title": "KINDNESS"
+   "title": "KINDNESS",
+   "animation": "Show a symbolic silhouette squeezing through the hatch, then a quiet meeting with an officer offering a cigarette. End with Shiratori surrendering."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how thieves robbed the most famous museum on Earth in seven minutes, and dropped a crown on the way out.",
+   "say": "Thieves stole priceless French jewels from the Louvre in minutes. But during their getaway, they dropped something you\u2019d think would be impossible to lose: an empress\u2019s crown.",
    "bg": "office",
    "title": "LOUVRE",
    "chars": [
@@ -25,28 +25,11 @@
      "mood": "sly",
      "enter": "pop"
     }
-   ]
+   ],
+   "animation": "Open on an ornate crown lying on a sidewalk, then cut to the Louvre exterior."
   },
   {
-   "say": "In 2025, in Paris, the Louvre had just opened for the morning.",
-   "bg": "street_night",
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.3,
-     "mood": "neutral"
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.7,
-     "skin": 1,
-     "facing": "left",
-     "mood": "neutral"
-    }
-   ]
-  },
-  {
-   "say": "Outside, a truck with a furniture lift raised two men up to a window.",
+   "say": "In 2025, just after the Paris museum opened, a truck with a furniture lift pulled up outside. Two men rode the lift toward an upper window.",
    "bg": "roof",
    "chars": [
     {
@@ -55,10 +38,11 @@
      "mood": "sly",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show a museum exterior and a furniture lift rising toward a window, framed as a broad news-style reconstruction rather than detailed tactics."
   },
   {
-   "say": "They cut through the glass and went straight for the French crown jewels.",
+   "say": "They broke through the glass and headed straight for a display of French crown jewels.",
    "bg": "vault",
    "shake": true,
    "props": [
@@ -69,10 +53,11 @@
      "scale": 0.8,
      "wobble": 6
     }
-   ]
+   ],
+   "animation": "Show a wide interior, shattered display, jewel silhouettes, and scooters pulling away."
   },
   {
-   "say": "They grabbed necklaces, earrings and a tiara worth eighty-eight million euros.",
+   "say": "They escaped with necklaces, earrings, and a tiara valued at about eighty-eight million euros, then sped away on scooters.",
    "bg": "vault",
    "props": [
     {
@@ -90,24 +75,11 @@
      "wobble": 6
     }
    ],
-   "title": "\u20ac88,000,000"
+   "title": "\u20ac88,000,000",
+   "animation": "Show a wide interior, shattered display, jewel silhouettes, and scooters pulling away."
   },
   {
-   "say": "Then they rode away on scooters.",
-   "bg": "street_night",
-   "chars": [
-    {
-     "outfit": "thief",
-     "x": 0.5,
-     "mood": "sly",
-     "walk": 0.4
-    }
-   ],
-   "stamp": "7 MINUTES",
-   "stamp_at": 0.5
-  },
-  {
-   "say": "But in their rush, they dropped an empress's crown on the ground outside.",
+   "say": "But in the rush, they dropped an empress\u2019s crown outside. The extraordinary theft lasted only minutes, and the crown left on the ground became one of its most unforgettable images.",
    "bg": "street_night",
    "props": [
     {
@@ -118,7 +90,9 @@
      "wobble": 6
     }
    ],
-   "title": "DROPPED"
+   "title": "DROPPED",
+   "animation": "Return to the crown on the pavement as museum guards arrive and look down in disbelief."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }

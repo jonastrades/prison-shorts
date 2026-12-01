@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This is how a prisoner escaped by helicopter, got caught, and then escaped the same prison by helicopter again.",
+   "say": "Imagine watching a helicopter fly into a maximum-security prison and carry a prisoner away. Now imagine it happening at the same prison again.",
    "bg": "yard",
    "title": "TWICE",
    "props": [
@@ -25,10 +25,11 @@
      "scale": 0.8,
      "wobble": 6
     }
-   ]
+   ],
+   "animation": "Open with a helicopter shadow passing over the prison yard. Flash briefly to a second identical helicopter shadow."
   },
   {
-   "say": "In 2006, Vassilis Paleokostas was locked in the toughest prison in Greece.",
+   "say": "In 2006, Vassilis Paleokostas was being held in a prison in Greece.",
    "bg": "cell_block",
    "chars": [
     {
@@ -36,10 +37,11 @@
      "x": 0.5,
      "mood": "sly"
     }
-   ]
+   ],
+   "animation": "Show the prison exterior, guards looking up, a ladder dropping, and the helicopter lifting off with Paleokostas."
   },
   {
-   "say": "A helicopter swooped down over the yard, he grabbed a rope ladder, and it flew him away.",
+   "say": "A helicopter swooped over the yard, lowered a rope ladder, and carried him away.",
    "bg": "yard",
    "shake": true,
    "props": [
@@ -58,10 +60,11 @@
      "mood": "sly",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Show the prison exterior, guards looking up, a ladder dropping, and the helicopter lifting off with Paleokostas."
   },
   {
-   "say": "Two years later he was caught, and sent back to the very same prison.",
+   "say": "Two years later, police recaptured him and returned him to the very same prison. Security was tightened. Surely they wouldn\u2019t let him escape the same way twice.",
    "bg": "cell",
    "chars": [
     {
@@ -76,10 +79,11 @@
      "facing": "left",
      "mood": "worried"
     }
-   ]
+   ],
+   "animation": "Show a calendar flipping two years, Paleokostas being escorted back, and guards watching the sky with increased attention."
   },
   {
-   "say": "Guards tightened security. But in 2009, they heard helicopter blades over the yard again.",
+   "say": "Then, in 2009, the guards heard helicopter blades overhead again. Same prison. Same escape partner. Another helicopter.",
    "bg": "yard",
    "props": [
     {
@@ -98,10 +102,11 @@
      "eyes": "wide",
      "pose": "up"
     }
-   ]
+   ],
+   "animation": "Pause on the guards\u2019 reactions, then reveal the helicopter returning and carry the escapee beyond the prison walls. End with the two escapes side by side."
   },
   {
-   "say": "Same prison, same partner, same trick. And once again, it worked.",
+   "say": "And once again, Paleokostas got away.",
    "bg": "yard",
    "shake": true,
    "props": [
@@ -114,7 +119,9 @@
     }
    ],
    "stamp": "AGAIN",
-   "stamp_at": 0.5
+   "stamp_at": 0.5,
+   "animation": "Pause on the guards\u2019 reactions, then reveal the helicopter returning and carry the escapee beyond the prison walls. End with the two escapes side by side."
   }
- ]
+ ],
+ "script_by": "Jonas"
 }
