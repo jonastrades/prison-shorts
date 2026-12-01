@@ -626,6 +626,23 @@ def prop_sprite(kind, scale=1.0):
         d.rounded_rectangle([P(130, 230), P(370, 440)], 30 * s, fill=(220, 180, 50), outline=INK, width=lw)
         d.arc([P(170, 60), P(330, 300)], 180, 330, fill=(150, 150, 160), width=30 * s)
         d.ellipse([P(230, 300), P(270, 340)], fill=INK)
+    elif kind == "photo":  # pinned mugshot-style photo, face hidden in shadow
+        d.rectangle([P(60, 40), P(440, 470)], fill=(250, 250, 245), outline=INK, width=lw)
+        d.rectangle([P(95, 75), P(405, 380)], fill=(150, 160, 170))
+        d.ellipse([P(190, 120), P(310, 250)], fill=(40, 40, 48))
+        d.rounded_rectangle([P(140, 250), P(360, 400)], 60 * s, fill=(40, 40, 48))
+        d.rectangle([P(95, 380), P(405, 385)], fill=(150, 160, 170))
+        d.ellipse([P(235, 20), P(265, 50)], fill=(220, 40, 40))
+    elif kind == "moneybag":
+        d.ellipse([P(90, 170), P(410, 470)], fill=(190, 160, 110), outline=INK, width=lw)
+        d.polygon([P(190, 180), P(310, 180), P(340, 90), P(160, 90)], fill=(190, 160, 110), outline=INK)
+        d.line([P(180, 175), P(320, 175)], fill=INK, width=10 * s)
+        d.text(P(250, 330), "$", font=font(F_HEAVY, 170 * s), fill=(60, 110, 50), anchor="mm")
+    elif kind == "suitcase":
+        d.rounded_rectangle([P(50, 160), P(450, 440)], 30 * s, fill=(110, 70, 45), outline=INK, width=lw)
+        d.rounded_rectangle([P(190, 100), P(310, 170)], 20 * s, outline=INK, width=14 * s)
+        for x in (140, 360):
+            d.rectangle([P(x - 12, 160), P(x + 12, 440)], fill=(80, 50, 30))
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -983,6 +1000,23 @@ def background(kind):
         d.rectangle([w * 0.44, h * 0.14, w * 0.56, h * 0.86], fill=(40, 34, 30), outline=INK, width=6 * SS)
         d.rectangle([w * 0.44, h * 0.08, w * 0.56, h * 0.14], fill=(140, 70, 50), outline=INK, width=6 * SS)
         d.rectangle([0, h * 0.86, w, h], fill=(50, 50, 56))
+        return down(im)
+    if kind == "airport_night":  # cargo building with a plane tail and runway lights
+        im = vgrad(w, h, (14, 18, 40), (44, 50, 84))
+        d = ImageDraw.Draw(im)
+        _stars(d, w, h, 70, 17)
+        d.polygon([(w * 0.62, h * 0.50), (w * 0.74, h * 0.24), (w * 0.82, h * 0.24), (w * 0.80, h * 0.50)], fill=(230, 230, 235), outline=INK)
+        d.rectangle([w * 0.74, h * 0.30, w * 0.81, h * 0.34], fill=(40, 70, 160))
+        d.rectangle([w * 0.06, h * 0.44, w * 0.70, h * 0.80], fill=(150, 150, 140), outline=INK, width=8 * SS)
+        d.rectangle([w * 0.06, h * 0.44, w * 0.70, h * 0.50], fill=(110, 110, 104), outline=INK, width=6 * SS)
+        d.text((w * 0.38, h * 0.47), "CARGO", font=font(F_HEAVY, 70 * SS), fill=(250, 250, 240), anchor="mm")
+        for x in (0.12, 0.30, 0.48):
+            d.rectangle([w * x, h * 0.58, w * (x + 0.14), h * 0.80], fill=(100, 104, 110), outline=INK, width=6 * SS)
+            for y in np.linspace(h * 0.60, h * 0.78, 6):
+                d.line([w * x, y, w * (x + 0.14), y], fill=(80, 84, 90), width=4 * SS)
+        d.rectangle([0, h * 0.80, w, h], fill=(50, 50, 56))
+        for x in np.linspace(0, w, 14):
+            d.ellipse([x - 8 * SS, h * 0.88 - 8 * SS, x + 8 * SS, h * 0.88 + 8 * SS], fill=(255, 210, 80))
         return down(im)
     if kind == "shower":
         im = Image.new("RGB", (w, h), (200, 214, 214))
