@@ -15,118 +15,890 @@
  ],
  "scenes": [
   {
-   "say": "After a year of secret digging, prisoners finally reached the end of their escape tunnel. Then they realized it stopped in the wrong place.",
-   "bg": "tunnel",
-   "title": "ONLY 3",
-   "zoom": 0.15,
+   "say": "After a year of secret digging, prisoners finally reached the end of their escape tunnel.",
+   "bg": "camp_night",
+   "front": [
+    [
+     0.55,
+     0.838,
+     0.72,
+     1.3,
+     [
+      214,
+      186,
+      112
+     ],
+     0
+    ]
+   ],
+   "props": [
+    {
+     "kind": "hole",
+     "x": 0.63,
+     "y": 0.845,
+     "scale": 0.55,
+     "at": 0,
+     "wobble": 0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "skin": 0,
+     "hair": "short",
+     "hair_color": [
+      90,
+      70,
+      40
+     ],
+     "scale": 0.9,
+     "mood": "sly",
+     "path": [
+      [
+       0,
+       0.63,
+       1.32
+      ],
+      [
+       0.6,
+       0.63,
+       1.12
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.7,
+     0.63,
+     0.78
+    ],
+    [
+     1,
+     1.7,
+     0.63,
+     0.78
+    ]
+   ],
    "animation": "Open inside a tunnel as a prisoner peeks out and freezes. Pull back to reveal the nearby guard tower."
   },
   {
-   "say": "It was 1944. The Nazi prison camp sat on soft yellow sand. Tunnels could collapse, and the guards could spot the sand on anyone\u2019s clothes.",
-   "bg": "yard",
+   "say": "Then they realized it stopped in the wrong place.",
+   "bg": "camp_night",
+   "front": [
+    [
+     0.55,
+     0.838,
+     0.72,
+     1.3,
+     [
+      214,
+      186,
+      112
+     ],
+     0
+    ]
+   ],
+   "props": [
+    {
+     "kind": "hole",
+     "x": 0.63,
+     "y": 0.845,
+     "scale": 0.55,
+     "at": 0,
+     "wobble": 0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "searchlight": {
+    "origin": [
+     0.66,
+     0.626
+    ],
+    "ang": [
+     [
+      0,
+      200
+     ],
+     [
+      1,
+      160
+     ]
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "skin": 0,
+     "hair": "short",
+     "hair_color": [
+      90,
+      70,
+      40
+     ],
+     "y": 1.12,
+     "scale": 0.9,
+     "mood": "shock",
+     "eyes": "wide",
+     "freeze": [
+      [
+       0.15,
+       1.0
+      ]
+     ],
+     "alert": [
+      [
+       0.15,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.7,
+     0.63,
+     0.78
+    ],
+    [
+     0.25,
+     1.7,
+     0.63,
+     0.78
+    ],
+    [
+     0.75,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "animation": "Open inside a tunnel as a prisoner peeks out and freezes. Pull back to reveal the nearby guard tower."
+  },
+  {
+   "say": "It was 1944. The Nazi prison camp sat on soft yellow sand.",
+   "bg": "camp_night",
+   "stamp": "1944",
+   "stamp_at": 0.15,
    "chars": [
     {
      "outfit": "guard",
+     "x": 0.4,
+     "scale": 0.75,
+     "mood": "neutral",
+     "facing": "right",
+     "path": [
+      [
+       0,
+       0.25
+      ],
+      [
+       1,
+       0.45
+      ]
+     ]
+    }
+   ],
+   "animation": "Show unstable sand falling from tunnel walls. Cut to trouser bags releasing small streams of yellow sand as prisoners walk and casually kick it into the ground."
+  },
+  {
+   "say": "Tunnels could collapse, and the guards could spot the sand on anyone\u2019s clothes.",
+   "bg": "tunnel",
+   "shake": true,
+   "shake_len": 0.6,
+   "props": [
+    {
+     "kind": "dirt",
+     "x": 0.3,
+     "y": 0.2,
+     "scale": 0.5,
+     "at": 0,
+     "path": [
+      [
+       0,
+       0.3,
+       0.05
+      ],
+      [
+       0.35,
+       0.3,
+       0.75
+      ]
+     ]
+    },
+    {
+     "kind": "dirt",
+     "x": 0.6,
+     "y": 0.2,
+     "scale": 0.4,
+     "at": 0,
+     "path": [
+      [
+       0.1,
+       0.6,
+       0.05
+      ],
+      [
+       0.45,
+       0.6,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
      "x": 0.5,
+     "skin": 0,
+     "hair": "short",
+     "hair_color": [
+      90,
+      70,
+      40
+     ],
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "cover",
+     "freeze": [
+      [
+       0.0,
+       0.5
+      ]
+     ],
+     "react": [
+      [
+       0.55,
+       "worried",
+       "open",
+       "down"
+      ]
+     ]
+    },
+    {
+     "outfit": "guard",
+     "x": 1.3,
      "mood": "sly",
-     "pose": "hips"
+     "pose": "point",
+     "facing": "left",
+     "path": [
+      [
+       0.5,
+       1.3
+      ],
+      [
+       0.75,
+       0.82
+      ]
+     ],
+     "alert": [
+      [
+       0.75,
+       0.95
+      ]
+     ]
     }
    ],
    "animation": "Show unstable sand falling from tunnel walls. Cut to trouser bags releasing small streams of yellow sand as prisoners walk and casually kick it into the ground."
   },
   {
    "say": "So prisoners hid dirt in little bags inside their trousers and scattered it while walking around the yard.",
-   "bg": "yard",
+   "bg": "camp_night",
    "chars": [
     {
-     "outfit": "prisoner",
+     "outfit": "civilian",
+     "x": 0.1,
+     "skin": 0,
+     "hair": "short",
+     "hair_color": [
+      90,
+      70,
+      40
+     ],
+     "mood": "sly",
+     "sand": true,
+     "scale": 0.75,
+     "path": [
+      [
+       0,
+       0.05
+      ],
+      [
+       1,
+       0.4
+      ]
+     ]
+    },
+    {
+     "outfit": "civilian",
      "x": 0.25,
-     "walk": 0.3,
+     "skin": 1,
      "hair": "slick",
-     "mood": "sly"
+     "hair_color": [
+      40,
+      30,
+      20
+     ],
+     "mood": "sly",
+     "sand": true,
+     "scale": 0.75,
+     "path": [
+      [
+       0,
+       -0.1
+      ],
+      [
+       1,
+       0.25
+      ]
+     ]
     },
     {
      "outfit": "guard",
-     "x": 0.8,
+     "x": 0.72,
+     "scale": 0.75,
+     "mood": "neutral",
      "facing": "left",
-     "mood": "neutral"
+     "react": [
+      [
+       0.5,
+       "neutral",
+       "closed",
+       "down"
+      ]
+     ]
     }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.4,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     1.4,
+     0.3,
+     0.72
+    ],
+    [
+     1,
+     1.4,
+     0.3,
+     0.72
+    ]
    ],
    "animation": "Show unstable sand falling from tunnel walls. Cut to trouser bags releasing small streams of yellow sand as prisoners walk and casually kick it into the ground."
   },
   {
-   "say": "About six hundred men worked on the tunnel. But when it finally broke through, the exit didn\u2019t reach the trees. It opened dangerously close to a guard tower.",
-   "bg": "roof",
-   "searchlight": true,
+   "say": "About six hundred men worked on the tunnel.",
+   "bg": "earth_camp",
+   "bore": {
+    "x0": 0.18,
+    "y": 0.42,
+    "x1": 0.6,
+    "until": 0.95,
+    "h": 0.04
+   },
+   "front": [
+    [
+     0.16,
+     0.27,
+     0.2,
+     0.43,
+     [
+      40,
+      28,
+      20
+     ],
+     0
+    ]
+   ],
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.82,
+     "y": 0.18,
+     "scale": 0.45,
+     "at": 0,
+     "text_keys": [
+      [
+       0,
+       "APR 43"
+      ],
+      [
+       0.2,
+       "JUN 43"
+      ],
+      [
+       0.4,
+       "SEP 43"
+      ],
+      [
+       0.6,
+       "DEC 43"
+      ],
+      [
+       0.8,
+       "MAR 44"
+      ]
+     ]
+    }
+   ],
    "chars": [
     {
-     "outfit": "prisoner",
-     "x": 0.3,
-     "mood": "worried",
-     "eyes": "wide",
-     "pose": "up"
+     "outfit": "civilian",
+     "x": 0.2,
+     "scale": 0.3,
+     "y": 0.45,
+     "mood": "angry",
+     "dig": true,
+     "follow_bore": true
     }
+   ],
+   "stamp": "600 MEN",
+   "stamp_at": 0.55,
+   "animation": "Show months turning on a calendar, the tunnel slowly growing on a simple side-view diagram, then a reveal of how short the tunnel ends."
+  },
+  {
+   "say": "But when it finally broke through, the exit didn\u2019t reach the trees. It opened dangerously close to a guard tower.",
+   "bg": "earth_camp",
+   "bore": {
+    "x0": 0.18,
+    "y": 0.42,
+    "x1": 0.62,
+    "until": 0.0,
+    "h": 0.04
+   },
+   "front": [
+    [
+     0.16,
+     0.27,
+     0.2,
+     0.43,
+     [
+      40,
+      28,
+      20
+     ],
+     0
+    ],
+    [
+     0.6,
+     0.27,
+     0.64,
+     0.43,
+     [
+      40,
+      28,
+      20
+     ],
+     0
+    ]
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.35,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     1.5,
+     0.7,
+     0.35
+    ],
+    [
+     1,
+     1.5,
+     0.7,
+     0.35
+    ]
+   ],
+   "stamp": "TOO SHORT",
+   "stamp_at": 0.75,
+   "animation": "Show months turning on a calendar, the tunnel slowly growing on a simple side-view diagram, then a reveal of how short the tunnel ends."
+  },
+  {
+   "say": "With everything ready, they chose to go anyway.",
+   "bg": "camp_night",
+   "front": [
+    [
+     0.55,
+     0.838,
+     0.72,
+     1.3,
+     [
+      214,
+      186,
+      112
+     ],
+     0
+    ]
+   ],
+   "props": [
+    {
+     "kind": "hole",
+     "x": 0.63,
+     "y": 0.845,
+     "scale": 0.55,
+     "at": 0,
+     "wobble": 0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "searchlight": {
+    "origin": [
+     0.66,
+     0.626
+    ],
+    "ang": [
+     [
+      0,
+      120
+     ],
+     [
+      1,
+      150
+     ]
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "skin": 0,
+     "hair": "short",
+     "hair_color": [
+      90,
+      70,
+      40
+     ],
+     "y": 1.12,
+     "scale": 0.9,
+     "mood": "angry"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.35,
+     0.6,
+     0.65
+    ],
+    [
+     1,
+     1.35,
+     0.6,
+     0.65
+    ]
    ],
    "animation": "Show months turning on a calendar, the tunnel slowly growing on a simple side-view diagram, then a reveal of how short the tunnel ends."
   },
   {
-   "say": "With everything ready, they chose to go anyway. One by one, seventy-six men crawled out. Then a guard spotted the next prisoner, and the alarm sounded.",
-   "bg": "yard",
+   "say": "One by one, seventy-six men crawled out.",
+   "bg": "camp_night",
+   "props": [
+    {
+     "kind": "hole",
+     "x": 0.63,
+     "y": 0.845,
+     "scale": 0.55,
+     "at": 0,
+     "wobble": 0,
+     "bob": 0,
+     "layer": "back"
+    }
+   ],
+   "searchlight": {
+    "origin": [
+     0.66,
+     0.626
+    ],
+    "ang": [
+     [
+      0,
+      110
+     ],
+     [
+      1,
+      125
+     ]
+    ]
+   },
    "chars": [
     {
-     "outfit": "guard",
-     "x": 0.7,
-     "facing": "left",
-     "mood": "shock",
-     "eyes": "wide",
-     "pose": "point"
+     "outfit": "civilian",
+     "x": 0.63,
+     "silhouette": true,
+     "scale": 0.8,
+     "show_at": 0.0,
+     "path": [
+      [
+       0.0,
+       0.63
+      ],
+      [
+       0.35,
+       1.15
+      ]
+     ]
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "silhouette": true,
+     "scale": 0.8,
+     "show_at": 0.18,
+     "path": [
+      [
+       0.18,
+       0.63
+      ],
+      [
+       0.53,
+       1.15
+      ]
+     ]
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "silhouette": true,
+     "scale": 0.8,
+     "show_at": 0.36,
+     "path": [
+      [
+       0.36,
+       0.63
+      ],
+      [
+       0.71,
+       1.15
+      ]
+     ]
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "silhouette": true,
+     "scale": 0.8,
+     "show_at": 0.54,
+     "path": [
+      [
+       0.54,
+       0.63
+      ],
+      [
+       0.89,
+       1.15
+      ]
+     ]
     }
+   ],
+   "stamp": "76 OUT",
+   "stamp_at": 0.7,
+   "animation": "Show months turning on a calendar, the tunnel slowly growing on a simple side-view diagram, then a reveal of how short the tunnel ends."
+  },
+  {
+   "say": "Then a guard spotted the next prisoner, and the alarm sounded.",
+   "bg": "camp_night",
+   "front": [
+    [
+     0.55,
+     0.838,
+     0.72,
+     1.3,
+     [
+      214,
+      186,
+      112
+     ],
+     0
+    ]
+   ],
+   "props": [
+    {
+     "kind": "hole",
+     "x": 0.63,
+     "y": 0.845,
+     "scale": 0.55,
+     "at": 0,
+     "wobble": 0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "searchlight": {
+    "origin": [
+     0.66,
+     0.626
+    ],
+    "ang": [
+     [
+      0,
+      120
+     ],
+     [
+      0.35,
+      108
+     ],
+     [
+      1,
+      108
+     ]
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "silhouette": true,
+     "y": 1.1,
+     "scale": 0.85,
+     "freeze": [
+      [
+       0.35,
+       1.0
+      ]
+     ],
+     "alert": [
+      [
+       0.35,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "alarm": [
+    0.55,
+    1.0
+   ],
+   "shake": false,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.3,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.45,
+     1.4,
+     0.63,
+     0.7
+    ],
+    [
+     1,
+     1.4,
+     0.63,
+     0.7
+    ]
    ],
    "animation": "Show months turning on a calendar, the tunnel slowly growing on a simple side-view diagram, then a reveal of how short the tunnel ends."
   },
   {
    "say": "Seventy-three were caught, and fifty were executed on Hitler\u2019s orders.",
-   "bg": "office",
+   "bg": "black",
    "stamp": "73 CAUGHT",
-   "stamp_at": 0.4,
+   "stamp_at": 0.2,
    "animation": "Show silhouettes exiting in sequence. A searchlight swings onto the next man, an alarm flashes, and a restrained map/count graphic shows 76 escaped and 3 reached safety. Avoid depicting executions."
   },
   {
    "say": "Only three reached freedom. After all that work, the tunnel was just a few meters too short.",
-   "bg": "street_night",
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.25,
-     "hair": "short",
-     "hair_color": [
-      220,
-      190,
-      120
+   "bg": "earth_camp",
+   "bore": {
+    "x0": 0.18,
+    "y": 0.42,
+    "x1": 0.62,
+    "until": 0.0,
+    "h": 0.04
+   },
+   "front": [
+    [
+     0.16,
+     0.27,
+     0.2,
+     0.43,
+     [
+      40,
+      28,
+      20
      ],
-     "mood": "happy",
-     "enter": "pop",
-     "enter_at": 0.2
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.5,
-     "hair": "slick",
-     "mood": "happy",
-     "enter": "pop",
-     "enter_at": 0.4
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.75,
-     "hair": "curly",
-     "mood": "happy",
-     "enter": "pop",
-     "enter_at": 0.75
-    }
+     0
+    ],
+    [
+     0.6,
+     0.27,
+     0.64,
+     0.43,
+     [
+      40,
+      28,
+      20
+     ],
+     0
+    ]
+   ],
+   "stamp": "3 FREE",
+   "stamp_at": 0.15,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.6,
+     0.72,
+     0.3
+    ]
    ],
    "animation": "Show silhouettes exiting in sequence. A searchlight swings onto the next man, an alarm flashes, and a restrained map/count graphic shows 76 escaped and 3 reached safety. Avoid depicting executions."
   }
  ],
- "script_by": "Jonas"
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
 }

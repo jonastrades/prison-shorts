@@ -359,6 +359,18 @@ def prop_sprite(kind, scale=1.0):
         d.rectangle([P(50, 120), P(450, 390)], fill=(245, 238, 220), outline=INK, width=lw)
         d.line([P(50, 120), P(250, 270), P(450, 120)], fill=INK, width=6 * s)
         d.rectangle([P(370, 140), P(430, 200)], fill=(200, 60, 50), outline=INK, width=4 * s)
+    elif kind == "calendar":
+        d.rectangle([P(70, 70), P(430, 450)], fill=(250, 248, 240), outline=INK, width=lw)
+        d.rectangle([P(70, 70), P(430, 170)], fill=(200, 50, 50), outline=INK, width=lw)
+        for x in (150, 350):
+            d.rounded_rectangle([P(x - 14, 40), P(x + 14, 110)], 8 * s, fill=(90, 90, 100), outline=INK, width=4 * s)
+    elif kind == "tower":  # guard tower
+        d.rectangle([P(170, 160), P(330, 470)], fill=(110, 80, 55), outline=INK, width=lw)
+        for y in range(200, 470, 70):
+            d.line([P(170, y), P(330, y + 60)], fill=INK, width=5 * s)
+        d.rectangle([P(120, 70), P(380, 170)], fill=(130, 96, 66), outline=INK, width=lw)
+        d.polygon([P(100, 75), P(250, 10), P(400, 75)], fill=(80, 60, 44), outline=INK)
+        d.rectangle([P(150, 95), P(350, 145)], fill=(40, 44, 70))
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -626,6 +638,48 @@ def background(kind):
         d.polygon([(w * 0.72, gy - 170 * SS), (w * 0.85, gy - 280 * SS), (w * 0.98, gy - 170 * SS)], fill=(150, 60, 50), outline=INK)
         d.rectangle([w * 0.83, gy - 100 * SS, w * 0.87, gy], fill=(90, 60, 40), outline=INK, width=4 * SS)
         return down(im)
+    if kind in ("camp_night", "earth_camp"):  # WW2 camp: huts left, wire fence + tower, trees right
+        under = kind == "earth_camp"
+        im = Image.new("RGB", (w, h), (120, 84, 52))
+        d = ImageDraw.Draw(im)
+        gy = int(h * (0.30 if under else 0.80))
+        sky = vgrad(w, gy, (14, 18, 44), (40, 48, 86))
+        im.paste(sky, (0, 0))
+        _stars(d, w, gy, 80, seed=12)
+        d.rectangle([0, gy, w, h], fill=(214, 186, 112))  # sandy ground
+        if under:
+            for c1, y0 in (((198, 168, 96), 0.40), ((182, 150, 84), 0.58), ((166, 136, 74), 0.78)):
+                d.rectangle([0, h * y0, w, h], fill=c1)
+            rng = random.Random(5)
+            for _ in range(160):
+                x, y, r = rng.randrange(w), rng.randrange(gy + 30 * SS, h), rng.randrange(3, 10) * SS
+                d.ellipse([x - r, y - r, x + r, y + r], fill=(230, 205, 140))
+        # huts (left)
+        for hx in (0.02, 0.22):
+            d.rectangle([w * hx, gy - 170 * SS, w * (hx + 0.17), gy], fill=(92, 76, 60), outline=INK, width=6 * SS)
+            d.polygon([(w * (hx - 0.01), gy - 170 * SS), (w * (hx + 0.085), gy - 240 * SS), (w * (hx + 0.18), gy - 170 * SS)],
+                      fill=(60, 50, 42), outline=INK)
+            d.rectangle([w * (hx + 0.05), gy - 120 * SS, w * (hx + 0.11), gy - 80 * SS], fill=(240, 210, 120), outline=INK, width=4 * SS)
+        # barbed wire fence
+        fx0, fx1 = w * 0.50, w * 0.58
+        for fx in (fx0, fx1):
+            d.line([fx, gy - 230 * SS, fx, gy], fill=(70, 70, 74), width=7 * SS)
+        for k in range(6):
+            yy = gy - 30 * SS - k * 38 * SS
+            d.line([fx0 - 40 * SS, yy, fx1 + 40 * SS, yy], fill=(150, 150, 156), width=3 * SS)
+        for xx in range(int(fx0 - 40 * SS), int(fx1 + 40 * SS), 26 * SS):
+            d.line([xx, gy - 230 * SS, xx + 14 * SS, gy - 200 * SS], fill=(150, 150, 156), width=3 * SS)
+        # tower just outside the fence
+        tx = w * 0.66
+        d.rectangle([tx - 30 * SS, gy - 330 * SS, tx + 30 * SS, gy], fill=(110, 80, 55), outline=INK, width=5 * SS)
+        d.rectangle([tx - 70 * SS, gy - 420 * SS, tx + 70 * SS, gy - 330 * SS], fill=(130, 96, 66), outline=INK, width=6 * SS)
+        d.polygon([(tx - 85 * SS, gy - 420 * SS), (tx, gy - 470 * SS), (tx + 85 * SS, gy - 420 * SS)], fill=(80, 60, 44), outline=INK)
+        # tree line (right): safety
+        for i, xx in enumerate(np.linspace(w * 0.80, w * 1.02, 4)):
+            th = (300 + 40 * (i % 2)) * SS
+            d.rectangle([xx - 12 * SS, gy - 90 * SS, xx + 12 * SS, gy], fill=(70, 50, 34))
+            d.polygon([(xx - 90 * SS, gy - 70 * SS), (xx, gy - th), (xx + 90 * SS, gy - 70 * SS)], fill=(34, 80, 50), outline=INK)
+        return down(im)
     if kind == "security_room":
         im = Image.new("RGB", (w, h), (46, 52, 64))
         d = ImageDraw.Draw(im)
@@ -736,12 +790,12 @@ def nametag_sprite(text):
 # =====================================================================
 # Effects
 # =====================================================================
-def searchlight_layer(t, origin=(0.80, 0.18)):
+def searchlight_layer(t, origin=(0.80, 0.18), ang_deg=None):
     lw, lh = WORLD[0] // 3, WORLD[1] // 3
     im = Image.new("L", (lw, lh), 0)
     d = ImageDraw.Draw(im)
     ox, oy = lw * origin[0], lh * origin[1]
-    ang = math.radians(180 + 40 * math.sin(t * 0.8) - 25)
+    ang = math.radians(ang_deg if ang_deg is not None else 180 + 40 * math.sin(t * 0.8) - 25)
     sp, L = math.radians(8), lw * 2.2
     d.polygon([(ox, oy), (ox + L * math.cos(ang - sp), oy + L * math.sin(ang - sp)), (ox + L * math.cos(ang + sp), oy + L * math.sin(ang + sp))], fill=110)
     return im.filter(ImageFilter.GaussianBlur(8)).resize(WORLD, Image.BILINEAR)
@@ -942,7 +996,7 @@ def draw_bore(frame, sc, lt, dur, ox, oy):
     b = sc["bore"]
     f = min(1, lt / dur)
     x0, y, x1 = b["x0"], b["y"], b["x1"]
-    k = ease(min(1, f / b.get("until", 0.85)))
+    k = ease(min(1, f / max(0.001, b.get("until", 0.85))))
     xe = x0 + (x1 - x0) * k
     d = ImageDraw.Draw(frame)
     hh = b.get("h", 0.09) * H
@@ -999,6 +1053,12 @@ def _draw_props(frame, props, lt, dur, fdur, t, ox, oy):
             continue
         k = back_out((lt - p.get("at", 0)) / 0.35)
         sp = prop_sprite(p["kind"], p.get("scale", 1.0))
+        if p.get("text_keys"):  # e.g. calendar pages [[frac, "APR 1943"], ...]
+            txt = step(p["text_keys"], fdur)[0]
+            sp = sp.copy()
+            dd = ImageDraw.Draw(sp)
+            fs = int(sp.width * 0.16)
+            dd.text((sp.width / 2, sp.height * 0.6), str(txt), font=font(F_HEAVY, fs), fill=INK, anchor="mm")
         if k < 1:
             sp = sp.resize((max(1, int(sp.width * k)), max(1, int(sp.height * k))), Image.BICUBIC)
         x = ox + p["x"] * W
@@ -1021,7 +1081,13 @@ def draw_scene(sc, t, fi):
     dur = sc["end"] - sc["start"]
     frame = background(sc.get("bg", "black")).convert("RGBA")
     if sc.get("searchlight"):
-        sl = searchlight_layer(t)
+        slo = sc["searchlight"]
+        if isinstance(slo, dict):
+            fd_ = (t - sc["start"]) / max(0.01, sc["end"] - sc["start"])
+            ang_ = keyval(slo["ang"], fd_)[0] if slo.get("ang") else None
+            sl = searchlight_layer(t, tuple(slo["origin"]), ang_)
+        else:
+            sl = searchlight_layer(t)
         frame.alpha_composite(Image.new("RGBA", WORLD, (255, 250, 210, 0)) if False else Image.merge("RGBA", (
             Image.new("L", WORLD, 255), Image.new("L", WORLD, 250), Image.new("L", WORLD, 210), sl)))
     ox = (WORLD[0] - W) // 2
@@ -1042,6 +1108,8 @@ def draw_scene(sc, t, fi):
                 puff(frame, ox + c["x"] * W, oy + c.get("y", 0.82) * H - 250 * c.get("scale", 1.25), k)
             continue
         if lt < c.get("enter_at", 0):
+            continue
+        if fdur < c.get("show_at", 0):
             continue
         mood, eyes, pose, facing = c.get("mood", "neutral"), c.get("eyes", "open"), c.get("pose", "down"), c.get("facing", "right")
         r_ = step(c.get("react"), fdur)  # [[frac, mood, eyes, pose], ...]
@@ -1072,6 +1140,15 @@ def draw_scene(sc, t, fi):
             x = dig_pt[0] - ox + (-70 if facing == "right" else 70)
         if c.get("walk"):
             x += c["walk"] * W * ease(lt / dur)
+        if c.get("silhouette"):
+            a_ = sp.split()[-1]
+            sp = Image.new("RGBA", sp.size, (14, 12, 20, 255))
+            sp.putalpha(a_)
+        if "show_at" in c:
+            ein_s = (fdur - c["show_at"]) * dur
+            if ein_s < 0.35:
+                k = back_out(ein_s / 0.35)
+                sp = sp.resize((max(1, int(sp.width * k)), max(1, int(sp.height * k))), Image.BICUBIC)
         ein = lt - c.get("enter_at", 0)
         if c.get("enter") == "pop" and ein < 0.4:
             k = back_out(ein / 0.4)
@@ -1095,6 +1172,14 @@ def draw_scene(sc, t, fi):
         if any(a <= fdur < b for a, b in c.get("alert", [])):
             ex = prop_sprite("exclaim", 0.5)
             frame.alpha_composite(ex, (int(ox + x - ex.width / 2 + 60), int(fy - ex.height + 40)))
+        if c.get("sand"):  # sand trickling out of trouser bags
+            sd = ImageDraw.Draw(frame)
+            rng_ = random.Random(fi * 7 + ci)
+            for _ in range(26):
+                gx = ox + x + rng_.uniform(-50, 50)
+                gy_ = fy + sp.height * rng_.uniform(0.72, 0.98)
+                r = rng_.uniform(3, 6)
+                sd.ellipse([gx - r, gy_ - r, gx + r, gy_ + r], fill=(236, 200, 110))
         if c.get("dig") and not frozen and dig_pt is None:
             draw_dirt(frame, ox + x + (90 if facing == "right" else -90), fy + sp.height * 0.7, t)
         if c.get("name"):
@@ -1107,6 +1192,10 @@ def draw_scene(sc, t, fi):
     _draw_props(frame, [q for q in props_all if q.get("layer") == "front"], lt, dur, fdur, t, ox, oy)
     if dig_pt is not None and sc.get("dirt", True):
         draw_dirt(frame, dig_pt[0], dig_pt[1], t, 1.2)
+    al = sc.get("alarm")
+    if al and al[0] <= fdur <= al[1]:
+        a_ = int(70 + 60 * math.sin(t * 14))
+        frame.alpha_composite(Image.new("RGBA", WORLD, (220, 20, 20, max(0, a_))))
     # lights out: the room goes dark, a lit doorway shows a shadow (implied, never shown)
     lo = sc.get("lights_out")
     if lo and fdur >= lo.get("at", 0.3):
