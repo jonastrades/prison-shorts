@@ -14,88 +14,929 @@
  ],
  "scenes": [
   {
-   "say": "A lawn company kept hauling dirt away from a house for months. It looked like ordinary business. In reality, the workers were digging into a bank. In 2005, a business selling artificial lawns opened near Brazil\u2019s central bank.",
-   "bg": "office",
-   "chars": [
+   "say": "A lawn company kept hauling dirt away from a house for months.",
+   "bg": "fortaleza_cut",
+   "props": [
     {
-     "outfit": "civilian",
-     "x": 0.35,
-     "mood": "sly"
+     "kind": "lorry",
+     "x": 0.3,
+     "y": 0.37,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "rattle": true,
+     "path": [
+      [
+       0.2,
+       0.22,
+       0.37
+      ],
+      [
+       1.0,
+       1.2,
+       0.37
+      ]
+     ]
     },
     {
-     "outfit": "civilian",
-     "x": 0.65,
-     "skin": 1,
-     "facing": "left",
-     "mood": "sly"
+     "kind": "dirt",
+     "x": 0.27,
+     "y": 0.32499999999999996,
+     "scale": 0.3,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0.2,
+       0.18,
+       0.32499999999999996
+      ],
+      [
+       1.0,
+       1.16,
+       0.32499999999999996
+      ]
+     ]
     }
+   ],
+   "cam": [
+    [
+     0,
+     1.25,
+     0.5,
+     0.33
+    ],
+    [
+     1,
+     1.3,
+     0.5,
+     0.33
+    ]
    ],
    "animation": "Open on a truck full of dirt leaving a house with an artificial-grass sign; pan underground to reveal a long tunnel."
   },
   {
-   "say": "Trucks regularly carried soil away from the property, which seemed reasonable for a landscaping business. But beneath the house, a gang was secretly digging.",
-   "bg": "street_night",
+   "say": "It looked like ordinary business.",
+   "bg": "fortaleza_cut",
    "props": [
     {
-     "kind": "shovel",
-     "x": 0.5,
-     "y": 0.42,
-     "scale": 0.8,
-     "wobble": 6
+     "kind": "turf",
+     "x": 0.3,
+     "y": 0.375,
+     "scale": 0.28,
+     "at": 0.0,
+     "bob": 0
     }
    ],
    "chars": [
     {
      "outfit": "civilian",
      "x": 0.5,
-     "mood": "sly"
+     "y": 0.41,
+     "scale": 0.3,
+     "mood": "happy",
+     "path": [
+      [
+       0,
+       0.75
+      ],
+      [
+       1,
+       0.4
+      ]
+     ],
+     "facing": "left"
     }
+   ],
+   "cam": [
+    [
+     0,
+     1.25,
+     0.5,
+     0.33
+    ],
+    [
+     1,
+     1.3,
+     0.5,
+     0.33
+    ]
+   ],
+   "animation": "Open on a truck full of dirt leaving a house with an artificial-grass sign; pan underground to reveal a long tunnel."
+  },
+  {
+   "say": "In reality, the workers were digging into a bank.",
+   "bg": "fortaleza_cut",
+   "bore": {
+    "x0": 0.18,
+    "y": 0.6,
+    "x1": 0.75,
+    "h": 0.03,
+    "until": 0.95
+   },
+   "front": [
+    [
+     0.16,
+     0.41,
+     0.2,
+     0.62,
+     [
+      20,
+      16,
+      14
+     ],
+     1
+    ]
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.2,
+     "y": 0.625,
+     "scale": 0.2,
+     "silhouette": true,
+     "dig": true,
+     "follow_bore": true
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.25,
+     0.5,
+     0.33
+    ],
+    [
+     0.35,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "animation": "Open on a truck full of dirt leaving a house with an artificial-grass sign; pan underground to reveal a long tunnel."
+  },
+  {
+   "say": "In 2005, a business selling artificial lawns opened near Brazil\u2019s central bank.",
+   "bg": "fortaleza_cut",
+   "props": [
+    {
+     "kind": "turf",
+     "x": 0.3,
+     "y": 0.375,
+     "scale": 0.28,
+     "at": 0.3,
+     "bob": 0
+    }
+   ],
+   "stamp": "2005",
+   "stamp_at": 0.05,
+   "cam": [
+    [
+     0,
+     1.25,
+     0.5,
+     0.33
+    ],
+    [
+     1,
+     1.3,
+     0.5,
+     0.33
+    ]
+   ],
+   "animation": "Open on a truck full of dirt leaving a house with an artificial-grass sign; pan underground to reveal a long tunnel."
+  },
+  {
+   "say": "Trucks regularly carried soil away from the property, which seemed reasonable for a landscaping business.",
+   "bg": "fortaleza_cut",
+   "props": [
+    {
+     "kind": "lorry",
+     "x": 0.3,
+     "y": 0.37,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "rattle": true,
+     "path": [
+      [
+       0.1,
+       0.22,
+       0.37
+      ],
+      [
+       0.5,
+       1.2,
+       0.37
+      ]
+     ]
+    },
+    {
+     "kind": "dirt",
+     "x": 0.27,
+     "y": 0.32499999999999996,
+     "scale": 0.3,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0.1,
+       0.18,
+       0.32499999999999996
+      ],
+      [
+       0.5,
+       1.16,
+       0.32499999999999996
+      ]
+     ]
+    },
+    {
+     "kind": "turf",
+     "x": 0.3,
+     "y": 0.375,
+     "scale": 0.28,
+     "at": 0.55,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.25,
+     0.5,
+     0.33
+    ],
+    [
+     1,
+     1.3,
+     0.5,
+     0.33
+    ]
+   ],
+   "animation": "Show a storefront with rolls of artificial turf, workers moving soil, and neighbors walking past without concern."
+  },
+  {
+   "say": "But beneath the house, a gang was secretly digging.",
+   "bg": "fortaleza_cut",
+   "bore": {
+    "x0": 0.18,
+    "y": 0.6,
+    "x1": 0.4,
+    "h": 0.03,
+    "until": 0.95
+   },
+   "front": [
+    [
+     0.16,
+     0.41,
+     0.2,
+     0.62,
+     [
+      20,
+      16,
+      14
+     ],
+     1
+    ]
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.2,
+     "y": 0.625,
+     "scale": 0.2,
+     "silhouette": true,
+     "dig": true,
+     "follow_bore": true
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.4,
+     0.3,
+     0.55
+    ],
+    [
+     1,
+     1.4,
+     0.35,
+     0.55
+    ]
    ],
    "animation": "Show a storefront with rolls of artificial turf, workers moving soil, and neighbors walking past without concern."
   },
   {
    "say": "Over three months, they built a long tunnel beneath the street, complete with lights and air conditioning.",
-   "bg": "tunnel",
-   "chars": [
+   "bg": "fortaleza_cut",
+   "bore": {
+    "x0": 0.18,
+    "y": 0.6,
+    "x1": 0.75,
+    "h": 0.03,
+    "until": 0.6
+   },
+   "front": [
+    [
+     0.16,
+     0.41,
+     0.2,
+     0.62,
+     [
+      20,
+      16,
+      14
+     ],
+     1
+    ]
+   ],
+   "props": [
     {
-     "outfit": "thief",
+     "kind": "bulb",
+     "x": 0.3,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0.25,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
+     "x": 0.4,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0.35,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
      "x": 0.5,
-     "mood": "angry",
-     "pose": "hold"
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0.45,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
+     "x": 0.6000000000000001,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0.55,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
+     "x": 0.7,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0.65,
+     "bob": 0
+    },
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.82,
+     "scale": 0.45,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "MONTH 1"
+      ],
+      [
+       0.33,
+       "MONTH 2"
+      ],
+      [
+       0.66,
+       "MONTH 3"
+      ]
+     ]
     }
    ],
-   "title": "78 METERS",
    "animation": "Use a clean underground cutaway showing the tunnel extending beneath the road. Add a calendar turning through three months."
   },
   {
-   "say": "It led directly toward the bank vault. One weekend, the thieves broke into the vault and carried out roughly three and a half tons of cash.",
+   "say": "It led directly toward the bank vault.",
+   "bg": "fortaleza_cut",
+   "bore": {
+    "x0": 0.18,
+    "y": 0.6,
+    "x1": 0.75,
+    "h": 0.03,
+    "until": 0.0
+   },
+   "front": [
+    [
+     0.16,
+     0.41,
+     0.2,
+     0.62,
+     [
+      20,
+      16,
+      14
+     ],
+     1
+    ]
+   ],
+   "props": [
+    {
+     "kind": "bulb",
+     "x": 0.3,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
+     "x": 0.4,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
+     "x": 0.5,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
+     "x": 0.6000000000000001,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
+     "x": 0.7,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.6,
+     0.75,
+     0.6
+    ]
+   ],
+   "animation": "Use a clean underground cutaway showing the tunnel extending beneath the road. Add a calendar turning through three months."
+  },
+  {
+   "say": "One weekend, the thieves broke into the vault and carried out roughly three and a half tons of cash.",
    "bg": "vault",
    "props": [
     {
      "kind": "money",
-     "x": 0.35,
-     "y": 0.4,
-     "scale": 0.8,
-     "wobble": 6
+     "x": 0.2,
+     "y": 0.6,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.2,
+       0.6
+      ],
+      [
+       0.3,
+       0.2,
+       0.6
+      ],
+      [
+       0.45,
+       -0.3,
+       0.75
+      ]
+     ]
     },
     {
      "kind": "money",
-     "x": 0.65,
-     "y": 0.4,
-     "scale": 0.8,
-     "wobble": 6
+     "x": 0.35,
+     "y": 0.6,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.35,
+       0.6
+      ],
+      [
+       0.36,
+       0.35,
+       0.6
+      ],
+      [
+       0.51,
+       -0.3,
+       0.75
+      ]
+     ]
+    },
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.5,
+       0.6
+      ],
+      [
+       0.42,
+       0.5,
+       0.6
+      ],
+      [
+       0.5700000000000001,
+       -0.3,
+       0.75
+      ]
+     ]
+    },
+    {
+     "kind": "money",
+     "x": 0.6499999999999999,
+     "y": 0.6,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.6499999999999999,
+       0.6
+      ],
+      [
+       0.48,
+       0.6499999999999999,
+       0.6
+      ],
+      [
+       0.63,
+       -0.3,
+       0.75
+      ]
+     ]
+    },
+    {
+     "kind": "money",
+     "x": 0.8,
+     "y": 0.6,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.8,
+       0.6
+      ],
+      [
+       0.54,
+       0.8,
+       0.6
+      ],
+      [
+       0.69,
+       -0.3,
+       0.75
+      ]
+     ]
+    },
+    {
+     "kind": "money",
+     "x": 0.2,
+     "y": 0.6799999999999999,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.2,
+       0.6799999999999999
+      ],
+      [
+       0.6,
+       0.2,
+       0.6799999999999999
+      ],
+      [
+       0.75,
+       -0.3,
+       0.75
+      ]
+     ]
+    },
+    {
+     "kind": "money",
+     "x": 0.35,
+     "y": 0.6799999999999999,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.35,
+       0.6799999999999999
+      ],
+      [
+       0.6599999999999999,
+       0.35,
+       0.6799999999999999
+      ],
+      [
+       0.81,
+       -0.3,
+       0.75
+      ]
+     ]
+    },
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.6799999999999999,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.5,
+       0.6799999999999999
+      ],
+      [
+       0.72,
+       0.5,
+       0.6799999999999999
+      ],
+      [
+       0.87,
+       -0.3,
+       0.75
+      ]
+     ]
+    },
+    {
+     "kind": "money",
+     "x": 0.6499999999999999,
+     "y": 0.6799999999999999,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.6499999999999999,
+       0.6799999999999999
+      ],
+      [
+       0.78,
+       0.6499999999999999,
+       0.6799999999999999
+      ],
+      [
+       0.9299999999999999,
+       -0.3,
+       0.75
+      ]
+     ]
+    },
+    {
+     "kind": "money",
+     "x": 0.8,
+     "y": 0.6799999999999999,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.8,
+       0.6799999999999999
+      ],
+      [
+       0.8400000000000001,
+       0.8,
+       0.6799999999999999
+      ],
+      [
+       0.99,
+       -0.3,
+       0.75
+      ]
+     ]
     }
    ],
-   "stamp": "3.5 TONS",
-   "stamp_at": 0.5,
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.85,
+     "silhouette": true,
+     "pose": "hold",
+     "facing": "left"
+    }
+   ],
+   "stamp": "3.5 TONS OF CASH",
+   "stamp_at": 0.6,
    "animation": "Use a clean underground cutaway showing the tunnel extending beneath the road. Add a calendar turning through three months."
   },
   {
-   "say": "Some were later arrested, but most of the money was never recovered. The fake lawn business had been hiding one of Brazil\u2019s most extraordinary bank robberies.",
+   "say": "Some were later arrested,",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "handcuffs",
+     "x": 0.4,
+     "y": 0.3,
+     "scale": 0.6,
+     "at": 0.3,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.35,
+     "mood": "worried",
+     "pose": "up"
+    },
+    {
+     "outfit": "police",
+     "x": 0.75,
+     "mood": "angry",
+     "facing": "left"
+    }
+   ],
+   "animation": "Show the bank vault opening, cash leaving through the tunnel, a later police investigation, and the turf storefront dissolving into a tunnel diagram."
+  },
+  {
+   "say": "but most of the money was never recovered.",
    "bg": "black",
-   "title": "MONDAY",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.5,
+       0.45
+      ],
+      [
+       0.3,
+       0.5,
+       0.45
+      ],
+      [
+       1,
+       0.5,
+       1.4
+      ]
+     ]
+    }
+   ],
+   "stamp": "NEVER FOUND",
+   "stamp_at": 0.5,
+   "animation": "Show the bank vault opening, cash leaving through the tunnel, a later police investigation, and the turf storefront dissolving into a tunnel diagram."
+  },
+  {
+   "say": "The fake lawn business had been hiding one of Brazil\u2019s most extraordinary bank robberies.",
+   "bg": "fortaleza_cut",
+   "bore": {
+    "x0": 0.18,
+    "y": 0.6,
+    "x1": 0.75,
+    "h": 0.03,
+    "until": 0.0
+   },
+   "front": [
+    [
+     0.16,
+     0.41,
+     0.2,
+     0.62,
+     [
+      20,
+      16,
+      14
+     ],
+     1
+    ]
+   ],
+   "props": [
+    {
+     "kind": "turf",
+     "x": 0.3,
+     "y": 0.375,
+     "scale": 0.28,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
+     "x": 0.3,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
+     "x": 0.4,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
+     "x": 0.5,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
+     "x": 0.6000000000000001,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0,
+     "bob": 0
+    },
+    {
+     "kind": "bulb",
+     "x": 0.7,
+     "y": 0.585,
+     "scale": 0.08,
+     "at": 0,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.25,
+     0.5,
+     0.33
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
    "animation": "Show the bank vault opening, cash leaving through the tunnel, a later police investigation, and the turf storefront dissolving into a tunnel diagram."
   }
  ],
- "script_by": "Jonas"
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
 }

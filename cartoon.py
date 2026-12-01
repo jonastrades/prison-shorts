@@ -721,6 +721,10 @@ def prop_sprite(kind, scale=1.0):
         d.rectangle([P(40, 160), P(80, 220)], fill=(30, 30, 36), outline=INK, width=5 * s)
         for cx in (60, 170, 300, 440):
             d.ellipse([P(cx - 35, 350), P(cx + 35, 420)], fill=(40, 40, 46), outline=INK, width=5 * s)
+    elif kind == "turf":  # rolls of fake grass
+        for i, (x, y) in enumerate(((150, 330), (330, 330), (240, 200))):
+            d.ellipse([P(x - 90, y - 80), P(x + 90, y + 80)], fill=(70, 160, 70), outline=INK, width=lw)
+            d.ellipse([P(x - 45, y - 40), P(x + 45, y + 40)], fill=(50, 120, 50), outline=INK, width=4 * s)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -1169,6 +1173,29 @@ def background(kind):
         for x in np.linspace(w * 0.0, w * 0.85, 4):
             d.rounded_rectangle([x, h * 0.50, x + w * 0.18, h * 0.78], 30 * SS, fill=(60, 80, 140), outline=INK, width=6 * SS)
         d.rectangle([0, h * 0.80, w, h], fill=(120, 60, 60))
+        return down(im)
+    if kind == "fortaleza_cut":  # lawn shop (left), street, bank (right) above; soil and vault below
+        im = Image.new("RGB", (w, h), (120, 84, 52))
+        d = ImageDraw.Draw(im)
+        gy = int(h * 0.42)
+        d.rectangle([0, 0, w, gy], fill=(140, 190, 230))
+        d.rectangle([w * 0.05, gy - h * 0.18, w * 0.33, gy], fill=(230, 210, 170), outline=INK, width=8 * SS)
+        d.polygon([(w * 0.03, gy - h * 0.18), (w * 0.19, gy - h * 0.26), (w * 0.35, gy - h * 0.18)], fill=(170, 80, 60), outline=INK)
+        d.rectangle([w * 0.07, gy - h * 0.16, w * 0.31, gy - h * 0.12], fill=(70, 160, 70), outline=INK, width=5 * SS)
+        d.text((w * 0.19, gy - h * 0.14), "LAWNS", font=font(F_HEAVY, 50 * SS), fill=(255, 255, 255), anchor="mm")
+        d.rectangle([w * 0.15, gy - h * 0.09, w * 0.23, gy], fill=(110, 70, 40), outline=INK, width=5 * SS)
+        d.rectangle([w * 0.36, gy - 16 * SS, w * 0.62, gy], fill=(60, 60, 66))
+        for x in np.linspace(w * 0.38, w * 0.60, 4):
+            d.line([x, gy - 8 * SS, x + 40 * SS, gy - 8 * SS], fill=(240, 220, 90), width=5 * SS)
+        d.rectangle([w * 0.65, gy - h * 0.24, w * 0.96, gy], fill=(200, 200, 195), outline=INK, width=8 * SS)
+        for x in np.linspace(w * 0.68, w * 0.90, 5):
+            d.rectangle([x, gy - h * 0.18, x + 24 * SS, gy], fill=(230, 230, 225), outline=INK, width=4 * SS)
+        d.rectangle([w * 0.65, gy - h * 0.27, w * 0.96, gy - h * 0.24], fill=(120, 120, 116), outline=INK, width=6 * SS)
+        d.text((w * 0.805, gy - h * 0.255), "BANK", font=font(F_HEAVY, 46 * SS), fill=(250, 250, 240), anchor="mm")
+        for c1, y0 in (((132, 94, 58), 0.48), ((110, 76, 46), 0.64), ((96, 66, 40), 0.80)):
+            d.rectangle([0, h * y0, w, h], fill=c1)
+        d.rectangle([w * 0.70, h * 0.52, w * 0.94, h * 0.70], fill=(150, 156, 162), outline=INK, width=8 * SS)
+        d.text((w * 0.82, h * 0.61), "VAULT", font=font(F_HEAVY, 60 * SS), fill=INK, anchor="mm")
         return down(im)
     if kind == "shower":
         im = Image.new("RGB", (w, h), (200, 214, 214))
