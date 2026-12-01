@@ -108,7 +108,7 @@ crippen = {
     "tags": ["dr crippen", "1910", "true crime", "solved case", "scotland yard"],
     "sources": ["The Times, July 1910", "UK National Archives, Crippen case files", "Old Bailey Proceedings, October 1910"],
     "scenes": [
-        S("In 1910, a murderer fled across the ocean to escape the police. He got caught by an invention most people had never heard of.", "bay_night",
+        S("This is how a London doctor killed his wife, escaped across the ocean in disguise, and got caught by a brand new invention: the wireless telegraph.", "bay_night",
           [], [P("ship", 0.5, 0.62, 1.1, 0.0, rattle=True, path=[[0, 0.3, 0.62], [1, 0.7, 0.62]]),
                P("telegraph", 0.8, 0.25, 0.4, 0.6)], cam=punch(0.6, 1.3, 0.7, 0.35)),
         S("Doctor Hawley Crippen lived in London with his wife, Cora. One night, after a dinner party, Cora disappeared.", "office",
@@ -175,10 +175,10 @@ son_of_sam = {
     "tags": ["son of sam", "david berkowitz", "new york 1977", "true crime", "solved case"],
     "sources": ["New York Times, August 1977", "NYPD Operation Omega records", "New York Daily News, August 1977"],
     "scenes": [
-        S("The biggest manhunt in New York history came down to a parking ticket.", "street_night",
+        S("This is how one man terrorized New York City for a whole year, and got caught because of a parking ticket.", "street_night",
           [], [P("car", 0.4, 0.72, 0.9, 0.0), P("ticket", 0.4, 0.5, 0.3, 0.35, rattle=True)],
           cam=punch(0.4, 1.45, 0.4, 0.5)),
-        S("In 1976, someone started attacking people in New York City. He'd sneak up on people at night, often young couples sitting in parked cars, and shoot them with a big revolver.", "street_night",
+        S("It started in 1976. He'd sneak up on people at night, often young couples sitting in parked cars, and shoot them with a big revolver.", "street_night",
           [C("civilian", 0.15, **SAM, mood="angry", path=[[0.1, -0.1], [0.45, 0.28]])],
           [P("car", 0.62, 0.72, 0.9, 0.0)],
           lights_out={"at": 0.62, "until": 1.0, "door": [0.62, 0.86], "pose": "point"}, scream=[0.7]),

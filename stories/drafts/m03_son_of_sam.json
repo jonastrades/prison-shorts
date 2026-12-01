@@ -17,7 +17,7 @@
  ],
  "scenes": [
   {
-   "say": "The biggest manhunt in New York history came down to a parking ticket.",
+   "say": "This is how one man terrorized New York City for a whole year, and got caught because of a parking ticket.",
    "bg": "street_night",
    "chars": [],
    "props": [
@@ -65,7 +65,7 @@
    ]
   },
   {
-   "say": "In 1976, someone started attacking people in New York City. He'd sneak up on people at night, often young couples sitting in parked cars, and shoot them with a big revolver.",
+   "say": "It started in 1976. He'd sneak up on people at night, often young couples sitting in parked cars, and shoot them with a big revolver.",
    "bg": "street_night",
    "chars": [
     {
