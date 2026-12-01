@@ -680,6 +680,33 @@ def prop_sprite(kind, scale=1.0):
         d.ellipse([P(150, 220), P(230, 290)], fill=(40, 110, 250))
         d.ellipse([P(270, 220), P(350, 290)], fill=(40, 110, 250))
         d.line([P(250, 160), P(250, 80)], fill=INK, width=16 * s)
+    elif kind in ("plane", "plane_stairs"):  # jet airliner side view, nose to the left
+        if kind == "plane_stairs":
+            d.polygon([P(350, 300), P(400, 300), P(470, 430), P(430, 440)], fill=(170, 175, 185), outline=INK)
+        d.polygon([P(220, 260), P(330, 260), P(240, 380), P(190, 380)], fill=(190, 195, 205), outline=INK)
+        d.rounded_rectangle([P(20, 210), P(470, 310)], 50 * s, fill=(240, 240, 245), outline=INK, width=lw)
+        d.polygon([P(380, 215), P(430, 90), P(480, 90), P(470, 230)], fill=(200, 60, 50), outline=INK)
+        d.ellipse([P(30, 225), P(90, 265)], fill=(60, 90, 130))
+        for x in range(120, 380, 34):
+            d.ellipse([P(x, 238), P(x + 18, 256)], fill=(120, 170, 220))
+        d.rectangle([P(20, 275), P(470, 288)], fill=(200, 60, 50))
+    elif kind == "parachute":
+        d.chord([P(60, 40), P(440, 300)], 180, 360, fill=(240, 240, 235), outline=INK, width=lw)
+        for x in (60, 155, 250, 345, 440):
+            d.line([P(x, 170), P(250, 380)], fill=INK, width=4 * s)
+        d.ellipse([P(225, 360), P(275, 410)], fill=(14, 12, 20))
+        d.rounded_rectangle([P(222, 400), P(278, 480)], 20 * s, fill=(14, 12, 20))
+    elif kind == "goldbar":  # stack of gold bars
+        for row, n in ((0, 3), (1, 2), (2, 1)):
+            for i in range(n):
+                x0 = 60 + row * 65 + i * 130
+                y0 = 380 - row * 90
+                d.polygon([P(x0, y0), P(x0 + 120, y0), P(x0 + 100, y0 - 80), P(x0 + 20, y0 - 80)], fill=(240, 195, 60), outline=INK)
+                d.line([P(x0 + 30, y0 - 60), P(x0 + 70, y0 - 60)], fill=(255, 235, 150), width=6 * s)
+    elif kind == "ring":
+        d.ellipse([P(110, 180), P(390, 460)], outline=(230, 185, 60), width=40 * s)
+        d.ellipse([P(110, 180), P(390, 460)], outline=INK, width=5 * s)
+        d.polygon([P(250, 210), P(200, 140), P(230, 100), P(270, 100), P(300, 140)], fill=(240, 195, 60), outline=INK)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -1073,13 +1100,13 @@ def background(kind):
         d.rectangle([w * 0.70, h * 0.50, w * 0.92, h * 0.66], fill=(150, 156, 162), outline=INK, width=8 * SS)
         d.text((w * 0.81, h * 0.58), "VAULT", font=font(F_HEAVY, 60 * SS), fill=INK, anchor="mm")
         return down(im)
-    if kind == "depot_night":  # big secure cash depot behind a fence
+    if kind in ("depot_night", "warehouse_night"):  # big secure depot behind a fence
         im = vgrad(w, h, (16, 20, 44), (50, 54, 84))
         d = ImageDraw.Draw(im)
         _stars(d, w, h, 60, 19)
         d.rectangle([w * 0.10, h * 0.40, w * 0.90, h * 0.80], fill=(170, 170, 165), outline=INK, width=8 * SS)
         d.rectangle([w * 0.10, h * 0.40, w * 0.90, h * 0.46], fill=(40, 80, 150), outline=INK, width=6 * SS)
-        d.text((w * 0.5, h * 0.43), "CASH DEPOT", font=font(F_HEAVY, 70 * SS), fill=(250, 250, 240), anchor="mm")
+        d.text((w * 0.5, h * 0.43), "CASH DEPOT" if kind == "depot_night" else "WAREHOUSE", font=font(F_HEAVY, 70 * SS), fill=(250, 250, 240), anchor="mm")
         d.rectangle([w * 0.36, h * 0.56, w * 0.64, h * 0.80], fill=(100, 104, 110), outline=INK, width=6 * SS)
         for y in np.linspace(h * 0.58, h * 0.78, 7):
             d.line([w * 0.36, y, w * 0.64, y], fill=(80, 84, 90), width=4 * SS)
@@ -1087,6 +1114,47 @@ def background(kind):
             d.line([x, h * 0.70, x, h * 0.80], fill=(90, 90, 96), width=4 * SS)
         d.line([0, h * 0.70, w, h * 0.70], fill=(90, 90, 96), width=5 * SS)
         d.rectangle([0, h * 0.80, w, h], fill=(50, 50, 56))
+        return down(im)
+    if kind == "sky_night":  # night sky, clouds, dark forest far below
+        im = vgrad(w, h, (8, 10, 28), (30, 36, 60))
+        d = ImageDraw.Draw(im)
+        _stars(d, w, h, 120, 33)
+        rng = random.Random(12)
+        for _ in range(7):
+            cx, cy = rng.uniform(0, w), rng.uniform(h * 0.15, h * 0.6)
+            for k in range(4):
+                r = rng.uniform(60, 130) * SS
+                d.ellipse([cx + k * 90 * SS - r, cy - r * 0.5, cx + k * 90 * SS + r, cy + r * 0.5], fill=(60, 66, 96))
+        x = -50 * SS
+        while x < w:
+            tw = rng.uniform(0.05, 0.09) * w
+            th = rng.uniform(0.08, 0.14) * h
+            d.polygon([(x, h), (x + tw / 2, h * 0.86 - th), (x + tw, h)], fill=(10, 22, 18), outline=INK)
+            x += tw * 0.6
+        return down(im)
+    if kind == "river_day":  # sandy riverbank in daylight
+        im = vgrad(w, h, (140, 190, 230), (200, 225, 240))
+        d = ImageDraw.Draw(im)
+        d.rectangle([0, h * 0.42, w, h * 0.60], fill=(70, 120, 170))
+        for y in (0.46, 0.51, 0.56):
+            d.line([w * 0.1, h * y, w * 0.4, h * y], fill=(150, 190, 220), width=6 * SS)
+            d.line([w * 0.55, h * (y + 0.02), w * 0.9, h * (y + 0.02)], fill=(150, 190, 220), width=6 * SS)
+        d.rectangle([0, h * 0.30, w, h * 0.42], fill=(40, 90, 60))
+        d.rectangle([0, h * 0.60, w, h], fill=(220, 195, 140))
+        rng = random.Random(4)
+        for _ in range(80):
+            x, y, r = rng.randrange(w), rng.randrange(int(h * 0.62), h), rng.randrange(3, 8) * SS
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(200, 175, 120))
+        return down(im)
+    if kind == "cabin":  # airplane cabin: seats in rows, windows
+        im = vgrad(w, h, (225, 220, 205), (195, 190, 175))
+        d = ImageDraw.Draw(im)
+        for x in np.linspace(w * 0.08, w * 0.92, 6):
+            d.rounded_rectangle([x - 40 * SS, h * 0.22, x + 40 * SS, h * 0.30], 30 * SS, fill=(150, 190, 230), outline=INK, width=5 * SS)
+        d.rectangle([0, h * 0.10, w, h * 0.14], fill=(240, 240, 235), outline=INK, width=5 * SS)
+        for x in np.linspace(w * 0.0, w * 0.85, 4):
+            d.rounded_rectangle([x, h * 0.50, x + w * 0.18, h * 0.78], 30 * SS, fill=(60, 80, 140), outline=INK, width=6 * SS)
+        d.rectangle([0, h * 0.80, w, h], fill=(120, 60, 60))
         return down(im)
     if kind == "shower":
         im = Image.new("RGB", (w, h), (200, 214, 214))

@@ -14,128 +14,488 @@
  ],
  "scenes": [
   {
-   "say": "A man boarded a passenger plane carrying a briefcase. Hours later, he jumped from that same plane into the darkness with two hundred thousand dollars. Nobody knows for certain what happened to him.",
-   "bg": "black",
-   "title": "D.B. COOPER",
+   "say": "A man boarded a passenger plane carrying a briefcase.",
+   "bg": "airport_night",
+   "props": [
+    {
+     "kind": "suitcase",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 0.3,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.02,
+       0.72
+      ],
+      [
+       1,
+       0.62,
+       0.72
+      ]
+     ]
+    }
+   ],
    "chars": [
     {
      "outfit": "suit",
-     "x": 0.5,
-     "mood": "sly",
-     "enter": "pop"
+     "x": 0.2,
+     "hair": "short",
+     "hair_color": [
+      30,
+      28,
+      26
+     ],
+     "skin": 0,
+     "mood": "neutral",
+     "pose": "hold",
+     "path": [
+      [
+       0,
+       -0.1
+      ],
+      [
+       1,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "animation": "Open on a silhouette falling away from the rear of a plane at night, then cut to a calm passenger entering the cabin."
+  },
+  {
+   "say": "Hours later, he jumped from that same plane into the darkness with two hundred thousand dollars.",
+   "bg": "sky_night",
+   "props": [
+    {
+     "kind": "plane_stairs",
+     "x": 0.55,
+     "y": 0.3,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.9,
+       0.3
+      ],
+      [
+       1,
+       0.2,
+       0.3
+      ]
+     ]
+    },
+    {
+     "kind": "parachute",
+     "x": 0.7,
+     "y": 0.4,
+     "scale": 0.8,
+     "at": 0.3,
+     "bob": 0,
+     "path": [
+      [
+       0.3,
+       0.72,
+       0.38
+      ],
+      [
+       1,
+       0.62,
+       0.85
+      ]
+     ]
+    }
+   ],
+   "stamp": "$200,000",
+   "stamp_at": 0.7,
+   "animation": "Open on a silhouette falling away from the rear of a plane at night, then cut to a calm passenger entering the cabin."
+  },
+  {
+   "say": "Nobody knows for certain what happened to him.",
+   "bg": "sky_night",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.3,
+     "y": 0.7,
+     "scale": 0.4,
+     "at": 0.1,
+     "bob": 0
+    },
+    {
+     "kind": "question",
+     "x": 0.55,
+     "y": 0.62,
+     "scale": 0.5,
+     "at": 0.3,
+     "bob": 0
+    },
+    {
+     "kind": "question",
+     "x": 0.78,
+     "y": 0.72,
+     "scale": 0.35,
+     "at": 0.5,
+     "bob": 0
     }
    ],
    "animation": "Open on a silhouette falling away from the rear of a plane at night, then cut to a calm passenger entering the cabin."
   },
   {
    "say": "In 1971, a man in a suit handed a flight attendant a note claiming he had a bomb.",
-   "bg": "office",
+   "bg": "cabin",
    "props": [
     {
      "kind": "letter",
      "x": 0.5,
-     "y": 0.42,
-     "scale": 0.8,
-     "wobble": 6
+     "y": 0.5,
+     "scale": 0.3,
+     "at": 0.25,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0.25,
+       0.32,
+       0.55
+      ],
+      [
+       0.6,
+       0.62,
+       0.5
+      ]
+     ]
     }
    ],
    "chars": [
     {
      "outfit": "suit",
-     "x": 0.3,
-     "mood": "sly"
+     "x": 0.22,
+     "hair": "short",
+     "hair_color": [
+      30,
+      28,
+      26
+     ],
+     "skin": 0,
+     "mood": "neutral",
+     "facing": "right",
+     "pose": "point"
     },
     {
-     "outfit": "civilian",
-     "x": 0.7,
+     "outfit": "dress",
+     "x": 0.78,
+     "hair": "long",
+     "hair_color": [
+      200,
+      170,
+      90
+     ],
      "facing": "left",
-     "mood": "shock",
-     "eyes": "wide"
+     "mood": "neutral",
+     "react": [
+      [
+       0.65,
+       "shock",
+       "wide",
+       "cover"
+      ]
+     ],
+     "alert": [
+      [
+       0.65,
+       0.9
+      ]
+     ]
     }
    ],
+   "stamp": "1971",
+   "stamp_at": 0.0,
    "animation": "Show the note passed across an airplane seat, the attendant\u2019s startled look, and a simple graphic of the demand."
   },
   {
    "say": "He demanded two hundred thousand dollars and four parachutes.",
-   "bg": "office",
-   "stamp": "BOMB",
-   "stamp_at": 0.4,
-   "chars": [
-    {
-     "outfit": "suit",
-     "x": 0.5,
-     "mood": "sly",
-     "pose": "hold"
-    }
-   ],
-   "animation": "Show the note passed across an airplane seat, the attendant\u2019s startled look, and a simple graphic of the demand."
-  },
-  {
-   "say": "The plane landed, and authorities supplied the money and parachutes. It took off again with the hijacker on board.",
-   "bg": "street_night",
+   "bg": "cabin",
    "props": [
     {
      "kind": "money",
      "x": 0.5,
-     "y": 0.45,
-     "scale": 0.8,
-     "wobble": 6
+     "y": 0.3,
+     "scale": 0.7,
+     "at": 0.1,
+     "bob": 0
+    },
+    {
+     "kind": "parachute",
+     "x": 0.2,
+     "y": 0.58,
+     "scale": 0.35,
+     "at": 0.45,
+     "bob": 0
+    },
+    {
+     "kind": "parachute",
+     "x": 0.4,
+     "y": 0.58,
+     "scale": 0.35,
+     "at": 0.55,
+     "bob": 0
+    },
+    {
+     "kind": "parachute",
+     "x": 0.6000000000000001,
+     "y": 0.58,
+     "scale": 0.35,
+     "at": 0.65,
+     "bob": 0
+    },
+    {
+     "kind": "parachute",
+     "x": 0.8,
+     "y": 0.58,
+     "scale": 0.35,
+     "at": 0.75,
+     "bob": 0
+    }
+   ],
+   "stamp": "$200,000 + 4",
+   "stamp_at": 0.75,
+   "animation": "Show the note passed across an airplane seat, the attendant\u2019s startled look, and a simple graphic of the demand."
+  },
+  {
+   "say": "The plane landed, and authorities supplied the money and parachutes.",
+   "bg": "airport_night",
+   "props": [
+    {
+     "kind": "moneybag",
+     "x": 0.3,
+     "y": 0.75,
+     "scale": 0.4,
+     "at": 0.2,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "parachute",
+     "x": 0.55,
+     "y": 0.72,
+     "scale": 0.4,
+     "at": 0.4,
+     "bob": 0,
+     "layer": "front"
     }
    ],
    "chars": [
     {
      "outfit": "agent",
+     "x": 0.8,
+     "mood": "worried",
+     "facing": "left",
+     "pose": "hold"
+    }
+   ],
+   "animation": "Show an airport exchange, the plane climbing into a dark sky, a close-up of the rear stairs opening, and the figure vanishing into clouds."
+  },
+  {
+   "say": "It took off again with the hijacker on board.",
+   "bg": "sky_night",
+   "props": [
+    {
+     "kind": "plane",
      "x": 0.5,
-     "mood": "worried"
+     "y": 0.5,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       1.1,
+       0.75
+      ],
+      [
+       1,
+       0.1,
+       0.3
+      ]
+     ],
+     "rot_keys": [
+      [
+       0,
+       -12
+      ],
+      [
+       1,
+       -12
+      ]
+     ]
     }
    ],
    "animation": "Show an airport exchange, the plane climbing into a dark sky, a close-up of the rear stairs opening, and the figure vanishing into clouds."
   },
   {
    "say": "Over the dark forests below, he opened the rear stairs and jumped out.",
-   "bg": "black",
-   "shake": true,
-   "chars": [
+   "bg": "sky_night",
+   "props": [
     {
-     "outfit": "suit",
-     "x": 0.5,
-     "mood": "shock",
-     "eyes": "wide",
-     "pose": "up"
+     "kind": "plane_stairs",
+     "x": 0.55,
+     "y": 0.3,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.9,
+       0.3
+      ],
+      [
+       1,
+       0.2,
+       0.3
+      ]
+     ]
+    },
+    {
+     "kind": "parachute",
+     "x": 0.7,
+     "y": 0.4,
+     "scale": 0.8,
+     "at": 0.4,
+     "bob": 0,
+     "path": [
+      [
+       0.4,
+       0.72,
+       0.38
+      ],
+      [
+       1,
+       0.62,
+       0.85
+      ]
+     ]
     }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.2,
+     0.6,
+     0.6
+    ]
    ],
    "animation": "Show an airport exchange, the plane climbing into a dark sky, a close-up of the rear stairs opening, and the figure vanishing into clouds."
   },
   {
    "say": "Nine years later, a boy discovered some of the money buried beside a river.",
-   "bg": "street_night",
+   "bg": "river_day",
    "props": [
     {
      "kind": "money",
-     "x": 0.5,
-     "y": 0.45,
-     "scale": 0.8,
-     "wobble": 6
+     "x": 0.62,
+     "y": 0.82,
+     "scale": 0.45,
+     "at": 0.4,
+     "bob": 0,
+     "layer": "front"
     }
    ],
-   "title": "$5,800",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.4,
+     "scale": 0.8,
+     "mood": "happy",
+     "pose": "point",
+     "react": [
+      [
+       0.45,
+       "shock",
+       "wide",
+       "point"
+      ]
+     ],
+     "alert": [
+      [
+       0.45,
+       0.7
+      ]
+     ]
+    }
+   ],
+   "stamp": "1980",
+   "stamp_at": 0.05,
    "animation": "Show a child finding weathered bills in sand, then a map fading into unanswered question marks over the forest."
   },
   {
-   "say": "But neither the man nor the rest of the cash was found. The hijacker became known as D.B. Cooper, and his fate remains a mystery.",
-   "bg": "black",
+   "say": "But neither the man nor the rest of the cash was found.",
+   "bg": "sky_night",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.35,
+     "y": 0.72,
+     "scale": 0.45,
+     "at": 0.1,
+     "bob": 0
+    },
+    {
+     "kind": "question",
+     "x": 0.68,
+     "y": 0.66,
+     "scale": 0.4,
+     "at": 0.35,
+     "bob": 0
+    }
+   ],
+   "animation": "Show a child finding weathered bills in sand, then a map fading into unanswered question marks over the forest."
+  },
+  {
+   "say": "The hijacker became known as D.B. Cooper, and his fate remains a mystery.",
+   "bg": "sky_night",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "hair": "short",
+     "hair_color": [
+      30,
+      28,
+      26
+     ],
+     "skin": 0,
+     "silhouette": true,
+     "scale": 1.1
+    }
+   ],
    "props": [
     {
      "kind": "question",
      "x": 0.5,
-     "y": 0.4,
-     "scale": 0.8,
-     "wobble": 6
+     "y": 0.3,
+     "scale": 0.5,
+     "at": 0.6,
+     "bob": 0
     }
    ],
-   "title": "UNSOLVED",
+   "stamp": "D.B. COOPER",
+   "stamp_at": 0.3,
    "animation": "Show a child finding weathered bills in sand, then a map fading into unanswered question marks over the forest."
   }
  ],
- "script_by": "Jonas"
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
 }
