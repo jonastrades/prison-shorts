@@ -707,6 +707,20 @@ def prop_sprite(kind, scale=1.0):
         d.ellipse([P(110, 180), P(390, 460)], outline=(230, 185, 60), width=40 * s)
         d.ellipse([P(110, 180), P(390, 460)], outline=INK, width=5 * s)
         d.polygon([P(250, 210), P(200, 140), P(230, 100), P(270, 100), P(300, 140)], fill=(240, 195, 60), outline=INK)
+    elif kind == "ladder_rope":  # rope ladder hanging straight down
+        for x in (190, 310):
+            d.line([P(x, 0), P(x, 500)], fill=(170, 130, 80), width=10 * s)
+        for y in range(30, 500, 55):
+            d.line([P(190, y), P(310, y)], fill=(140, 100, 60), width=12 * s)
+        d.ellipse([P(170, -10), P(330, 30)], fill=(120, 90, 60))
+    elif kind == "train":  # old mail train: engine plus one carriage, facing left
+        d.rectangle([P(250, 180), P(490, 380)], fill=(160, 40, 40), outline=INK, width=lw)
+        d.text(P(370, 270), "MAIL", font=font(F_HEAVY, 60 * s), fill=(250, 230, 160), anchor="mm")
+        d.rounded_rectangle([P(10, 220), P(240, 380)], 20 * s, fill=(40, 90, 60), outline=INK, width=lw)
+        d.rectangle([P(150, 140), P(240, 240)], fill=(40, 90, 60), outline=INK, width=lw)
+        d.rectangle([P(40, 160), P(80, 220)], fill=(30, 30, 36), outline=INK, width=5 * s)
+        for cx in (60, 170, 300, 440):
+            d.ellipse([P(cx - 35, 350), P(cx + 35, 420)], fill=(40, 40, 46), outline=INK, width=5 * s)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
