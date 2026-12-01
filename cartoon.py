@@ -474,6 +474,36 @@ def prop_sprite(kind, scale=1.0):
         d.rectangle([P(90, 200), P(410, 330)], fill=(40, 40, 46))
         d.ellipse([P(90, 140), P(410, 280)], fill=(210, 170, 60), outline=INK, width=lw)
         d.text(P(250, 210), "POLISH", font=font(F_HEAVY, 52 * s), fill=INK, anchor="mm")
+    elif kind in ("painting", "painting2"):  # canvas only (fits inside the museum frames)
+        if kind == "painting":  # stormy sea with a small boat
+            d.rectangle([P(10, 10), P(490, 490)], fill=(70, 90, 110))
+            d.polygon([P(10, 10), P(490, 10), P(490, 200), P(10, 260)], fill=(150, 160, 150))
+            for y in (300, 360, 420):
+                d.arc([P(-40, y - 60), P(260, y + 40)], 200, 340, fill=(220, 230, 230), width=10 * s)
+                d.arc([P(220, y - 50), P(540, y + 50)], 200, 340, fill=(220, 230, 230), width=10 * s)
+            d.polygon([P(150, 330), P(370, 300), P(330, 380), P(180, 390)], fill=(110, 70, 40), outline=INK)
+            d.polygon([P(250, 310), P(270, 120), P(360, 290)], fill=(230, 220, 190), outline=INK)
+        else:  # quiet portrait
+            d.rectangle([P(10, 10), P(490, 490)], fill=(60, 50, 40))
+            d.ellipse([P(170, 110), P(330, 290)], fill=(230, 200, 170), outline=INK, width=4 * s)
+            d.rounded_rectangle([P(110, 290), P(390, 520)], 80 * s, fill=(30, 30, 34))
+            d.chord([P(160, 90), P(340, 250)], 180, 360, fill=(90, 60, 40))
+    elif kind == "frame":  # ornate gold frame, empty
+        d.rectangle([P(20, 20), P(480, 480)], fill=(205, 160, 60), outline=INK, width=lw)
+        d.rectangle([P(55, 55), P(445, 445)], fill=(225, 185, 80), outline=INK, width=5 * s)
+        d.rectangle([P(85, 85), P(415, 415)], fill=(60, 44, 40), outline=INK, width=lw)
+        for x, y in ((20, 20), (480, 20), (20, 480), (480, 480)):
+            d.ellipse([P(x - 30, y - 30), P(x + 30, y + 30)], fill=(225, 185, 80), outline=INK, width=4 * s)
+    elif kind == "time":  # time card: clock icon above a white panel (text via text_keys)
+        d.rounded_rectangle([P(20, 180), P(480, 400)], 30 * s, fill=(250, 250, 245), outline=INK, width=lw)
+        d.ellipse([P(190, 30), P(310, 150)], fill=(250, 250, 245), outline=INK, width=lw)
+        d.line([P(250, 90), P(250, 50)], fill=INK, width=8 * s)
+        d.line([P(250, 90), P(285, 105)], fill=INK, width=8 * s)
+    elif kind == "handcuffs":
+        for cx in (160, 340):
+            d.ellipse([P(cx - 90, 180), P(cx + 90, 360)], outline=(170, 175, 185), width=26 * s)
+            d.ellipse([P(cx - 90, 180), P(cx + 90, 360)], outline=INK, width=5 * s)
+        d.line([P(240, 270), P(260, 270)], fill=(170, 175, 185), width=20 * s)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -711,6 +741,37 @@ def background(kind):
         d.rectangle([w * 0.35, h * 0.56, w * 0.65, h * 0.80], fill=(40, 30, 30), outline=INK, width=8 * SS)
         for x in (0.14, 0.72):
             d.rectangle([w * x, h * 0.54, w * (x + 0.14), h * 0.72], fill=(240, 230, 200), outline=INK, width=6 * SS)
+        d.rectangle([0, h * 0.80, w, h], fill=(50, 50, 56))
+        return down(im)
+    if kind == "museum_empty":  # gallery wall with three empty gold frames
+        im = vgrad(w, h, (120, 40, 45), (90, 30, 34))
+        d = ImageDraw.Draw(im)
+        d.rectangle([0, h * 0.70, w, h * 0.72], fill=(200, 170, 120), outline=INK, width=5 * SS)
+        for cx, cy in ((0.22, 0.27), (0.5, 0.22), (0.78, 0.27)):
+            fw = w * 0.25
+            x0, y0 = w * cx - fw / 2, h * cy - fw / 2
+            d.rectangle([x0, y0, x0 + fw, y0 + fw], fill=(205, 160, 60), outline=INK, width=8 * SS)
+            i_ = fw * 0.12
+            d.rectangle([x0 + i_, y0 + i_, x0 + fw - i_, y0 + fw - i_], fill=(60, 44, 40), outline=INK, width=6 * SS)
+            d.rectangle([w * cx - 40 * SS, y0 + fw + 30 * SS, w * cx + 40 * SS, y0 + fw + 60 * SS], fill=(235, 230, 215))
+        d.rectangle([0, h * 0.80, w, h], fill=(120, 80, 50))
+        for x in range(0, w, 160 * SS):
+            d.line([x, h * 0.80, x - 200 * SS, h], fill=(100, 66, 40), width=5 * SS)
+        return down(im)
+    if kind == "museum_door":  # museum side entrance at night, door centered, intercom right
+        im = vgrad(w, h, (16, 20, 44), (50, 50, 80))
+        d = ImageDraw.Draw(im)
+        _stars(d, w, h, 60, 12)
+        _brick_wall(d, w, h, (150, 110, 90), (110, 80, 66), int(h * 0.18), int(h * 0.80))
+        d.rectangle([w * 0.38, h * 0.42, w * 0.62, h * 0.80], fill=(70, 50, 40), outline=INK, width=8 * SS)
+        d.ellipse([w * 0.57, h * 0.60, w * 0.59, h * 0.615], fill=(220, 180, 60))
+        d.rectangle([w * 0.66, h * 0.52, w * 0.72, h * 0.60], fill=(170, 175, 185), outline=INK, width=6 * SS)
+        d.ellipse([w * 0.675, h * 0.54, w * 0.705, h * 0.56], fill=(40, 40, 46))
+        glow = Image.new("L", (w, h), 0)
+        ImageDraw.Draw(glow).ellipse([w * 0.3, h * 0.25, w * 0.7, h * 0.55], fill=110)
+        glow = glow.filter(ImageFilter.GaussianBlur(90 * SS))
+        im = Image.composite(Image.new("RGB", (w, h), (255, 225, 150)), im, glow)
+        d = ImageDraw.Draw(im)
         d.rectangle([0, h * 0.80, w, h], fill=(50, 50, 56))
         return down(im)
     if kind == "shower":
