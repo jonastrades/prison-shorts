@@ -506,9 +506,10 @@ def prop_sprite(kind, scale=1.0):
             d.ellipse([P(cx - 90, 180), P(cx + 90, 360)], outline=(170, 175, 185), width=26 * s)
             d.ellipse([P(cx - 90, 180), P(cx + 90, 360)], outline=INK, width=5 * s)
         d.line([P(240, 270), P(260, 270)], fill=(170, 175, 185), width=20 * s)
-    elif kind == "truck":  # box delivery truck facing right
+    elif kind in ("truck", "lorry"):  # box delivery truck facing right
         d.rectangle([P(20, 120), P(330, 370)], fill=(240, 240, 235), outline=INK, width=lw)
-        d.text(P(175, 245), "FOOD", font=font(F_HEAVY, 70 * s), fill=(200, 60, 50), anchor="mm")
+        if kind == "truck":
+            d.text(P(175, 245), "FOOD", font=font(F_HEAVY, 70 * s), fill=(200, 60, 50), anchor="mm")
         d.polygon([P(330, 190), P(420, 190), P(480, 280), P(480, 370), P(330, 370)], fill=(200, 60, 50), outline=INK)
         d.polygon([P(345, 205), P(412, 205), P(458, 280), P(345, 280)], fill=(180, 220, 240), outline=INK)
         for cx in (110, 400):
@@ -643,6 +644,42 @@ def prop_sprite(kind, scale=1.0):
         d.rounded_rectangle([P(190, 100), P(310, 170)], 20 * s, outline=INK, width=14 * s)
         for x in (140, 360):
             d.rectangle([P(x - 12, 160), P(x + 12, 440)], fill=(80, 50, 30))
+    elif kind == "radio":  # 1970s home radio with a dial
+        d.rounded_rectangle([P(40, 170), P(460, 430)], 30 * s, fill=(150, 100, 60), outline=INK, width=lw)
+        d.ellipse([P(80, 220), P(240, 380)], fill=(60, 50, 40), outline=INK, width=5 * s)
+        for r in (30, 55):
+            d.ellipse([P(160 - r, 300 - r), P(160 + r, 300 + r)], outline=(90, 80, 70), width=4 * s)
+        d.rectangle([P(270, 220), P(430, 290)], fill=(250, 230, 160), outline=INK, width=5 * s)
+        d.line([P(330, 225), P(330, 285)], fill=(220, 40, 40), width=5 * s)
+        d.ellipse([P(320, 320), P(380, 380)], fill=(60, 50, 40), outline=INK, width=4 * s)
+        d.line([P(400, 170), P(460, 40)], fill=INK, width=8 * s)
+        for r in (50, 90, 130):
+            d.arc([P(60 - r, 120 - r), P(60 + r, 120 + r)], 200, 270, fill=(255, 200, 40), width=10 * s)
+    elif kind == "walkie":
+        d.rounded_rectangle([P(170, 140), P(330, 460)], 24 * s, fill=(40, 40, 46), outline=INK, width=lw)
+        d.line([P(290, 140), P(290, 30)], fill=INK, width=14 * s)
+        d.rectangle([P(195, 180), P(305, 290)], fill=(100, 110, 100), outline=INK, width=4 * s)
+        for y in range(320, 440, 25):
+            d.line([P(200, y), P(300, y)], fill=(90, 90, 96), width=6 * s)
+        for r in (50, 90, 130):
+            d.arc([P(290 - r, 30 - r), P(290 + r, 30 + r)], 290, 360, fill=(255, 200, 40), width=10 * s)
+    elif kind == "citymap":  # street grid with bank pins
+        d.rectangle([P(20, 40), P(480, 460)], fill=(230, 225, 205), outline=INK, width=lw)
+        for x in range(60, 480, 70):
+            d.line([P(x, 40), P(x - 30, 460)], fill=(255, 255, 255), width=12 * s)
+        for y in range(80, 460, 70):
+            d.line([P(20, y), P(480, y + 20)], fill=(255, 255, 255), width=12 * s)
+        d.arc([P(-100, 300), P(300, 600)], 270, 360, fill=(120, 170, 220), width=24 * s)
+        rng_ = random.Random(7)
+        for _ in range(14):
+            x, y = rng_.randrange(70, 430), rng_.randrange(80, 420)
+            d.ellipse([P(x - 14, y - 14), P(x + 14, y + 14)], fill=(220, 40, 40), outline=INK, width=3 * s)
+    elif kind == "mirror":  # rear-view mirror with police lights behind
+        d.rounded_rectangle([P(20, 160), P(480, 340)], 60 * s, fill=(40, 40, 50), outline=INK, width=lw)
+        d.rounded_rectangle([P(45, 180), P(455, 320)], 50 * s, fill=(20, 24, 40))
+        d.ellipse([P(150, 220), P(230, 290)], fill=(40, 110, 250))
+        d.ellipse([P(270, 220), P(350, 290)], fill=(40, 110, 250))
+        d.line([P(250, 160), P(250, 80)], fill=INK, width=16 * s)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -1017,6 +1054,39 @@ def background(kind):
         d.rectangle([0, h * 0.80, w, h], fill=(50, 50, 56))
         for x in np.linspace(0, w, 14):
             d.ellipse([x - 8 * SS, h * 0.88 - 8 * SS, x + 8 * SS, h * 0.88 + 8 * SS], fill=(255, 210, 80))
+        return down(im)
+    if kind == "shops_cut":  # three storefronts (shop, restaurant, bank) above, soil below
+        im = Image.new("RGB", (w, h), (120, 84, 52))
+        d = ImageDraw.Draw(im)
+        gy = int(h * 0.42)
+        d.rectangle([0, 0, w, gy], fill=(24, 30, 60))
+        _stars(d, w, gy * 2, 40, seed=5)
+        for i, (lab, col) in enumerate((("SHOP", (90, 130, 170)), ("RESTAURANT", (200, 120, 60)), ("BANK", (150, 150, 140)))):
+            x0 = w * (0.06 + i * 0.30)
+            d.rectangle([x0, gy - h * 0.20, x0 + w * 0.28, gy], fill=col, outline=INK, width=8 * SS)
+            d.rectangle([x0 + w * 0.02, gy - h * 0.19, x0 + w * 0.26, gy - h * 0.15], fill=(250, 245, 230), outline=INK, width=5 * SS)
+            d.text((x0 + w * 0.14, gy - h * 0.17), lab, font=font(F_HEAVY, 46 * SS), fill=INK, anchor="mm")
+            d.rectangle([x0 + w * 0.10, gy - h * 0.10, x0 + w * 0.18, gy], fill=(60, 44, 36), outline=INK, width=5 * SS)
+        d.rectangle([0, gy, w, gy + 20 * SS], fill=(60, 60, 66))
+        for c1, y0 in (((132, 94, 58), 0.50), ((110, 76, 46), 0.66), ((96, 66, 40), 0.82)):
+            d.rectangle([0, h * y0, w, h], fill=c1)
+        d.rectangle([w * 0.70, h * 0.50, w * 0.92, h * 0.66], fill=(150, 156, 162), outline=INK, width=8 * SS)
+        d.text((w * 0.81, h * 0.58), "VAULT", font=font(F_HEAVY, 60 * SS), fill=INK, anchor="mm")
+        return down(im)
+    if kind == "depot_night":  # big secure cash depot behind a fence
+        im = vgrad(w, h, (16, 20, 44), (50, 54, 84))
+        d = ImageDraw.Draw(im)
+        _stars(d, w, h, 60, 19)
+        d.rectangle([w * 0.10, h * 0.40, w * 0.90, h * 0.80], fill=(170, 170, 165), outline=INK, width=8 * SS)
+        d.rectangle([w * 0.10, h * 0.40, w * 0.90, h * 0.46], fill=(40, 80, 150), outline=INK, width=6 * SS)
+        d.text((w * 0.5, h * 0.43), "CASH DEPOT", font=font(F_HEAVY, 70 * SS), fill=(250, 250, 240), anchor="mm")
+        d.rectangle([w * 0.36, h * 0.56, w * 0.64, h * 0.80], fill=(100, 104, 110), outline=INK, width=6 * SS)
+        for y in np.linspace(h * 0.58, h * 0.78, 7):
+            d.line([w * 0.36, y, w * 0.64, y], fill=(80, 84, 90), width=4 * SS)
+        for x in range(0, w, 50 * SS):
+            d.line([x, h * 0.70, x, h * 0.80], fill=(90, 90, 96), width=4 * SS)
+        d.line([0, h * 0.70, w, h * 0.70], fill=(90, 90, 96), width=5 * SS)
+        d.rectangle([0, h * 0.80, w, h], fill=(50, 50, 56))
         return down(im)
     if kind == "shower":
         im = Image.new("RGB", (w, h), (200, 214, 214))
