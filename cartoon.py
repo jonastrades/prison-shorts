@@ -605,6 +605,27 @@ def prop_sprite(kind, scale=1.0):
     elif kind == "zzz":
         for i, (x, y, f_) in enumerate(((120, 380, 90), (230, 260, 120), (360, 120, 150))):
             d.text(P(x, y), "Z", font=font(F_HEAVY, f_ * s), fill=(250, 250, 255), anchor="mm", stroke_width=6 * s, stroke_fill=INK)
+    elif kind == "chain":  # heavy chain from a floor ring to an open shackle
+        d.ellipse([P(40, 380), P(120, 440)], outline=(90, 90, 96), width=16 * s)
+        for i in range(6):
+            x = 120 + i * 50
+            d.ellipse([P(x, 385 - i * 8), P(x + 60, 425 - i * 8)], outline=(110, 110, 118), width=12 * s)
+        d.arc([P(390, 240), P(480, 360)], 0, 300, fill=(110, 110, 118), width=22 * s)
+    elif kind == "nail":
+        d.line([P(120, 380), P(380, 120)], fill=(160, 160, 170), width=22 * s)
+        d.line([P(330, 90), P(410, 170)], fill=(130, 130, 140), width=30 * s)
+    elif kind == "blanket":  # knotted blanket hanging down
+        d.polygon([P(220, 0), P(280, 0), P(300, 500), P(200, 500)], fill=(170, 140, 100), outline=INK)
+        for y in (120, 260, 400):
+            d.ellipse([P(200, y - 20), P(300, y + 20)], fill=(150, 120, 80), outline=INK, width=4 * s)
+    elif kind == "mug":
+        d.rounded_rectangle([P(130, 140), P(330, 440)], 20 * s, fill=(220, 160, 60), outline=INK, width=lw)
+        d.ellipse([P(120, 100), P(340, 190)], fill=(250, 250, 240), outline=INK, width=lw)
+        d.arc([P(290, 200), P(420, 360)], 270, 90, fill=INK, width=24 * s)
+    elif kind == "lock_open":
+        d.rounded_rectangle([P(130, 230), P(370, 440)], 30 * s, fill=(220, 180, 50), outline=INK, width=lw)
+        d.arc([P(170, 60), P(330, 300)], 180, 330, fill=(150, 150, 160), width=30 * s)
+        d.ellipse([P(230, 300), P(270, 340)], fill=INK)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -950,6 +971,18 @@ def background(kind):
         d.rectangle([w * 0.04, h * 0.60, w * 0.08, h * 0.80], fill=(170, 175, 185), outline=INK, width=5 * SS)
         d.rectangle([w * 0.46, h * 0.66, w * 0.50, h * 0.80], fill=(170, 175, 185), outline=INK, width=5 * SS)
         d.rectangle([0, h * 0.80, w, h], fill=(170, 185, 185))
+        return down(im)
+    if kind == "newgate_cut":  # cross-section: cell bottom-left, chimney up the middle, rooms, roof
+        im = vgrad(w, h, (16, 20, 44), (40, 44, 80))
+        d = ImageDraw.Draw(im)
+        _stars(d, w, h, 50, 3)
+        d.rectangle([w * 0.12, h * 0.22, w * 0.88, h * 0.86], fill=(120, 110, 100), outline=INK, width=10 * SS)
+        d.polygon([(w * 0.08, h * 0.22), (w * 0.5, h * 0.10), (w * 0.92, h * 0.22)], fill=(80, 60, 50), outline=INK)
+        for y in (0.38, 0.54, 0.70):
+            d.rectangle([w * 0.12, h * y, w * 0.88, h * y + 14 * SS], fill=(90, 80, 70))
+        d.rectangle([w * 0.44, h * 0.14, w * 0.56, h * 0.86], fill=(40, 34, 30), outline=INK, width=6 * SS)
+        d.rectangle([w * 0.44, h * 0.08, w * 0.56, h * 0.14], fill=(140, 70, 50), outline=INK, width=6 * SS)
+        d.rectangle([0, h * 0.86, w, h], fill=(50, 50, 56))
         return down(im)
     if kind == "shower":
         im = Image.new("RGB", (w, h), (200, 214, 214))

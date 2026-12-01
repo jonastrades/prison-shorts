@@ -15,80 +15,701 @@
  ],
  "scenes": [
   {
-   "say": "Prison guards chained a repeat escapee to the floor. Somehow, that still wasn\u2019t enough to keep him locked up.",
+   "say": "Prison guards chained a repeat escapee to the floor.",
    "bg": "cell",
-   "title": "NEWGATE",
-   "chars": [
+   "props": [
     {
-     "outfit": "striped",
-     "x": 0.5,
-     "mood": "sly",
-     "enter": "pop"
+     "kind": "chain",
+     "x": 0.58,
+     "y": 0.83,
+     "scale": 1.1,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
     }
    ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.4,
+     "hair": "curly",
+     "hair_color": [
+      90,
+      60,
+      35
+     ],
+     "skin": 0,
+     "mood": "angry",
+     "pose": "hips"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.7,
+     0.6,
+     0.8
+    ],
+    [
+     0.5,
+     1.7,
+     0.6,
+     0.8
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "animation": "Open on an ankle chain bolted to stone, then reveal the cell empty except for the chain."
+  },
+  {
+   "say": "Somehow, that still wasn\u2019t enough to keep him locked up.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "chain",
+     "x": 0.58,
+     "y": 0.83,
+     "scale": 1.1,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.4,
+     "at": 0.3,
+     "bob": 0
+    }
+   ],
+   "stamp": "GONE",
+   "stamp_at": 0.55,
    "animation": "Open on an ankle chain bolted to stone, then reveal the cell empty except for the chain."
   },
   {
    "say": "In 1724, a young English thief named Jack Sheppard had already escaped from jail three times.",
    "bg": "cell_block",
-   "stamp": "3 ESCAPES",
-   "stamp_at": 0.6,
+   "stamp": "1724",
+   "stamp_at": 0.0,
+   "props": [
+    {
+     "kind": "lock_open",
+     "x": 0.25,
+     "y": 0.4,
+     "scale": 0.35,
+     "at": 0.45,
+     "bob": 0
+    },
+    {
+     "kind": "lock_open",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.35,
+     "at": 0.6,
+     "bob": 0
+    },
+    {
+     "kind": "lock_open",
+     "x": 0.75,
+     "y": 0.4,
+     "scale": 0.35,
+     "at": 0.75,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "hair": "curly",
+     "hair_color": [
+      90,
+      60,
+      35
+     ],
+     "skin": 0,
+     "mood": "sly",
+     "pose": "hips",
+     "y": 0.9
+    }
+   ],
    "animation": "Show three small escape icons on a record, guards securing chains, and a locked cell door."
   },
   {
-   "say": "When he was caught again, Newgate Prison decided to take no chances. They chained him to the floor.",
-   "bg": "cell",
+   "say": "When he was caught again, Newgate Prison decided to take no chances.",
+   "bg": "cell_block",
    "chars": [
     {
-     "outfit": "guard",
-     "x": 0.3,
-     "mood": "sly",
-     "pose": "hips"
+     "outfit": "civilian",
+     "x": 0.5,
+     "hair": "curly",
+     "hair_color": [
+      90,
+      60,
+      35
+     ],
+     "skin": 0,
+     "mood": "worried"
     },
     {
-     "outfit": "striped",
-     "x": 0.7,
-     "facing": "left",
-     "mood": "worried"
+     "outfit": "guard",
+     "x": 0.2,
+     "mood": "angry",
+     "facing": "right"
+    },
+    {
+     "outfit": "guard",
+     "x": 0.8,
+     "mood": "angry",
+     "facing": "left"
     }
    ],
+   "animation": "Show three small escape icons on a record, guards securing chains, and a locked cell door."
+  },
+  {
+   "say": "They chained him to the floor.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "chain",
+     "x": 0.58,
+     "y": 0.83,
+     "scale": 1.1,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.45,
+     "hair": "curly",
+     "hair_color": [
+      90,
+      60,
+      35
+     ],
+     "skin": 0,
+     "mood": "angry"
+    }
+   ],
+   "stamp": "CHAINED",
+   "stamp_at": 0.4,
+   "shake": true,
    "animation": "Show three small escape icons on a record, guards securing chains, and a locked cell door."
   },
   {
    "say": "But Sheppard picked the locks on his restraints with a small nail.",
-   "bg": "roof",
+   "bg": "cell",
    "props": [
     {
-     "kind": "key",
-     "x": 0.5,
-     "y": 0.4,
-     "scale": 0.8,
-     "wobble": 6
+     "kind": "chain",
+     "x": 0.58,
+     "y": 0.83,
+     "scale": 1.1,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "nail",
+     "x": 0.62,
+     "y": 0.6,
+     "scale": 0.4,
+     "at": 0.2,
+     "bob": 0,
+     "layer": "front",
+     "wobble": 15
     }
    ],
    "chars": [
     {
-     "outfit": "striped",
-     "x": 0.5,
+     "outfit": "civilian",
+     "x": 0.4,
+     "hair": "curly",
+     "hair_color": [
+      90,
+      60,
+      35
+     ],
+     "skin": 0,
      "mood": "sly",
-     "pose": "up"
+     "pose": "hold",
+     "react": [
+      [
+       0.7,
+       "happy",
+       "open",
+       "up"
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.4,
+     0.58,
+     0.68
+    ]
+   ],
+   "animation": "Show a stylized prison cross-section with a dotted path rising through a chimney, six doors unlocking in sequence, and a silhouette descending the outer wall."
+  },
+  {
+   "say": "Then he climbed up the chimney, broke through six locked doors, and reached the roof.",
+   "bg": "newgate_cut",
+   "props": [
+    {
+     "kind": "lock_open",
+     "x": 0.47,
+     "y": 0.6699999999999999,
+     "scale": 0.24,
+     "at": 0.2,
+     "bob": 0
+    },
+    {
+     "kind": "lock_open",
+     "x": 0.47,
+     "y": 0.5499999999999999,
+     "scale": 0.24,
+     "at": 0.3,
+     "bob": 0
+    },
+    {
+     "kind": "lock_open",
+     "x": 0.65,
+     "y": 0.49500000000000005,
+     "scale": 0.24,
+     "at": 0.42,
+     "bob": 0
+    },
+    {
+     "kind": "lock_open",
+     "x": 0.8,
+     "y": 0.4,
+     "scale": 0.24,
+     "at": 0.56,
+     "bob": 0
+    },
+    {
+     "kind": "lock_open",
+     "x": 0.66,
+     "y": 0.316,
+     "scale": 0.24,
+     "at": 0.7,
+     "bob": 0
+    },
+    {
+     "kind": "lock_open",
+     "x": 0.55,
+     "y": 0.22000000000000003,
+     "scale": 0.24,
+     "at": 0.85,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.25,
+     "y": 0.9,
+     "scale": 0.24,
+     "silhouette": true,
+     "path": [
+      [
+       0,
+       0.25,
+       0.9
+      ],
+      [
+       0.12,
+       0.47,
+       0.9
+      ],
+      [
+       0.35,
+       0.47,
+       0.545
+      ],
+      [
+       0.5,
+       0.8,
+       0.545
+      ],
+      [
+       0.62,
+       0.8,
+       0.366
+      ],
+      [
+       0.78,
+       0.55,
+       0.366
+      ],
+      [
+       0.92,
+       0.55,
+       0.19
+      ],
+      [
+       1,
+       0.7,
+       0.19
+      ]
+     ]
     }
    ],
    "animation": "Show a stylized prison cross-section with a dotted path rising through a chimney, six doors unlocking in sequence, and a silhouette descending the outer wall."
   },
   {
-   "say": "Then he climbed up the chimney, broke through six locked doors, and reached the roof. From there, he climbed down using a blanket. He was free again, though not for long.",
-   "bg": "corridor",
-   "shake": true,
-   "title": "6 DOORS",
+   "say": "From there, he climbed down using a blanket.",
+   "bg": "newgate_cut",
+   "props": [
+    {
+     "kind": "blanket",
+     "x": 0.94,
+     "y": 0.42,
+     "scale": 0.95,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.94,
+     "y": 0.19,
+     "scale": 0.24,
+     "silhouette": true,
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.7,
+       0.19
+      ],
+      [
+       0.2,
+       0.94,
+       0.19
+      ],
+      [
+       1,
+       0.94,
+       0.66
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.15,
+     0.68,
+     0.35
+    ],
+    [
+     1,
+     1.15,
+     0.68,
+     0.5
+    ]
+   ],
    "animation": "Show a stylized prison cross-section with a dotted path rising through a chimney, six doors unlocking in sequence, and a silhouette descending the outer wall."
   },
   {
-   "say": "Two weeks later he was caught drunk. When he was later hanged, a huge crowd gathered to watch. Chaining him to the floor had only made his escape more extraordinary.",
-   "bg": "black",
-   "title": "200,000",
+   "say": "He was free again, though not for long.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.2,
+     "hair": "curly",
+     "hair_color": [
+      90,
+      60,
+      35
+     ],
+     "skin": 0,
+     "mood": "happy",
+     "path": [
+      [
+       0,
+       -0.2
+      ],
+      [
+       0.6,
+       0.5
+      ],
+      [
+       1,
+       0.6
+      ]
+     ],
+     "react": [
+      [
+       0.7,
+       "worried",
+       "open",
+       "down"
+      ]
+     ]
+    }
+   ],
+   "animation": "Show a stylized prison cross-section with a dotted path rising through a chimney, six doors unlocking in sequence, and a silhouette descending the outer wall."
+  },
+  {
+   "say": "Two weeks later he was caught drunk.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.25,
+     "y": 0.25,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "WEEK 1"
+      ],
+      [
+       0.3,
+       "WEEK 2"
+      ]
+     ]
+    },
+    {
+     "kind": "mug",
+     "x": 0.62,
+     "y": 0.55,
+     "scale": 0.4,
+     "at": 0.35,
+     "bob": 0,
+     "wobble": 12
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.45,
+     "hair": "curly",
+     "hair_color": [
+      90,
+      60,
+      35
+     ],
+     "skin": 0,
+     "mood": "happy",
+     "eyes": "closed",
+     "path": [
+      [
+       0,
+       0.42
+      ],
+      [
+       0.25,
+       0.48
+      ],
+      [
+       0.5,
+       0.42
+      ],
+      [
+       0.75,
+       0.48
+      ]
+     ]
+    },
+    {
+     "outfit": "guard",
+     "x": 0.85,
+     "mood": "sly",
+     "facing": "left",
+     "show_at": 0.6
+    }
+   ],
+   "stamp": "CAUGHT",
+   "stamp_at": 0.75,
+   "animation": "Show a two-week calendar flip, a busy tavern exterior, and a historical crowd seen from a distance. Avoid depicting the execution."
+  },
+  {
+   "say": "When he was later hanged, a huge crowd gathered to watch.",
+   "bg": "yard",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.08,
+     "y": 0.86,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.2,
+     "y": 0.86,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.32,
+     "y": 0.86,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.44,
+     "y": 0.86,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.5599999999999999,
+     "y": 0.86,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.6799999999999999,
+     "y": 0.86,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7999999999999999,
+     "y": 0.86,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.9199999999999999,
+     "y": 0.86,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.08,
+     "y": 0.9199999999999999,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.2,
+     "y": 0.9199999999999999,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.32,
+     "y": 0.9199999999999999,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.44,
+     "y": 0.9199999999999999,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.5599999999999999,
+     "y": 0.9199999999999999,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.6799999999999999,
+     "y": 0.9199999999999999,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7999999999999999,
+     "y": 0.9199999999999999,
+     "scale": 0.35,
+     "silhouette": true
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.9199999999999999,
+     "y": 0.9199999999999999,
+     "scale": 0.35,
+     "silhouette": true
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.1,
+     0.5,
+     0.6
+    ]
+   ],
+   "animation": "Show a two-week calendar flip, a busy tavern exterior, and a historical crowd seen from a distance. Avoid depicting the execution."
+  },
+  {
+   "say": "Chaining him to the floor had only made his escape more extraordinary.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "chain",
+     "x": 0.58,
+     "y": 0.83,
+     "scale": 1.1,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.7,
+     0.6,
+     0.78
+    ]
+   ],
    "animation": "Show a two-week calendar flip, a busy tavern exterior, and a historical crowd seen from a distance. Avoid depicting the execution."
   }
  ],
- "script_by": "Jonas"
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
 }
