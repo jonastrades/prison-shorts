@@ -456,6 +456,24 @@ def prop_sprite(kind, scale=1.0):
         for i, x in enumerate(range(70, 440, 55)):
             if i != 3:
                 d.rounded_rectangle([P(x, 205), P(x + 40, 295)], 6 * s, fill=INK)
+    elif kind in ("pistol", "pistol_wood"):  # plain handgun shape; the wood one shows grain
+        col = (30, 28, 34) if kind == "pistol" else (170, 115, 60)
+        d.polygon([P(60, 170), P(450, 170), P(450, 250), P(250, 250), P(230, 290), P(200, 290),
+                   P(190, 250), P(170, 250), P(130, 440), P(40, 440), P(80, 250), P(60, 250)], fill=col, outline=INK)
+        if kind == "pistol_wood":
+            for y in (195, 225):
+                d.arc([P(90, y - 30), P(430, y + 30)], 200, 340, fill=(120, 75, 35), width=5 * s)
+            d.line([P(80, 300), P(110, 420)], fill=(120, 75, 35), width=5 * s)
+            d.line([P(105, 290), P(125, 400)], fill=(120, 75, 35), width=4 * s)
+    elif kind == "wood":  # rough block of wood
+        d.polygon([P(90, 200), P(400, 170), P(420, 330), P(100, 360)], fill=(180, 125, 70), outline=INK)
+        for y in (230, 270, 310):
+            d.arc([P(120, y - 25), P(390, y + 25)], 200, 340, fill=(130, 85, 40), width=5 * s)
+    elif kind == "polish":  # round tin of shoe polish
+        d.ellipse([P(90, 260), P(410, 400)], fill=(30, 30, 34), outline=INK, width=lw)
+        d.rectangle([P(90, 200), P(410, 330)], fill=(40, 40, 46))
+        d.ellipse([P(90, 140), P(410, 280)], fill=(210, 170, 60), outline=INK, width=lw)
+        d.text(P(250, 210), "POLISH", font=font(F_HEAVY, 52 * s), fill=INK, anchor="mm")
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -678,6 +696,21 @@ def background(kind):
                     if rng.random() < 0.35:
                         d.rectangle([wx, wy, wx + 28 * SS, wy + 36 * SS], fill=(255, 215, 120))
             x += bw_ + 10 * SS
+        d.rectangle([0, h * 0.80, w, h], fill=(50, 50, 56))
+        return down(im)
+    if kind == "theater_night":  # 1930s movie theater front with a lit marquee
+        im = vgrad(w, h, (20, 24, 50), (60, 60, 90))
+        d = ImageDraw.Draw(im)
+        _stars(d, w, h, 50, 6)
+        d.rectangle([w * 0.08, h * 0.22, w * 0.92, h * 0.80], fill=(120, 60, 50), outline=INK, width=8 * SS)
+        d.rectangle([w * 0.02, h * 0.36, w * 0.98, h * 0.48], fill=(240, 220, 170), outline=INK, width=8 * SS)
+        for x in np.linspace(w * 0.04, w * 0.96, 22):
+            for y in (h * 0.375, h * 0.465):
+                d.ellipse([x - 9 * SS, y - 9 * SS, x + 9 * SS, y + 9 * SS], fill=(255, 210, 80))
+        d.text((w * 0.5, h * 0.42), "THEATER", font=font(F_HEAVY, 80 * SS), fill=(180, 30, 30), anchor="mm")
+        d.rectangle([w * 0.35, h * 0.56, w * 0.65, h * 0.80], fill=(40, 30, 30), outline=INK, width=8 * SS)
+        for x in (0.14, 0.72):
+            d.rectangle([w * x, h * 0.54, w * (x + 0.14), h * 0.72], fill=(240, 230, 200), outline=INK, width=6 * SS)
         d.rectangle([0, h * 0.80, w, h], fill=(50, 50, 56))
         return down(im)
     if kind == "shower":
@@ -1157,6 +1190,10 @@ def _draw_props(frame, props, lt, dur, fdur, t, ox, oy):
             continue
         if p.get("path") or p.get("rot_keys"):
             sp = prop_sprite(p["kind"], p.get("scale", 1.0))
+            if p.get("text_keys"):
+                sp = sp.copy()
+                ImageDraw.Draw(sp).text((sp.width / 2, sp.height * 0.6), str(step(p["text_keys"], fdur)[0]),
+                                        font=font(F_HEAVY, int(sp.width * 0.12)), fill=INK, anchor="mm")
             if p.get("flip"):
                 sp = sp.transpose(Image.FLIP_LEFT_RIGHT)
             px, py = keyval(p.get("path"), fdur, [p["x"], p["y"]])[:2]
