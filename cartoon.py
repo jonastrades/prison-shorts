@@ -63,6 +63,7 @@ OUTFITS = {
     "captain": {"body": (30, 40, 70), "stripe": None, "hat": "police"},
     "crook": {"body": (36, 36, 40), "stripe": None, "hat": None},
     "rebel": {"body": (125, 125, 130), "stripe": None, "hat": "cap"},
+    "scrubs": {"body": (90, 170, 140), "stripe": None, "hat": None},
 }
 
 
@@ -558,6 +559,25 @@ def prop_sprite(kind, scale=1.0):
         for x in range(70, 470, 22):
             d.polygon([P(x, 262), P(x + 11, 282), P(x + 22, 262)], fill=(150, 155, 165))
         d.rounded_rectangle([P(20, 200), P(90, 300)], 20 * s, fill=(60, 60, 70), outline=INK, width=5 * s)
+    elif kind == "chart":  # medical chart on a clipboard (text via text_keys lands mid-page)
+        d.rounded_rectangle([P(80, 30), P(420, 480)], 20 * s, fill=(150, 110, 70), outline=INK, width=lw)
+        d.rectangle([P(110, 80), P(390, 455)], fill=(250, 250, 245), outline=INK, width=4 * s)
+        d.rounded_rectangle([P(190, 15), P(310, 70)], 12 * s, fill=(170, 175, 185), outline=INK, width=5 * s)
+        d.line([P(130, 140), P(190, 140), P(215, 100), P(245, 180), P(270, 140), P(370, 140)], fill=(220, 50, 50), width=7 * s)
+        for y in (380, 410, 435):
+            d.line([P(140, y), P(360, y)], fill=(120, 120, 140), width=4 * s)
+    elif kind == "phone":  # old desk telephone
+        d.rounded_rectangle([P(90, 250), P(410, 420)], 40 * s, fill=(30, 30, 36), outline=INK, width=lw)
+        d.ellipse([P(180, 280), P(320, 400)], fill=(230, 230, 230), outline=INK, width=5 * s)
+        d.rounded_rectangle([P(60, 170), P(440, 240)], 35 * s, fill=(30, 30, 36), outline=INK, width=lw)
+    elif kind == "van":  # white medical transport van facing right
+        d.rounded_rectangle([P(20, 140), P(480, 380)], 30 * s, fill=(245, 245, 245), outline=INK, width=lw)
+        d.polygon([P(360, 160), P(440, 160), P(470, 250), P(360, 250)], fill=(180, 220, 240), outline=INK)
+        d.rectangle([P(130, 210), P(250, 240)], fill=(220, 40, 40))
+        d.rectangle([P(175, 165), P(205, 285)], fill=(220, 40, 40))
+        for cx in (110, 390):
+            d.ellipse([P(cx - 55, 330), P(cx + 55, 440)], fill=(40, 40, 46), outline=INK, width=lw)
+            d.ellipse([P(cx - 20, 365), P(cx + 20, 405)], fill=(170, 175, 185))
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -890,6 +910,19 @@ def background(kind):
                 x += tw * 0.7
         d.rectangle([0, h * 0.80, w, h], fill=(36, 34, 32))
         d.polygon([(w * 0.42, h * 0.80), (w * 0.58, h * 0.80), (w * 0.80, h), (w * 0.20, h)], fill=(70, 64, 56))
+        return down(im)
+    if kind == "hospital":  # pale room, bed on the left, heart monitor, window
+        im = vgrad(w, h, (225, 235, 235), (200, 215, 215))
+        d = ImageDraw.Draw(im)
+        d.rectangle([w * 0.62, h * 0.18, w * 0.90, h * 0.40], fill=(150, 190, 230), outline=INK, width=8 * SS)
+        d.line([w * 0.76, h * 0.18, w * 0.76, h * 0.40], fill=INK, width=6 * SS)
+        d.rectangle([w * 0.08, h * 0.40, w * 0.24, h * 0.52], fill=(40, 44, 50), outline=INK, width=6 * SS)
+        d.line([w * 0.09, h * 0.47, w * 0.13, h * 0.47, w * 0.15, h * 0.43, w * 0.17, h * 0.50, w * 0.19, h * 0.47, w * 0.23, h * 0.47],
+               fill=(80, 230, 120), width=5 * SS)
+        d.rounded_rectangle([w * 0.04, h * 0.64, w * 0.50, h * 0.74], 20 * SS, fill=(250, 250, 250), outline=INK, width=6 * SS)
+        d.rectangle([w * 0.04, h * 0.60, w * 0.08, h * 0.80], fill=(170, 175, 185), outline=INK, width=5 * SS)
+        d.rectangle([w * 0.46, h * 0.66, w * 0.50, h * 0.80], fill=(170, 175, 185), outline=INK, width=5 * SS)
+        d.rectangle([0, h * 0.80, w, h], fill=(170, 185, 185))
         return down(im)
     if kind == "shower":
         im = Image.new("RGB", (w, h), (200, 214, 214))
@@ -1397,6 +1430,8 @@ def _draw_props(frame, props, lt, dur, fdur, t, ox, oy):
             sp = sp.copy()
             dd = ImageDraw.Draw(sp)
             fs = int(sp.width * 0.16)
+            while fs > 8 and dd.textlength(str(txt), font=font(F_HEAVY, fs)) > sp.width * 0.62:
+                fs -= 2
             dd.text((sp.width / 2, sp.height * 0.6), str(txt), font=font(F_HEAVY, fs), fill=INK, anchor="mm")
         if k < 1:
             sp = sp.resize((max(1, int(sp.width * k)), max(1, int(sp.height * k))), Image.BICUBIC)
