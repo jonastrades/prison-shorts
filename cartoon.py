@@ -359,6 +359,41 @@ def prop_sprite(kind, scale=1.0):
         d.rectangle([P(50, 120), P(450, 390)], fill=(245, 238, 220), outline=INK, width=lw)
         d.line([P(50, 120), P(250, 270), P(450, 120)], fill=INK, width=6 * s)
         d.rectangle([P(370, 140), P(430, 200)], fill=(200, 60, 50), outline=INK, width=4 * s)
+    elif kind == "hydrant":
+        d.rounded_rectangle([P(170, 150), P(330, 440)], 40 * s, fill=(210, 50, 40), outline=INK, width=lw)
+        d.ellipse([P(160, 90), P(340, 210)], fill=(210, 50, 40), outline=INK, width=lw)
+        d.rectangle([P(110, 250), P(390, 310)], fill=(190, 40, 35), outline=INK, width=lw)
+        d.rectangle([P(140, 430), P(360, 470)], fill=(150, 30, 28), outline=INK, width=lw)
+    elif kind == "dog":
+        d.ellipse([P(120, 230), P(380, 360)], fill=(190, 140, 90), outline=INK, width=lw)
+        d.ellipse([P(320, 150), P(450, 270)], fill=(190, 140, 90), outline=INK, width=lw)
+        d.ellipse([P(330, 160), P(370, 240)], fill=(140, 100, 60))
+        d.ellipse([P(405, 190), P(420, 205)], fill=INK)
+        for lx in (150, 200, 300, 340):
+            d.line([P(lx, 340), P(lx, 440)], fill=INK, width=14 * s)
+        d.line([P(130, 260), P(70, 200)], fill=INK, width=12 * s)
+    elif kind == "police_car":
+        d.rounded_rectangle([P(20, 230), P(480, 380)], 40 * s, fill=(245, 245, 245), outline=INK, width=lw)
+        d.polygon([P(110, 230), P(170, 140), P(340, 140), P(400, 230)], fill=(30, 40, 70), outline=INK)
+        d.polygon([P(140, 225), P(185, 160), P(250, 160), P(250, 225)], fill=(180, 220, 240), outline=INK)
+        d.polygon([P(265, 225), P(265, 160), P(330, 160), P(375, 225)], fill=(180, 220, 240), outline=INK)
+        d.rectangle([P(200, 110), P(240, 140)], fill=(230, 40, 40), outline=INK, width=4 * s)
+        d.rectangle([P(260, 110), P(300, 140)], fill=(40, 90, 230), outline=INK, width=4 * s)
+        d.rectangle([P(20, 290), P(480, 320)], fill=(30, 40, 70))
+        for cx in (120, 380):
+            d.ellipse([P(cx - 60, 320), P(cx + 60, 440)], fill=(40, 40, 46), outline=INK, width=lw)
+            d.ellipse([P(cx - 22, 358), P(cx + 22, 402)], fill=(170, 175, 185))
+    elif kind == "board":  # investigation board with pinned notes and string
+        d.rectangle([P(10, 40), P(490, 460)], fill=(176, 130, 82), outline=INK, width=lw)
+        pts = [(80, 110), (230, 90), (390, 130), (120, 300), (300, 270), (420, 360), (220, 400)]
+        for a_, b_ in zip(pts, pts[1:]):
+            d.line([P(*a_), P(*b_)], fill=(200, 30, 30), width=4 * s)
+        for i, (x_, y_) in enumerate(pts):
+            d.rectangle([P(x_ - 45, y_ - 35), P(x_ + 45, y_ + 35)], fill=(250, 246, 220) if i % 2 else (255, 240, 150), outline=INK, width=3 * s)
+            d.ellipse([P(x_ - 9, y_ - 44), P(x_ + 9, y_ - 26)], fill=(220, 40, 40))
+    elif kind == "rifle":  # plain silhouette, no detail
+        d.rounded_rectangle([P(30, 230), P(470, 262)], 14 * s, fill=(30, 28, 34))
+        d.polygon([P(30, 240), P(130, 240), P(120, 320), P(40, 320)], fill=(30, 28, 34))
     elif kind == "calendar":
         d.rectangle([P(70, 70), P(430, 450)], fill=(250, 248, 240), outline=INK, width=lw)
         d.rectangle([P(70, 70), P(430, 170)], fill=(200, 50, 50), outline=INK, width=lw)
