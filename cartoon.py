@@ -543,6 +543,21 @@ def prop_sprite(kind, scale=1.0):
         d.line([P(410, 150), P(410, 60)], fill=INK, width=8 * s)
         d.rectangle([P(410, 60), P(470, 100)], fill=(40, 80, 190), outline=INK, width=4 * s)
         d.arc([P(250, 360), P(470, 470)], 180, 300, fill=(90, 140, 200), width=10 * s)
+    elif kind == "meat":  # frozen hamburger meat in a tray
+        d.rounded_rectangle([P(40, 160), P(460, 400)], 30 * s, fill=(240, 240, 240), outline=INK, width=lw)
+        d.rounded_rectangle([P(80, 190), P(420, 370)], 50 * s, fill=(210, 90, 100), outline=INK, width=5 * s)
+        rng_ = random.Random(2)
+        for _ in range(40):
+            x, y = rng_.randrange(100, 400), rng_.randrange(210, 350)
+            d.ellipse([P(x - 8, y - 8), P(x + 8, y + 8)], fill=(235, 140, 150))
+        d.rectangle([P(300, 300), P(440, 380)], fill=(250, 250, 240), outline=INK, width=4 * s)
+        d.text(P(370, 340), "BEEF", font=font(F_HEAVY, 40 * s), fill=(200, 40, 40), anchor="mm")
+        d.line([P(60, 175), P(200, 170)], fill=(255, 255, 255), width=8 * s)
+    elif kind == "hacksaw":  # plain silhouette of a saw blade with a handle
+        d.rectangle([P(60, 230), P(470, 262)], fill=(150, 155, 165), outline=INK, width=4 * s)
+        for x in range(70, 470, 22):
+            d.polygon([P(x, 262), P(x + 11, 282), P(x + 22, 262)], fill=(150, 155, 165))
+        d.rounded_rectangle([P(20, 200), P(90, 300)], 20 * s, fill=(60, 60, 70), outline=INK, width=5 * s)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -859,6 +874,22 @@ def background(kind):
         im = Image.composite(Image.new("RGB", (w, h), (255, 220, 150)), im, glow)
         d = ImageDraw.Draw(im)
         d.rectangle([0, h * 0.80, w, h], fill=(36, 32, 30))
+        return down(im)
+    if kind == "woods_night":  # dark pine woods with a lonely road
+        im = vgrad(w, h, (10, 14, 34), (34, 44, 70))
+        d = ImageDraw.Draw(im)
+        _stars(d, w, h, 90, 21)
+        d.ellipse([w * 0.70, h * 0.08, w * 0.82, h * 0.08 + w * 0.12], fill=(240, 236, 200))
+        rng = random.Random(6)
+        for layer, (col, base, hmin) in enumerate((((24, 44, 40), 0.62, 0.22), ((16, 30, 28), 0.80, 0.30))):
+            x = -100 * SS
+            while x < w:
+                th = rng.uniform(hmin, hmin + 0.12) * h
+                tw = rng.uniform(0.10, 0.16) * w
+                d.polygon([(x, h * base), (x + tw / 2, h * base - th), (x + tw, h * base)], fill=col, outline=INK)
+                x += tw * 0.7
+        d.rectangle([0, h * 0.80, w, h], fill=(36, 34, 32))
+        d.polygon([(w * 0.42, h * 0.80), (w * 0.58, h * 0.80), (w * 0.80, h), (w * 0.20, h)], fill=(70, 64, 56))
         return down(im)
     if kind == "shower":
         im = Image.new("RGB", (w, h), (200, 214, 214))

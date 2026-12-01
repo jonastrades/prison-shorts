@@ -15,51 +15,178 @@
  ],
  "scenes": [
   {
-   "say": "Two convicted killers escaped from a New York prison using tools smuggled inside hamburger meat. But the moment they got outside, their plan fell apart.",
+   "say": "Two convicted killers escaped from a New York prison",
    "bg": "cell",
    "props": [
     {
-     "kind": "letter",
+     "kind": "dummy_head",
+     "x": 0.16,
+     "y": 0.66,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "ESCAPED",
+   "stamp_at": 0.45,
+   "cam": [
+    [
+     0,
+     1.5,
+     0.2,
+     0.66
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "animation": "Open on a package of frozen hamburger meat, then a quick cut to an empty prison bed and a dark wooded road."
+  },
+  {
+   "say": "using tools smuggled inside hamburger meat.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "hacksaw",
      "x": 0.5,
-     "y": 0.42,
-     "scale": 0.8,
-     "wobble": 6
+     "y": 0.48,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.5,
+       0.48
+      ],
+      [
+       0.4,
+       0.5,
+       0.48
+      ],
+      [
+       0.8,
+       0.5,
+       0.3
+      ]
+     ]
+    },
+    {
+     "kind": "meat",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "wobble": 3
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.4,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.45
+    ]
+   ],
+   "animation": "Open on a package of frozen hamburger meat, then a quick cut to an empty prison bed and a dark wooded road."
+  },
+  {
+   "say": "But the moment they got outside, their plan fell apart.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.4,
+     "at": 0.4,
+     "bob": 0
     }
    ],
    "chars": [
     {
-     "outfit": "guard",
-     "x": 0.5,
-     "mood": "shock",
-     "eyes": "wide",
-     "pose": "up"
+     "outfit": "prisoner",
+     "x": 0.6,
+     "silhouette": true,
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       0.6
+      ],
+      [
+       1,
+       0.6
+      ]
+     ],
+     "mood": "worried"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.44999999999999996,
+     "silhouette": true,
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       0.44999999999999996
+      ],
+      [
+       1,
+       0.44999999999999996
+      ]
+     ],
+     "mood": "worried"
     }
    ],
    "animation": "Open on a package of frozen hamburger meat, then a quick cut to an empty prison bed and a dark wooded road."
   },
   {
    "say": "A prison employee had grown close to the inmates and agreed to help them.",
-   "bg": "office",
+   "bg": "cell_block",
    "chars": [
     {
      "outfit": "civilian",
-     "x": 0.35,
-     "mood": "worried"
+     "x": 0.72,
+     "hair": "long",
+     "hair_color": [
+      150,
+      110,
+      60
+     ],
+     "mood": "happy",
+     "facing": "left",
+     "react": [
+      [
+       0.6,
+       "sly",
+       "open",
+       "point"
+      ]
+     ]
     },
     {
      "outfit": "prisoner",
-     "x": 0.7,
-     "facing": "left",
-     "mood": "sly"
-    }
-   ],
-   "props": [
+     "x": 0.3,
+     "mood": "sly",
+     "facing": "right"
+    },
     {
-     "kind": "drill",
-     "x": 0.5,
-     "y": 0.35,
-     "scale": 0.8,
-     "wobble": 6
+     "outfit": "prisoner",
+     "x": 0.12,
+     "mood": "sly",
+     "facing": "right"
     }
    ],
    "animation": "Show a sealed food package moving through a prison kitchen, then a restrained glimpse of hidden metal tools. Avoid procedural detail."
@@ -67,34 +194,103 @@
   {
    "say": "Hacksaw blades and drill bits were hidden inside frozen meat and passed into the prison.",
    "bg": "desk",
-   "title": "HAMBURGER",
    "props": [
     {
-     "kind": "drill",
+     "kind": "hacksaw",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "at": 0.15,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.5,
+       0.3
+      ],
+      [
+       0.35,
+       0.5,
+       0.48
+      ]
+     ]
+    },
+    {
+     "kind": "meat",
      "x": 0.5,
      "y": 0.5,
-     "scale": 0.8,
-     "wobble": 6
+     "scale": 1.2,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.5,
+       0.5
+      ],
+      [
+       0.55,
+       0.5,
+       0.5
+      ],
+      [
+       1,
+       1.4,
+       0.5
+      ]
+     ]
     }
    ],
    "animation": "Show a sealed food package moving through a prison kitchen, then a restrained glimpse of hidden metal tools. Avoid procedural detail."
   },
   {
    "say": "At night, the men cut through the backs of their cells and moved through utility spaces until they reached the outside.",
-   "bg": "tunnel",
+   "bg": "earth",
+   "bore": {
+    "x0": 0.2,
+    "y": 0.45,
+    "x1": 0.6,
+    "h": 0.03,
+    "until": 0.85
+   },
+   "front": [
+    [
+     0.18,
+     0.196,
+     0.22,
+     0.47,
+     [
+      20,
+      16,
+      14
+     ],
+     1
+    ]
+   ],
    "chars": [
     {
      "outfit": "prisoner",
-     "x": 0.4,
-     "mood": "angry",
-     "pose": "hold"
-    },
-    {
-     "outfit": "prisoner",
-     "x": 0.65,
-     "skin": 1,
-     "mood": "angry"
+     "x": 0.2,
+     "scale": 0.25,
+     "y": 0.475,
+     "silhouette": true,
+     "follow_bore": true
     }
+   ],
+   "cam": [
+    [
+     0,
+     1.2,
+     0.35,
+     0.4
+    ],
+    [
+     1,
+     1.2,
+     0.5,
+     0.4
+    ]
    ],
    "animation": "Use a simplified cutaway diagram of the escape route, an empty cell, and a guard briefly passing a bed stuffed with clothes."
   },
@@ -104,36 +300,213 @@
    "props": [
     {
      "kind": "dummy_head",
-     "x": 0.5,
-     "y": 0.55,
-     "scale": 0.8,
-     "wobble": 6
+     "x": 0.16,
+     "y": 0.66,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
     }
    ],
-   "stamp": "FAKE",
-   "stamp_at": 0.55,
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.6,
+     "mood": "neutral",
+     "facing": "left",
+     "path": [
+      [
+       0,
+       1.2
+      ],
+      [
+       0.5,
+       0.6
+      ],
+      [
+       0.65,
+       0.6
+      ],
+      [
+       1,
+       -0.2
+      ]
+     ],
+     "react": [
+      [
+       0.45,
+       "sly",
+       "closed",
+       "down"
+      ]
+     ]
+    }
+   ],
    "animation": "Use a simplified cutaway diagram of the escape route, an empty cell, and a guard briefly passing a bed stuffed with clothes."
   },
   {
-   "say": "But the employee who\u2019d promised to collect them never arrived. Suddenly, they were on foot in the woods, with no getaway car.",
-   "bg": "street_night",
+   "say": "But the employee who\u2019d promised to collect them never arrived.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 0.35,
+     "at": 0.5,
+     "bob": 0
+    }
+   ],
    "chars": [
     {
      "outfit": "prisoner",
-     "x": 0.5,
-     "mood": "shock",
-     "eyes": "wide",
-     "pose": "up"
+     "x": 0.22,
+     "mood": "worried",
+     "facing": "right",
+     "scale": 0.9
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.82,
+     "mood": "angry",
+     "facing": "left",
+     "scale": 0.9,
+     "react": [
+      [
+       0.6,
+       "worried",
+       "open",
+       "hips"
+      ]
+     ]
     }
    ],
    "animation": "Show an empty roadside pickup spot and the prisoners looking down the road, then a calendar advancing three weeks and distant police lights. Avoid graphic violence."
   },
   {
-   "say": "After three weeks, police shot and killed one escapee. Two days later, officers shot and captured the other.",
-   "bg": "black",
-   "title": "CAUGHT",
+   "say": "Suddenly, they were on foot in the woods, with no getaway car.",
+   "bg": "woods_night",
+   "stamp": "NO CAR",
+   "stamp_at": 0.6,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.9,
+     "silhouette": true,
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       0.9
+      ],
+      [
+       1,
+       0.2
+      ]
+     ],
+     "mood": "worried",
+     "pose": "down",
+     "facing": "left"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.75,
+     "silhouette": true,
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       0.75
+      ],
+      [
+       1,
+       0.05000000000000002
+      ]
+     ],
+     "mood": "worried",
+     "pose": "down",
+     "facing": "left"
+    }
+   ],
+   "animation": "Show an empty roadside pickup spot and the prisoners looking down the road, then a calendar advancing three weeks and distant police lights. Avoid graphic violence."
+  },
+  {
+   "say": "After three weeks, police shot and killed one escapee.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "JUN 6"
+      ],
+      [
+       0.2,
+       "JUN 13"
+      ],
+      [
+       0.4,
+       "JUN 20"
+      ],
+      [
+       0.6,
+       "JUN 26"
+      ]
+     ]
+    },
+    {
+     "kind": "police_car",
+     "x": 0.5,
+     "y": 0.78,
+     "scale": 0.6,
+     "at": 0.6,
+     "bob": 0,
+     "rattle": true
+    }
+   ],
+   "alarm": [
+    0.7,
+    1.0
+   ],
+   "animation": "Show an empty roadside pickup spot and the prisoners looking down the road, then a calendar advancing three weeks and distant police lights. Avoid graphic violence."
+  },
+  {
+   "say": "Two days later, officers shot and captured the other.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "police_car",
+     "x": 0.28,
+     "y": 0.82,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "rattle": true
+    },
+    {
+     "kind": "police_car",
+     "x": 0.74,
+     "y": 0.86,
+     "scale": 0.9,
+     "at": 0.2,
+     "bob": 0,
+     "rattle": true
+    }
+   ],
+   "stamp": "CAPTURED",
+   "stamp_at": 0.55,
+   "alarm": [
+    0.0,
+    1.0
+   ],
    "animation": "Show an empty roadside pickup spot and the prisoners looking down the road, then a calendar advancing three weeks and distant police lights. Avoid graphic violence."
   }
  ],
- "script_by": "Jonas"
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
 }
