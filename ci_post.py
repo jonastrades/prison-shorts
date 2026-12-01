@@ -35,6 +35,25 @@ def posted_today():
                if json.loads(p.read_text()).get("uploaded_at", "").startswith(today))
 
 
+SLOTS_UTC = (0, 16, 20)  # ~4 PM, 8 AM, 12 PM Pacific. Cron retries every 20 min in each slot's window.
+WINDOW_H = 3.5            # a slot can still post this long after it starts (GitHub often delays or skips cron runs)
+
+
+def current_slot(now):
+    """Start time of the most recent posting slot (UTC)."""
+    starts = [now.replace(hour=h, minute=0, second=0, microsecond=0) - dt.timedelta(days=d)
+              for d in (0, 1) for h in SLOTS_UTC]
+    return max(s for s in starts if s <= now)
+
+
+def slot_done(slot):
+    for p in POSTED.glob("*.receipt.json"):
+        t = json.loads(p.read_text()).get("uploaded_at", "")
+        if t and dt.datetime.fromisoformat(t) >= slot:
+            return True
+    return False
+
+
 def main():
     if STOP.exists():
         log("Skipped: STOPPED.txt exists.")
@@ -46,6 +65,14 @@ def main():
             raise RuntimeError("YOUTUBE_TOKEN secret is missing.")
         (BASE / "token.json").write_text(token)
 
+        now = dt.datetime.now(dt.timezone.utc)
+        slot = current_slot(now)
+        if slot_done(slot):
+            print(f"Slot {slot:%H:%M} UTC already posted, nothing to do.")
+            return 0
+        if now - slot > dt.timedelta(hours=WINDOW_H):
+            print(f"Outside the posting window for slot {slot:%H:%M} UTC, waiting for the next one.")
+            return 0
         if posted_today() >= MAX_PER_DAY:
             log("Daily cap reached, skipping this hour.")
             return 0
@@ -73,5 +100,17 @@ def main():
         (BASE / "token.json").unlink(missing_ok=True)
 
 
+def needs_post():
+    """Cheap check used by the workflow before installing anything."""
+    if STOP.exists():
+        return False
+    now = dt.datetime.now(dt.timezone.utc)
+    slot = current_slot(now)
+    return not slot_done(slot) and now - slot <= dt.timedelta(hours=WINDOW_H)
+
+
 if __name__ == "__main__":
+    if "--check" in sys.argv:
+        print("1" if needs_post() else "0")
+        sys.exit(0)
     sys.exit(main())

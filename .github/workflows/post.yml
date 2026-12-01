@@ -2,7 +2,9 @@ name: Post a Short (3 a day)
 
 on:
   schedule:
-    - cron: "7 0,16,20 * * *"   # 3 a day: ~8 AM, 12 PM, 4 PM Pacific (off the top of the hour, when GitHub drops runs)
+    # 3 a day: ~8 AM, 12 PM, 4 PM Pacific. GitHub often skips scheduled runs, so each slot is retried
+    # every 20 minutes for about 2 hours; ci_post.py posts only once per slot.
+    - cron: "7,27,47 0,1,16,17,20,21 * * *"
   workflow_dispatch: {}    # "Run workflow" button for a manual test
 
 permissions:
@@ -25,6 +27,8 @@ jobs:
         run: |
           if [ -f STOPPED.txt ]; then
             echo "STOPPED.txt exists, not posting."; echo "skip=1" >> "$GITHUB_OUTPUT"
+          elif [ "$(python3 ci_post.py --check)" != "1" ]; then
+            echo "This slot is already posted (or its window passed). Nothing to do."; echo "skip=1" >> "$GITHUB_OUTPUT"
           fi
 
       - uses: actions/setup-python@v5
