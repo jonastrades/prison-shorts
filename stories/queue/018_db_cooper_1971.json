@@ -1,6 +1,6 @@
 {
  "id": "018_db_cooper_1971",
- "title": "He Jumped From a Plane With $200,000",
+ "title": "He Hijacked a Plane, Jumped Out With $200,000, and Vanished",
  "description": "On 24 November 1971, a man known as D.B. Cooper hijacked a Northwest Orient flight, collected $200,000 ransom and parachuted into the night. He was never identified.",
  "tags": [
   "db cooper",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This man jumped from a plane with two hundred thousand dollars. Nobody knows who he was.",
+   "say": "This is how a man hijacked a plane, jumped out with two hundred thousand dollars, and was never seen again.",
    "bg": "black",
    "title": "D.B. COOPER",
    "chars": [
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "say": "1971. A calm man hands a flight attendant a note.",
+   "say": "In 1971, a calm man in a suit handed a flight attendant a note.",
    "bg": "office",
    "props": [
     {
@@ -54,7 +54,7 @@
    ]
   },
   {
-   "say": "He has a bomb. He wants cash and parachutes.",
+   "say": "The note said he had a bomb. He wanted two hundred thousand dollars and four parachutes.",
    "bg": "office",
    "stamp": "BOMB",
    "stamp_at": 0.4,
@@ -68,7 +68,7 @@
    ]
   },
   {
-   "say": "The FBI pays. The plane takes off again.",
+   "say": "When the plane landed, the FBI gave him what he wanted, and the plane took off again with him on board.",
    "bg": "street_night",
    "props": [
     {
@@ -88,7 +88,7 @@
    ]
   },
   {
-   "say": "Over the woods, he opens the back stairs, and jumps.",
+   "say": "Somewhere over the forests, he opened the back stairs of the plane and jumped out into the dark.",
    "bg": "black",
    "shake": true,
    "chars": [
@@ -102,7 +102,7 @@
    ]
   },
   {
-   "say": "Years later, a boy found some of the cash by a river.",
+   "say": "Nine years later, a boy found some of the cash buried by a river.",
    "bg": "street_night",
    "props": [
     {
@@ -116,7 +116,7 @@
    "title": "$5,800"
   },
   {
-   "say": "The rest? Never found. Neither was he.",
+   "say": "But the rest of the money was never found, and neither was he.",
    "bg": "black",
    "props": [
     {

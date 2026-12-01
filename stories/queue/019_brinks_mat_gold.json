@@ -1,6 +1,6 @@
 {
  "id": "019_brinks_mat_gold",
- "title": "Robbers Expected Cash. They Found 3 Tons of Gold.",
+ "title": "They Came for Cash. They Found 3 Tons of Gold.",
  "description": "On 26 November 1983, robbers broke into the Brink's-Mat warehouse at Heathrow expecting about \u00a33 million in cash and found \u00a326 million in gold bullion.",
  "tags": [
   "brinks mat",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "These robbers came for three million in cash. They found three tons of gold.",
+   "say": "This is how a gang broke into a warehouse expecting a few million in cash, and drove away with three tons of gold.",
    "bg": "vault",
    "title": "3 TONS",
    "props": [
@@ -29,7 +29,7 @@
    ]
   },
   {
-   "say": "1983. A warehouse near Heathrow. A guard was secretly helping.",
+   "say": "In 1983, near London's Heathrow Airport, a security guard at the warehouse was secretly helping the robbers.",
    "bg": "vault",
    "chars": [
     {
@@ -46,7 +46,7 @@
    ]
   },
   {
-   "say": "They opened the vault. But there was barely any cash.",
+   "say": "They got into the vault. But there was barely any cash inside.",
    "bg": "vault",
    "chars": [
     {
@@ -59,7 +59,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "Instead, six thousand eight hundred gold bars.",
+   "say": "Instead there were six thousand eight hundred bars of gold.",
    "bg": "vault",
    "props": [
     {
@@ -95,12 +95,12 @@
    ]
   },
   {
-   "say": "Twenty six million pounds. So they took all of it.",
+   "say": "It was worth twenty-six million pounds. So they loaded all of it into a van.",
    "bg": "street_night",
    "title": "\u00a326,000,000"
   },
   {
-   "say": "Much of it was never recovered. Some might be in jewelry today.",
+   "say": "Much of it was never recovered. Some of it was probably melted down and sold, and may be in people's jewelry today.",
    "bg": "black",
    "props": [
     {

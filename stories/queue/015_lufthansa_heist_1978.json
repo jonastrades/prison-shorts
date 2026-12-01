@@ -1,6 +1,6 @@
 {
  "id": "015_lufthansa_heist_1978",
- "title": "$5 Million Stolen. Then the Robbers Vanished.",
+ "title": "They Stole $5 Million. Then the Robbers Started Disappearing.",
  "description": "On 11 December 1978, robbers took about $5 million in cash and $875,000 in jewelry from a Lufthansa cargo vault at JFK Airport. Most of those involved were later killed.",
  "tags": [
   "lufthansa heist",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "A gang pulled off America's biggest cash robbery. Then they started disappearing.",
+   "say": "This is how a gang pulled off the biggest cash robbery in American history at the time, and then started disappearing one by one.",
    "bg": "vault",
    "title": "$5,000,000",
    "props": [
@@ -29,7 +29,7 @@
    ]
   },
   {
-   "say": "1978. JFK Airport. A cargo vault full of untraceable cash.",
+   "say": "In 1978, at JFK Airport in New York, a cargo vault held millions in cash that couldn't be traced.",
    "bg": "vault",
    "chars": [
     {
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "say": "In about an hour, they took five million dollars, plus jewels.",
+   "say": "In about an hour, a gang broke in and took around five million dollars in cash, plus jewelry.",
    "bg": "vault",
    "chars": [
     {
@@ -74,7 +74,7 @@
    ]
   },
   {
-   "say": "But the boss got nervous. Anyone who knew could talk.",
+   "say": "But the boss got nervous. Anyone who knew about the job could talk to the police.",
    "bg": "street_night",
    "chars": [
     {
@@ -87,7 +87,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "So within months, most of the crew were dead, or gone.",
+   "say": "Over the next months, many of the people connected to the robbery were found dead or simply vanished.",
    "bg": "black",
    "props": [
     {
@@ -100,7 +100,7 @@
    ]
   },
   {
-   "say": "The money? Almost none was ever found.",
+   "say": "Almost none of the money was ever found.",
    "bg": "black",
    "title": "NEVER FOUND"
   }

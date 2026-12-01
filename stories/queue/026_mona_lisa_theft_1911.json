@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "The Mona Lisa wasn't world famous... until someone stole it.",
+   "say": "This is how a museum worker walked out with the Mona Lisa, and accidentally made it the most famous painting in the world.",
    "bg": "office",
    "title": "STOLEN",
    "props": [
@@ -29,7 +29,7 @@
    ]
   },
   {
-   "say": "1911. A worker hid overnight in a Louvre closet.",
+   "say": "In 1911, a worker named Vincenzo Peruggia hid overnight in a closet at the Louvre in Paris.",
    "bg": "corridor",
    "chars": [
     {
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "say": "In the morning, he wore a white smock like the staff.",
+   "say": "In the morning, he wore the same white smock as the museum staff, so nobody looked twice.",
    "bg": "office",
    "chars": [
     {
@@ -49,16 +49,10 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Just working.",
-    "at": 0.4,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "He hid the painting under it, and walked out.",
+   "say": "He took the painting off the wall, hid it under his smock, and walked out.",
    "bg": "street_night",
    "chars": [
     {
@@ -72,7 +66,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "Nobody noticed for a day. Police even questioned Picasso.",
+   "say": "Nobody noticed it was gone for a whole day. Police even questioned the painter Pablo Picasso.",
    "bg": "office",
    "chars": [
     {
@@ -85,7 +79,7 @@
    ]
   },
   {
-   "say": "Two years later, he tried to sell it.",
+   "say": "Two years later, Peruggia tried to sell the painting to an art dealer in Italy.",
    "bg": "desk",
    "chars": [
     {
@@ -103,7 +97,7 @@
    ]
   },
   {
-   "say": "The dealer called police. And the Mona Lisa came home, more famous than ever.",
+   "say": "The dealer called the police. The Mona Lisa went home, more famous than ever.",
    "bg": "black",
    "title": "FOUND"
   }

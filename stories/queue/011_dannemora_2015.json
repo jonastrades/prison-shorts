@@ -1,6 +1,6 @@
 {
  "id": "011_dannemora_2015",
- "title": "They Left a Note: Have a Nice Day",
+ "title": "Two Killers Escaped With Tools Hidden in Hamburger Meat",
  "description": "In June 2015, Richard Matt and David Sweat cut their way out of Clinton Correctional Facility in Dannemora, New York using tools smuggled in hamburger meat.",
  "tags": [
   "dannemora escape",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Two killers escaped prison... and left a note saying, have a nice day.",
+   "say": "This is how two killers cut their way out of a New York prison with tools hidden in hamburger meat, and left a note that said: have a nice day.",
    "bg": "cell",
    "props": [
     {
@@ -37,7 +37,7 @@
    ]
   },
   {
-   "say": "A prison worker fell for one inmate. So she smuggled in power tools.",
+   "say": "A prison worker had grown close to the two inmates. So she agreed to help them escape.",
    "bg": "office",
    "chars": [
     {
@@ -63,7 +63,7 @@
    ]
   },
   {
-   "say": "Hidden in frozen hamburger meat.",
+   "say": "She hid hacksaw blades and drill bits inside frozen hamburger meat, and it got passed into the prison.",
    "bg": "desk",
    "title": "HAMBURGER",
    "props": [
@@ -77,7 +77,7 @@
    ]
   },
   {
-   "say": "They cut through their walls, and crawled through a steam pipe.",
+   "say": "At night they cut holes in the backs of their cells, crawled through the walls, and cut into a steam pipe that led outside.",
    "bg": "tunnel",
    "chars": [
     {
@@ -95,7 +95,7 @@
    ]
   },
   {
-   "say": "Their beds were stuffed to look like sleeping bodies.",
+   "say": "To fool the night checks, they stuffed their beds with clothes so it looked like they were sleeping.",
    "bg": "cell",
    "props": [
     {
@@ -110,7 +110,7 @@
    "stamp_at": 0.55
   },
   {
-   "say": "But outside, their getaway driver never showed up.",
+   "say": "But outside, the worker who'd promised to drive them never showed up. So they were stuck on foot in the woods.",
    "bg": "street_night",
    "chars": [
     {
@@ -120,16 +120,10 @@
      "eyes": "wide",
      "pose": "up"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Where is she?!",
-    "at": 0.6,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "Three weeks later, one was shot. One was caught.",
+   "say": "Three weeks later, police shot and killed one of them. Two days after that, they shot and caught the other.",
    "bg": "black",
    "title": "CAUGHT"
   }

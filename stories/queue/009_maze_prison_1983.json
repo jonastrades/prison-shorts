@@ -1,6 +1,6 @@
 {
  "id": "009_maze_prison_1983",
- "title": "38 Prisoners Escaped in a Food Truck",
+ "title": "38 Prisoners Broke Out by Hijacking a Food Truck",
  "description": "On 25 September 1983, 38 prisoners broke out of HMP Maze in Northern Ireland, the biggest prison escape in UK history.",
  "tags": [
   "maze prison escape",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "Thirty eight prisoners escaped... in a food truck.",
+   "say": "This is how thirty-eight prisoners broke out of the most secure prison in Europe by hijacking a food truck.",
    "bg": "yard",
    "title": "38 ESCAPED",
    "chars": [
@@ -43,7 +43,7 @@
    ]
   },
   {
-   "say": "The Maze was called the most secure prison in Europe.",
+   "say": "The Maze prison in Northern Ireland held prisoners from the Irish Republican Army, and it was built so nobody could get out.",
    "bg": "cell_block",
    "chars": [
     {
@@ -52,16 +52,10 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Nobody gets out.",
-    "at": 0.4,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "But in 1983, prisoners smuggled in pistols.",
+   "say": "But in 1983, prisoners managed to get six pistols smuggled inside.",
    "bg": "cell",
    "chars": [
     {
@@ -75,7 +69,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "So one afternoon, they took over their whole block.",
+   "say": "So one afternoon, they used them to take over their entire cell block and the guards inside it.",
    "bg": "corridor",
    "chars": [
     {
@@ -95,7 +89,7 @@
    ]
   },
   {
-   "say": "Then they hijacked a food truck.",
+   "say": "Then they waited for the food delivery truck, took it over, and drove it toward the main gate.",
    "bg": "street_night",
    "chars": [
     {
@@ -104,16 +98,10 @@
      "mood": "sly",
      "pose": "point"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Drive. Normally.",
-    "at": 0.4,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "At the gate, guards realized. But the prisoners ran for the fences.",
+   "say": "At the gate, guards realized what was happening. So the prisoners jumped out and ran for the fences.",
    "bg": "yard",
    "shake": true,
    "stamp": "BREAKOUT",
@@ -136,7 +124,7 @@
    ]
   },
   {
-   "say": "Half were caught within days. The rest got away. Britain's biggest jailbreak.",
+   "say": "About half were caught within days, but the rest got away. It became the biggest prison escape in British history.",
    "bg": "black",
    "title": "19 GOT AWAY"
   }

@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This man escaped prison four times. Once, by faking his own death.",
+   "say": "This is how a con man escaped prison by convincing everyone that he was dead.",
    "bg": "cell",
    "title": "4 ESCAPES",
    "chars": [
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "Steven Russell was a Texas con man. He once walked out dressed as a doctor.",
+   "say": "Steven Russell was a Texas con man who kept escaping. Once, he walked out of jail wearing scrubs he'd dyed to look like a doctor's.",
    "bg": "corridor",
    "chars": [
     {
@@ -37,16 +37,10 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Doctor Russell.",
-    "at": 0.4,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "Caught again, he faked his medical records to look like he was dying.",
+   "say": "When he was caught again, he faked his medical records to make it look like he was dying of a serious illness.",
    "bg": "office",
    "chars": [
     {
@@ -60,7 +54,7 @@
    "stamp_at": 0.55
   },
   {
-   "say": "So the prison released him to a nursing home.",
+   "say": "Because he seemed close to death, the prison moved him to a nursing home.",
    "bg": "street_night",
    "chars": [
     {
@@ -72,7 +66,7 @@
    ]
   },
   {
-   "say": "Then he called the prison as a doctor, and reported his own death.",
+   "say": "Then he called the prison, pretended to be a doctor, and told them that Steven Russell had died.",
    "bg": "desk",
    "chars": [
     {
@@ -81,16 +75,10 @@
      "mood": "sly",
      "pose": "hold"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Sadly, he passed.",
-    "at": 0.4,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "He was caught days later. His sentence? A hundred forty four years.",
+   "say": "But it fell apart. He was caught soon after and sentenced to a hundred and forty-four years.",
    "bg": "black",
    "title": "144 YEARS"
   }

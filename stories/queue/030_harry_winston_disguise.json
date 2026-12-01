@@ -1,6 +1,6 @@
 {
  "id": "030_harry_winston_disguise",
- "title": "Robbers in Dresses Stole \u20ac85M of Diamonds",
+ "title": "Robbers Dressed as Women Stole \u20ac85 Million in Diamonds",
  "description": "On 4 December 2008, robbers, several disguised as women, stole about \u20ac85 million in jewels from the Harry Winston store in Paris.",
  "tags": [
   "harry winston robbery",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Robbers in wigs and dresses walked out with eighty five million euros of diamonds.",
+   "say": "This is how robbers wearing wigs and dresses walked into a famous jewelry store, and walked out with eighty-five million euros in diamonds.",
    "bg": "office",
    "title": "\u20ac85,000,000",
    "chars": [
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "Paris, 2008. Harry Winston, a famous jewelry store.",
+   "say": "In 2008, the Harry Winston store in Paris was full of priceless jewelry.",
    "bg": "vault",
    "props": [
     {
@@ -41,7 +41,7 @@
    ]
   },
   {
-   "say": "Four people walked in. Three were men dressed as women.",
+   "say": "Four people walked in. Three of them were men disguised as women.",
    "bg": "office",
    "chars": [
     {
@@ -66,7 +66,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "They pulled guns, and called every worker by name.",
+   "say": "They pulled out guns, and they called the workers by their names.",
    "bg": "office",
    "chars": [
     {
@@ -75,16 +75,10 @@
      "mood": "angry",
      "pose": "point"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "We know you.",
-    "at": 0.4,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "A guard had helped them from the inside.",
+   "say": "That's because a security guard had been secretly helping them from the inside.",
    "bg": "office",
    "chars": [
     {
@@ -97,7 +91,7 @@
    "stamp_at": 0.5
   },
   {
-   "say": "Years later, police found jewels in a drain pipe. And the gang was caught.",
+   "say": "Years later, police found some of the jewels hidden in a drain pipe, and the gang was arrested.",
    "bg": "black",
    "title": "CAUGHT"
   }

@@ -1,6 +1,6 @@
 {
  "id": "021_fortaleza_bank_tunnel",
- "title": "A Fake Grass Company Dug Into a Bank Vault",
+ "title": "A Fake Lawn Company Tunneled Into a Bank Vault",
  "description": "In August 2005, thieves posing as a landscaping company dug a 78-metre tunnel into the Banco Central in Fortaleza, Brazil and stole about 165 million reais.",
  "tags": [
   "fortaleza bank robbery",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This shop sold fake grass. Really, it was digging into a bank.",
+   "say": "This is how a gang pretended to run a fake grass company, and secretly tunneled into a bank vault.",
    "bg": "street_night",
    "title": "FAKE GRASS",
    "chars": [
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "say": "Brazil, 2005. A landscaping company opened near the central bank.",
+   "say": "In 2005, in Brazil, a company that sold artificial lawns opened in a house near the central bank.",
    "bg": "office",
    "chars": [
     {
@@ -45,7 +45,7 @@
    ]
   },
   {
-   "say": "Trucks hauled out dirt. But that's normal for a grass company, right?",
+   "say": "Trucks kept carrying dirt away from the house. But for a lawn company, that didn't look strange.",
    "bg": "street_night",
    "props": [
     {
@@ -56,12 +56,6 @@
      "wobble": 6
     }
    ],
-   "bubble": {
-    "who": 0,
-    "text": "Just landscaping.",
-    "at": 0.5,
-    "until": 1.0
-   },
    "chars": [
     {
      "outfit": "civilian",
@@ -71,7 +65,7 @@
    ]
   },
   {
-   "say": "For three months, they dug a tunnel with lights and air conditioning.",
+   "say": "For three months, they dug a tunnel under the street, with lights and even air conditioning.",
    "bg": "tunnel",
    "chars": [
     {
@@ -84,7 +78,7 @@
    "title": "78 METERS"
   },
   {
-   "say": "One weekend, they carried out three and a half tons of cash.",
+   "say": "One weekend, they broke into the vault and carried out three and a half tons of cash.",
    "bg": "vault",
    "props": [
     {
@@ -106,7 +100,7 @@
    "stamp_at": 0.5
   },
   {
-   "say": "Most of it was never recovered.",
+   "say": "Some of the gang were caught later, but most of the money was never recovered.",
    "bg": "black",
    "title": "MONDAY"
   }

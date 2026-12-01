@@ -1,6 +1,6 @@
 {
  "id": "007_dillinger_wooden_gun",
- "title": "His Gun Was Made of Wood. The Guards Never Knew.",
+ "title": "He Escaped Jail With a Fake Gun. Then Took the Sheriff's Car.",
  "description": "In March 1934, bank robber John Dillinger broke out of the 'escape-proof' Crown Point jail in Indiana with a fake wooden gun.",
  "tags": [
   "john dillinger",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This man broke out of jail... with a gun made of wood.",
+   "say": "This is how America's most wanted bank robber broke out of an escape-proof jail with a fake gun, and drove away in the sheriff's own car.",
    "bg": "cell_block",
    "chars": [
     {
@@ -36,7 +36,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "1934. John Dillinger is locked in a jail called escape proof.",
+   "say": "In 1934, John Dillinger was locked up in a small-town jail in Indiana that people said was impossible to escape.",
    "bg": "cell_block",
    "chars": [
     {
@@ -58,7 +58,7 @@
    "title": "ESCAPE PROOF?"
   },
   {
-   "say": "So he carves a pistol from wood, and blackens it with shoe polish.",
+   "say": "Dillinger said he carved a pistol out of wood and blackened it with shoe polish, so it would look real.",
    "bg": "cell",
    "chars": [
     {
@@ -75,16 +75,10 @@
      "pose": "hold",
      "mood": "sly"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Looks real enough.",
-    "at": 0.6,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "He points it at a guard. And the guard believes it.",
+   "say": "He pointed it at a guard, and the guard believed it was real. So he did what Dillinger said.",
    "bg": "cell_block",
    "shake": true,
    "chars": [
@@ -110,16 +104,10 @@
      "eyes": "wide",
      "pose": "up"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Open up. Now.",
-    "at": 0.2,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "He locks the guards up, grabs real guns, and walks out.",
+   "say": "Dillinger locked the guards in cells, grabbed two real machine guns, and walked out.",
    "bg": "corridor",
    "chars": [
     {
@@ -139,7 +127,7 @@
    ]
   },
   {
-   "say": "His getaway car? The sheriff's own.",
+   "say": "His getaway car belonged to the sheriff in charge of the jail.",
    "bg": "street_night",
    "chars": [
     {
@@ -156,16 +144,10 @@
      "walk": 0.7,
      "mood": "happy"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Thanks, sheriff!",
-    "at": 0.6,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "Four months later, the FBI caught up with him. It was his last escape.",
+   "say": "But his freedom didn't last. Four months later, FBI agents shot him outside a movie theater in Chicago.",
    "bg": "office",
    "stamp": "THE END",
    "stamp_at": 0.2

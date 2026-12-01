@@ -1,6 +1,6 @@
 {
  "id": "028_colditz_glider",
- "title": "Prisoners Secretly Built a Glider in the Attic",
+ "title": "Prisoners Secretly Built a Plane in a Castle Attic",
  "description": "In 1944-45, British prisoners at Colditz Castle secretly built a two-man glider in the attic from bed slats and sleeping bags. The war ended before it flew.",
  "tags": [
   "colditz",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Prisoners built an aircraft inside a castle. The guards had no idea.",
+   "say": "This is how prisoners of war secretly built a plane inside a castle, right under the guards' noses.",
    "bg": "roof",
    "title": "COLDITZ",
    "chars": [
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "World War Two. Colditz Castle held the best escape artists.",
+   "say": "During World War Two, Colditz Castle in Germany held prisoners who were famous for escaping.",
    "bg": "cell_block",
    "chars": [
     {
@@ -40,7 +40,7 @@
    ]
   },
   {
-   "say": "So two prisoners decided to fly over the walls.",
+   "say": "Since the castle was surrounded by walls and guards, two prisoners decided the only way out was to fly.",
    "bg": "cell",
    "chars": [
     {
@@ -56,16 +56,10 @@
      "mood": "shock",
      "eyes": "wide"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "We fly.",
-    "at": 0.4,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "In a hidden attic, they built a glider out of bed slats.",
+   "say": "In a hidden attic room, they built a glider out of bed boards and sleeping bags.",
    "bg": "roof",
    "props": [
     {
@@ -86,13 +80,13 @@
    ]
   },
   {
-   "say": "To launch it, they'd drop a bathtub full of concrete.",
+   "say": "To launch it off the roof, they planned to drop a bathtub full of concrete as a weight.",
    "bg": "roof",
    "stamp": "BATHTUB",
    "stamp_at": 0.6
   },
   {
-   "say": "But the war ended first. It never flew.",
+   "say": "But the war ended before they could try. The glider never flew.",
    "bg": "yard",
    "chars": [
     {
@@ -103,7 +97,7 @@
    ]
   },
   {
-   "say": "Until 2012, when a copy launched from the same roof. It flew.",
+   "say": "Then in 2012, a copy was launched from the same roof, and it flew.",
    "bg": "roof",
    "title": "IT FLEW"
   }

@@ -1,6 +1,6 @@
 {
  "id": "006_hatton_garden_2015",
- "title": "How Did a Gang of Grandpas Rob a \u00a314M Vault?",
+ "title": "A Gang of Grandpas Stole \u00a314 Million. Bragging Got Them Caught.",
  "description": "In 2015, a gang of men mostly in their 60s and 70s drilled into a London safe deposit vault over Easter weekend.",
  "tags": [
   "hatton garden heist",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "These grandpas pulled off one of Britain's biggest burglaries.",
+   "say": "This is how a gang of grandpas broke into a London vault, stole about fourteen million pounds, and got caught because they couldn't stop bragging.",
    "bg": "street_night",
    "chars": [
     {
@@ -43,7 +43,7 @@
    ]
   },
   {
-   "say": "Easter 2015. London. They climbed down an elevator shaft to a vault.",
+   "say": "Over Easter weekend in 2015, they snuck into a building in London's jewelry district and climbed down an elevator shaft to the vault.",
    "bg": "corridor",
    "title": "EASTER 2015",
    "chars": [
@@ -57,7 +57,7 @@
    ]
   },
   {
-   "say": "They drilled through the wall. But a metal cabinet blocked the way.",
+   "say": "They drilled a hole straight through the concrete wall. But on the other side, a heavy metal cabinet was bolted to the floor, and they couldn't push it out of the way.",
    "bg": "vault",
    "chars": [
     {
@@ -68,16 +68,10 @@
      "mood": "angry",
      "pose": "up"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "You're kidding me.",
-    "at": 0.6,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "So they went home, bought new tools, and came back.",
+   "say": "So they gave up, went home, bought new equipment, and came back two nights later.",
    "bg": "street_night",
    "chars": [
     {
@@ -88,16 +82,10 @@
      "walk": 0.55,
      "mood": "sly"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Round two.",
-    "at": 0.5,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "This time, they emptied seventy three boxes of gold, gems and cash.",
+   "say": "This time the cabinet moved. They broke open seventy-three safety deposit boxes full of gold, jewels and cash.",
    "bg": "vault",
    "props": [
     {
@@ -117,7 +105,7 @@
    ]
   },
   {
-   "say": "But police secretly recorded them bragging in a pub.",
+   "say": "But one of them had driven his own car, and cameras caught it. Police secretly bugged the gang's cars and heard them bragging about the job.",
    "bg": "street_night",
    "chars": [
     {
@@ -140,16 +128,10 @@
      "facing": "left",
      "mood": "happy"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Biggest job ever!",
-    "at": 0.6,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "They all went to prison. Some of the loot? Never found.",
+   "say": "They all went to prison. But a lot of the loot has never been found.",
    "bg": "office",
    "stamp": "NEVER FOUND",
    "stamp_at": 0.5

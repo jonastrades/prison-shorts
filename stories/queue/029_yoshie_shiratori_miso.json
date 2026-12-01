@@ -1,6 +1,6 @@
 {
  "id": "029_yoshie_shiratori_miso",
- "title": "He Escaped Prison Using Miso Soup",
+ "title": "He Escaped 4 Prisons, Once Using Miso Soup",
  "description": "Japanese prisoner Yoshie Shiratori escaped four prisons between 1936 and 1947, including Abashiri, where he rusted the bolts of his cell with miso soup.",
  "tags": [
   "yoshie shiratori",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This man escaped four prisons. One time, using miso soup.",
+   "say": "This is how one man escaped four Japanese prisons, once by using miso soup to rust his door.",
    "bg": "cell",
    "title": "4 PRISONS",
    "chars": [
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "Japan, 1936. He picked his lock with wire.",
+   "say": "In 1936, Yoshie Shiratori picked the lock of his cell with a piece of wire, and escaped.",
    "bg": "cell",
    "props": [
     {
@@ -43,7 +43,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "Next prison, he climbed the walls and out a skylight.",
+   "say": "At his next prison, he climbed the walls and got out through a skylight.",
    "bg": "cell",
    "chars": [
     {
@@ -55,7 +55,7 @@
    ]
   },
   {
-   "say": "So they sent him to Japan's coldest prison.",
+   "say": "So they sent him to the coldest prison in Japan, with special handcuffs.",
    "bg": "cell_block",
    "chars": [
     {
@@ -64,16 +64,10 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Not here.",
-    "at": 0.4,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "Every day, he spat miso soup on his door bolts until they rusted.",
+   "say": "Every day, he spat miso soup onto the bolts of his door until the salt made them rust.",
    "bg": "cell",
    "chars": [
     {
@@ -85,7 +79,7 @@
    "title": "MISO"
   },
   {
-   "say": "Then he dislocated his shoulders, and slid out the food hatch.",
+   "say": "Then he dislocated his shoulders and slid out through the small food hatch.",
    "bg": "corridor",
    "chars": [
     {
@@ -99,7 +93,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "After escape four, a cop offered him a cigarette. Touched, he turned himself in.",
+   "say": "After his fourth escape, a police officer offered him a cigarette. He was so touched, he turned himself in.",
    "bg": "black",
    "title": "KINDNESS"
   }

@@ -1,6 +1,6 @@
 {
  "id": "022_escobar_la_catedral",
- "title": "He Built His Own Prison. Then Walked Out.",
+ "title": "He Built His Own Prison. Then Walked Right Out.",
  "description": "In 1991, drug lord Pablo Escobar surrendered on the condition he serve time in La Catedral, a prison he built himself. In July 1992 he walked out.",
  "tags": [
   "pablo escobar",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This man built his own prison. Then he walked out.",
+   "say": "This is how the world's most powerful drug lord built his own prison, and then simply walked out of it.",
    "bg": "yard",
    "title": "LA CATEDRAL",
    "chars": [
@@ -29,13 +29,13 @@
    ]
   },
   {
-   "say": "1991. Pablo Escobar was Colombia's most wanted man.",
+   "say": "In 1991, Pablo Escobar was Colombia's most wanted man.",
    "bg": "office",
    "stamp": "WANTED",
    "stamp_at": 0.5
   },
   {
-   "say": "He'd surrender, but only if he built his own prison.",
+   "say": "He agreed to surrender, but only if he could build his own prison.",
    "bg": "office",
    "chars": [
     {
@@ -49,16 +49,10 @@
      "facing": "left",
      "mood": "worried"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "My rules.",
-    "at": 0.5,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "It had a bar, a football field, and guards he picked himself.",
+   "say": "It had a bar, a soccer field, and guards he picked himself.",
    "bg": "yard",
    "chars": [
     {
@@ -70,7 +64,7 @@
    ]
   },
   {
-   "say": "He kept running his empire. So the government moved in.",
+   "say": "He kept running his drug business from inside. So the government decided to move him to a real prison.",
    "bg": "office",
    "chars": [
     {
@@ -82,7 +76,7 @@
    ]
   },
   {
-   "say": "Escobar slipped out through the fence.",
+   "say": "When soldiers came, Escobar slipped out through the fence and disappeared.",
    "bg": "street_night",
    "chars": [
     {
@@ -96,7 +90,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "Sixteen months later, he was found and killed on a rooftop.",
+   "say": "About a year and a half later, police found him and he was shot dead on a rooftop.",
    "bg": "roof",
    "title": "1993"
   }

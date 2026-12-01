@@ -1,6 +1,6 @@
 {
  "id": "005_great_escape_1944",
- "title": "76 Men Crawled Out. Only 3 Made It Home.",
+ "title": "76 Men Escaped a Nazi Camp. Only 3 Made It Home.",
  "description": "In March 1944, Allied airmen escaped the German camp Stalag Luft III through a tunnel they called Harry.",
  "tags": [
   "great escape",
@@ -15,13 +15,13 @@
  ],
  "scenes": [
   {
-   "say": "Six hundred prisoners dug this tunnel. Only three made it home.",
+   "say": "This is how seventy-six prisoners escaped a Nazi prison camp through a secret tunnel, and why only three of them made it home.",
    "bg": "tunnel",
    "title": "ONLY 3",
    "zoom": 0.15
   },
   {
-   "say": "1944. A Nazi camp built on sand, so tunnels would collapse.",
+   "say": "It was 1944. The camp was built on soft, yellow sand, so tunnels would collapse, and the guards could spot the sand on anyone who'd been digging.",
    "bg": "yard",
    "chars": [
     {
@@ -30,16 +30,10 @@
      "mood": "sly",
      "pose": "hips"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Dig all you want.",
-    "at": 0.5,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "So they hid the sand in their trousers, and shook it out in the yard.",
+   "say": "So the prisoners hid the sand in little bags inside their trousers. While walking around the yard, they quietly let it trickle out and kicked it into the ground.",
    "bg": "yard",
    "chars": [
     {
@@ -55,16 +49,10 @@
      "facing": "left",
      "mood": "neutral"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Lovely day for a walk.",
-    "at": 0.6,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "But the tunnel came up short. Right next to a guard tower.",
+   "say": "Over a year, about six hundred men worked on the tunnel. But when they finally broke through, it came up short. Instead of reaching the trees, it ended near a guard tower.",
    "bg": "roof",
    "searchlight": true,
    "chars": [
@@ -75,16 +63,10 @@
      "eyes": "wide",
      "pose": "up"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "We're short!",
-    "at": 0.6,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "Seventy six men crawled out. Then a guard spotted number seventy seven.",
+   "say": "They went anyway. One by one, seventy-six men crawled out. Then a guard spotted the seventy-seventh, and the alarm went off.",
    "bg": "yard",
    "chars": [
     {
@@ -95,22 +77,16 @@
      "eyes": "wide",
      "pose": "point"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "HALT!",
-    "at": 0.55,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "Seventy three were caught.",
+   "say": "A huge manhunt followed, and seventy-three of them were caught. Fifty were executed on Hitler's orders.",
    "bg": "office",
    "stamp": "73 CAUGHT",
    "stamp_at": 0.4
   },
   {
-   "say": "Only three reached freedom.",
+   "say": "Only three made it to freedom. The tunnel was almost perfect. It was just a few meters too short.",
    "bg": "street_night",
    "chars": [
     {

@@ -1,6 +1,6 @@
 {
  "id": "013_choi_gap_bok_food_slot",
- "title": "He Escaped Through a Food Slot 15cm Tall",
+ "title": "He Escaped a Jail Cell Through the Food Slot",
  "description": "In September 2012, Choi Gap-bok greased himself with skin ointment and slipped out of a South Korean police cell through a tiny food slot.",
  "tags": [
   "choi gap bok",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This man escaped a jail cell... through the food slot.",
+   "say": "This is how a prisoner escaped a police cell by squeezing through a food slot smaller than a shoebox.",
    "bg": "cell",
    "title": "15 CM",
    "chars": [
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "say": "South Korea, 2012. Choi was locked in a police cell.",
+   "say": "It was 2012, in South Korea. A man named Choi was locked in a police station cell while waiting for trial.",
    "bg": "cell",
    "chars": [
     {
@@ -44,13 +44,13 @@
    ]
   },
   {
-   "say": "The slot was fifteen centimeters tall. Smaller than a shoebox.",
+   "say": "The only opening was the slot used to pass in food. It was just fifteen centimeters tall.",
    "bg": "cell",
    "stamp": "TOO SMALL",
    "stamp_at": 0.55
   },
   {
-   "say": "But he did yoga. And he covered himself in skin ointment.",
+   "say": "But Choi practiced yoga and was very flexible. So he covered his body in skin ointment to make himself slippery.",
    "bg": "cell",
    "chars": [
     {
@@ -59,16 +59,10 @@
      "mood": "sly",
      "pose": "up"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Slippery.",
-    "at": 0.6,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "While officers dozed, he squeezed out head first.",
+   "say": "While the officers on duty were dozing, he squeezed through the slot head first and walked out of the station.",
    "bg": "corridor",
    "chars": [
     {
@@ -86,7 +80,7 @@
    ]
   },
   {
-   "say": "It took police six days to catch him.",
+   "say": "It took police six days to find him and lock him up again.",
    "bg": "black",
    "title": "CAUGHT"
   }

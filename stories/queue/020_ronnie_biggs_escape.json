@@ -1,6 +1,6 @@
 {
  "id": "020_ronnie_biggs_escape",
- "title": "He Escaped Prison and Partied for 36 Years",
+ "title": "He Escaped Prison on a Rope Ladder and Stayed Free 36 Years",
  "description": "Great Train Robber Ronnie Biggs escaped Wandsworth Prison over a wall in 1965 and lived as a fugitive for 36 years, mostly in Brazil.",
  "tags": [
   "ronnie biggs",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This man climbed out of prison on a rope ladder. And stayed free for thirty six years.",
+   "say": "This is how a train robber climbed out of prison on a rope ladder, and stayed free for thirty-six years.",
    "bg": "yard",
    "title": "36 YEARS",
    "chars": [
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "say": "Ronnie Biggs robbed a train in 1963. He got thirty years.",
+   "say": "Ronnie Biggs helped rob a mail train in England in 1963, and was sentenced to thirty years.",
    "bg": "cell",
    "chars": [
     {
@@ -40,7 +40,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "But in 1965, a ladder dropped over the wall.",
+   "say": "But just over a year later, during exercise time, his friends threw a rope ladder over the prison wall, and he climbed out.",
    "bg": "yard",
    "props": [
     {
@@ -62,7 +62,7 @@
    ]
   },
   {
-   "say": "He got plastic surgery, and fled to Brazil.",
+   "say": "He had plastic surgery to change his face, and eventually moved to Brazil.",
    "bg": "street_night",
    "chars": [
     {
@@ -74,7 +74,7 @@
    ]
   },
   {
-   "say": "Britain wanted him back. Brazil said no.",
+   "say": "Britain wanted him back. But Brazil wouldn't send him, partly because he had a Brazilian son.",
    "bg": "office",
    "chars": [
     {
@@ -88,16 +88,10 @@
      "facing": "left",
      "mood": "sly"
     }
-   ],
-   "bubble": {
-    "who": 1,
-    "text": "Bye bye!",
-    "at": 0.5,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "In 2001, old and sick, he flew home. Straight back to prison.",
+   "say": "In 2001, old and sick, he flew back to England by choice. Police arrested him the moment he landed.",
    "bg": "black",
    "title": "BACK INSIDE"
   }

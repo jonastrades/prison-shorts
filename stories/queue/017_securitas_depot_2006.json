@@ -1,6 +1,6 @@
 {
  "id": "017_securitas_depot_2006",
- "title": "Fake Cops Pulled Over the Wrong Man",
+ "title": "Fake Cops Pulled Him Over. It Cost \u00a353 Million.",
  "description": "In February 2006, robbers posing as police kidnapped the manager of the Securitas depot in Tonbridge, Kent, and stole \u00a353 million, the largest cash robbery in British history.",
  "tags": [
   "securitas robbery",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "This man got pulled over by fake cops. It cost fifty three million pounds.",
+   "say": "This is how a gang dressed as police pulled over one man, and walked away with fifty-three million pounds.",
    "bg": "street_night",
    "title": "\u00a353,000,000",
    "chars": [
@@ -32,7 +32,7 @@
    ]
   },
   {
-   "say": "He managed a cash depot in England.",
+   "say": "He was the manager of a cash depot in Kent, England, where huge amounts of banknotes were stored.",
    "bg": "office",
    "chars": [
     {
@@ -43,7 +43,7 @@
    ]
   },
   {
-   "say": "The fake officers kidnapped him, his wife, and his son.",
+   "say": "Driving home one night, he was pulled over by men he thought were police. They kidnapped him, and then took his wife and young son too.",
    "bg": "street_night",
    "chars": [
     {
@@ -64,7 +64,7 @@
    "stamp_at": 0.6
   },
   {
-   "say": "So he had no choice. He let the gang in.",
+   "say": "With his family held hostage, he had no choice. He helped the gang get inside the depot.",
    "bg": "vault",
    "chars": [
     {
@@ -77,16 +77,10 @@
      "x": 0.65,
      "mood": "sly"
     }
-   ],
-   "bubble": {
-    "who": 1,
-    "text": "Open it.",
-    "at": 0.4,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "They filled a truck with cash. They left a hundred million behind. No room.",
+   "say": "They filled a truck with fifty-three million pounds. They left behind over a hundred million more because the truck was full.",
    "bg": "vault",
    "props": [
     {
@@ -107,7 +101,7 @@
    "title": "TRUCK FULL"
   },
   {
-   "say": "The family was safe. But over thirty million pounds was never found.",
+   "say": "The family came home safe, and many of the gang were caught. But over thirty million pounds was never found.",
    "bg": "black",
    "title": "STILL MISSING"
   }

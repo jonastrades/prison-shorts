@@ -1,6 +1,6 @@
 {
  "id": "016_baker_street_robbery",
- "title": "A Radio Fan Heard Bank Robbers in Real Time",
+ "title": "A Man Heard a Bank Robbery Live on His Radio",
  "description": "In September 1971, a gang tunneled into Lloyds Bank on Baker Street, London. An amateur radio operator overheard their walkie-talkies, but police couldn't find which bank.",
  "tags": [
   "baker street robbery",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "A man heard a bank robbery live on his radio. Nobody could stop it.",
+   "say": "This is how a man heard a bank robbery happening live on his radio, and the police still couldn't stop it.",
    "bg": "desk",
    "title": "ON AIR",
    "chars": [
@@ -27,7 +27,7 @@
    ]
   },
   {
-   "say": "London, 1971. A gang rented a shop two doors from a bank.",
+   "say": "In London in 1971, a gang rented a shop just two doors away from a bank.",
    "bg": "street_night",
    "chars": [
     {
@@ -44,7 +44,7 @@
    ]
   },
   {
-   "say": "They tunneled under a restaurant, into the vault.",
+   "say": "From the shop, they dug a tunnel under the restaurant next door and up into the bank's vault.",
    "bg": "tunnel",
    "props": [
     {
@@ -65,7 +65,7 @@
    ]
   },
   {
-   "say": "A lookout on the roof used a walkie talkie.",
+   "say": "A lookout on a rooftop talked to them with a walkie-talkie.",
    "bg": "roof",
    "chars": [
     {
@@ -74,16 +74,10 @@
      "mood": "sly",
      "pose": "hold"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "All clear.",
-    "at": 0.4,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "But a radio fan heard every word, and called the police.",
+   "say": "But a man listening on his home radio picked up their conversation by accident, and called the police.",
    "bg": "desk",
    "chars": [
     {
@@ -97,7 +91,7 @@
    "stamp_at": 0.5
   },
   {
-   "say": "Police checked seven hundred fifty banks. But they missed it.",
+   "say": "Police checked hundreds of banks across London that night, but they didn't find the right one in time.",
    "bg": "vault",
    "chars": [
     {
@@ -109,7 +103,7 @@
    "title": "750 BANKS"
   },
   {
-   "say": "The gang escaped. Four were caught weeks later.",
+   "say": "The gang got away with the loot. Four of them were caught weeks later.",
    "bg": "black",
    "title": "CAUGHT LATER"
   }

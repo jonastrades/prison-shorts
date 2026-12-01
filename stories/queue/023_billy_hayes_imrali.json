@@ -1,6 +1,6 @@
 {
  "id": "023_billy_hayes_imrali",
- "title": "He Rowed Off a Prison Island in a Storm",
+ "title": "He Escaped a Prison Island by Rowing Through a Storm",
  "description": "In October 1975, American Billy Hayes escaped the Imrali island prison in Turkey by rowing a dinghy through a storm, then reached Greece. His story became Midnight Express.",
  "tags": [
   "billy hayes",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This man escaped a prison island by rowing through a storm.",
+   "say": "This is how an American prisoner escaped a Turkish prison island by stealing a boat and rowing through a storm.",
    "bg": "bay_night",
    "title": "ISLAND",
    "chars": [
@@ -30,7 +30,7 @@
    ]
   },
   {
-   "say": "1970. Billy Hayes was caught at Istanbul airport with hashish.",
+   "say": "In 1970, Billy Hayes was caught at Istanbul airport trying to smuggle hashish.",
    "bg": "office",
    "chars": [
     {
@@ -49,7 +49,7 @@
    ]
   },
   {
-   "say": "He got four years. Then it was changed to life.",
+   "say": "He was sentenced to four years. But near the end of it, a court changed his sentence to life.",
    "bg": "cell",
    "stamp": "LIFE",
    "stamp_at": 0.6,
@@ -63,7 +63,7 @@
    ]
   },
   {
-   "say": "So when he was moved to an island prison, he made a plan.",
+   "say": "So when he was moved to a prison on an island, he started planning his escape.",
    "bg": "island_night",
    "searchlight": true,
    "chars": [
@@ -77,7 +77,7 @@
    ]
   },
   {
-   "say": "In a storm, he stole a boat and rowed seventeen miles.",
+   "say": "During a storm, he stole a small boat and rowed about seventeen miles to the mainland.",
    "bg": "bay_night",
    "shake": true,
    "props": [
@@ -91,7 +91,7 @@
    ]
   },
   {
-   "say": "Then he crossed Turkey, and swam into Greece.",
+   "say": "Then he crossed Turkey and swam across a river into Greece.",
    "bg": "street_night",
    "chars": [
     {
@@ -103,7 +103,7 @@
    ]
   },
   {
-   "say": "His story became the movie Midnight Express.",
+   "say": "His story became the famous movie Midnight Express.",
    "bg": "black",
    "title": "FREE"
   }

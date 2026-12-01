@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Thieves robbed the most famous museum on Earth... in seven minutes.",
+   "say": "This is how thieves robbed the most famous museum on Earth in seven minutes, and dropped a crown on the way out.",
    "bg": "office",
    "title": "LOUVRE",
    "chars": [
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "Paris, 2025. The Louvre had just opened.",
+   "say": "In 2025, in Paris, the Louvre had just opened for the morning.",
    "bg": "street_night",
    "chars": [
     {
@@ -46,7 +46,7 @@
    ]
   },
   {
-   "say": "A truck with a furniture lift raised two men to a window.",
+   "say": "Outside, a truck with a furniture lift raised two men up to a window.",
    "bg": "roof",
    "chars": [
     {
@@ -55,16 +55,10 @@
      "mood": "sly",
      "pose": "up"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Going up.",
-    "at": 0.5,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "They cut the glass, and walked in to the crown jewels.",
+   "say": "They cut through the glass and went straight for the French crown jewels.",
    "bg": "vault",
    "shake": true,
    "props": [
@@ -78,7 +72,7 @@
    ]
   },
   {
-   "say": "Necklaces, earrings, a tiara. Eighty eight million euros.",
+   "say": "They grabbed necklaces, earrings and a tiara worth eighty-eight million euros.",
    "bg": "vault",
    "props": [
     {
@@ -99,7 +93,7 @@
    "title": "\u20ac88,000,000"
   },
   {
-   "say": "Then they escaped on scooters.",
+   "say": "Then they rode away on scooters.",
    "bg": "street_night",
    "chars": [
     {
@@ -113,7 +107,7 @@
    "stamp_at": 0.5
   },
   {
-   "say": "But in the rush, they dropped an empress's crown.",
+   "say": "But in their rush, they dropped an empress's crown on the ground outside.",
    "bg": "street_night",
    "props": [
     {

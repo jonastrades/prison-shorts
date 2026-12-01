@@ -1,6 +1,6 @@
 {
  "id": "024_dresden_green_vault",
- "title": "They Cut the Lights and Took \u20ac113M in Jewels",
+ "title": "Thieves Cut the Power and Stole \u20ac113 Million in Jewels",
  "description": "On 25 November 2019, thieves set fire to a power box and smashed into Dresden's Green Vault, stealing 18th-century jewels valued at over \u20ac113 million.",
  "tags": [
   "green vault heist",
@@ -15,12 +15,12 @@
  ],
  "scenes": [
   {
-   "say": "Thieves set a fire... and the lights went out. Then they stole a royal treasure.",
+   "say": "This is how thieves cut the power to a German museum, and stole royal jewels worth a hundred and thirteen million euros in minutes.",
    "bg": "street_night",
    "title": "BLACKOUT"
   },
   {
-   "say": "Dresden, Germany. Jewels from the seventeen hundreds.",
+   "say": "The Green Vault in Dresden holds treasures from the seventeen hundreds, covered in diamonds.",
    "bg": "vault",
    "props": [
     {
@@ -40,14 +40,14 @@
    ]
   },
   {
-   "say": "Before dawn, they burned a power box.",
+   "say": "Before dawn in 2019, the thieves set fire to a power box nearby, and the street lights went dark.",
    "bg": "street_night",
    "shake": true,
    "stamp": "NO POWER",
    "stamp_at": 0.5
   },
   {
-   "say": "Then they smashed a glass case with an axe.",
+   "say": "Then they climbed through a window and smashed a glass display case with an axe.",
    "bg": "vault",
    "shake": true,
    "chars": [
@@ -60,7 +60,7 @@
    ]
   },
   {
-   "say": "Diamonds worth a hundred thirteen million euros. Gone in minutes.",
+   "say": "In just a few minutes, they grabbed priceless diamond jewelry and escaped.",
    "bg": "vault",
    "props": [
     {
@@ -81,7 +81,7 @@
    "title": "\u20ac113,000,000"
   },
   {
-   "say": "A crime family was caught. Most jewels came back. Some, still missing.",
+   "say": "Members of a crime family were caught, and most of the jewels came back. Some are still missing.",
    "bg": "black",
    "title": "CAUGHT"
   }

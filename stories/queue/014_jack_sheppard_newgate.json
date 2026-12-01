@@ -1,6 +1,6 @@
 {
  "id": "014_jack_sheppard_newgate",
- "title": "Chained to the Floor. He Still Got Out.",
+ "title": "They Chained Him to the Floor. He Still Escaped.",
  "description": "In 1724, thief Jack Sheppard escaped London jails four times, including from a locked room in Newgate Prison while chained to the floor.",
  "tags": [
   "jack sheppard",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "This thief was chained to the floor of London's worst prison. He still escaped.",
+   "say": "This is how a thief who was chained to the floor of London's worst prison still managed to escape.",
    "bg": "cell",
    "title": "NEWGATE",
    "chars": [
@@ -28,13 +28,13 @@
    ]
   },
   {
-   "say": "1724. Jack Sheppard had already escaped jail three times.",
+   "say": "In 1724, a young thief named Jack Sheppard had already broken out of jail three times.",
    "bg": "cell_block",
    "stamp": "3 ESCAPES",
    "stamp_at": 0.6
   },
   {
-   "say": "So Newgate chained him to the floor.",
+   "say": "So when Newgate Prison caught him, they didn't just lock him up. They chained him to the floor.",
    "bg": "cell",
    "chars": [
     {
@@ -49,16 +49,10 @@
      "facing": "left",
      "mood": "worried"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Try now, Jack.",
-    "at": 0.4,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "But he picked the cuffs with a nail, and climbed up the chimney.",
+   "say": "But he picked the locks on his handcuffs with a small nail, then climbed up the chimney.",
    "bg": "roof",
    "props": [
     {
@@ -79,13 +73,13 @@
    ]
   },
   {
-   "say": "Then he broke through six locked doors.",
+   "say": "From there he broke through six locked doors and climbed down from the roof using a blanket.",
    "bg": "corridor",
    "shake": true,
    "title": "6 DOORS"
   },
   {
-   "say": "Two weeks later, he was caught drunk. Two hundred thousand people watched his hanging.",
+   "say": "Two weeks later he was caught drunk. When he was hanged, around two hundred thousand people came to watch.",
    "bg": "black",
    "title": "200,000"
   }

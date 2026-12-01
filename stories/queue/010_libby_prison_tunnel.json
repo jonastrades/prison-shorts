@@ -1,6 +1,6 @@
 {
  "id": "010_libby_prison_tunnel",
- "title": "109 Officers Crawled Out Through Rat Hell",
+ "title": "109 Prisoners Escaped Through a Cellar Full of Rats",
  "description": "In February 1864, 109 Union officers escaped Libby Prison in Richmond, Virginia through a tunnel dug from a rat-infested cellar.",
  "tags": [
   "libby prison",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "A hundred and nine prisoners escaped... through a cellar called Rat Hell.",
+   "say": "This is how a hundred and nine prisoners escaped through a cellar so full of rats that the guards never went inside.",
    "bg": "tunnel",
    "title": "RAT HELL",
    "chars": [
@@ -28,7 +28,7 @@
    ]
   },
   {
-   "say": "1864. Libby Prison, Virginia. Over a thousand officers in one warehouse.",
+   "say": "It was 1864, during the American Civil War. Over a thousand Union officers were locked inside Libby Prison, an old warehouse in Virginia.",
    "bg": "cell_block",
    "chars": [
     {
@@ -46,7 +46,7 @@
    ]
   },
   {
-   "say": "But guards never entered the rat filled cellar.",
+   "say": "Under the building was a dark cellar crawling with rats. The prisoners called it Rat Hell, and the guards stayed out of it.",
    "bg": "tunnel",
    "chars": [
     {
@@ -54,16 +54,10 @@
      "x": 0.5,
      "mood": "sly"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Perfect.",
-    "at": 0.5,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "So they dug. With a chisel and spittoons. In total darkness.",
+   "say": "So that's where they started digging, in total darkness, using a chisel and old spittoons to carry the dirt.",
    "bg": "tunnel",
    "props": [
     {
@@ -84,13 +78,13 @@
    ]
   },
   {
-   "say": "Seventeen days later, the tunnel came up outside the walls.",
+   "say": "After seventeen days, their tunnel came up outside the prison walls.",
    "bg": "street_night",
    "stamp": "BREAKTHROUGH",
    "stamp_at": 0.6
   },
   {
-   "say": "Forty eight were caught. But fifty nine made it home.",
+   "say": "A hundred and nine men crawled out. Forty-eight were caught, but fifty-nine made it all the way back home.",
    "bg": "black",
    "title": "59 FREE"
   }

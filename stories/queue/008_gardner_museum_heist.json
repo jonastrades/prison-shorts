@@ -1,6 +1,6 @@
 {
  "id": "008_gardner_museum_heist",
- "title": "Two 'Cops' Stole $500M of Art. It's Never Been Found.",
+ "title": "Two Fake Cops Stole $500 Million of Art. It's Still Missing.",
  "description": "In March 1990, two men dressed as police tricked their way into Boston's Isabella Stewart Gardner Museum. The 13 artworks are still missing.",
  "tags": [
   "gardner museum heist",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Two cops walked into a museum... and stole five hundred million dollars of art.",
+   "say": "This is how two men dressed as police officers stole half a billion dollars of art from a museum in Boston, and why nobody has found it since.",
    "bg": "office",
    "chars": [
     {
@@ -34,7 +34,7 @@
    "title": "$500,000,000"
   },
   {
-   "say": "Boston, 1990. 1 a.m. Two officers knock on the museum door.",
+   "say": "It was one in the morning in 1990. Two men in police uniforms knocked on the museum's side door and said they were answering a call.",
    "bg": "street_night",
    "chars": [
     {
@@ -48,16 +48,10 @@
      "skin": 1,
      "mood": "neutral"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Police. Open up.",
-    "at": 0.6,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "The guard lets them in. But they're not police.",
+   "say": "The young guard on duty broke the rules and let them in. But they weren't police.",
    "bg": "office",
    "chars": [
     {
@@ -73,7 +67,7 @@
    "stamp_at": 0.55
   },
   {
-   "say": "So they tie up the guards in the basement.",
+   "say": "They handcuffed both guards and tied them up in the basement, where nobody could see them.",
    "bg": "corridor",
    "chars": [
     {
@@ -82,16 +76,10 @@
      "mood": "worried",
      "eyes": "wide"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Mmmph!",
-    "at": 0.5,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "Then they cut masterpieces right out of their frames.",
+   "say": "Then they spent over an hour in the galleries, cutting famous paintings right out of their frames.",
    "bg": "office",
    "chars": [
     {
@@ -100,16 +88,10 @@
      "mood": "sly",
      "pose": "hold"
     }
-   ],
-   "bubble": {
-    "who": 0,
-    "text": "Don't need the frame.",
-    "at": 0.5,
-    "until": 1.0
-   }
+   ]
   },
   {
-   "say": "Thirteen artworks. Never found. The empty frames still hang there... waiting.",
+   "say": "They took thirteen works of art. None have ever been found, and the empty frames still hang on the museum walls today.",
    "bg": "office",
    "stamp": "UNSOLVED",
    "stamp_at": 0.6
