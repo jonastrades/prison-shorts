@@ -61,6 +61,7 @@ OUTFITS = {
     "suit": {"body": (70, 60, 90), "stripe": None, "hat": None},
     "dress": {"body": (200, 80, 120), "stripe": None, "hat": None},
     "captain": {"body": (30, 40, 70), "stripe": None, "hat": "police"},
+    "crook": {"body": (36, 36, 40), "stripe": None, "hat": None},
 }
 
 
@@ -406,6 +407,55 @@ def prop_sprite(kind, scale=1.0):
         d.rectangle([P(120, 70), P(380, 170)], fill=(130, 96, 66), outline=INK, width=lw)
         d.polygon([P(100, 75), P(250, 10), P(400, 75)], fill=(80, 60, 44), outline=INK)
         d.rectangle([P(150, 95), P(350, 145)], fill=(40, 44, 70))
+    elif kind == "cabinet":  # heavy steel cabinet, bolted down
+        d.rectangle([P(100, 20), P(400, 480)], fill=(120, 128, 138), outline=INK, width=lw)
+        for y in (40, 150, 260, 370):
+            d.rectangle([P(125, y), P(375, y + 95)], fill=(140, 148, 158), outline=INK, width=5 * s)
+            d.rounded_rectangle([P(220, y + 38), P(280, y + 56)], 8 * s, fill=(70, 74, 82))
+        for x in (115, 385):
+            d.ellipse([P(x - 14, 455), P(x + 14, 483)], fill=(200, 170, 60), outline=INK, width=4 * s)
+    elif kind == "hole_cabinet":  # rough hole in concrete with grey steel right behind it
+        d.polygon([P(70, 150), P(150, 60), P(300, 50), P(430, 130), P(450, 300), P(360, 440), P(180, 450), P(60, 330)],
+                  fill=(20, 18, 18), outline=INK)
+        d.polygon([P(110, 170), P(170, 100), P(300, 95), P(395, 155), P(405, 290), P(335, 395), P(195, 405), P(105, 315)],
+                  fill=(128, 136, 146), outline=INK)
+        for y in (170, 260, 350):
+            d.line([P(120, y), P(400, y)], fill=INK, width=6 * s)
+            d.rounded_rectangle([P(225, y - 50), P(285, y - 34)], 8 * s, fill=(70, 74, 82))
+    elif kind == "boxes" or kind == "boxes_open":  # wall of safety deposit boxes
+        d.rectangle([P(20, 40), P(480, 460)], fill=(150, 156, 164), outline=INK, width=lw)
+        rng_ = random.Random(11)
+        for r in range(5):
+            for c_ in range(4):
+                x0, y0 = 40 + c_ * 110, 60 + r * 80
+                if kind == "boxes_open" and rng_.random() < 0.5:
+                    d.rectangle([P(x0, y0), P(x0 + 100, y0 + 70)], fill=(30, 30, 36), outline=INK, width=4 * s)
+                    d.ellipse([P(x0 + 20, y0 + 30), P(x0 + 80, y0 + 66)], fill=(240, 200, 60), outline=INK, width=3 * s)
+                else:
+                    d.rectangle([P(x0, y0), P(x0 + 100, y0 + 70)], fill=(185, 190, 198), outline=INK, width=4 * s)
+                    d.ellipse([P(x0 + 42, y0 + 27), P(x0 + 58, y0 + 43)], fill=(200, 170, 60))
+    elif kind == "bug":  # tiny listening device with antenna
+        d.rounded_rectangle([P(130, 220), P(370, 360)], 20 * s, fill=(36, 36, 42), outline=INK, width=lw)
+        d.line([P(330, 220), P(400, 70)], fill=INK, width=10 * s)
+        d.ellipse([P(380, 50), P(420, 90)], fill=(60, 60, 70))
+        d.ellipse([P(170, 260), P(210, 300)], fill=(240, 50, 50))
+        for i, r in enumerate((50, 90)):
+            d.arc([P(400 - r, 70 - r), P(400 + r, 70 + r)], 300, 360, fill=(120, 220, 140), width=8 * s)
+    elif kind == "headphones":
+        d.arc([P(100, 60), P(400, 380)], 180, 360, fill=INK, width=24 * s)
+        for x in (85, 330):
+            d.rounded_rectangle([P(x, 200), P(x + 85, 330)], 30 * s, fill=(60, 60, 70), outline=INK, width=lw)
+    elif kind == "pump":  # bigger, better equipment: hydraulic ram on a stand
+        d.rounded_rectangle([P(40, 300), P(460, 400)], 20 * s, fill=(210, 60, 50), outline=INK, width=lw)
+        d.rectangle([P(120, 200), P(380, 300)], fill=(230, 180, 50), outline=INK, width=lw)
+        d.rectangle([P(380, 230), P(480, 270)], fill=(200, 205, 215), outline=INK, width=lw)
+        d.line([P(120, 250), P(30, 180)], fill=INK, width=12 * s)
+        d.text(P(250, 350), "NEW", font=font(F_HEAVY, 60 * s), fill=(255, 255, 255), anchor="mm")
+    elif kind == "plate":  # number plate frozen by a camera
+        d.rounded_rectangle([P(30, 170), P(470, 330)], 18 * s, fill=(255, 255, 255), outline=INK, width=lw)
+        for i, x in enumerate(range(70, 440, 55)):
+            if i != 3:
+                d.rounded_rectangle([P(x, 205), P(x + 40, 295)], 6 * s, fill=INK)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -728,6 +778,45 @@ def background(kind):
                     d.line([x0 + 30 * SS, yy, x0 + w * 0.22, yy], fill=(90, 150, 135), width=6 * SS)
         d.rectangle([0, h * 0.66, w, h * 0.72], fill=(120, 100, 80), outline=INK, width=8 * SS)  # desk
         d.rectangle([0, h * 0.72, w, h], fill=(36, 40, 50))
+        return down(im)
+    if kind == "shaft":  # lift shaft: dark concrete walls, cables, ladder rungs
+        im = vgrad(w, h, (40, 42, 46), (16, 16, 20))
+        d = ImageDraw.Draw(im)
+        d.rectangle([0, 0, w * 0.12, h], fill=(70, 72, 76), outline=INK, width=8 * SS)
+        d.rectangle([w * 0.88, 0, w, h], fill=(70, 72, 76), outline=INK, width=8 * SS)
+        for x in (0.3, 0.36, 0.64, 0.7):
+            d.line([w * x, 0, w * x, h], fill=(110, 110, 116), width=10 * SS)
+        for y in np.linspace(h * 0.05, h * 0.95, 14):
+            d.line([w * 0.12, y, w * 0.2, y], fill=(140, 120, 80), width=10 * SS)
+        d.rectangle([0, h * 0.86, w, h], fill=(50, 50, 54))
+        return down(im)
+    if kind == "concrete":  # thick concrete wall up close, basement floor
+        im = vgrad(w, h, (150, 150, 146), (120, 120, 116))
+        d = ImageDraw.Draw(im)
+        rng = random.Random(8)
+        for _ in range(260):
+            x, y, r = rng.randrange(w), rng.randrange(int(h * 0.8)), rng.randrange(3, 10) * SS
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(130, 130, 126))
+        for y in (0.25, 0.55):
+            d.line([0, h * y, w, h * y], fill=(110, 110, 106), width=6 * SS)
+        d.rectangle([0, h * 0.80, w, h], fill=(70, 66, 60))
+        return down(im)
+    if kind == "shop":  # hardware store, shelves of tools, daytime
+        im = vgrad(w, h, (236, 228, 210), (210, 200, 180))
+        d = ImageDraw.Draw(im)
+        rng = random.Random(4)
+        for y in (0.18, 0.36, 0.54):
+            d.rectangle([w * 0.04, h * y, w * 0.96, h * y + 20 * SS], fill=(150, 110, 70), outline=INK, width=5 * SS)
+            x = w * 0.06
+            while x < w * 0.92:
+                bw = rng.randrange(60, 140) * SS
+                bh = rng.randrange(80, 200) * SS
+                col = rng.choice([(210, 60, 50), (230, 180, 50), (70, 110, 170), (110, 130, 110), (200, 205, 215)])
+                d.rectangle([x, h * y - bh, x + bw, h * y], fill=col, outline=INK, width=4 * SS)
+                x += bw + 20 * SS
+        d.rectangle([w * 0.55, h * 0.62, w * 0.98, h * 0.80], fill=(170, 120, 70), outline=INK, width=8 * SS)  # counter
+        d.rectangle([w * 0.78, h * 0.55, w * 0.92, h * 0.62], fill=(60, 60, 70), outline=INK, width=6 * SS)  # till
+        d.rectangle([0, h * 0.80, w, h], fill=(190, 180, 160))
         return down(im)
     if kind == "black":
         return Image.new("RGB", WORLD, (10, 10, 14))
