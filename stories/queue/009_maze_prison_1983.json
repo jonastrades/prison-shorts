@@ -14,127 +14,763 @@
  ],
  "scenes": [
   {
-   "say": "Thirty-eight prisoners planned to escape one of Europe\u2019s most secure prisons. Instead of digging a tunnel, they waited for a food truck.",
-   "bg": "yard",
-   "title": "38 ESCAPED",
+   "say": "Thirty-eight prisoners planned to escape one of Europe\u2019s most secure prisons.",
+   "bg": "prison_gate",
+   "props": [
+    {
+     "kind": "truck",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0,
+     "rattle": true,
+     "path": [
+      [
+       0,
+       -0.5,
+       0.7
+      ],
+      [
+       1,
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.86,
+     "mood": "neutral",
+     "facing": "left",
+     "scale": 0.9
+    }
+   ],
+   "stamp": "38 PRISONERS",
+   "stamp_at": 0.55,
+   "animation": "Open with a delivery truck rolling toward a heavily guarded gate. Cut to prisoners watching from behind bars."
+  },
+  {
+   "say": "Instead of digging a tunnel, they waited for a food truck.",
+   "bg": "cell_block",
+   "props": [
+    {
+     "kind": "shovel",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "truck",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.6,
+     "at": 0.5,
+     "bob": 0
+    }
+   ],
    "chars": [
     {
      "outfit": "prisoner",
      "x": 0.25,
      "mood": "sly",
-     "enter": "pop"
-    },
-    {
-     "outfit": "prisoner",
-     "x": 0.5,
-     "skin": 1,
-     "mood": "sly",
-     "enter": "pop",
-     "enter_at": 0.1
+     "facing": "right"
     },
     {
      "outfit": "prisoner",
      "x": 0.75,
-     "skin": 2,
      "mood": "sly",
-     "enter": "pop",
-     "enter_at": 0.2
+     "facing": "left"
     }
+   ],
+   "front": [
+    [
+     0.08,
+     0.0,
+     0.098,
+     1.0,
+     [
+      60,
+      62,
+      68
+     ]
+    ],
+    [
+     0.3,
+     0.0,
+     0.318,
+     1.0,
+     [
+      60,
+      62,
+      68
+     ]
+    ],
+    [
+     0.52,
+     0.0,
+     0.538,
+     1.0,
+     [
+      60,
+      62,
+      68
+     ]
+    ],
+    [
+     0.74,
+     0.0,
+     0.758,
+     1.0,
+     [
+      60,
+      62,
+      68
+     ]
+    ],
+    [
+     0.94,
+     0.0,
+     0.958,
+     1.0,
+     [
+      60,
+      62,
+      68
+     ]
+    ]
    ],
    "animation": "Open with a delivery truck rolling toward a heavily guarded gate. Cut to prisoners watching from behind bars."
   },
   {
    "say": "In 1983, the Maze prison in Northern Ireland held members of the Irish Republican Army.",
-   "bg": "cell_block",
-   "chars": [
+   "bg": "prison_gate",
+   "props": [
     {
-     "outfit": "guard",
+     "kind": "hblock",
      "x": 0.5,
-     "mood": "sly",
-     "pose": "hips"
+     "y": 0.5,
+     "scale": 1.4,
+     "at": 0.3,
+     "bob": 0,
+     "layer": "front"
     }
+   ],
+   "stamp": "1983",
+   "stamp_at": 0.0,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.2,
+     0.5,
+     0.4
+    ]
    ],
    "animation": "Show an exterior establishing shot, a simple diagram of the cell block, and a quick, non-graphic takeover. Avoid instruction-level security detail."
   },
   {
    "say": "Six pistols had been smuggled into the prison.",
    "bg": "cell",
-   "chars": [
+   "props": [
     {
-     "outfit": "prisoner",
+     "kind": "pistol",
+     "x": 0.3,
+     "y": 0.3,
+     "scale": 0.35,
+     "at": 0.1,
+     "bob": 0
+    },
+    {
+     "kind": "pistol",
      "x": 0.5,
-     "mood": "sly",
-     "pose": "hold"
+     "y": 0.3,
+     "scale": 0.35,
+     "at": 0.2,
+     "bob": 0
+    },
+    {
+     "kind": "pistol",
+     "x": 0.7,
+     "y": 0.3,
+     "scale": 0.35,
+     "at": 0.30000000000000004,
+     "bob": 0
+    },
+    {
+     "kind": "pistol",
+     "x": 0.3,
+     "y": 0.44,
+     "scale": 0.35,
+     "at": 0.4,
+     "bob": 0
+    },
+    {
+     "kind": "pistol",
+     "x": 0.5,
+     "y": 0.44,
+     "scale": 0.35,
+     "at": 0.5,
+     "bob": 0
+    },
+    {
+     "kind": "pistol",
+     "x": 0.7,
+     "y": 0.44,
+     "scale": 0.35,
+     "at": 0.6,
+     "bob": 0
     }
    ],
-   "stamp": "SMUGGLED",
-   "stamp_at": 0.6,
+   "stamp": "6 GUNS",
+   "stamp_at": 0.75,
    "animation": "Show an exterior establishing shot, a simple diagram of the cell block, and a quick, non-graphic takeover. Avoid instruction-level security detail."
   },
   {
    "say": "One afternoon, inmates used them to seize control of their cell block and overpower the guards.",
-   "bg": "corridor",
+   "bg": "cell_block",
+   "alarm": [
+    0.3,
+    1.0
+   ],
    "chars": [
     {
-     "outfit": "guard",
-     "x": 0.3,
-     "mood": "shock",
-     "eyes": "wide",
-     "pose": "up"
+     "outfit": "prisoner",
+     "x": 0.2,
+     "mood": "angry",
+     "pose": "point",
+     "facing": "right",
+     "path": [
+      [
+       0,
+       -0.2
+      ],
+      [
+       0.3,
+       0.2
+      ]
+     ]
     },
     {
-     "outfit": "prisoner",
-     "x": 0.7,
+     "outfit": "guard",
+     "x": 0.6,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up",
      "facing": "left",
-     "mood": "angry",
-     "pose": "point"
+     "freeze": [
+      [
+       0.35,
+       1.0
+      ]
+     ],
+     "react": [
+      [
+       0,
+       "neutral",
+       "open",
+       "down"
+      ],
+      [
+       0.3,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ]
+    },
+    {
+     "outfit": "guard",
+     "x": 0.85,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up",
+     "facing": "left",
+     "freeze": [
+      [
+       0.4,
+       1.0
+      ]
+     ],
+     "react": [
+      [
+       0,
+       "neutral",
+       "open",
+       "down"
+      ],
+      [
+       0.35,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "hblock",
+     "x": 0.86,
+     "y": 0.14,
+     "scale": 0.35,
+     "at": 0.0,
+     "bob": 0
     }
    ],
    "animation": "Show an exterior establishing shot, a simple diagram of the cell block, and a quick, non-graphic takeover. Avoid instruction-level security detail."
   },
   {
-   "say": "Then they waited for the delivery vehicle. When the food truck arrived, the prisoners took control of it and drove toward the main gate.",
-   "bg": "street_night",
-   "chars": [
+   "say": "Then they waited for the delivery vehicle.",
+   "bg": "cell_block",
+   "props": [
     {
-     "outfit": "prisoner",
+     "kind": "time",
      "x": 0.5,
-     "mood": "sly",
-     "pose": "point"
+     "y": 0.25,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "..."
+      ]
+     ],
+     "wobble": 6
     }
    ],
-   "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
-  },
-  {
-   "say": "For a moment, it looked as if they might simply drive out. But the guards realized something was wrong. Prisoners jumped from the truck and ran toward the fences.",
-   "bg": "yard",
-   "shake": true,
-   "stamp": "BREAKOUT",
-   "stamp_at": 0.4,
    "chars": [
     {
      "outfit": "prisoner",
-     "x": 0.3,
-     "mood": "angry",
-     "pose": "up",
-     "walk": 0.3
+     "x": 0.25,
+     "mood": "sly",
+     "facing": "right"
     },
     {
-     "outfit": "guard",
+     "outfit": "prisoner",
      "x": 0.75,
-     "facing": "left",
-     "mood": "shock",
-     "eyes": "wide"
+     "mood": "worried",
+     "facing": "left"
     }
    ],
    "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
   },
   {
-   "say": "About half were caught within days; the others escaped. It became the largest prison break in British history.",
-   "bg": "black",
-   "title": "19 GOT AWAY",
+   "say": "When the food truck arrived, the prisoners took control of it and drove toward the main gate.",
+   "bg": "prison_gate",
+   "props": [
+    {
+     "kind": "truck",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0,
+     "rattle": true,
+     "path": [
+      [
+       0,
+       -0.5,
+       0.7
+      ],
+      [
+       0.4,
+       0.2,
+       0.7
+      ],
+      [
+       0.6,
+       0.2,
+       0.7
+      ],
+      [
+       1,
+       0.42,
+       0.7
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.05,
+     "mood": "sly",
+     "pose": "point",
+     "silhouette": true,
+     "path": [
+      [
+       0,
+       -0.2
+      ],
+      [
+       0.45,
+       0.15
+      ],
+      [
+       0.55,
+       0.15
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.2,
+     0.5,
+     0.6
+    ]
+   ],
+   "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
+  },
+  {
+   "say": "For a moment, it looked as if they might simply drive out.",
+   "bg": "prison_gate",
+   "front": [
+    [
+     -0.1,
+     -0.1,
+     1.1,
+     0.16,
+     [
+      200,
+      60,
+      50
+     ]
+    ],
+    [
+     -0.1,
+     -0.1,
+     0.12,
+     1.1,
+     [
+      200,
+      60,
+      50
+     ]
+    ],
+    [
+     0.88,
+     -0.1,
+     1.1,
+     1.1,
+     [
+      200,
+      60,
+      50
+     ]
+    ],
+    [
+     -0.1,
+     0.74,
+     1.1,
+     1.1,
+     [
+      70,
+      52,
+      44
+     ]
+    ]
+   ],
+   "props": [
+    {
+     "kind": "time",
+     "x": 0.5,
+     "y": 0.86,
+     "scale": 0.01,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.06,
+     0.5,
+     0.5
+    ]
+   ],
+   "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
+  },
+  {
+   "say": "But the guards realized something was wrong.",
+   "bg": "prison_gate",
+   "props": [
+    {
+     "kind": "truck",
+     "x": 0.42,
+     "y": 0.7,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.82,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "point",
+     "facing": "left",
+     "alert": [
+      [
+       0.3,
+       0.6
+      ]
+     ],
+     "react": [
+      [
+       0,
+       "neutral",
+       "open",
+       "down"
+      ],
+      [
+       0.3,
+       "shock",
+       "wide",
+       "point"
+      ]
+     ]
+    }
+   ],
+   "alarm": [
+    0.45,
+    1.0
+   ],
+   "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
+  },
+  {
+   "say": "Prisoners jumped from the truck and ran toward the fences.",
+   "bg": "prison_gate",
+   "alarm": [
+    0,
+    1.0
+   ],
+   "props": [
+    {
+     "kind": "truck",
+     "x": 0.42,
+     "y": 0.7,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.4,
+     "silhouette": true,
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.4
+      ],
+      [
+       0.05,
+       0.4
+      ],
+      [
+       0.45,
+       -0.3
+      ]
+     ]
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.45,
+     "silhouette": true,
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.45
+      ],
+      [
+       0.2,
+       0.45
+      ],
+      [
+       0.6000000000000001,
+       1.3
+      ]
+     ]
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.4,
+     "silhouette": true,
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.4
+      ],
+      [
+       0.35,
+       0.4
+      ],
+      [
+       0.75,
+       -0.2
+      ]
+     ]
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.45,
+     "silhouette": true,
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.45
+      ],
+      [
+       0.5,
+       0.45
+      ],
+      [
+       0.9,
+       1.2
+      ]
+     ]
+    }
+   ],
+   "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
+  },
+  {
+   "say": "About half were caught within days; the others escaped.",
+   "bg": "prison_gate",
+   "props": [
+    {
+     "kind": "handcuffs",
+     "x": 0.25,
+     "y": 0.42,
+     "scale": 0.6,
+     "at": 0.2,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.15,
+     "mood": "worried",
+     "scale": 0.9
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.35,
+     "mood": "worried",
+     "scale": 0.9
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.65,
+     "silhouette": true,
+     "pose": "up",
+     "scale": 0.9,
+     "path": [
+      [
+       0,
+       0.65
+      ],
+      [
+       0.5,
+       0.65
+      ],
+      [
+       1,
+       1.3
+      ]
+     ]
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.85,
+     "silhouette": true,
+     "pose": "up",
+     "scale": 0.9,
+     "path": [
+      [
+       0,
+       0.85
+      ],
+      [
+       0.55,
+       0.85
+      ],
+      [
+       1,
+       1.5
+      ]
+     ]
+    }
+   ],
+   "stamp": "HALF CAUGHT",
+   "stamp_at": 0.35,
+   "animation": "Show alarms and running silhouettes, then a simple split graphic showing those recaptured and those who got away. End with the empty food truck."
+  },
+  {
+   "say": "It became the largest prison break in British history.",
+   "bg": "prison_gate",
+   "props": [
+    {
+     "kind": "truck",
+     "x": 0.42,
+     "y": 0.7,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "UK RECORD",
+   "stamp_at": 0.5,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.3,
+     0.42,
+     0.62
+    ]
+   ],
    "animation": "Show alarms and running silhouettes, then a simple split graphic showing those recaptured and those who got away. End with the empty food truck."
   }
  ],
- "script_by": "Jonas"
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
 }

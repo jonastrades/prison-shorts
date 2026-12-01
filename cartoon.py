@@ -504,6 +504,21 @@ def prop_sprite(kind, scale=1.0):
             d.ellipse([P(cx - 90, 180), P(cx + 90, 360)], outline=(170, 175, 185), width=26 * s)
             d.ellipse([P(cx - 90, 180), P(cx + 90, 360)], outline=INK, width=5 * s)
         d.line([P(240, 270), P(260, 270)], fill=(170, 175, 185), width=20 * s)
+    elif kind == "truck":  # box delivery truck facing right
+        d.rectangle([P(20, 120), P(330, 370)], fill=(240, 240, 235), outline=INK, width=lw)
+        d.text(P(175, 245), "FOOD", font=font(F_HEAVY, 70 * s), fill=(200, 60, 50), anchor="mm")
+        d.polygon([P(330, 190), P(420, 190), P(480, 280), P(480, 370), P(330, 370)], fill=(200, 60, 50), outline=INK)
+        d.polygon([P(345, 205), P(412, 205), P(458, 280), P(345, 280)], fill=(180, 220, 240), outline=INK)
+        for cx in (110, 400):
+            d.ellipse([P(cx - 55, 320), P(cx + 55, 430)], fill=(40, 40, 46), outline=INK, width=lw)
+            d.ellipse([P(cx - 20, 355), P(cx + 20, 395)], fill=(170, 175, 185))
+    elif kind == "hblock":  # simple H-shaped cell block plan
+        d.rectangle([P(60, 60), P(170, 440)], fill=(200, 205, 215), outline=INK, width=lw)
+        d.rectangle([P(330, 60), P(440, 440)], fill=(200, 205, 215), outline=INK, width=lw)
+        d.rectangle([P(170, 200), P(330, 300)], fill=(170, 176, 186), outline=INK, width=lw)
+        for x0 in (60, 330):
+            for y in range(100, 440, 50):
+                d.line([P(x0, y), P(x0 + 110, y)], fill=(120, 124, 134), width=4 * s)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -773,6 +788,21 @@ def background(kind):
         im = Image.composite(Image.new("RGB", (w, h), (255, 225, 150)), im, glow)
         d = ImageDraw.Draw(im)
         d.rectangle([0, h * 0.80, w, h], fill=(50, 50, 56))
+        return down(im)
+    if kind == "prison_gate":  # daytime: high wall across, steel main gate centered, tower right
+        im = vgrad(w, h, (150, 175, 200), (205, 215, 222))
+        d = ImageDraw.Draw(im)
+        d.rectangle([0, h * 0.42, w, h * 0.80], fill=(175, 172, 165), outline=INK, width=8 * SS)
+        for x in range(0, w, 70 * SS):
+            d.line([x, h * 0.36, x, h * 0.42], fill=(80, 80, 80), width=4 * SS)
+        d.line([0, h * 0.36, w, h * 0.36], fill=(80, 80, 80), width=4 * SS)
+        d.rectangle([w * 0.32, h * 0.50, w * 0.68, h * 0.80], fill=(90, 100, 110), outline=INK, width=8 * SS)
+        for x in np.linspace(w * 0.35, w * 0.65, 9):
+            d.line([x, h * 0.50, x, h * 0.80], fill=(60, 66, 74), width=6 * SS)
+        d.rectangle([w * 0.80, h * 0.14, w * 0.94, h * 0.42], fill=(150, 140, 120), outline=INK, width=6 * SS)
+        d.rectangle([w * 0.77, h * 0.10, w * 0.97, h * 0.16], fill=(100, 90, 80), outline=INK, width=6 * SS)
+        d.rectangle([0, h * 0.80, w, h], fill=(110, 110, 112))
+        d.line([0, h * 0.90, w, h * 0.90], fill=(240, 220, 90), width=8 * SS)
         return down(im)
     if kind == "shower":
         im = Image.new("RGB", (w, h), (200, 214, 214))
