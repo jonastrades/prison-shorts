@@ -15,16 +15,92 @@
  ],
  "scenes": [
   {
-   "say": "A drug lord agreed to go to prison, but only after the government let him build it himself. You can probably guess how that went.",
-   "bg": "yard",
-   "title": "LA CATEDRAL",
+   "say": "A drug lord agreed to go to prison, but only after the government let him build it himself.",
+   "bg": "compound",
+   "props": [
+    {
+     "kind": "ball",
+     "x": 0.3,
+     "y": 0.68,
+     "scale": 0.2,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.2,
+       0.7
+      ],
+      [
+       0.5,
+       0.7,
+       0.64
+      ],
+      [
+       1,
+       0.3,
+       0.7
+      ]
+     ]
+    }
+   ],
    "chars": [
     {
-     "outfit": "suit",
-     "x": 0.5,
+     "outfit": "civilian",
+     "x": 0.55,
+     "hair": "curly",
+     "hair_color": [
+      30,
+      25,
+      22
+     ],
+     "skin": 1,
      "mood": "sly",
-     "pose": "hips",
-     "enter": "pop"
+     "pose": "hips"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.15,
+     0.45,
+     0.42
+    ]
+   ],
+   "animation": "Open on a luxury-looking prison compound with a soccer field and bar, then reveal walls and guard posts."
+  },
+  {
+   "say": "You can probably guess how that went.",
+   "bg": "compound",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.2,
+     "scale": 0.4,
+     "at": 0.1,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.55,
+     "hair": "curly",
+     "hair_color": [
+      30,
+      25,
+      22
+     ],
+     "skin": 1,
+     "mood": "happy",
+     "pose": "up"
     }
    ],
    "animation": "Open on a luxury-looking prison compound with a soccer field and bar, then reveal walls and guard posts."
@@ -32,75 +108,307 @@
   {
    "say": "In 1991, Pablo Escobar was Colombia\u2019s most wanted man.",
    "bg": "office",
-   "stamp": "WANTED",
-   "stamp_at": 0.5,
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "hair": "curly",
+     "hair_color": [
+      30,
+      25,
+      22
+     ],
+     "skin": 1,
+     "mood": "angry",
+     "pose": "hips"
+    }
+   ],
+   "stamp": "MOST WANTED",
+   "stamp_at": 0.4,
    "animation": "Show negotiations represented by papers on a desk, followed by a construction montage of the compound."
   },
   {
    "say": "He negotiated his surrender on the condition that he could build the prison where he would be held.",
-   "bg": "office",
-   "chars": [
+   "bg": "desk",
+   "props": [
     {
-     "outfit": "suit",
-     "x": 0.35,
-     "mood": "sly"
+     "kind": "chart",
+     "x": 0.3,
+     "y": 0.45,
+     "scale": 0.8,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "SURRENDER"
+      ]
+     ]
     },
     {
-     "outfit": "agent",
+     "kind": "chart",
      "x": 0.7,
-     "facing": "left",
-     "mood": "worried"
+     "y": 0.45,
+     "scale": 0.8,
+     "at": 0.4,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "HIS PRISON"
+      ]
+     ]
     }
    ],
+   "stamp": "DEAL",
+   "stamp_at": 0.75,
    "animation": "Show negotiations represented by papers on a desk, followed by a construction montage of the compound."
   },
   {
    "say": "Inside, he had a bar, a soccer field, and guards he had chosen.",
-   "bg": "yard",
+   "bg": "compound",
+   "props": [
+    {
+     "kind": "mug",
+     "x": 0.2,
+     "y": 0.62,
+     "scale": 0.35,
+     "at": 0.1,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "ball",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 0.25,
+     "at": 0.35,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
    "chars": [
     {
-     "outfit": "suit",
-     "x": 0.5,
-     "mood": "sly",
-     "pose": "hips"
+     "outfit": "guard",
+     "x": 0.78,
+     "mood": "happy",
+     "facing": "left",
+     "show_at": 0.65
+    },
+    {
+     "outfit": "guard",
+     "x": 0.92,
+     "mood": "happy",
+     "facing": "left",
+     "show_at": 0.72
     }
    ],
    "animation": "Tour the unusual prison amenities, then show government officials reviewing reports and ordering a transfer."
   },
   {
-   "say": "He even continued operating his drug business. Eventually, the government decided he needed to be moved to a real prison.",
-   "bg": "office",
+   "say": "He even continued operating his drug business.",
+   "bg": "compound",
+   "props": [
+    {
+     "kind": "phone",
+     "x": 0.68,
+     "y": 0.55,
+     "scale": 0.4,
+     "at": 0.1,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
    "chars": [
     {
-     "outfit": "agent",
-     "x": 0.5,
+     "outfit": "civilian",
+     "x": 0.45,
+     "hair": "curly",
+     "hair_color": [
+      30,
+      25,
+      22
+     ],
+     "skin": 1,
+     "mood": "sly",
+     "pose": "hold",
+     "mouth": "open"
+    }
+   ],
+   "animation": "Tour the unusual prison amenities, then show government officials reviewing reports and ordering a transfer."
+  },
+  {
+   "say": "Eventually, the government decided he needed to be moved to a real prison.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "chart",
+     "x": 0.35,
+     "y": 0.42,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "TRANSFER"
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.75,
      "mood": "angry",
+     "facing": "left",
      "pose": "point"
     }
    ],
+   "stamp": "MOVE HIM",
+   "stamp_at": 0.6,
    "animation": "Tour the unusual prison amenities, then show government officials reviewing reports and ordering a transfer."
   },
   {
    "say": "When soldiers arrived, Escobar slipped out through the fence and vanished.",
-   "bg": "street_night",
+   "bg": "compound",
    "chars": [
     {
-     "outfit": "suit",
-     "x": 0.5,
-     "mood": "sly",
-     "walk": 0.3
+     "outfit": "soldier",
+     "x": 0.1,
+     "mood": "angry",
+     "path": [
+      [
+       0,
+       -0.3
+      ],
+      [
+       0.6,
+       0.25
+      ]
+     ]
+    },
+    {
+     "outfit": "soldier",
+     "x": 0.0,
+     "mood": "angry",
+     "path": [
+      [
+       0,
+       -0.5
+      ],
+      [
+       0.6,
+       0.08
+      ]
+     ]
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7,
+     "hair": "curly",
+     "hair_color": [
+      30,
+      25,
+      22
+     ],
+     "skin": 1,
+     "silhouette": true,
+     "path": [
+      [
+       0,
+       0.7
+      ],
+      [
+       0.3,
+       0.7
+      ],
+      [
+       0.9,
+       1.3
+      ]
+     ]
     }
    ],
    "stamp": "GONE",
-   "stamp_at": 0.6,
+   "stamp_at": 0.8,
    "animation": "Show troops approaching, an empty compound, a figure slipping beyond the perimeter, then an exterior rooftop scene and a concluding newspaper headline. No graphic death."
   },
   {
-   "say": "About a year and a half later, police found him, and he was shot dead on a rooftop. The prison built to hold him had been one he controlled all along.",
+   "say": "About a year and a half later, police found him, and he was shot dead on a rooftop.",
    "bg": "roof",
-   "title": "1993",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "JUL 1992"
+      ],
+      [
+       0.3,
+       "1993"
+      ],
+      [
+       0.55,
+       "DEC 1993"
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.25,
+     "silhouette": true,
+     "show_at": 0.5
+    },
+    {
+     "outfit": "police",
+     "x": 0.75,
+     "silhouette": true,
+     "facing": "left",
+     "show_at": 0.6
+    }
+   ],
+   "animation": "Show troops approaching, an empty compound, a figure slipping beyond the perimeter, then an exterior rooftop scene and a concluding newspaper headline. No graphic death."
+  },
+  {
+   "say": "The prison built to hold him had been one he controlled all along.",
+   "bg": "compound",
+   "props": [
+    {
+     "kind": "newspaper",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 0.8,
+     "at": 0.35,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.2,
+     0.5,
+     0.45
+    ]
+   ],
    "animation": "Show troops approaching, an empty compound, a figure slipping beyond the perimeter, then an exterior rooftop scene and a concluding newspaper headline. No graphic death."
   }
  ],
- "script_by": "Jonas"
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
 }

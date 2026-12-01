@@ -64,6 +64,7 @@ OUTFITS = {
     "crook": {"body": (36, 36, 40), "stripe": None, "hat": None},
     "rebel": {"body": (125, 125, 130), "stripe": None, "hat": "cap"},
     "scrubs": {"body": (90, 170, 140), "stripe": None, "hat": None},
+    "soldier": {"body": (85, 100, 60), "stripe": None, "hat": "cap"},
 }
 
 
@@ -725,6 +726,13 @@ def prop_sprite(kind, scale=1.0):
         for i, (x, y) in enumerate(((150, 330), (330, 330), (240, 200))):
             d.ellipse([P(x - 90, y - 80), P(x + 90, y + 80)], fill=(70, 160, 70), outline=INK, width=lw)
             d.ellipse([P(x - 45, y - 40), P(x + 45, y + 40)], fill=(50, 120, 50), outline=INK, width=4 * s)
+    elif kind == "ball":  # soccer ball
+        d.ellipse([P(100, 100), P(400, 400)], fill=(250, 250, 250), outline=INK, width=lw)
+        d.regular_polygon((250 * s, 250 * s, 55 * s), 5, fill=INK)
+        for a in range(0, 360, 72):
+            x = 250 + 120 * math.cos(math.radians(a - 90))
+            y = 250 + 120 * math.sin(math.radians(a - 90))
+            d.regular_polygon((x * s, y * s, 30 * s), 5, fill=INK)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -1196,6 +1204,28 @@ def background(kind):
             d.rectangle([0, h * y0, w, h], fill=c1)
         d.rectangle([w * 0.70, h * 0.52, w * 0.94, h * 0.70], fill=(150, 156, 162), outline=INK, width=8 * SS)
         d.text((w * 0.82, h * 0.61), "VAULT", font=font(F_HEAVY, 60 * SS), fill=INK, anchor="mm")
+        return down(im)
+    if kind == "compound":  # hilltop prison compound with a soccer field and guard posts
+        im = vgrad(w, h, (130, 180, 225), (200, 220, 235))
+        d = ImageDraw.Draw(im)
+        d.ellipse([-w * 0.3, h * 0.25, w * 0.7, h * 0.7], fill=(60, 120, 70))
+        d.ellipse([w * 0.3, h * 0.28, w * 1.3, h * 0.72], fill=(70, 135, 80))
+        d.rectangle([0, h * 0.45, w, h], fill=(80, 150, 80))
+        d.rectangle([w * 0.12, h * 0.30, w * 0.62, h * 0.47], fill=(235, 225, 200), outline=INK, width=8 * SS)
+        d.polygon([(w * 0.10, h * 0.30), (w * 0.37, h * 0.24), (w * 0.64, h * 0.30)], fill=(170, 80, 60), outline=INK)
+        for x in np.linspace(w * 0.16, w * 0.56, 6):
+            d.rectangle([x, h * 0.35, x + 40 * SS, h * 0.40], fill=(120, 170, 220), outline=INK, width=4 * SS)
+        d.rectangle([w * 0.76, h * 0.24, w * 0.86, h * 0.47], fill=(150, 140, 120), outline=INK, width=6 * SS)
+        d.rectangle([w * 0.73, h * 0.20, w * 0.89, h * 0.25], fill=(100, 90, 80), outline=INK, width=6 * SS)
+        d.rectangle([w * 0.08, h * 0.56, w * 0.92, h * 0.78], fill=(90, 170, 90), outline=(250, 250, 250), width=8 * SS)
+        d.line([w * 0.5, h * 0.56, w * 0.5, h * 0.78], fill=(250, 250, 250), width=6 * SS)
+        d.ellipse([w * 0.44, h * 0.63, w * 0.56, h * 0.71], outline=(250, 250, 250), width=6 * SS)
+        for x in (0.08, 0.92):
+            d.rectangle([w * x - 10 * SS, h * 0.62, w * x + 10 * SS, h * 0.72], outline=(250, 250, 250), width=6 * SS)
+        d.line([0, h * 0.50, w, h * 0.50], fill=(90, 90, 96), width=6 * SS)
+        for x in range(0, w, 50 * SS):
+            d.line([x, h * 0.47, x, h * 0.53], fill=(90, 90, 96), width=4 * SS)
+        d.rectangle([0, h * 0.80, w, h], fill=(120, 100, 70))
         return down(im)
     if kind == "shower":
         im = Image.new("RGB", (w, h), (200, 214, 214))
