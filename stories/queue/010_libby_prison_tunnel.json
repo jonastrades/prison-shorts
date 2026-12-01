@@ -14,86 +14,1116 @@
  ],
  "scenes": [
   {
-   "say": "A prison had one place the guards refused to enter: a cellar crawling with rats. The prisoners realized that made it the perfect place to dig.",
-   "bg": "tunnel",
-   "title": "RAT HELL",
+   "say": "A prison had one place the guards refused to enter: a cellar crawling with rats.",
+   "bg": "cellar",
+   "props": [
+    {
+     "kind": "rat",
+     "x": -0.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.86
+      ],
+      [
+       0.0,
+       -0.2,
+       0.86
+      ],
+      [
+       0.45,
+       1.2,
+       0.86
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": 1.2,
+     "y": 0.9,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1.2,
+       0.9
+      ],
+      [
+       0.17,
+       1.2,
+       0.9
+      ],
+      [
+       0.62,
+       -0.2,
+       0.9
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": -0.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.86
+      ],
+      [
+       0.34,
+       -0.2,
+       0.86
+      ],
+      [
+       0.79,
+       1.2,
+       0.86
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": 1.2,
+     "y": 0.9,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1.2,
+       0.9
+      ],
+      [
+       0.51,
+       1.2,
+       0.9
+      ],
+      [
+       0.96,
+       -0.2,
+       0.9
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": -0.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.86
+      ],
+      [
+       0.08000000000000007,
+       -0.2,
+       0.86
+      ],
+      [
+       0.53,
+       1.2,
+       0.86
+      ]
+     ]
+    }
+   ],
    "chars": [
     {
-     "outfit": "striped",
+     "outfit": "rebel",
+     "x": 0.13,
+     "y": 0.3,
+     "scale": 0.6,
+     "mood": "worried",
+     "pose": "hips",
+     "facing": "right",
+     "react": [
+      [
+       0.5,
+       "shock",
+       "wide",
+       "cover"
+      ]
+     ],
+     "alert": [
+      [
+       0.5,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.3,
+     0.5,
+     0.75
+    ],
+    [
+     0.45,
+     1.3,
+     0.5,
+     0.75
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "animation": "Open in a dark cellar: rats scurry across the floor, a guard refuses to descend, and prisoners exchange a look."
+  },
+  {
+   "say": "The prisoners realized that made it the perfect place to dig.",
+   "bg": "cellar",
+   "props": [
+    {
+     "kind": "rat",
+     "x": 1.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1.2,
+       0.86
+      ],
+      [
+       0.0,
+       1.2,
+       0.86
+      ],
+      [
+       0.45,
+       -0.2,
+       0.86
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": -0.2,
+     "y": 0.9,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.9
+      ],
+      [
+       0.17,
+       -0.2,
+       0.9
+      ],
+      [
+       0.62,
+       1.2,
+       0.9
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": 1.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1.2,
+       0.86
+      ],
+      [
+       0.34,
+       1.2,
+       0.86
+      ],
+      [
+       0.79,
+       -0.2,
+       0.86
+      ]
+     ]
+    },
+    {
+     "kind": "chisel",
      "x": 0.5,
-     "mood": "shock",
-     "eyes": "wide",
-     "enter": "pop"
+     "y": 0.42,
+     "scale": 0.5,
+     "at": 0.5,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.3,
+     "mood": "sly",
+     "scale": 1.0,
+     "facing": "right"
+    },
+    {
+     "outfit": "guard",
+     "x": 0.72,
+     "mood": "sly",
+     "scale": 1.0,
+     "facing": "left",
+     "react": [
+      [
+       0.4,
+       "happy",
+       "open",
+       "point"
+      ]
+     ]
     }
    ],
    "animation": "Open in a dark cellar: rats scurry across the floor, a guard refuses to descend, and prisoners exchange a look."
   },
   {
    "say": "In 1864, during the American Civil War, more than a thousand Union officers were held in Libby Prison, a former warehouse in Virginia.",
-   "bg": "cell_block",
+   "bg": "warehouse",
+   "stamp": "1864",
+   "stamp_at": 0.05,
    "chars": [
     {
-     "outfit": "striped",
-     "x": 0.3,
-     "mood": "worried"
-    },
-    {
-     "outfit": "striped",
-     "x": 0.7,
-     "skin": 1,
-     "mood": "worried",
-     "facing": "left"
+     "outfit": "rebel",
+     "x": 0.82,
+     "mood": "neutral",
+     "facing": "left",
+     "scale": 0.9
     }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.45
+    ],
+    [
+     1,
+     1.15,
+     0.5,
+     0.35
+    ]
    ],
    "animation": "Show the warehouse exterior, overcrowded but non-graphic cells, and a labeled stairway descending into a rat-filled cellar."
   },
   {
-   "say": "Beneath it was a cellar they called \u201cRat Hell.\u201d The guards kept their distance.",
-   "bg": "tunnel",
-   "chars": [
-    {
-     "outfit": "striped",
-     "x": 0.5,
-     "mood": "sly"
-    }
-   ],
-   "animation": "Show the warehouse exterior, overcrowded but non-graphic cells, and a labeled stairway descending into a rat-filled cellar."
-  },
-  {
-   "say": "Working in darkness, prisoners dug a tunnel with a chisel and carried away dirt using old spittoons.",
-   "bg": "tunnel",
+   "say": "Beneath it was a cellar they called \u201cRat Hell.\u201d",
+   "bg": "cellar",
    "props": [
     {
-     "kind": "shovel",
-     "x": 0.5,
-     "y": 0.42,
-     "scale": 0.8,
-     "wobble": 6
+     "kind": "rat",
+     "x": 1.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1.2,
+       0.86
+      ],
+      [
+       0.0,
+       1.2,
+       0.86
+      ],
+      [
+       0.45,
+       -0.2,
+       0.86
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": -0.2,
+     "y": 0.9,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.9
+      ],
+      [
+       0.17,
+       -0.2,
+       0.9
+      ],
+      [
+       0.62,
+       1.2,
+       0.9
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": 1.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1.2,
+       0.86
+      ],
+      [
+       0.34,
+       1.2,
+       0.86
+      ],
+      [
+       0.79,
+       -0.2,
+       0.86
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": -0.2,
+     "y": 0.9,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.9
+      ],
+      [
+       0.51,
+       -0.2,
+       0.9
+      ],
+      [
+       0.96,
+       1.2,
+       0.9
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": 1.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1.2,
+       0.86
+      ],
+      [
+       0.08000000000000007,
+       1.2,
+       0.86
+      ],
+      [
+       0.53,
+       -0.2,
+       0.86
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": -0.2,
+     "y": 0.9,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.9
+      ],
+      [
+       0.2500000000000001,
+       -0.2,
+       0.9
+      ],
+      [
+       0.7000000000000002,
+       1.2,
+       0.9
+      ]
+     ]
+    }
+   ],
+   "stamp": "RAT HELL",
+   "stamp_at": 0.4,
+   "animation": "Show the warehouse exterior, overcrowded but non-graphic cells, and a labeled stairway descending into a rat-filled cellar."
+  },
+  {
+   "say": "The guards kept their distance.",
+   "bg": "cellar",
+   "props": [
+    {
+     "kind": "rat",
+     "x": -0.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.86
+      ],
+      [
+       0.0,
+       -0.2,
+       0.86
+      ],
+      [
+       0.45,
+       1.2,
+       0.86
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": 1.2,
+     "y": 0.9,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1.2,
+       0.9
+      ],
+      [
+       0.17,
+       1.2,
+       0.9
+      ],
+      [
+       0.62,
+       -0.2,
+       0.9
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": -0.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.86
+      ],
+      [
+       0.34,
+       -0.2,
+       0.86
+      ],
+      [
+       0.79,
+       1.2,
+       0.86
+      ]
+     ]
     }
    ],
    "chars": [
     {
-     "outfit": "striped",
+     "outfit": "rebel",
+     "x": 0.13,
+     "y": 0.3,
+     "scale": 0.6,
+     "mood": "worried",
+     "pose": "cover",
+     "facing": "right",
+     "path": [
+      [
+       0,
+       0.13,
+       0.3
+      ],
+      [
+       0.6,
+       0.13,
+       0.3
+      ],
+      [
+       1,
+       -0.2,
+       0.3
+      ]
+     ]
+    }
+   ],
+   "animation": "Show the warehouse exterior, overcrowded but non-graphic cells, and a labeled stairway descending into a rat-filled cellar."
+  },
+  {
+   "say": "Working in darkness, prisoners dug a tunnel with a chisel",
+   "bg": "earth",
+   "bore": {
+    "x0": 0.265,
+    "y": 0.5,
+    "x1": 0.785,
+    "h": 0.035,
+    "until": 0.95
+   },
+   "front": [
+    [
+     0.24,
+     0.276,
+     0.29,
+     0.52,
+     [
+      20,
+      16,
+      14
+     ],
+     1
+    ]
+   ],
+   "props": [
+    {
+     "kind": "chisel",
      "x": 0.5,
+     "y": 0.7,
+     "scale": 0.6,
+     "at": 0.2,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.3,
+     "scale": 0.3,
+     "y": 0.53,
      "mood": "angry",
-     "pose": "hold"
+     "dig": true,
+     "follow_bore": true
+    }
+   ],
+   "animation": "Animate a side-view tunnel advancing day by day, close-ups of simple hand tools, and the exit appearing outside the walls."
+  },
+  {
+   "say": "and carried away dirt using old spittoons.",
+   "bg": "cellar",
+   "props": [
+    {
+     "kind": "spittoon",
+     "x": 0.6,
+     "y": 0.72,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.9,
+       0.72
+      ],
+      [
+       1,
+       0.35,
+       0.72
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.6,
+     "mood": "sly",
+     "scale": 1.0,
+     "pose": "hold",
+     "facing": "left",
+     "path": [
+      [
+       0,
+       0.95
+      ],
+      [
+       1,
+       0.4
+      ]
+     ]
     }
    ],
    "animation": "Animate a side-view tunnel advancing day by day, close-ups of simple hand tools, and the exit appearing outside the walls."
   },
   {
    "say": "After seventeen days, their tunnel reached beyond the prison walls.",
-   "bg": "street_night",
-   "stamp": "BREAKTHROUGH",
-   "stamp_at": 0.6,
+   "bg": "earth",
+   "bore": {
+    "x0": 0.265,
+    "y": 0.5,
+    "x1": 0.785,
+    "h": 0.035,
+    "until": 0.0
+   },
+   "front": [
+    [
+     0.24,
+     0.276,
+     0.29,
+     0.52,
+     [
+      20,
+      16,
+      14
+     ],
+     1
+    ],
+    [
+     0.76,
+     0.276,
+     0.81,
+     0.52,
+     [
+      20,
+      16,
+      14
+     ],
+     1
+    ]
+   ],
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.68,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "DAY 1"
+      ],
+      [
+       0.2,
+       "DAY 5"
+      ],
+      [
+       0.4,
+       "DAY 9"
+      ],
+      [
+       0.6,
+       "DAY 13"
+      ],
+      [
+       0.8,
+       "DAY 17"
+      ]
+     ]
+    }
+   ],
+   "stamp": "17 DAYS",
+   "stamp_at": 0.85,
    "animation": "Animate a side-view tunnel advancing day by day, close-ups of simple hand tools, and the exit appearing outside the walls."
   },
   {
-   "say": "That night, 109 prisoners crawled through the passage. Forty-eight were later caught, but fifty-nine reached Union lines. The place the guards hated most had become the prisoners\u2019 way out.",
-   "bg": "black",
-   "title": "59 FREE",
+   "say": "That night, 109 prisoners crawled through the passage.",
+   "bg": "earth",
+   "bore": {
+    "x0": 0.265,
+    "y": 0.5,
+    "x1": 0.785,
+    "h": 0.035,
+    "until": 0.0
+   },
+   "front": [
+    [
+     0.24,
+     0.276,
+     0.29,
+     0.52,
+     [
+      20,
+      16,
+      14
+     ],
+     1
+    ],
+    [
+     0.76,
+     0.276,
+     0.81,
+     0.52,
+     [
+      20,
+      16,
+      14
+     ],
+     1
+    ]
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.84,
+     "y": 0.276,
+     "scale": 0.28,
+     "silhouette": true,
+     "show_at": 0.1,
+     "path": [
+      [
+       0,
+       0.785,
+       0.276
+      ],
+      [
+       0.1,
+       0.785,
+       0.276
+      ],
+      [
+       0.3,
+       0.93,
+       0.276
+      ]
+     ]
+    },
+    {
+     "outfit": "guard",
+     "x": 0.89,
+     "y": 0.276,
+     "scale": 0.28,
+     "silhouette": true,
+     "show_at": 0.25,
+     "path": [
+      [
+       0,
+       0.785,
+       0.276
+      ],
+      [
+       0.25,
+       0.785,
+       0.276
+      ],
+      [
+       0.44999999999999996,
+       0.9,
+       0.276
+      ]
+     ]
+    },
+    {
+     "outfit": "guard",
+     "x": 0.94,
+     "y": 0.276,
+     "scale": 0.28,
+     "silhouette": true,
+     "show_at": 0.4,
+     "path": [
+      [
+       0,
+       0.785,
+       0.276
+      ],
+      [
+       0.4,
+       0.785,
+       0.276
+      ],
+      [
+       0.6,
+       0.8700000000000001,
+       0.276
+      ]
+     ]
+    },
+    {
+     "outfit": "guard",
+     "x": 0.99,
+     "y": 0.276,
+     "scale": 0.28,
+     "silhouette": true,
+     "show_at": 0.5499999999999999,
+     "path": [
+      [
+       0,
+       0.785,
+       0.276
+      ],
+      [
+       0.5499999999999999,
+       0.785,
+       0.276
+      ],
+      [
+       0.75,
+       0.8400000000000001,
+       0.276
+      ]
+     ]
+    },
+    {
+     "outfit": "guard",
+     "x": 1.04,
+     "y": 0.276,
+     "scale": 0.28,
+     "silhouette": true,
+     "show_at": 0.7,
+     "path": [
+      [
+       0,
+       0.785,
+       0.276
+      ],
+      [
+       0.7,
+       0.785,
+       0.276
+      ],
+      [
+       0.8999999999999999,
+       0.81,
+       0.276
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.3,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.7,
+     0.8,
+     0.3
+    ]
+   ],
+   "stamp": "109 OUT",
+   "stamp_at": 0.6,
+   "animation": "Show a line of silhouettes entering the passage, then a map tracking their escape toward Union lines, with grounded outcome figures on screen."
+  },
+  {
+   "say": "Forty-eight were later caught, but fifty-nine reached Union lines.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "map",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "59 FREE",
+   "stamp_at": 0.6,
+   "animation": "Show a line of silhouettes entering the passage, then a map tracking their escape toward Union lines, with grounded outcome figures on screen."
+  },
+  {
+   "say": "The place the guards hated most had become the prisoners\u2019 way out.",
+   "bg": "cellar",
+   "props": [
+    {
+     "kind": "rat",
+     "x": -0.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.86
+      ],
+      [
+       0.0,
+       -0.2,
+       0.86
+      ],
+      [
+       0.45,
+       1.2,
+       0.86
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": 1.2,
+     "y": 0.9,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1.2,
+       0.9
+      ],
+      [
+       0.17,
+       1.2,
+       0.9
+      ],
+      [
+       0.62,
+       -0.2,
+       0.9
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": -0.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.86
+      ],
+      [
+       0.34,
+       -0.2,
+       0.86
+      ],
+      [
+       0.79,
+       1.2,
+       0.86
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": 1.2,
+     "y": 0.9,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1.2,
+       0.9
+      ],
+      [
+       0.51,
+       1.2,
+       0.9
+      ],
+      [
+       0.96,
+       -0.2,
+       0.9
+      ]
+     ]
+    },
+    {
+     "kind": "hole",
+     "x": 0.62,
+     "y": 0.8,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.5,
+     0.62,
+     0.75
+    ]
+   ],
    "animation": "Show a line of silhouettes entering the passage, then a map tracking their escape toward Union lines, with grounded outcome figures on screen."
   }
  ],
- "script_by": "Jonas"
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
 }
