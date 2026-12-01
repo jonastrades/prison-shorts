@@ -15,52 +15,505 @@
  ],
  "scenes": [
   {
-   "say": "Four people walked into a luxury jewelry store in Paris. Three were men disguised as women. But the disguises weren\u2019t the only secret the robbers had. In 2008, the Harry Winston store held millions of euros in diamonds and other jewelry. Four robbers entered, and some were wearing wigs and dresses.",
-   "bg": "office",
-   "title": "\u20ac85,000,000",
+   "say": "Four people walked into a luxury jewelry store in Paris.",
+   "bg": "jewelry_store",
    "chars": [
     {
+     "outfit": "dress",
+     "x": 0.15,
+     "mood": "sly",
+     "scale": 0.95,
+     "hair": "long",
+     "hair_color": [
+      200,
+      160,
+      70
+     ],
+     "path": [
+      [
+       0,
+       -0.85
+      ],
+      [
+       0.5,
+       0.15
+      ]
+     ]
+    },
+    {
+     "outfit": "dress",
+     "x": 0.38,
+     "mood": "sly",
+     "scale": 0.95,
+     "hair": "long",
+     "hair_color": [
+      60,
+      40,
+      30
+     ],
+     "path": [
+      [
+       0,
+       -0.62
+      ],
+      [
+       0.6,
+       0.38
+      ]
+     ]
+    },
+    {
+     "outfit": "dress",
+     "x": 0.61,
+     "mood": "sly",
+     "scale": 0.95,
+     "hair": "long",
+     "hair_color": [
+      150,
+      60,
+      40
+     ],
+     "path": [
+      [
+       0,
+       -0.39
+      ],
+      [
+       0.7,
+       0.61
+      ]
+     ]
+    },
+    {
      "outfit": "thief",
+     "x": 0.8400000000000001,
+     "mood": "sly",
+     "scale": 0.95,
+     "path": [
+      [
+       0,
+       -0.15999999999999992
+      ],
+      [
+       0.8,
+       0.8400000000000001
+      ]
+     ]
+    }
+   ],
+   "animation": "Open on four figures entering a jewelry store, then reveal a hidden connection to a store employee."
+  },
+  {
+   "say": "Three were men disguised as women.",
+   "bg": "jewelry_store",
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.15,
+     "mood": "sly",
+     "scale": 0.95,
+     "hair": "long",
+     "hair_color": [
+      200,
+      160,
+      70
+     ]
+    },
+    {
+     "outfit": "dress",
+     "x": 0.38,
+     "mood": "sly",
+     "scale": 0.95,
+     "hair": "long",
+     "hair_color": [
+      60,
+      40,
+      30
+     ]
+    },
+    {
+     "outfit": "dress",
+     "x": 0.61,
+     "mood": "sly",
+     "scale": 0.95,
+     "hair": "long",
+     "hair_color": [
+      150,
+      60,
+      40
+     ]
+    },
+    {
+     "outfit": "thief",
+     "x": 0.8400000000000001,
+     "mood": "sly",
+     "scale": 0.95
+    }
+   ],
+   "stamp": "DISGUISED",
+   "stamp_at": 0.4,
+   "animation": "Open on four figures entering a jewelry store, then reveal a hidden connection to a store employee."
+  },
+  {
+   "say": "But the disguises weren\u2019t the only secret the robbers had.",
+   "bg": "jewelry_store",
+   "chars": [
+    {
+     "outfit": "guard",
      "x": 0.5,
      "mood": "sly",
-     "enter": "pop"
+     "silhouette": false
+    }
+   ],
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.18,
+     "scale": 0.4,
+     "at": 0.3,
+     "bob": 0
+    }
+   ],
+   "dim": 0.4,
+   "animation": "Open on four figures entering a jewelry store, then reveal a hidden connection to a store employee."
+  },
+  {
+   "say": "In 2008, the Harry Winston store held millions of euros in diamonds and other jewelry.",
+   "bg": "jewelry_store",
+   "props": [
+    {
+     "kind": "jewels",
+     "x": 0.3,
+     "y": 0.4,
+     "scale": 0.6,
+     "at": 0.2,
+     "bob": 0
+    },
+    {
+     "kind": "diamond",
+     "x": 0.7,
+     "y": 0.38,
+     "scale": 0.4,
+     "at": 0.35,
+     "bob": 0
+    },
+    {
+     "kind": "ring",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.4,
+     "at": 0.5,
+     "bob": 0
+    }
+   ],
+   "stamp": "2008",
+   "stamp_at": 0.0,
+   "animation": "Open on four figures entering a jewelry store, then reveal a hidden connection to a store employee."
+  },
+  {
+   "say": "Four robbers entered, and some were wearing wigs and dresses.",
+   "bg": "jewelry_store",
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.15,
+     "mood": "sly",
+     "scale": 0.95,
+     "hair": "long",
+     "hair_color": [
+      200,
+      160,
+      70
+     ],
+     "path": [
+      [
+       0,
+       -0.85
+      ],
+      [
+       0.5,
+       0.15
+      ]
+     ]
+    },
+    {
+     "outfit": "dress",
+     "x": 0.38,
+     "mood": "sly",
+     "scale": 0.95,
+     "hair": "long",
+     "hair_color": [
+      60,
+      40,
+      30
+     ],
+     "path": [
+      [
+       0,
+       -0.62
+      ],
+      [
+       0.6,
+       0.38
+      ]
+     ]
+    },
+    {
+     "outfit": "dress",
+     "x": 0.61,
+     "mood": "sly",
+     "scale": 0.95,
+     "hair": "long",
+     "hair_color": [
+      150,
+      60,
+      40
+     ],
+     "path": [
+      [
+       0,
+       -0.39
+      ],
+      [
+       0.7,
+       0.61
+      ]
+     ]
+    },
+    {
+     "outfit": "thief",
+     "x": 0.8400000000000001,
+     "mood": "sly",
+     "scale": 0.95,
+     "path": [
+      [
+       0,
+       -0.15999999999999992
+      ],
+      [
+       0.8,
+       0.8400000000000001
+      ]
+     ]
     }
    ],
    "animation": "Open on four figures entering a jewelry store, then reveal a hidden connection to a store employee."
   },
   {
    "say": "They pulled out guns and began calling employees by their actual names.",
-   "bg": "office",
+   "bg": "jewelry_store",
    "chars": [
     {
-     "outfit": "thief",
-     "x": 0.5,
+     "outfit": "dress",
+     "x": 0.18,
      "mood": "angry",
-     "pose": "point"
+     "pose": "point",
+     "hair": "long",
+     "hair_color": [
+      200,
+      160,
+      70
+     ]
+    },
+    {
+     "outfit": "suit",
+     "x": 0.6,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up",
+     "facing": "left",
+     "alert": [
+      [
+       0.45,
+       0.7
+      ]
+     ]
+    },
+    {
+     "outfit": "suit",
+     "x": 0.85,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up",
+     "facing": "left",
+     "hair": "long",
+     "alert": [
+      [
+       0.6,
+       0.85
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.72,
+     "y": 0.15,
+     "scale": 0.35,
+     "at": 0.6,
+     "bob": 0
     }
    ],
    "animation": "Show employees surprised to hear their names, then a cut to a security guard\u2019s shadowed face. Depict the robbery without violence or detailed tactics."
   },
   {
-   "say": "That was no lucky guess: a security guard had been secretly helping the gang. The robbers left with jewelry worth about eighty-five million euros.",
-   "bg": "office",
+   "say": "That was no lucky guess: a security guard had been secretly helping the gang.",
+   "bg": "jewelry_store",
    "chars": [
     {
      "outfit": "guard",
      "x": 0.5,
-     "mood": "worried"
+     "mood": "sly",
+     "scale": 1.2
     }
    ],
-   "stamp": "INSIDE JOB",
+   "dim": 0.2,
+   "stamp": "INSIDER",
+   "stamp_at": 0.6,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.4,
+     0.5,
+     0.35
+    ]
+   ],
+   "animation": "Show employees surprised to hear their names, then a cut to a security guard\u2019s shadowed face. Depict the robbery without violence or detailed tactics."
+  },
+  {
+   "say": "The robbers left with jewelry worth about eighty-five million euros.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "jewels",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "wobble": 8
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.3,
+     "mood": "happy",
+     "path": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1,
+       1.3
+      ]
+     ],
+     "hair": "long",
+     "hair_color": [
+      60,
+      40,
+      30
+     ]
+    }
+   ],
+   "stamp": "\u20ac85 MILLION",
    "stamp_at": 0.5,
    "animation": "Show employees surprised to hear their names, then a cut to a security guard\u2019s shadowed face. Depict the robbery without violence or detailed tactics."
   },
   {
-   "say": "Years later, police recovered some of the jewels hidden inside a drainpipe and arrested members of the gang. The disguises helped them enter, but an insider had given them something even more valuable: information.",
-   "bg": "black",
-   "title": "CAUGHT",
+   "say": "Years later, police recovered some of the jewels hidden inside a drainpipe and arrested members of the gang.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "drainpipe",
+     "x": 0.35,
+     "y": 0.5,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "jewels",
+     "x": 0.35,
+     "y": 0.8,
+     "scale": 0.45,
+     "at": 0.35,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0.35,
+       0.35,
+       0.6
+      ],
+      [
+       0.6,
+       0.35,
+       0.82
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.72,
+     "mood": "shock",
+     "eyes": "wide",
+     "facing": "left",
+     "react": [
+      [
+       0.6,
+       "happy",
+       "open",
+       "point"
+      ]
+     ]
+    }
+   ],
+   "stamp": "FOUND",
+   "stamp_at": 0.7,
+   "animation": "Show detectives opening an evidence container holding recovered jewels, then return to the knowing security guard as the final reveal."
+  },
+  {
+   "say": "The disguises helped them enter, but an insider had given them something even more valuable: information.",
+   "bg": "jewelry_store",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "sly",
+     "scale": 1.2
+    }
+   ],
+   "stamp": "INFORMATION",
+   "stamp_at": 0.75,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.5,
+     0.5,
+     0.3
+    ]
+   ],
    "animation": "Show detectives opening an evidence container holding recovered jewels, then return to the knowing security guard as the final reveal."
   }
  ],
- "script_by": "Jonas"
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
 }

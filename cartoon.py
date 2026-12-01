@@ -65,6 +65,7 @@ OUTFITS = {
     "rebel": {"body": (125, 125, 130), "stripe": None, "hat": "cap"},
     "scrubs": {"body": (90, 170, 140), "stripe": None, "hat": None},
     "soldier": {"body": (85, 100, 60), "stripe": None, "hat": "cap"},
+    "smock": {"body": (238, 238, 232), "stripe": None, "hat": None},
 }
 
 
@@ -776,6 +777,49 @@ def prop_sprite(kind, scale=1.0):
             x0, y0 = 150 + 320 * t / 8, 360 - 340 * t / 8
             d.line([P(x0, y0), P(x0 + 30, y0 + 12)], fill=INK, width=4 * s)
         d.rectangle([P(430, 0), P(495, 40)], fill=(240, 200, 60), outline=INK, width=4 * s)
+    elif kind == "mona":  # small framed portrait, dark landscape behind a calm sitter
+        d.rectangle([P(80, 40), P(420, 470)], fill=(200, 160, 70), outline=INK, width=lw)
+        d.rectangle([P(110, 70), P(390, 440)], fill=(110, 120, 80))
+        d.rectangle([P(110, 70), P(390, 200)], fill=(140, 150, 110))
+        d.chord([P(170, 110), P(330, 330)], 180, 360, fill=(50, 35, 25))
+        d.ellipse([P(195, 130), P(305, 260)], fill=(225, 190, 140), outline=INK, width=4 * s)
+        d.arc([P(230, 205), P(270, 225)], 20, 160, fill=INK, width=4 * s)
+        d.rounded_rectangle([P(150, 260), P(350, 460)], 70 * s, fill=(60, 45, 35))
+    elif kind == "glider":  # handmade two-seat glider, side-ish view
+        d.polygon([P(20, 230), P(480, 230), P(470, 260), P(30, 260)], fill=(210, 190, 150), outline=INK)
+        d.polygon([P(150, 240), P(380, 230), P(420, 280), P(130, 300)], fill=(190, 170, 130), outline=INK)
+        d.polygon([P(400, 260), P(470, 190), P(490, 200), P(450, 280)], fill=(210, 190, 150), outline=INK)
+        for x in range(60, 460, 40):
+            d.line([P(x, 232), P(x, 258)], fill=(150, 130, 95), width=3 * s)
+    elif kind == "bathtub":
+        d.rounded_rectangle([P(40, 220), P(460, 380)], 60 * s, fill=(240, 240, 245), outline=INK, width=lw)
+        d.rectangle([P(70, 230), P(430, 280)], fill=(150, 150, 145))
+        for x in (100, 400):
+            d.rectangle([P(x - 15, 370), P(x + 15, 430)], fill=(200, 170, 60), outline=INK, width=4 * s)
+    elif kind == "soup":  # bowl of miso soup
+        d.chord([P(80, 180), P(420, 460)], 0, 180, fill=(170, 50, 40), outline=INK, width=lw)
+        d.ellipse([P(80, 230), P(420, 330)], fill=(200, 150, 80), outline=INK, width=lw)
+        for x, y in ((180, 270), (260, 290), (320, 265)):
+            d.rectangle([P(x - 15, y - 10), P(x + 15, y + 10)], fill=(250, 245, 230))
+        for x in (190, 250, 310):
+            d.arc([P(x - 20, 100), P(x + 20, 200)], 100, 260, fill=(220, 220, 230), width=6 * s)
+    elif kind == "cigarette":
+        d.rectangle([P(80, 235), P(380, 265)], fill=(250, 250, 245), outline=INK, width=4 * s)
+        d.rectangle([P(80, 235), P(150, 265)], fill=(220, 150, 70), outline=INK, width=4 * s)
+        d.rectangle([P(370, 235), P(400, 265)], fill=(240, 90, 40))
+        for i in range(3):
+            d.arc([P(400 + i * 10, 120 - i * 30), P(450 + i * 10, 230 - i * 30)], 200, 340, fill=(200, 200, 210), width=5 * s)
+    elif kind == "rusty_bolt":  # door bolt turning brown
+        d.rectangle([P(60, 200), P(440, 300)], fill=(150, 110, 70), outline=INK, width=lw)
+        d.rectangle([P(180, 140), P(240, 200)], fill=(150, 110, 70), outline=INK, width=lw)
+        rng_ = random.Random(3)
+        for _ in range(30):
+            x, y = rng_.randrange(70, 430), rng_.randrange(210, 290)
+            d.ellipse([P(x - 12, y - 12), P(x + 12, y + 12)], fill=(120, 60, 30))
+    elif kind == "drainpipe":
+        d.rectangle([P(190, 0), P(310, 500)], fill=(130, 135, 140), outline=INK, width=lw)
+        for y in (120, 300):
+            d.rectangle([P(175, y), P(325, y + 30)], fill=(110, 115, 120), outline=INK, width=4 * s)
     elif kind == "exclaim":
         d.text(P(250, 250), "!", font=font(F_HEAVY, 420 * s), fill=(255, 70, 60), anchor="mm", stroke_width=10 * s, stroke_fill=INK)
     elif kind == "question":
@@ -1304,6 +1348,47 @@ def background(kind):
                 d.line([w * x, h * 0.50, w * x, h * 0.80], fill=(60, 60, 66), width=10 * SS)
                 d.ellipse([w * x - 26 * SS, h * 0.48, w * x + 26 * SS, h * 0.52], fill=(255, 220, 120))
         d.rectangle([0, h * 0.80, w, h], fill=(60, 60, 66) if night else (170, 165, 155))
+        return down(im)
+    if kind == "castle":  # Colditz-style castle on a steep hill
+        im = vgrad(w, h, (130, 160, 200), (200, 210, 220))
+        d = ImageDraw.Draw(im)
+        d.polygon([(0, h), (0, h * 0.62), (w * 0.3, h * 0.50), (w * 0.7, h * 0.50), (w, h * 0.62), (w, h)], fill=(70, 110, 60), outline=INK)
+        d.rectangle([w * 0.12, h * 0.26, w * 0.88, h * 0.52], fill=(225, 215, 190), outline=INK, width=8 * SS)
+        d.polygon([(w * 0.10, h * 0.26), (w * 0.5, h * 0.15), (w * 0.90, h * 0.26)], fill=(160, 70, 50), outline=INK)
+        d.rectangle([w * 0.70, h * 0.10, w * 0.80, h * 0.30], fill=(225, 215, 190), outline=INK, width=6 * SS)
+        d.polygon([(w * 0.68, h * 0.10), (w * 0.75, h * 0.03), (w * 0.82, h * 0.10)], fill=(70, 90, 80), outline=INK)
+        for r in range(3):
+            for x in np.linspace(w * 0.16, w * 0.80, 9):
+                d.rectangle([x, h * (0.30 + r * 0.07), x + 26 * SS, h * (0.34 + r * 0.07)], fill=(60, 60, 70))
+        d.rectangle([0, h * 0.86, w, h], fill=(60, 90, 50))
+        return down(im)
+    if kind == "snow_prison":  # snowy prison at night
+        im = vgrad(w, h, (30, 36, 60), (80, 90, 120))
+        d = ImageDraw.Draw(im)
+        d.rectangle([w * 0.08, h * 0.36, w * 0.92, h * 0.78], fill=(150, 150, 150), outline=INK, width=8 * SS)
+        d.polygon([(w * 0.06, h * 0.36), (w * 0.5, h * 0.26), (w * 0.94, h * 0.36)], fill=(240, 245, 250), outline=INK)
+        for x in np.linspace(w * 0.14, w * 0.80, 6):
+            d.rectangle([x, h * 0.46, x + 40 * SS, h * 0.54], fill=(40, 44, 60), outline=INK, width=4 * SS)
+        d.rectangle([0, h * 0.78, w, h], fill=(235, 240, 248))
+        rng = random.Random(5)
+        for _ in range(220):
+            x, y, r = rng.randrange(w), rng.randrange(h), rng.randrange(3, 9) * SS
+            d.ellipse([x - r, y - r, x + r, y + r], fill=(250, 250, 255))
+        return down(im)
+    if kind == "jewelry_store":  # bright luxury jewelry shop interior
+        im = vgrad(w, h, (245, 238, 225), (220, 210, 195))
+        d = ImageDraw.Draw(im)
+        d.rectangle([w * 0.1, h * 0.08, w * 0.9, h * 0.14], fill=(30, 30, 36))
+        d.text((w * 0.5, h * 0.11), "JEWELRY", font=font(F_HEAVY, 70 * SS), fill=(230, 200, 120), anchor="mm")
+        for x in (0.06, 0.38, 0.70):
+            d.rectangle([w * x, h * 0.50, w * (x + 0.26), h * 0.66], fill=(200, 230, 245), outline=INK, width=6 * SS)
+            d.rectangle([w * x, h * 0.66, w * (x + 0.26), h * 0.80], fill=(60, 40, 40), outline=INK, width=6 * SS)
+            for k in range(3):
+                cx = w * (x + 0.05 + k * 0.08)
+                d.polygon([(cx, h * 0.57), (cx + 14 * SS, h * 0.59), (cx, h * 0.61), (cx - 14 * SS, h * 0.59)], fill=(255, 255, 255), outline=INK)
+        for x in (0.15, 0.5, 0.85):
+            d.ellipse([w * x - 40 * SS, h * 0.20, w * x + 40 * SS, h * 0.24], fill=(255, 240, 180))
+        d.rectangle([0, h * 0.80, w, h], fill=(200, 190, 170))
         return down(im)
     if kind == "shower":
         im = Image.new("RGB", (w, h), (200, 214, 214))

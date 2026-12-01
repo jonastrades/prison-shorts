@@ -15,95 +15,409 @@
  ],
  "scenes": [
   {
-   "say": "A Japanese prisoner escaped four times. On one occasion, his most unlikely escape tool was something served with dinner: miso soup.",
+   "say": "A Japanese prisoner escaped four times.",
    "bg": "cell",
-   "title": "4 PRISONS",
+   "props": [
+    {
+     "kind": "lock_open",
+     "x": 0.2,
+     "y": 0.3,
+     "scale": 0.3,
+     "at": 0.1,
+     "bob": 0
+    },
+    {
+     "kind": "lock_open",
+     "x": 0.4,
+     "y": 0.3,
+     "scale": 0.3,
+     "at": 0.25,
+     "bob": 0
+    },
+    {
+     "kind": "lock_open",
+     "x": 0.6000000000000001,
+     "y": 0.3,
+     "scale": 0.3,
+     "at": 0.4,
+     "bob": 0
+    },
+    {
+     "kind": "lock_open",
+     "x": 0.8,
+     "y": 0.3,
+     "scale": 0.3,
+     "at": 0.5499999999999999,
+     "bob": 0
+    }
+   ],
    "chars": [
     {
-     "outfit": "striped",
+     "outfit": "prisoner",
      "x": 0.5,
+     "hair": "short",
+     "hair_color": [
+      25,
+      22,
+      20
+     ],
+     "skin": 0,
      "mood": "sly",
-     "enter": "pop"
+     "y": 0.9
     }
+   ],
+   "stamp": "4 ESCAPES",
+   "stamp_at": 0.75,
+   "animation": "Open with a bowl of miso soup beside a locked prison door, then show the door swinging open."
+  },
+  {
+   "say": "On one occasion, his most unlikely escape tool was something served with dinner: miso soup.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "door_slot",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "soup",
+     "x": 0.5,
+     "y": 0.82,
+     "scale": 0.6,
+     "at": 0.55,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.3,
+     0.5,
+     0.7
+    ]
    ],
    "animation": "Open with a bowl of miso soup beside a locked prison door, then show the door swinging open."
   },
   {
    "say": "In 1936, Yoshie Shiratori escaped his first prison after picking a cell lock with wire.",
-   "bg": "cell",
+   "bg": "cell_block",
    "props": [
     {
-     "kind": "key",
-     "x": 0.5,
+     "kind": "lock_open",
+     "x": 0.7,
      "y": 0.4,
-     "scale": 0.8,
-     "wobble": 6
+     "scale": 0.45,
+     "at": 0.5,
+     "bob": 0
     }
    ],
-   "stamp": "ESCAPE 1",
-   "stamp_at": 0.6,
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.35,
+     "hair": "short",
+     "hair_color": [
+      25,
+      22,
+      20
+     ],
+     "skin": 0,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ],
+   "stamp": "1936",
+   "stamp_at": 0.0,
    "animation": "Show two fast, simplified escape vignettes separated by calendar flips."
   },
   {
    "say": "At another prison, he climbed a wall and got out through a skylight.",
-   "bg": "cell",
+   "bg": "yard",
    "chars": [
     {
-     "outfit": "striped",
+     "outfit": "prisoner",
      "x": 0.5,
-     "mood": "sly",
-     "pose": "up"
+     "hair": "short",
+     "hair_color": [
+      25,
+      22,
+      20
+     ],
+     "skin": 0,
+     "silhouette": true,
+     "pose": "up",
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       0.5,
+       0.836
+      ],
+      [
+       0.7,
+       0.5,
+       0.39
+      ],
+      [
+       1,
+       0.8,
+       0.39
+      ]
+     ]
     }
    ],
    "animation": "Show two fast, simplified escape vignettes separated by calendar flips."
   },
   {
    "say": "Authorities then sent him to an extremely cold prison, where they used special restraints.",
-   "bg": "cell_block",
+   "bg": "snow_prison",
+   "props": [
+    {
+     "kind": "handcuffs",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.6,
+     "at": 0.4,
+     "bob": 0
+    }
+   ],
    "chars": [
     {
-     "outfit": "guard",
+     "outfit": "prisoner",
      "x": 0.5,
-     "mood": "sly",
-     "pose": "hips"
+     "hair": "short",
+     "hair_color": [
+      25,
+      22,
+      20
+     ],
+     "skin": 0,
+     "mood": "worried",
+     "scale": 0.9
     }
    ],
    "animation": "Show the snowy prison exterior, Shiratori observing the door, a soup bowl, and a time-lapse of rust spreading. Avoid procedural close-up details."
   },
   {
-   "say": "But Shiratori noticed the bolts on his door. Every day, he put salty miso soup on them until they corroded.",
+   "say": "But Shiratori noticed the bolts on his door.",
    "bg": "cell",
-   "chars": [
+   "props": [
     {
-     "outfit": "striped",
+     "kind": "door_slot",
      "x": 0.5,
-     "mood": "sly"
+     "y": 0.5,
+     "scale": 1.9,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "rusty_bolt",
+     "x": 0.5,
+     "y": 0.36,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
     }
    ],
-   "title": "MISO",
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.6,
+     0.5,
+     0.38
+    ]
+   ],
+   "animation": "Show the snowy prison exterior, Shiratori observing the door, a soup bowl, and a time-lapse of rust spreading. Avoid procedural close-up details."
+  },
+  {
+   "say": "Every day, he put salty miso soup on them until they corroded.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "door_slot",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "rusty_bolt",
+     "x": 0.5,
+     "y": 0.36,
+     "scale": 0.4,
+     "at": 0.45,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "soup",
+     "x": 0.3,
+     "y": 0.75,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "calendar",
+     "x": 0.8,
+     "y": 0.75,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "text_keys": [
+      [
+       0,
+       "DAY 1"
+      ],
+      [
+       0.3,
+       "DAY 30"
+      ],
+      [
+       0.6,
+       "DAY 90"
+      ]
+     ]
+    }
+   ],
    "animation": "Show the snowy prison exterior, Shiratori observing the door, a soup bowl, and a time-lapse of rust spreading. Avoid procedural close-up details."
   },
   {
    "say": "Then he slipped out through the narrow food hatch.",
-   "bg": "corridor",
-   "chars": [
+   "bg": "cell",
+   "props": [
     {
-     "outfit": "striped",
+     "kind": "stretch",
+     "x": 0.3,
+     "y": 0.52225,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.0,
+       0.52225
+      ],
+      [
+       1,
+       1.0,
+       0.52225
+      ]
+     ]
+    },
+    {
+     "kind": "door_slot",
      "x": 0.5,
-     "mood": "shock",
-     "eyes": "wide"
+     "y": 0.5,
+     "scale": 1.9,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
     }
    ],
-   "stamp": "ESCAPE 3",
-   "stamp_at": 0.6,
+   "cam": [
+    [
+     0,
+     1.3,
+     0.55,
+     0.57125
+    ],
+    [
+     1,
+     1.3,
+     0.6,
+     0.57125
+    ]
+   ],
    "animation": "Show a symbolic silhouette squeezing through the hatch, then a quiet meeting with an officer offering a cigarette. End with Shiratori surrendering."
   },
   {
-   "say": "After his fourth escape, a police officer offered him a cigarette, and Shiratori reportedly turned himself in. Four escapes, and a surprising moment of kindness helped bring them to an end.",
-   "bg": "black",
-   "title": "KINDNESS",
+   "say": "After his fourth escape, a police officer offered him a cigarette, and Shiratori reportedly turned himself in.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "cigarette",
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 0.4,
+     "at": 0.2,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.3,
+     "hair": "short",
+     "hair_color": [
+      25,
+      22,
+      20
+     ],
+     "skin": 0,
+     "mood": "worried",
+     "react": [
+      [
+       0.6,
+       "happy",
+       "closed",
+       "down"
+      ]
+     ]
+    },
+    {
+     "outfit": "police",
+     "x": 0.72,
+     "mood": "happy",
+     "pose": "point",
+     "facing": "left"
+    }
+   ],
+   "animation": "Show a symbolic silhouette squeezing through the hatch, then a quiet meeting with an officer offering a cigarette. End with Shiratori surrendering."
+  },
+  {
+   "say": "Four escapes, and a surprising moment of kindness helped bring them to an end.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "cigarette",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.0,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "KINDNESS",
+   "stamp_at": 0.6,
    "animation": "Show a symbolic silhouette squeezing through the hatch, then a quiet meeting with an officer offering a cigarette. End with Shiratori surrendering."
   }
  ],
- "script_by": "Jonas"
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
 }

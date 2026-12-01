@@ -15,99 +15,337 @@
  ],
  "scenes": [
   {
-   "say": "Prisoners secretly built an airplane inside a castle. Their escape plan was almost ready, until the war ended before they could try it.",
-   "bg": "roof",
-   "title": "COLDITZ",
+   "say": "Prisoners secretly built an airplane inside a castle.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "glider",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
    "chars": [
     {
-     "outfit": "striped",
-     "x": 0.5,
+     "outfit": "soldier",
+     "x": 0.15,
      "mood": "sly",
-     "enter": "pop"
+     "scale": 0.9
+    },
+    {
+     "outfit": "soldier",
+     "x": 0.85,
+     "mood": "happy",
+     "scale": 0.9,
+     "facing": "left"
     }
+   ],
+   "cam": [
+    [
+     0,
+     1.4,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
    ],
    "animation": "Open on a handmade glider hidden under a castle roof, then pull out to reveal the fortress."
   },
   {
+   "say": "Their escape plan was almost ready, until the war ended before they could try it.",
+   "bg": "castle",
+   "cam": [
+    [
+     0,
+     1.6,
+     0.5,
+     0.2
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "stamp": "WAR OVER",
+   "stamp_at": 0.75,
+   "animation": "Open on a handmade glider hidden under a castle roof, then pull out to reveal the fortress."
+  },
+  {
    "say": "During World War Two, Colditz Castle in Germany held Allied prisoners who had repeatedly attempted escapes.",
-   "bg": "cell_block",
+   "bg": "castle",
+   "stamp": "WW2",
+   "stamp_at": 0.05,
+   "animation": "Show the castle on a steep hill, locked gates, and two prisoners studying the roofline."
+  },
+  {
+   "say": "The walls and guards made getting out extremely difficult.",
+   "bg": "castle",
    "chars": [
     {
-     "outfit": "guard",
-     "x": 0.5,
-     "mood": "sly",
-     "pose": "hips"
+     "outfit": "rebel",
+     "x": 0.2,
+     "mood": "angry"
+    },
+    {
+     "outfit": "rebel",
+     "x": 0.8,
+     "mood": "angry",
+     "facing": "left"
     }
    ],
    "animation": "Show the castle on a steep hill, locked gates, and two prisoners studying the roofline."
   },
   {
-   "say": "The walls and guards made getting out extremely difficult. Two prisoners decided they needed to fly over them.",
-   "bg": "cell",
+   "say": "Two prisoners decided they needed to fly over them.",
+   "bg": "castle",
+   "props": [
+    {
+     "kind": "glider",
+     "x": 0.5,
+     "y": 0.1,
+     "scale": 0.6,
+     "at": 0.45,
+     "bob": 0,
+     "path": [
+      [
+       0.45,
+       0.3,
+       0.12
+      ],
+      [
+       1,
+       0.8,
+       0.08
+      ]
+     ]
+    }
+   ],
    "chars": [
     {
-     "outfit": "striped",
-     "x": 0.4,
-     "mood": "sly"
+     "outfit": "soldier",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "point"
     },
     {
-     "outfit": "striped",
-     "x": 0.65,
-     "skin": 1,
-     "facing": "left",
-     "mood": "shock",
-     "eyes": "wide"
+     "outfit": "soldier",
+     "x": 0.7,
+     "mood": "happy",
+     "pose": "up",
+     "facing": "left"
     }
    ],
    "animation": "Show the castle on a steep hill, locked gates, and two prisoners studying the roofline."
   },
   {
    "say": "In a hidden attic, they constructed a glider using wooden bed boards and sleeping bags.",
-   "bg": "roof",
+   "bg": "desk",
    "props": [
     {
-     "kind": "shovel",
+     "kind": "wood",
+     "x": 0.25,
+     "y": 0.75,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "wood",
+     "x": 0.75,
+     "y": 0.75,
+     "scale": 0.5,
+     "at": 0.15,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "glider",
      "x": 0.5,
-     "y": 0.42,
-     "scale": 0.8,
-     "wobble": 6
+     "y": 0.45,
+     "scale": 1.4,
+     "at": 0.45,
+     "bob": 0
     }
    ],
    "chars": [
     {
-     "outfit": "striped",
-     "x": 0.5,
-     "mood": "angry",
+     "outfit": "soldier",
+     "x": 0.2,
+     "mood": "happy",
      "pose": "hold"
+    },
+    {
+     "outfit": "soldier",
+     "x": 0.8,
+     "mood": "happy",
+     "pose": "hold",
+     "facing": "left"
     }
    ],
    "animation": "Show a broad, non-technical construction montage, the glider taking shape, and a simple conceptual illustration of the proposed launch."
   },
   {
    "say": "To launch it, they planned to use a bathtub filled with concrete as a counterweight.",
-   "bg": "roof",
-   "stamp": "BATHTUB",
-   "stamp_at": 0.6,
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "bathtub",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 0.9,
+     "at": 0.1,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "glider",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "BATHTUB?!",
+   "stamp_at": 0.5,
    "animation": "Show a broad, non-technical construction montage, the glider taking shape, and a simple conceptual illustration of the proposed launch."
   },
   {
-   "say": "But the war ended before they could test their creation. The glider never flew.",
-   "bg": "yard",
-   "chars": [
+   "say": "But the war ended before they could test their creation.",
+   "bg": "castle",
+   "props": [
     {
-     "outfit": "striped",
+     "kind": "calendar",
      "x": 0.5,
-     "mood": "worried"
+     "y": 0.6,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "1944"
+      ],
+      [
+       0.5,
+       "1945"
+      ]
+     ]
+    }
+   ],
+   "stamp": "WAR OVER",
+   "stamp_at": 0.6,
+   "animation": "Show the wartime glider sitting unused, a calendar jumping to 2012, and a replica gliding beyond the castle walls."
+  },
+  {
+   "say": "The glider never flew.",
+   "bg": "desk",
+   "dim": 0.4,
+   "props": [
+    {
+     "kind": "glider",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.5,
+     "at": 0.0,
+     "bob": 0
     }
    ],
    "animation": "Show the wartime glider sitting unused, a calendar jumping to 2012, and a replica gliding beyond the castle walls."
   },
   {
-   "say": "Decades later, in 2012, a replica was launched from the same roof, and it worked. The prisoners\u2019 wild idea had been possible after all.",
-   "bg": "roof",
-   "title": "IT FLEW",
+   "say": "Decades later, in 2012, a replica was launched from the same roof, and it worked.",
+   "bg": "castle",
+   "props": [
+    {
+     "kind": "glider",
+     "x": 0.5,
+     "y": 0.15,
+     "scale": 0.6,
+     "at": 0.15,
+     "bob": 0,
+     "path": [
+      [
+       0.15,
+       0.5,
+       0.15
+      ],
+      [
+       1,
+       1.2,
+       0.6
+      ]
+     ],
+     "rot_keys": [
+      [
+       0,
+       -8
+      ]
+     ]
+    }
+   ],
+   "stamp": "2012",
+   "stamp_at": 0.0,
+   "animation": "Show the wartime glider sitting unused, a calendar jumping to 2012, and a replica gliding beyond the castle walls."
+  },
+  {
+   "say": "The prisoners\u2019 wild idea had been possible after all.",
+   "bg": "castle",
+   "props": [
+    {
+     "kind": "glider",
+     "x": 0.3,
+     "y": 0.3,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.2,
+       0.3
+      ],
+      [
+       1,
+       0.9,
+       0.5
+      ]
+     ],
+     "rot_keys": [
+      [
+       0,
+       -8
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.15,
+     0.6,
+     0.45
+    ]
+   ],
    "animation": "Show the wartime glider sitting unused, a calendar jumping to 2012, and a replica gliding beyond the castle walls."
   }
  ],
- "script_by": "Jonas"
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
 }
