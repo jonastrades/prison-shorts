@@ -1,0 +1,21 @@
+name: Read public stats
+
+on:
+  push:
+    paths: [".github/stats-check"]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/stats.py
+      - run: |
+          git config user.name "prison-shorts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add stats.json && git commit -qm "Stats" && git pull --rebase -q && git push
