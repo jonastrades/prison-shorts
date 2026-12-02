@@ -69,7 +69,7 @@ class TestVoice:
 def narrate(story, tts):
     """Synthesize sentence by sentence; return audio array, per-scene (start,end), word timings."""
     audio, words, spans = [], [], []
-    t = 0.25
+    t = story.get("lead", 0.25)
     audio.append(np.zeros(int(SR * t), np.float32))
     for sc in story["scenes"]:
         s0 = t
@@ -117,7 +117,11 @@ def to_timeline(story, spans, words, voice_file):
                     obj[k] = obj[k] * dur
         scenes.append(out)
     scenes[0]["start"] = 0.0
-    return {"voice": voice_file, "words": words, "tail": 1.2, "scenes": scenes}
+    tl = {"voice": voice_file, "words": words, "tail": story.get("tail", 1.2), "scenes": scenes}
+    for k in ("hook_text", "hook_until"):
+        if k in story:
+            tl[k] = story[k]
+    return tl
 
 
 def metadata(story):
@@ -148,7 +152,7 @@ def make_one(test=False):
     work = WORK / sid
     work.mkdir(exist_ok=True)
     cfg = load_config()
-    tts = TestVoice() if test else KokoroVoice(cfg["voice"], cfg["speed"])
+    tts = TestVoice() if test else KokoroVoice(cfg["voice"], story.get("speed", cfg["speed"]))
     audio, spans, words = narrate(story, tts)
     write_wav(work / "voice.wav", audio)
     tl = to_timeline(story, spans, words, "voice.wav")

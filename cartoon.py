@@ -2166,6 +2166,42 @@ def draw_caption(img, caps, t):
             return
 
 
+@lru_cache(maxsize=8)
+def hook_sprite(text):
+    """Big yellow two-line question at the top for the first seconds (2026-12-02 formula)."""
+    f = font(F_XB, 92 * SS)
+    dd = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
+    words, lines, cur = text.upper().split(), [], ""
+    for w_ in words:
+        t_ = (cur + " " + w_).strip()
+        if text_size(dd, t_, f)[0] > (W - 120) * SS and cur:
+            lines.append(cur); cur = w_
+        else:
+            cur = t_
+    lines.append(cur)
+    lh = int(110 * SS)
+    im = Image.new("RGBA", ((W - 40) * SS, lh * len(lines) + 60 * SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for i, ln in enumerate(lines):
+        d.text((im.width / 2, 30 * SS + lh * i + lh / 2), ln, font=f, fill=(255, 222, 40), anchor="mm",
+               stroke_width=14 * SS, stroke_fill=(20, 20, 28))
+    return down(im)
+
+
+def draw_hook(img, st, t):
+    txt, until = st.get("hook_text"), st.get("hook_until", 3.0)
+    if not txt or t >= until:
+        return
+    sp = hook_sprite(txt)
+    k = min(1.0, 0.8 + t / 0.12 * 0.2)
+    a = 1.0 if t < until - 0.25 else max(0.0, (until - t) / 0.25)
+    if k < 1:
+        sp = sp.resize((max(1, int(sp.width * k)), max(1, int(sp.height * k))), Image.BILINEAR)
+    if a < 1:
+        sp = sp.copy(); sp.putalpha(sp.getchannel("A").point(lambda v: int(v * a)))
+    img.paste(sp, (int(W / 2 - sp.width / 2), int(H * 0.16 - sp.height / 2)), sp)
+
+
 def render(story_path, out_path):
     story_path = Path(story_path)
     base = story_path.parent
@@ -2229,6 +2265,7 @@ def render(story_path, out_path):
             cx += random.uniform(-14, 14)
             cy += random.uniform(-14, 14)
         img = world.transform((W, H), Image.AFFINE, (cw / W, 0, cx - cw / 2, 0, ch / H, cy - ch / 2), resample=Image.BILINEAR)
+        draw_hook(img, st, t)
         draw_caption(img, caps, t)
         ff.stdin.write(img.convert("RGB").tobytes())
         if fi % 300 == 0:

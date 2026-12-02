@@ -1,6 +1,6 @@
 {
  "id": "006_hatton_garden_2015",
- "title": "A Gang of Grandpas Stole \u00a314 Million. Bragging Got Them Caught.",
+ "title": "Grandpa Thieves Got Caught Bragging",
  "description": "In 2015, a gang of men mostly in their 60s and 70s drilled into a London safe deposit vault over Easter weekend.",
  "tags": [
   "hatton garden heist",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "A group of older thieves finally drilled through a bank vault wall.",
+   "say": "In 2015, a gang of grandpas stole fourteen million pounds from a London vault, and got caught because they couldn’t stop bragging.",
    "bg": "concrete",
    "props": [
     {
@@ -90,219 +90,7 @@
    "animation": "Open on a drill breaking through concrete, followed by the reveal of an enormous cabinet blocking the hole."
   },
   {
-   "say": "Then they discovered something so frustrating, they went home and came back later.",
-   "bg": "concrete",
-   "props": [
-    {
-     "kind": "hole_cabinet",
-     "x": 0.5,
-     "y": 0.4,
-     "scale": 1.5,
-     "at": 0.0,
-     "bob": 0
-    },
-    {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.15,
-     "scale": 0.4,
-     "at": 0.25,
-     "bob": 0
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "crook",
-     "x": 0.2,
-     "hair": "short",
-     "hair_color": [
-      215,
-      215,
-      220
-     ],
-     "skin": 0,
-     "scale": 0.95,
-     "mood": "shock",
-     "eyes": "wide",
-     "pose": "up",
-     "react": [
-      [
-       0,
-       "shock",
-       "wide",
-       "up"
-      ],
-      [
-       0.3,
-       "worried",
-       "open",
-       "down"
-      ]
-     ],
-     "path": [
-      [
-       0,
-       0.12
-      ],
-      [
-       0.55,
-       0.12
-      ],
-      [
-       1,
-       -0.3
-      ]
-     ],
-     "face_keys": [
-      [
-       0,
-       "right"
-      ],
-      [
-       0.55,
-       "left"
-      ]
-     ]
-    },
-    {
-     "outfit": "crook",
-     "x": 0.8,
-     "hair": "bald",
-     "hair_color": [
-      215,
-      215,
-      220
-     ],
-     "skin": 0,
-     "scale": 0.95,
-     "mood": "shock",
-     "eyes": "wide",
-     "pose": "hips",
-     "facing": "left",
-     "react": [
-      [
-       0,
-       "shock",
-       "wide",
-       "hips"
-      ],
-      [
-       0.3,
-       "angry",
-       "open",
-       "hips"
-      ]
-     ],
-     "path": [
-      [
-       0,
-       0.88
-      ],
-      [
-       0.6,
-       0.88
-      ],
-      [
-       1,
-       -0.2
-      ]
-     ]
-    }
-   ],
-   "animation": "Open on a drill breaking through concrete, followed by the reveal of an enormous cabinet blocking the hole."
-  },
-  {
-   "say": "Over Easter weekend in 2015, the gang entered a building in London\u2019s jewelry district, climbed down an elevator shaft, and drilled toward the vault.",
-   "bg": "shaft",
-   "stamp": "EASTER 2015",
-   "stamp_at": 0.05,
-   "props": [
-    {
-     "kind": "drill",
-     "x": 0.62,
-     "y": 0.86,
-     "scale": 0.6,
-     "at": 0.75,
-     "bob": 0
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "crook",
-     "x": 0.34,
-     "hair": "short",
-     "hair_color": [
-      215,
-      215,
-      220
-     ],
-     "skin": 0,
-     "scale": 0.95,
-     "mood": "sly",
-     "pose": "up",
-     "path": [
-      [
-       0,
-       0.34,
-       -0.1
-      ],
-      [
-       0.45,
-       0.34,
-       0.86
-      ]
-     ]
-    },
-    {
-     "outfit": "crook",
-     "x": 0.6,
-     "hair": "bald",
-     "hair_color": [
-      215,
-      215,
-      220
-     ],
-     "skin": 0,
-     "scale": 0.95,
-     "mood": "sly",
-     "pose": "up",
-     "path": [
-      [
-       0,
-       0.68,
-       -0.4
-      ],
-      [
-       0.25,
-       0.68,
-       -0.4
-      ],
-      [
-       0.7,
-       0.68,
-       0.86
-      ]
-     ]
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.1,
-     0.5,
-     0.6
-    ]
-   ],
-   "animation": "Show the team descending, drilling, and peering through the hole. Tilt to show the immovable cabinet and their disappointed reactions."
-  },
-  {
-   "say": "But a heavy metal cabinet stood directly behind the wall, bolted to the floor.",
+   "say": "When they drilled through the wall, a metal cabinet was bolted right behind it.",
    "bg": "concrete",
    "props": [
     {
@@ -339,7 +127,7 @@
    "animation": "Show the team descending, drilling, and peering through the hole. Tilt to show the immovable cabinet and their disappointed reactions."
   },
   {
-   "say": "They couldn\u2019t move it.",
+   "say": "They couldn’t move it.",
    "bg": "concrete",
    "props": [
     {
@@ -427,7 +215,7 @@
    "animation": "Show the team descending, drilling, and peering through the hole. Tilt to show the immovable cabinet and their disappointed reactions."
   },
   {
-   "say": "So they left, bought better equipment, and returned two nights later.",
+   "say": "So they went home, bought a better tool, and came back two nights later.",
    "bg": "shop",
    "props": [
     {
@@ -484,7 +272,7 @@
    "animation": "Animate a hardware-store purchase, a nighttime return, the cabinet sliding aside, and deposit boxes being opened. Keep the sequence quick and clear."
   },
   {
-   "say": "This time, they shifted the cabinet and opened seventy-three safety deposit boxes,",
+   "say": "This time it moved, and they emptied seventy-three deposit boxes.",
    "bg": "concrete",
    "props": [
     {
@@ -550,79 +338,7 @@
    "animation": "Animate a hardware-store purchase, a nighttime return, the cabinet sliding aside, and deposit boxes being opened. Keep the sequence quick and clear."
   },
   {
-   "say": "taking roughly fourteen million pounds in gold, cash, and jewels.",
-   "bg": "concrete",
-   "props": [
-    {
-     "kind": "money",
-     "x": 0.3,
-     "y": 0.6,
-     "scale": 0.7,
-     "at": 0.15,
-     "bob": 0
-    },
-    {
-     "kind": "diamond",
-     "x": 0.55,
-     "y": 0.55,
-     "scale": 0.6,
-     "at": 0.3,
-     "bob": 0
-    },
-    {
-     "kind": "money",
-     "x": 0.75,
-     "y": 0.62,
-     "scale": 0.7,
-     "at": 0.45,
-     "bob": 0
-    },
-    {
-     "kind": "diamond",
-     "x": 0.42,
-     "y": 0.7,
-     "scale": 0.45,
-     "at": 0.55,
-     "bob": 0
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "crook",
-     "x": 0.15,
-     "hair": "short",
-     "hair_color": [
-      215,
-      215,
-      220
-     ],
-     "skin": 0,
-     "scale": 0.95,
-     "mood": "happy",
-     "pose": "up"
-    },
-    {
-     "outfit": "crook",
-     "x": 0.88,
-     "hair": "bald",
-     "hair_color": [
-      215,
-      215,
-      220
-     ],
-     "skin": 0,
-     "scale": 0.95,
-     "mood": "happy",
-     "pose": "up",
-     "facing": "left"
-    }
-   ],
-   "stamp": "\u00a314 MILLION",
-   "stamp_at": 0.6,
-   "animation": "Animate a hardware-store purchase, a nighttime return, the cabinet sliding aside, and deposit boxes being opened. Keep the sequence quick and clear."
-  },
-  {
-   "say": "But one thief had driven his own car, and the cameras recorded it.",
+   "say": "But one of them drove his own car, and a camera caught it.",
    "bg": "street_night",
    "props": [
     {
@@ -699,7 +415,7 @@
    "animation": "Show CCTV catching a license plate, officers installing a discreet audio bug, speech bubbles of bragging, and detectives listening. Finish with unopened mystery boxes."
   },
   {
-   "say": "Police secretly placed listening devices in the gang\u2019s cars.",
+   "say": "So police hid microphones in the gang’s cars.",
    "bg": "street_night",
    "props": [
     {
@@ -763,7 +479,7 @@
    "animation": "Show CCTV catching a license plate, officers installing a discreet audio bug, speech bubbles of bragging, and detectives listening. Finish with unopened mystery boxes."
   },
   {
-   "say": "Then the thieves started bragging about the robbery.",
+   "say": "And the old men bragged about the robbery, on tape.",
    "bg": "street_night",
    "props": [
     {
@@ -818,60 +534,14 @@
     }
    ],
    "bubble": {
-    "text": "\u00a3\u00a3\u00a3!",
+    "text": "£££!",
     "who": 0,
     "at": 0.2
    },
    "animation": "Show CCTV catching a license plate, officers installing a discreet audio bug, speech bubbles of bragging, and detectives listening. Finish with unopened mystery boxes."
   },
   {
-   "say": "Investigators listened,",
-   "bg": "office",
-   "props": [
-    {
-     "kind": "headphones",
-     "x": 0.5,
-     "y": 0.42,
-     "scale": 0.6,
-     "at": 0.0,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "bug",
-     "x": 0.8,
-     "y": 0.5,
-     "scale": 0.3,
-     "at": 0.0,
-     "bob": 0
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "police",
-     "x": 0.5,
-     "mood": "sly",
-     "pose": "hips",
-     "react": [
-      [
-       0.4,
-       "shock",
-       "wide",
-       "point"
-      ]
-     ],
-     "alert": [
-      [
-       0.4,
-       0.8
-      ]
-     ]
-    }
-   ],
-   "animation": "Show CCTV catching a license plate, officers installing a discreet audio bug, speech bubbles of bragging, and detectives listening. Finish with unopened mystery boxes."
-  },
-  {
-   "say": "and the gang went to prison.",
+   "say": "Their own voices sent them to prison.",
    "bg": "cell",
    "chars": [
     {
@@ -905,53 +575,12 @@
    "stamp": "PRISON",
    "stamp_at": 0.3,
    "animation": "Show CCTV catching a license plate, officers installing a discreet audio bug, speech bubbles of bragging, and detectives listening. Finish with unopened mystery boxes."
-  },
-  {
-   "say": "Much of the loot was never recovered.",
-   "bg": "concrete",
-   "props": [
-    {
-     "kind": "boxes",
-     "x": 0.5,
-     "y": 0.45,
-     "scale": 1.4,
-     "at": 0.0,
-     "bob": 0
-    },
-    {
-     "kind": "question",
-     "x": 0.3,
-     "y": 0.2,
-     "scale": 0.35,
-     "at": 0.3,
-     "bob": 0
-    },
-    {
-     "kind": "question",
-     "x": 0.7,
-     "y": 0.24,
-     "scale": 0.3,
-     "at": 0.5,
-     "bob": 0
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.35,
-     0.5,
-     0.45
-    ]
-   ],
-   "animation": "Show CCTV catching a license plate, officers installing a discreet audio bug, speech bubbles of bragging, and detectives listening. Finish with unopened mystery boxes."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "GRANDPAS STOLE £14 MILLION?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }
