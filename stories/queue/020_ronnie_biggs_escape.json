@@ -1,6 +1,6 @@
 {
  "id": "020_ronnie_biggs_escape",
- "title": "He Escaped Prison on a Rope Ladder and Stayed Free 36 Years",
+ "title": "36 Years on the Run. Then He Came Back.",
  "description": "Great Train Robber Ronnie Biggs escaped Wandsworth Prison over a wall in 1965 and lived as a fugitive for 36 years, mostly in Brazil.",
  "tags": [
   "ronnie biggs",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "A train robber climbed over a prison wall on a rope ladder.",
+   "say": "Ronnie Biggs escaped a British prison on a rope ladder and stayed free for thirty-six years. Then he came back on his own.",
    "bg": "yard",
    "props": [
     {
@@ -77,46 +77,7 @@
    "animation": "Open with a rope ladder falling over a high prison wall, then flip quickly through decades on a calendar."
   },
   {
-   "say": "He stayed out of British custody for thirty-six years.",
-   "bg": "office",
-   "props": [
-    {
-     "kind": "calendar",
-     "x": 0.5,
-     "y": 0.4,
-     "scale": 1.0,
-     "at": 0.0,
-     "bob": 0,
-     "text_keys": [
-      [
-       0,
-       "1965"
-      ],
-      [
-       0.15,
-       "1975"
-      ],
-      [
-       0.3,
-       "1985"
-      ],
-      [
-       0.45,
-       "1995"
-      ],
-      [
-       0.6,
-       "2001"
-      ]
-     ]
-    }
-   ],
-   "stamp": "36 YEARS",
-   "stamp_at": 0.7,
-   "animation": "Open with a rope ladder falling over a high prison wall, then flip quickly through decades on a calendar."
-  },
-  {
-   "say": "Ronnie Biggs helped rob a mail train in England in 1963.",
+   "say": "In 1963, he helped rob a mail train in England,",
    "bg": "woods_night",
    "props": [
     {
@@ -162,7 +123,7 @@
    "animation": "Show a mail train, the sentencing, then a prison yard where a ladder drops from above. Follow a silhouette climbing over."
   },
   {
-   "say": "He was caught and sentenced to thirty years in prison.",
+   "say": "and got thirty years in prison.",
    "bg": "cell",
    "chars": [
     {
@@ -183,7 +144,7 @@
    "animation": "Show a mail train, the sentencing, then a prison yard where a ladder drops from above. Follow a silhouette climbing over."
   },
   {
-   "say": "But during exercise time the following year, friends threw a rope ladder over the wall.",
+   "say": "But the next year, friends threw a rope ladder over the wall.",
    "bg": "yard",
    "props": [
     {
@@ -255,7 +216,7 @@
    "animation": "Show a mail train, the sentencing, then a prison yard where a ladder drops from above. Follow a silhouette climbing over."
   },
   {
-   "say": "Biggs climbed it and disappeared.",
+   "say": "Biggs climbed it and vanished.",
    "bg": "yard",
    "props": [
     {
@@ -320,7 +281,7 @@
    "animation": "Show a mail train, the sentencing, then a prison yard where a ladder drops from above. Follow a silhouette climbing over."
   },
   {
-   "say": "He changed his appearance with plastic surgery",
+   "say": "He changed his face with plastic surgery,",
    "bg": "hospital",
    "chars": [
     {
@@ -378,7 +339,7 @@
    "animation": "Show his face changing in a stylized montage, a map tracing his journey to Brazil, and extradition paperwork stamped as unsuccessful."
   },
   {
-   "say": "and eventually moved to Brazil.",
+   "say": "and ended up in Brazil.",
    "bg": "desk",
    "props": [
     {
@@ -416,7 +377,7 @@
    "animation": "Show his face changing in a stylized montage, a map tracing his journey to Brazil, and extradition paperwork stamped as unsuccessful."
   },
   {
-   "say": "British authorities wanted him returned, but Brazil wouldn\u2019t extradite him, partly because he had a Brazilian son.",
+   "say": "Britain wanted him back, but Brazil wouldn’t send him, partly because he had a Brazilian son.",
    "bg": "office",
    "props": [
     {
@@ -461,38 +422,7 @@
    "animation": "Show his face changing in a stylized montage, a map tracing his journey to Brazil, and extradition paperwork stamped as unsuccessful."
   },
   {
-   "say": "Then, in 2001, Biggs made a surprising decision.",
-   "bg": "office",
-   "props": [
-    {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.2,
-     "scale": 0.4,
-     "at": 0.4,
-     "bob": 0
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "suit",
-     "x": 0.5,
-     "hair": "short",
-     "hair_color": [
-      215,
-      215,
-      220
-     ],
-     "skin": 0,
-     "mood": "worried"
-    }
-   ],
-   "stamp": "2001",
-   "stamp_at": 0.05,
-   "animation": "Show an older Biggs boarding an airplane, landing in England, and officers waiting at the arrival gate."
-  },
-  {
-   "say": "Old and unwell, he flew back to England voluntarily.",
+   "say": "Then in 2001, old and sick, he flew back to England by choice.",
    "bg": "sky_night",
    "props": [
     {
@@ -519,7 +449,7 @@
    "animation": "Show an older Biggs boarding an airplane, landing in England, and officers waiting at the arrival gate."
   },
   {
-   "say": "Police arrested him as soon as he landed.",
+   "say": "Police arrested him the moment he landed.",
    "bg": "airport_night",
    "props": [
     {
@@ -568,42 +498,12 @@
     }
    ],
    "animation": "Show an older Biggs boarding an airplane, landing in England, and officers waiting at the arrival gate."
-  },
-  {
-   "say": "After decades avoiding capture, he finally came home by choice.",
-   "bg": "airport_night",
-   "chars": [
-    {
-     "outfit": "suit",
-     "x": 0.5,
-     "hair": "short",
-     "hair_color": [
-      215,
-      215,
-      220
-     ],
-     "skin": 0,
-     "mood": "happy",
-     "eyes": "closed"
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.4,
-     0.5,
-     0.4
-    ]
-   ],
-   "animation": "Show an older Biggs boarding an airplane, landing in England, and officers waiting at the arrival gate."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "WHY DID HE COME BACK?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

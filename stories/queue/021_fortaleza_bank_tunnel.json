@@ -1,6 +1,6 @@
 {
  "id": "021_fortaleza_bank_tunnel",
- "title": "A Fake Lawn Company Tunneled Into a Bank Vault",
+ "title": "A Fake Lawn Company Robbed a Bank",
  "description": "In August 2005, thieves posing as a landscaping company dug a 78-metre tunnel into the Banco Central in Fortaleza, Brazil and stole about 165 million reais.",
  "tags": [
   "fortaleza bank robbery",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "A lawn company kept hauling dirt away from a house for months.",
+   "say": "In 2005, a fake lawn company in Brazil dug a tunnel into a bank vault and took three and a half tons of cash.",
    "bg": "fortaleza_cut",
    "props": [
     {
@@ -76,144 +76,7 @@
    "animation": "Open on a truck full of dirt leaving a house with an artificial-grass sign; pan underground to reveal a long tunnel."
   },
   {
-   "say": "It looked like ordinary business.",
-   "bg": "fortaleza_cut",
-   "props": [
-    {
-     "kind": "turf",
-     "x": 0.3,
-     "y": 0.375,
-     "scale": 0.28,
-     "at": 0.0,
-     "bob": 0
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.5,
-     "y": 0.41,
-     "scale": 0.3,
-     "mood": "happy",
-     "path": [
-      [
-       0,
-       0.75
-      ],
-      [
-       1,
-       0.4
-      ]
-     ],
-     "facing": "left"
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.25,
-     0.5,
-     0.33
-    ],
-    [
-     1,
-     1.3,
-     0.5,
-     0.33
-    ]
-   ],
-   "animation": "Open on a truck full of dirt leaving a house with an artificial-grass sign; pan underground to reveal a long tunnel."
-  },
-  {
-   "say": "In reality, the workers were digging into a bank.",
-   "bg": "fortaleza_cut",
-   "bore": {
-    "x0": 0.18,
-    "y": 0.6,
-    "x1": 0.75,
-    "h": 0.03,
-    "until": 0.95
-   },
-   "front": [
-    [
-     0.16,
-     0.41,
-     0.2,
-     0.62,
-     [
-      20,
-      16,
-      14
-     ],
-     1
-    ]
-   ],
-   "chars": [
-    {
-     "outfit": "thief",
-     "x": 0.2,
-     "y": 0.625,
-     "scale": 0.2,
-     "silhouette": true,
-     "dig": true,
-     "follow_bore": true
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.25,
-     0.5,
-     0.33
-    ],
-    [
-     0.35,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.0,
-     0.5,
-     0.5
-    ]
-   ],
-   "animation": "Open on a truck full of dirt leaving a house with an artificial-grass sign; pan underground to reveal a long tunnel."
-  },
-  {
-   "say": "In 2005, a business selling artificial lawns opened near Brazil\u2019s central bank.",
-   "bg": "fortaleza_cut",
-   "props": [
-    {
-     "kind": "turf",
-     "x": 0.3,
-     "y": 0.375,
-     "scale": 0.28,
-     "at": 0.3,
-     "bob": 0
-    }
-   ],
-   "stamp": "2005",
-   "stamp_at": 0.05,
-   "cam": [
-    [
-     0,
-     1.25,
-     0.5,
-     0.33
-    ],
-    [
-     1,
-     1.3,
-     0.5,
-     0.33
-    ]
-   ],
-   "animation": "Open on a truck full of dirt leaving a house with an artificial-grass sign; pan underground to reveal a long tunnel."
-  },
-  {
-   "say": "Trucks regularly carried soil away from the property, which seemed reasonable for a landscaping business.",
+   "say": "Trucks kept hauling dirt from its house, which seemed normal for a landscaping business.",
    "bg": "fortaleza_cut",
    "props": [
     {
@@ -283,7 +146,7 @@
    "animation": "Show a storefront with rolls of artificial turf, workers moving soil, and neighbors walking past without concern."
   },
   {
-   "say": "But beneath the house, a gang was secretly digging.",
+   "say": "But the dirt was coming from underneath the house.",
    "bg": "fortaleza_cut",
    "bore": {
     "x0": 0.18,
@@ -334,7 +197,7 @@
    "animation": "Show a storefront with rolls of artificial turf, workers moving soil, and neighbors walking past without concern."
   },
   {
-   "say": "Over three months, they built a long tunnel beneath the street, complete with lights and air conditioning.",
+   "say": "For three months, the gang dug a tunnel under the street, with lights and air conditioning.",
    "bg": "fortaleza_cut",
    "bore": {
     "x0": 0.18,
@@ -424,7 +287,7 @@
    "animation": "Use a clean underground cutaway showing the tunnel extending beneath the road. Add a calendar turning through three months."
   },
   {
-   "say": "It led directly toward the bank vault.",
+   "say": "It led straight to the bank vault.",
    "bg": "fortaleza_cut",
    "bore": {
     "x0": 0.18,
@@ -506,7 +369,7 @@
    "animation": "Use a clean underground cutaway showing the tunnel extending beneath the road. Add a calendar turning through three months."
   },
   {
-   "say": "One weekend, the thieves broke into the vault and carried out roughly three and a half tons of cash.",
+   "say": "One weekend, they broke in and carried out the money.",
    "bg": "vault",
    "props": [
     {
@@ -784,7 +647,7 @@
    "animation": "Use a clean underground cutaway showing the tunnel extending beneath the road. Add a calendar turning through three months."
   },
   {
-   "say": "Some were later arrested,",
+   "say": "Some were arrested,",
    "bg": "street_night",
    "props": [
     {
@@ -813,7 +676,7 @@
    "animation": "Show the bank vault opening, cash leaving through the tunnel, a later police investigation, and the turf storefront dissolving into a tunnel diagram."
   },
   {
-   "say": "but most of the money was never recovered.",
+   "say": "but most of the money was never found.",
    "bg": "black",
    "props": [
     {
@@ -845,98 +708,12 @@
    "stamp": "NEVER FOUND",
    "stamp_at": 0.5,
    "animation": "Show the bank vault opening, cash leaving through the tunnel, a later police investigation, and the turf storefront dissolving into a tunnel diagram."
-  },
-  {
-   "say": "The fake lawn business had been hiding one of Brazil\u2019s most extraordinary bank robberies.",
-   "bg": "fortaleza_cut",
-   "bore": {
-    "x0": 0.18,
-    "y": 0.6,
-    "x1": 0.75,
-    "h": 0.03,
-    "until": 0.0
-   },
-   "front": [
-    [
-     0.16,
-     0.41,
-     0.2,
-     0.62,
-     [
-      20,
-      16,
-      14
-     ],
-     1
-    ]
-   ],
-   "props": [
-    {
-     "kind": "turf",
-     "x": 0.3,
-     "y": 0.375,
-     "scale": 0.28,
-     "at": 0.0,
-     "bob": 0
-    },
-    {
-     "kind": "bulb",
-     "x": 0.3,
-     "y": 0.585,
-     "scale": 0.08,
-     "at": 0,
-     "bob": 0
-    },
-    {
-     "kind": "bulb",
-     "x": 0.4,
-     "y": 0.585,
-     "scale": 0.08,
-     "at": 0,
-     "bob": 0
-    },
-    {
-     "kind": "bulb",
-     "x": 0.5,
-     "y": 0.585,
-     "scale": 0.08,
-     "at": 0,
-     "bob": 0
-    },
-    {
-     "kind": "bulb",
-     "x": 0.6000000000000001,
-     "y": 0.585,
-     "scale": 0.08,
-     "at": 0,
-     "bob": 0
-    },
-    {
-     "kind": "bulb",
-     "x": 0.7,
-     "y": 0.585,
-     "scale": 0.08,
-     "at": 0,
-     "bob": 0
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.25,
-     0.5,
-     0.33
-    ],
-    [
-     1,
-     1.0,
-     0.5,
-     0.5
-    ]
-   ],
-   "animation": "Show the bank vault opening, cash leaving through the tunnel, a later police investigation, and the turf storefront dissolving into a tunnel diagram."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "A LAWN COMPANY ROBBED A BANK?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

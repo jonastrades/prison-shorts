@@ -1,6 +1,6 @@
 {
  "id": "010_libby_prison_tunnel",
- "title": "109 Prisoners Escaped Through a Cellar Full of Rats",
+ "title": "109 Men Escaped Through Rat Hell",
  "description": "In February 1864, 109 Union officers escaped Libby Prison in Richmond, Virginia through a tunnel dug from a rat-infested cellar.",
  "tags": [
   "libby prison",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "A prison had one place the guards refused to enter: a cellar crawling with rats.",
+   "say": "In 1864, a hundred and nine prisoners escaped through the one place the guards refused to go: a cellar full of rats.",
    "bg": "cellar",
    "props": [
     {
@@ -196,154 +196,7 @@
    "animation": "Open in a dark cellar: rats scurry across the floor, a guard refuses to descend, and prisoners exchange a look."
   },
   {
-   "say": "The prisoners realized that made it the perfect place to dig.",
-   "bg": "cellar",
-   "props": [
-    {
-     "kind": "rat",
-     "x": 1.2,
-     "y": 0.86,
-     "scale": 0.55,
-     "at": 0.0,
-     "bob": 0,
-     "flip": true,
-     "path": [
-      [
-       0,
-       1.2,
-       0.86
-      ],
-      [
-       0.0,
-       1.2,
-       0.86
-      ],
-      [
-       0.45,
-       -0.2,
-       0.86
-      ]
-     ]
-    },
-    {
-     "kind": "rat",
-     "x": -0.2,
-     "y": 0.9,
-     "scale": 0.55,
-     "at": 0.0,
-     "bob": 0,
-     "flip": false,
-     "path": [
-      [
-       0,
-       -0.2,
-       0.9
-      ],
-      [
-       0.17,
-       -0.2,
-       0.9
-      ],
-      [
-       0.62,
-       1.2,
-       0.9
-      ]
-     ]
-    },
-    {
-     "kind": "rat",
-     "x": 1.2,
-     "y": 0.86,
-     "scale": 0.55,
-     "at": 0.0,
-     "bob": 0,
-     "flip": true,
-     "path": [
-      [
-       0,
-       1.2,
-       0.86
-      ],
-      [
-       0.34,
-       1.2,
-       0.86
-      ],
-      [
-       0.79,
-       -0.2,
-       0.86
-      ]
-     ]
-    },
-    {
-     "kind": "chisel",
-     "x": 0.5,
-     "y": 0.42,
-     "scale": 0.5,
-     "at": 0.5,
-     "bob": 0
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "guard",
-     "x": 0.3,
-     "mood": "sly",
-     "scale": 1.0,
-     "facing": "right"
-    },
-    {
-     "outfit": "guard",
-     "x": 0.72,
-     "mood": "sly",
-     "scale": 1.0,
-     "facing": "left",
-     "react": [
-      [
-       0.4,
-       "happy",
-       "open",
-       "point"
-      ]
-     ]
-    }
-   ],
-   "animation": "Open in a dark cellar: rats scurry across the floor, a guard refuses to descend, and prisoners exchange a look."
-  },
-  {
-   "say": "In 1864, during the American Civil War, more than a thousand Union officers were held in Libby Prison, a former warehouse in Virginia.",
-   "bg": "warehouse",
-   "stamp": "1864",
-   "stamp_at": 0.05,
-   "chars": [
-    {
-     "outfit": "rebel",
-     "x": 0.82,
-     "mood": "neutral",
-     "facing": "left",
-     "scale": 0.9
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.45
-    ],
-    [
-     1,
-     1.15,
-     0.5,
-     0.35
-    ]
-   ],
-   "animation": "Show the warehouse exterior, overcrowded but non-graphic cells, and a labeled stairway descending into a rat-filled cellar."
-  },
-  {
-   "say": "Beneath it was a cellar they called \u201cRat Hell.\u201d",
+   "say": "The prisoners called it Rat Hell,",
    "bg": "cellar",
    "props": [
     {
@@ -508,7 +361,7 @@
    "animation": "Show the warehouse exterior, overcrowded but non-graphic cells, and a labeled stairway descending into a rat-filled cellar."
   },
   {
-   "say": "The guards kept their distance.",
+   "say": "and the guards stayed away from it.",
    "bg": "cellar",
    "props": [
     {
@@ -621,7 +474,124 @@
    "animation": "Show the warehouse exterior, overcrowded but non-graphic cells, and a labeled stairway descending into a rat-filled cellar."
   },
   {
-   "say": "Working in darkness, prisoners dug a tunnel with a chisel",
+   "say": "That made it the perfect place to dig.",
+   "bg": "cellar",
+   "props": [
+    {
+     "kind": "rat",
+     "x": 1.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1.2,
+       0.86
+      ],
+      [
+       0.0,
+       1.2,
+       0.86
+      ],
+      [
+       0.45,
+       -0.2,
+       0.86
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": -0.2,
+     "y": 0.9,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": false,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.9
+      ],
+      [
+       0.17,
+       -0.2,
+       0.9
+      ],
+      [
+       0.62,
+       1.2,
+       0.9
+      ]
+     ]
+    },
+    {
+     "kind": "rat",
+     "x": 1.2,
+     "y": 0.86,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "flip": true,
+     "path": [
+      [
+       0,
+       1.2,
+       0.86
+      ],
+      [
+       0.34,
+       1.2,
+       0.86
+      ],
+      [
+       0.79,
+       -0.2,
+       0.86
+      ]
+     ]
+    },
+    {
+     "kind": "chisel",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.5,
+     "at": 0.5,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.3,
+     "mood": "sly",
+     "scale": 1.0,
+     "facing": "right"
+    },
+    {
+     "outfit": "guard",
+     "x": 0.72,
+     "mood": "sly",
+     "scale": 1.0,
+     "facing": "left",
+     "react": [
+      [
+       0.4,
+       "happy",
+       "open",
+       "point"
+      ]
+     ]
+    }
+   ],
+   "animation": "Open in a dark cellar: rats scurry across the floor, a guard refuses to descend, and prisoners exchange a look."
+  },
+  {
+   "say": "So in total darkness, they dug a tunnel with a chisel,",
    "bg": "earth",
    "bore": {
     "x0": 0.265,
@@ -668,7 +638,7 @@
    "animation": "Animate a side-view tunnel advancing day by day, close-ups of simple hand tools, and the exit appearing outside the walls."
   },
   {
-   "say": "and carried away dirt using old spittoons.",
+   "say": "and carried the dirt away in old spittoons.",
    "bg": "cellar",
    "props": [
     {
@@ -715,7 +685,7 @@
    "animation": "Animate a side-view tunnel advancing day by day, close-ups of simple hand tools, and the exit appearing outside the walls."
   },
   {
-   "say": "After seventeen days, their tunnel reached beyond the prison walls.",
+   "say": "After seventeen days, the tunnel came out past the prison walls.",
    "bg": "earth",
    "bore": {
     "x0": 0.265,
@@ -787,7 +757,7 @@
    "animation": "Animate a side-view tunnel advancing day by day, close-ups of simple hand tools, and the exit appearing outside the walls."
   },
   {
-   "say": "That night, 109 prisoners crawled through the passage.",
+   "say": "That night, a hundred and nine men crawled through.",
    "bg": "earth",
    "bore": {
     "x0": 0.265,
@@ -974,7 +944,7 @@
    "animation": "Show a line of silhouettes entering the passage, then a map tracking their escape toward Union lines, with grounded outcome figures on screen."
   },
   {
-   "say": "Forty-eight were later caught, but fifty-nine reached Union lines.",
+   "say": "Forty-eight were caught, but fifty-nine made it to safety.",
    "bg": "desk",
    "props": [
     {
@@ -989,141 +959,12 @@
    "stamp": "59 FREE",
    "stamp_at": 0.6,
    "animation": "Show a line of silhouettes entering the passage, then a map tracking their escape toward Union lines, with grounded outcome figures on screen."
-  },
-  {
-   "say": "The place the guards hated most had become the prisoners\u2019 way out.",
-   "bg": "cellar",
-   "props": [
-    {
-     "kind": "rat",
-     "x": -0.2,
-     "y": 0.86,
-     "scale": 0.55,
-     "at": 0.0,
-     "bob": 0,
-     "flip": false,
-     "path": [
-      [
-       0,
-       -0.2,
-       0.86
-      ],
-      [
-       0.0,
-       -0.2,
-       0.86
-      ],
-      [
-       0.45,
-       1.2,
-       0.86
-      ]
-     ]
-    },
-    {
-     "kind": "rat",
-     "x": 1.2,
-     "y": 0.9,
-     "scale": 0.55,
-     "at": 0.0,
-     "bob": 0,
-     "flip": true,
-     "path": [
-      [
-       0,
-       1.2,
-       0.9
-      ],
-      [
-       0.17,
-       1.2,
-       0.9
-      ],
-      [
-       0.62,
-       -0.2,
-       0.9
-      ]
-     ]
-    },
-    {
-     "kind": "rat",
-     "x": -0.2,
-     "y": 0.86,
-     "scale": 0.55,
-     "at": 0.0,
-     "bob": 0,
-     "flip": false,
-     "path": [
-      [
-       0,
-       -0.2,
-       0.86
-      ],
-      [
-       0.34,
-       -0.2,
-       0.86
-      ],
-      [
-       0.79,
-       1.2,
-       0.86
-      ]
-     ]
-    },
-    {
-     "kind": "rat",
-     "x": 1.2,
-     "y": 0.9,
-     "scale": 0.55,
-     "at": 0.0,
-     "bob": 0,
-     "flip": true,
-     "path": [
-      [
-       0,
-       1.2,
-       0.9
-      ],
-      [
-       0.51,
-       1.2,
-       0.9
-      ],
-      [
-       0.96,
-       -0.2,
-       0.9
-      ]
-     ]
-    },
-    {
-     "kind": "hole",
-     "x": 0.62,
-     "y": 0.8,
-     "scale": 0.7,
-     "at": 0.0,
-     "bob": 0
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.5,
-     0.62,
-     0.75
-    ]
-   ],
-   "animation": "Show a line of silhouettes entering the passage, then a map tracking their escape toward Union lines, with grounded outcome figures on screen."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "ESCAPED THROUGH RAT HELL?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

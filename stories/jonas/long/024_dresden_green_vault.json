@@ -1,0 +1,366 @@
+{
+ "id": "024_dresden_green_vault",
+ "title": "Thieves Cut the Power and Stole \u20ac113 Million in Jewels",
+ "description": "On 25 November 2019, thieves set fire to a power box and smashed into Dresden's Green Vault, stealing 18th-century jewels valued at over \u20ac113 million.",
+ "tags": [
+  "green vault heist",
+  "dresden",
+  "jewel heist",
+  "germany",
+  "true story"
+ ],
+ "sources": [
+  "Staatliche Kunstsammlungen Dresden",
+  "DW News coverage, 2019-2023"
+ ],
+ "scenes": [
+  {
+   "say": "A museum held jewels worth more than a hundred million euros.",
+   "bg": "museum_empty",
+   "props": [
+    {
+     "kind": "display",
+     "x": 0.5,
+     "y": 0.52,
+     "scale": 1.2,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "jewels",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "stamp": "\u20ac100 MILLION+",
+   "stamp_at": 0.55,
+   "cam": [
+    [
+     0,
+     1.6,
+     0.5,
+     0.42
+    ],
+    [
+     1,
+     1.1,
+     0.5,
+     0.48
+    ]
+   ],
+   "animation": "Open with glittering royal jewels in a display, then cut to a dark street and a shattered museum window."
+  },
+  {
+   "say": "One morning, thieves made the streetlights go dark and smashed their way inside.",
+   "bg": "museum_ext_night",
+   "dim": 0.3,
+   "flash": [
+    0.75
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.3,
+     "silhouette": true,
+     "path": [
+      [
+       0,
+       -0.2
+      ],
+      [
+       0.7,
+       0.3
+      ]
+     ]
+    }
+   ],
+   "animation": "Open with glittering royal jewels in a display, then cut to a dark street and a shattered museum window."
+  },
+  {
+   "say": "The Green Vault museum in Dresden, Germany, displayed centuries-old treasures covered in diamonds.",
+   "bg": "museum_empty",
+   "props": [
+    {
+     "kind": "display",
+     "x": 0.3,
+     "y": 0.55,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "jewels",
+     "x": 0.3,
+     "y": 0.47,
+     "scale": 0.35,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "display",
+     "x": 0.72,
+     "y": 0.55,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "crown",
+     "x": 0.72,
+     "y": 0.47,
+     "scale": 0.3,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "animation": "Show the museum exterior, the display cases, then a non-instructional distant view of a power-box fire and lights going out."
+  },
+  {
+   "say": "Before dawn in 2019, thieves set fire to an electrical box nearby, cutting power to streetlights in the area.",
+   "bg": "museum_ext_night",
+   "stamp": "2019",
+   "stamp_at": 0.0,
+   "dim": 0.6,
+   "props": [
+    {
+     "kind": "fire",
+     "x": 0.85,
+     "y": 0.74,
+     "scale": 0.5,
+     "at": 0.25,
+     "bob": 0,
+     "layer": "front",
+     "wobble": 5
+    }
+   ],
+   "animation": "Show the museum exterior, the display cases, then a non-instructional distant view of a power-box fire and lights going out."
+  },
+  {
+   "say": "They climbed through a window, used an axe to smash a display case, and grabbed diamond-covered royal jewelry.",
+   "bg": "museum_empty",
+   "props": [
+    {
+     "kind": "display",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 1.1,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "jewels",
+     "x": 0.5,
+     "y": 0.46,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.5,
+       0.46
+      ],
+      [
+       0.65,
+       0.5,
+       0.46
+      ],
+      [
+       0.9,
+       0.2,
+       0.5
+      ]
+     ]
+    },
+    {
+     "kind": "axe",
+     "x": 0.72,
+     "y": 0.4,
+     "scale": 0.5,
+     "at": 0.3,
+     "bob": 0,
+     "layer": "front",
+     "rot_keys": [
+      [
+       0.3,
+       30
+      ],
+      [
+       0.45,
+       -30
+      ]
+     ],
+     "path": [
+      [
+       0.3,
+       0.72,
+       0.38
+      ],
+      [
+       0.45,
+       0.62,
+       0.45
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.15,
+     "silhouette": true,
+     "pose": "hold"
+    }
+   ],
+   "flash": [
+    0.45
+   ],
+   "animation": "Show a masked silhouette entering through a window, an axe striking glass from a wide shot, and hands lifting jewelry. Use fast but readable cuts."
+  },
+  {
+   "say": "In just minutes, they were gone.",
+   "bg": "museum_ext_night",
+   "dim": 0.0,
+   "props": [
+    {
+     "kind": "time",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "5:00"
+      ],
+      [
+       0.5,
+       "5:06"
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.4,
+     "silhouette": true,
+     "path": [
+      [
+       0,
+       0.4
+      ],
+      [
+       1,
+       1.3
+      ]
+     ]
+    },
+    {
+     "outfit": "thief",
+     "x": 0.25,
+     "silhouette": true,
+     "path": [
+      [
+       0,
+       0.25
+      ],
+      [
+       1,
+       1.2
+      ]
+     ]
+    }
+   ],
+   "animation": "Show a masked silhouette entering through a window, an axe striking glass from a wide shot, and hands lifting jewelry. Use fast but readable cuts."
+  },
+  {
+   "say": "Several members of a crime family were later caught.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "board",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "CAUGHT",
+   "stamp_at": 0.5,
+   "animation": "Show investigators examining the display, jewelry being returned in sealed evidence boxes, and a few empty spaces left behind."
+  },
+  {
+   "say": "Much of the jewelry was returned, although some pieces remained missing.",
+   "bg": "museum_empty",
+   "props": [
+    {
+     "kind": "display",
+     "x": 0.3,
+     "y": 0.55,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "jewels",
+     "x": 0.3,
+     "y": 0.47,
+     "scale": 0.35,
+     "at": 0.2,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "display",
+     "x": 0.72,
+     "y": 0.55,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "question",
+     "x": 0.72,
+     "y": 0.45,
+     "scale": 0.3,
+     "at": 0.6,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "animation": "Show investigators examining the display, jewelry being returned in sealed evidence boxes, and a few empty spaces left behind."
+  },
+  {
+   "say": "A few minutes in a darkened museum had become one of Germany\u2019s most spectacular jewel thefts.",
+   "bg": "museum_ext_night",
+   "dim": 0.5,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.2,
+     0.5,
+     0.45
+    ]
+   ],
+   "animation": "Show investigators examining the display, jewelry being returned in sealed evidence boxes, and a few empty spaces left behind."
+  }
+ ],
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
+}

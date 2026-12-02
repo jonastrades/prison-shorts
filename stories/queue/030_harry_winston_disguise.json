@@ -1,7 +1,7 @@
 {
  "id": "030_harry_winston_disguise",
- "title": "Robbers Dressed as Women Stole \u20ac85 Million in Diamonds",
- "description": "On 4 December 2008, robbers, several disguised as women, stole about \u20ac85 million in jewels from the Harry Winston store in Paris.",
+ "title": "Robbers in Dresses Knew Every Name",
+ "description": "On 4 December 2008, robbers, several disguised as women, stole about €85 million in jewels from the Harry Winston store in Paris.",
  "tags": [
   "harry winston robbery",
   "paris",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Four people walked into a luxury jewelry store in Paris.",
+   "say": "In 2008, robbers dressed as women stole eighty-five million euros in diamonds in Paris, and they knew every employee’s name.",
    "bg": "jewelry_store",
    "chars": [
     {
@@ -104,82 +104,7 @@
    "animation": "Open on four figures entering a jewelry store, then reveal a hidden connection to a store employee."
   },
   {
-   "say": "Three were men disguised as women.",
-   "bg": "jewelry_store",
-   "chars": [
-    {
-     "outfit": "dress",
-     "x": 0.15,
-     "mood": "sly",
-     "scale": 0.95,
-     "hair": "long",
-     "hair_color": [
-      200,
-      160,
-      70
-     ]
-    },
-    {
-     "outfit": "dress",
-     "x": 0.38,
-     "mood": "sly",
-     "scale": 0.95,
-     "hair": "long",
-     "hair_color": [
-      60,
-      40,
-      30
-     ]
-    },
-    {
-     "outfit": "dress",
-     "x": 0.61,
-     "mood": "sly",
-     "scale": 0.95,
-     "hair": "long",
-     "hair_color": [
-      150,
-      60,
-      40
-     ]
-    },
-    {
-     "outfit": "thief",
-     "x": 0.8400000000000001,
-     "mood": "sly",
-     "scale": 0.95
-    }
-   ],
-   "stamp": "DISGUISED",
-   "stamp_at": 0.4,
-   "animation": "Open on four figures entering a jewelry store, then reveal a hidden connection to a store employee."
-  },
-  {
-   "say": "But the disguises weren\u2019t the only secret the robbers had.",
-   "bg": "jewelry_store",
-   "chars": [
-    {
-     "outfit": "guard",
-     "x": 0.5,
-     "mood": "sly",
-     "silhouette": false
-    }
-   ],
-   "props": [
-    {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.18,
-     "scale": 0.4,
-     "at": 0.3,
-     "bob": 0
-    }
-   ],
-   "dim": 0.4,
-   "animation": "Open on four figures entering a jewelry store, then reveal a hidden connection to a store employee."
-  },
-  {
-   "say": "In 2008, the Harry Winston store held millions of euros in diamonds and other jewelry.",
+   "say": "The Harry Winston store was full of diamonds.",
    "bg": "jewelry_store",
    "props": [
     {
@@ -212,7 +137,7 @@
    "animation": "Open on four figures entering a jewelry store, then reveal a hidden connection to a store employee."
   },
   {
-   "say": "Four robbers entered, and some were wearing wigs and dresses.",
+   "say": "Four robbers walked in, some in wigs and dresses.",
    "bg": "jewelry_store",
    "chars": [
     {
@@ -301,7 +226,7 @@
    "animation": "Open on four figures entering a jewelry store, then reveal a hidden connection to a store employee."
   },
   {
-   "say": "They pulled out guns and began calling employees by their actual names.",
+   "say": "They pulled out guns and called the staff by their real names.",
    "bg": "jewelry_store",
    "chars": [
     {
@@ -356,10 +281,10 @@
      "bob": 0
     }
    ],
-   "animation": "Show employees surprised to hear their names, then a cut to a security guard\u2019s shadowed face. Depict the robbery without violence or detailed tactics."
+   "animation": "Show employees surprised to hear their names, then a cut to a security guard’s shadowed face. Depict the robbery without violence or detailed tactics."
   },
   {
-   "say": "That was no lucky guess: a security guard had been secretly helping the gang.",
+   "say": "That wasn’t luck. A security guard had been secretly helping them.",
    "bg": "jewelry_store",
    "chars": [
     {
@@ -386,10 +311,10 @@
      0.35
     ]
    ],
-   "animation": "Show employees surprised to hear their names, then a cut to a security guard\u2019s shadowed face. Depict the robbery without violence or detailed tactics."
+   "animation": "Show employees surprised to hear their names, then a cut to a security guard’s shadowed face. Depict the robbery without violence or detailed tactics."
   },
   {
-   "say": "The robbers left with jewelry worth about eighty-five million euros.",
+   "say": "They left with jewelry worth about eighty-five million euros.",
    "bg": "street_night",
    "props": [
     {
@@ -425,12 +350,12 @@
      ]
     }
    ],
-   "stamp": "\u20ac85 MILLION",
+   "stamp": "€85 MILLION",
    "stamp_at": 0.5,
-   "animation": "Show employees surprised to hear their names, then a cut to a security guard\u2019s shadowed face. Depict the robbery without violence or detailed tactics."
+   "animation": "Show employees surprised to hear their names, then a cut to a security guard’s shadowed face. Depict the robbery without violence or detailed tactics."
   },
   {
-   "say": "Years later, police recovered some of the jewels hidden inside a drainpipe and arrested members of the gang.",
+   "say": "Years later, police found some of it hidden in a drainpipe, and arrested members of the gang.",
    "bg": "street_night",
    "props": [
     {
@@ -483,37 +408,12 @@
    "stamp": "FOUND",
    "stamp_at": 0.7,
    "animation": "Show detectives opening an evidence container holding recovered jewels, then return to the knowing security guard as the final reveal."
-  },
-  {
-   "say": "The disguises helped them enter, but an insider had given them something even more valuable: information.",
-   "bg": "jewelry_store",
-   "chars": [
-    {
-     "outfit": "guard",
-     "x": 0.5,
-     "mood": "sly",
-     "scale": 1.2
-    }
-   ],
-   "stamp": "INFORMATION",
-   "stamp_at": 0.75,
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.5,
-     0.5,
-     0.3
-    ]
-   ],
-   "animation": "Show detectives opening an evidence container holding recovered jewels, then return to the knowing security guard as the final reveal."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "HOW DID THEY KNOW THEIR NAMES?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

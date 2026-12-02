@@ -1,6 +1,6 @@
 {
  "id": "027_paleokostas_helicopter_twice",
- "title": "He Escaped by Helicopter. Then Did It Again.",
+ "title": "Same Prison, Same Helicopter Escape, Twice",
  "description": "Greek robber Vassilis Paleokostas escaped Korydallos prison in Athens by helicopter in 2006, then did it again from the same prison in 2009.",
  "tags": [
   "vassilis paleokostas",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "Imagine watching a helicopter fly into a maximum-security prison and carry a prisoner away.",
+   "say": "In 2006, a helicopter flew into a Greek prison and carried a prisoner away. Then it happened again.",
    "bg": "yard",
    "props": [
     {
@@ -108,88 +108,7 @@
    "animation": "Open with a helicopter shadow passing over the prison yard. Flash briefly to a second identical helicopter shadow."
   },
   {
-   "say": "Now imagine it happening at the same prison again.",
-   "bg": "yard",
-   "props": [
-    {
-     "kind": "ladder_rope",
-     "x": 1.3,
-     "y": 0.2,
-     "scale": 1.0,
-     "at": 0.0,
-     "bob": 0,
-     "path": [
-      [
-       0,
-       1.268,
-       0.372
-      ],
-      [
-       0.5,
-       0.46799999999999997,
-       0.422
-      ],
-      [
-       1,
-       0.46799999999999997,
-       0.422
-      ]
-     ]
-    },
-    {
-     "kind": "helicopter",
-     "x": 1.3,
-     "y": 0.2,
-     "scale": 1.0,
-     "at": 0.0,
-     "bob": 0,
-     "rattle": true,
-     "path": [
-      [
-       0,
-       1.3,
-       0.2
-      ],
-      [
-       0.5,
-       0.5,
-       0.25
-      ],
-      [
-       1,
-       0.5,
-       0.25
-      ]
-     ]
-    }
-   ],
-   "chars": [],
-   "stamp": "AGAIN?",
-   "stamp_at": 0.6,
-   "animation": "Open with a helicopter shadow passing over the prison yard. Flash briefly to a second identical helicopter shadow."
-  },
-  {
-   "say": "In 2006, Vassilis Paleokostas was being held in a prison in Greece.",
-   "bg": "cell",
-   "chars": [
-    {
-     "outfit": "prisoner",
-     "x": 0.5,
-     "mood": "sly",
-     "hair": "short",
-     "hair_color": [
-      50,
-      40,
-      30
-     ]
-    }
-   ],
-   "stamp": "2006",
-   "stamp_at": 0.05,
-   "animation": "Show the prison exterior, guards looking up, a ladder dropping, and the helicopter lifting off with Paleokostas."
-  },
-  {
-   "say": "A helicopter swooped over the yard, lowered a rope ladder, and carried him away.",
+   "say": "It swooped over the yard, lowered a rope ladder, and Vassilis Paleokostas was gone.",
    "bg": "yard",
    "props": [
     {
@@ -287,7 +206,7 @@
    "animation": "Show the prison exterior, guards looking up, a ladder dropping, and the helicopter lifting off with Paleokostas."
   },
   {
-   "say": "Two years later, police recaptured him and returned him to the very same prison.",
+   "say": "Two years later, police caught him and put him back in the very same prison.",
    "bg": "prison_gate",
    "props": [
     {
@@ -385,7 +304,7 @@
    "animation": "Show a calendar flipping two years, Paleokostas being escorted back, and guards watching the sky with increased attention."
   },
   {
-   "say": "Surely they wouldn\u2019t let him escape the same way twice.",
+   "say": "Surely they wouldn’t let it happen twice.",
    "bg": "yard",
    "chars": [
     {
@@ -408,7 +327,7 @@
    "animation": "Show a calendar flipping two years, Paleokostas being escorted back, and guards watching the sky with increased attention."
   },
   {
-   "say": "Then, in 2009, the guards heard helicopter blades overhead again.",
+   "say": "Then, in 2009, guards heard helicopter blades again.",
    "bg": "yard",
    "chars": [
     {
@@ -459,12 +378,12 @@
    ],
    "stamp": "2009",
    "stamp_at": 0.0,
-   "animation": "Pause on the guards\u2019 reactions, then reveal the helicopter returning and carry the escapee beyond the prison walls. End with the two escapes side by side."
+   "animation": "Pause on the guards’ reactions, then reveal the helicopter returning and carry the escapee beyond the prison walls. End with the two escapes side by side."
   },
   {
    "say": "Same prison.",
    "bg": "prison_gate",
-   "animation": "Pause on the guards\u2019 reactions, then reveal the helicopter returning and carry the escapee beyond the prison walls. End with the two escapes side by side."
+   "animation": "Pause on the guards’ reactions, then reveal the helicopter returning and carry the escapee beyond the prison walls. End with the two escapes side by side."
   },
   {
    "say": "Same escape partner.",
@@ -483,7 +402,7 @@
      "hair": "curly"
     }
    ],
-   "animation": "Pause on the guards\u2019 reactions, then reveal the helicopter returning and carry the escapee beyond the prison walls. End with the two escapes side by side."
+   "animation": "Pause on the guards’ reactions, then reveal the helicopter returning and carry the escapee beyond the prison walls. End with the two escapes side by side."
   },
   {
    "say": "Another helicopter.",
@@ -542,10 +461,10 @@
     }
    ],
    "chars": [],
-   "animation": "Pause on the guards\u2019 reactions, then reveal the helicopter returning and carry the escapee beyond the prison walls. End with the two escapes side by side."
+   "animation": "Pause on the guards’ reactions, then reveal the helicopter returning and carry the escapee beyond the prison walls. End with the two escapes side by side."
   },
   {
-   "say": "And once again, Paleokostas got away.",
+   "say": "And once again, he got away.",
    "bg": "yard",
    "props": [
     {
@@ -633,9 +552,13 @@
    ],
    "stamp": "TWICE",
    "stamp_at": 0.6,
-   "animation": "Pause on the guards\u2019 reactions, then reveal the helicopter returning and carry the escapee beyond the prison walls. End with the two escapes side by side."
+   "animation": "Pause on the guards’ reactions, then reveal the helicopter returning and carry the escapee beyond the prison walls. End with the two escapes side by side."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "SAME PRISON. TWICE?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

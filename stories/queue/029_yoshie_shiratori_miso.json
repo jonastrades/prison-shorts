@@ -1,6 +1,6 @@
 {
  "id": "029_yoshie_shiratori_miso",
- "title": "He Escaped 4 Prisons, Once Using Miso Soup",
+ "title": "He Escaped Prison With Miso Soup",
  "description": "Japanese prisoner Yoshie Shiratori escaped four prisons between 1936 and 1947, including Abashiri, where he rusted the bolts of his cell with miso soup.",
  "tags": [
   "yoshie shiratori",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "A Japanese prisoner escaped four times.",
+   "say": "A Japanese prisoner escaped four times, and once, he used miso soup.",
    "bg": "cell",
    "props": [
     {
@@ -71,46 +71,7 @@
    "animation": "Open with a bowl of miso soup beside a locked prison door, then show the door swinging open."
   },
   {
-   "say": "On one occasion, his most unlikely escape tool was something served with dinner: miso soup.",
-   "bg": "cell",
-   "props": [
-    {
-     "kind": "door_slot",
-     "x": 0.5,
-     "y": 0.5,
-     "scale": 1.9,
-     "at": 0.0,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "soup",
-     "x": 0.5,
-     "y": 0.82,
-     "scale": 0.6,
-     "at": 0.55,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.3,
-     0.5,
-     0.7
-    ]
-   ],
-   "animation": "Open with a bowl of miso soup beside a locked prison door, then show the door swinging open."
-  },
-  {
-   "say": "In 1936, Yoshie Shiratori escaped his first prison after picking a cell lock with wire.",
+   "say": "In 1936, Yoshie Shiratori picked his cell lock with wire.",
    "bg": "cell_block",
    "props": [
     {
@@ -142,7 +103,7 @@
    "animation": "Show two fast, simplified escape vignettes separated by calendar flips."
   },
   {
-   "say": "At another prison, he climbed a wall and got out through a skylight.",
+   "say": "At another prison, he climbed out through a skylight.",
    "bg": "yard",
    "chars": [
     {
@@ -180,7 +141,7 @@
    "animation": "Show two fast, simplified escape vignettes separated by calendar flips."
   },
   {
-   "say": "Authorities then sent him to an extremely cold prison, where they used special restraints.",
+   "say": "So they sent him to a freezing prison with special restraints.",
    "bg": "snow_prison",
    "props": [
     {
@@ -210,7 +171,7 @@
    "animation": "Show the snowy prison exterior, Shiratori observing the door, a soup bowl, and a time-lapse of rust spreading. Avoid procedural close-up details."
   },
   {
-   "say": "But Shiratori noticed the bolts on his door.",
+   "say": "But he noticed the bolts on his door.",
    "bg": "cell",
    "props": [
     {
@@ -249,7 +210,7 @@
    "animation": "Show the snowy prison exterior, Shiratori observing the door, a soup bowl, and a time-lapse of rust spreading. Avoid procedural close-up details."
   },
   {
-   "say": "Every day, he put salty miso soup on them until they corroded.",
+   "say": "Every day, he put salty miso soup on them, until they rusted.",
    "bg": "cell",
    "props": [
     {
@@ -399,25 +360,12 @@
     }
    ],
    "animation": "Show a symbolic silhouette squeezing through the hatch, then a quiet meeting with an officer offering a cigarette. End with Shiratori surrendering."
-  },
-  {
-   "say": "Four escapes, and a surprising moment of kindness helped bring them to an end.",
-   "bg": "street_night",
-   "props": [
-    {
-     "kind": "cigarette",
-     "x": 0.5,
-     "y": 0.45,
-     "scale": 1.0,
-     "at": 0.0,
-     "bob": 0
-    }
-   ],
-   "stamp": "KINDNESS",
-   "stamp_at": 0.6,
-   "animation": "Show a symbolic silhouette squeezing through the hatch, then a quiet meeting with an officer offering a cigarette. End with Shiratori surrendering."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "ESCAPED WITH MISO SOUP?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

@@ -1,0 +1,609 @@
+{
+ "id": "020_ronnie_biggs_escape",
+ "title": "He Escaped Prison on a Rope Ladder and Stayed Free 36 Years",
+ "description": "Great Train Robber Ronnie Biggs escaped Wandsworth Prison over a wall in 1965 and lived as a fugitive for 36 years, mostly in Brazil.",
+ "tags": [
+  "ronnie biggs",
+  "great train robbery",
+  "prison escape",
+  "true story"
+ ],
+ "sources": [
+  "BBC News: Ronnie Biggs obituary",
+  "National Archives"
+ ],
+ "scenes": [
+  {
+   "say": "A train robber climbed over a prison wall on a rope ladder.",
+   "bg": "yard",
+   "props": [
+    {
+     "kind": "ladder_rope",
+     "x": 0.55,
+     "y": 0.613,
+     "scale": 1.75,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.55,
+       -0.4
+      ],
+      [
+       0.0,
+       0.55,
+       -0.4
+      ],
+      [
+       0.25,
+       0.55,
+       0.613
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.55,
+     "silhouette": true,
+     "pose": "up",
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       0.55,
+       0.836
+      ],
+      [
+       0.3,
+       0.55,
+       0.836
+      ],
+      [
+       0.85,
+       0.55,
+       0.39
+      ],
+      [
+       1,
+       0.75,
+       0.39
+      ]
+     ]
+    }
+   ],
+   "animation": "Open with a rope ladder falling over a high prison wall, then flip quickly through decades on a calendar."
+  },
+  {
+   "say": "He stayed out of British custody for thirty-six years.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 1.0,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "1965"
+      ],
+      [
+       0.15,
+       "1975"
+      ],
+      [
+       0.3,
+       "1985"
+      ],
+      [
+       0.45,
+       "1995"
+      ],
+      [
+       0.6,
+       "2001"
+      ]
+     ]
+    }
+   ],
+   "stamp": "36 YEARS",
+   "stamp_at": 0.7,
+   "animation": "Open with a rope ladder falling over a high prison wall, then flip quickly through decades on a calendar."
+  },
+  {
+   "say": "Ronnie Biggs helped rob a mail train in England in 1963.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "train",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0,
+     "rattle": true,
+     "path": [
+      [
+       0,
+       1.3,
+       0.74
+      ],
+      [
+       0.6,
+       0.5,
+       0.74
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.15,
+     "hair": "short",
+     "hair_color": [
+      110,
+      80,
+      50
+     ],
+     "skin": 0,
+     "mood": "sly",
+     "facing": "right",
+     "show_at": 0.55
+    }
+   ],
+   "stamp": "1963",
+   "stamp_at": 0.05,
+   "animation": "Show a mail train, the sentencing, then a prison yard where a ladder drops from above. Follow a silhouette climbing over."
+  },
+  {
+   "say": "He was caught and sentenced to thirty years in prison.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "hair": "short",
+     "hair_color": [
+      110,
+      80,
+      50
+     ],
+     "skin": 0,
+     "mood": "worried"
+    }
+   ],
+   "stamp": "30 YEARS",
+   "stamp_at": 0.45,
+   "animation": "Show a mail train, the sentencing, then a prison yard where a ladder drops from above. Follow a silhouette climbing over."
+  },
+  {
+   "say": "But during exercise time the following year, friends threw a rope ladder over the wall.",
+   "bg": "yard",
+   "props": [
+    {
+     "kind": "ladder_rope",
+     "x": 0.55,
+     "y": 0.613,
+     "scale": 1.75,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.55,
+       -0.4
+      ],
+      [
+       0.5,
+       0.55,
+       -0.4
+      ],
+      [
+       0.75,
+       0.55,
+       0.613
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.2,
+     "hair": "short",
+     "hair_color": [
+      110,
+      80,
+      50
+     ],
+     "skin": 0,
+     "mood": "sly",
+     "path": [
+      [
+       0,
+       0.1
+      ],
+      [
+       0.5,
+       0.35
+      ]
+     ]
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.85,
+     "mood": "neutral",
+     "facing": "left",
+     "path": [
+      [
+       0,
+       0.95
+      ],
+      [
+       0.5,
+       0.8
+      ]
+     ]
+    }
+   ],
+   "animation": "Show a mail train, the sentencing, then a prison yard where a ladder drops from above. Follow a silhouette climbing over."
+  },
+  {
+   "say": "Biggs climbed it and disappeared.",
+   "bg": "yard",
+   "props": [
+    {
+     "kind": "ladder_rope",
+     "x": 0.55,
+     "y": 0.613,
+     "scale": 1.75,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.55,
+       -0.4
+      ],
+      [
+       0.0,
+       0.55,
+       -0.4
+      ],
+      [
+       0.0,
+       0.55,
+       0.613
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.55,
+     "hair": "short",
+     "hair_color": [
+      110,
+      80,
+      50
+     ],
+     "skin": 0,
+     "mood": "happy",
+     "pose": "up",
+     "scale": 0.8,
+     "path": [
+      [
+       0,
+       0.55,
+       0.836
+      ],
+      [
+       0.75,
+       0.55,
+       0.39
+      ],
+      [
+       1,
+       0.9,
+       0.39
+      ]
+     ]
+    }
+   ],
+   "animation": "Show a mail train, the sentencing, then a prison yard where a ladder drops from above. Follow a silhouette climbing over."
+  },
+  {
+   "say": "He changed his appearance with plastic surgery",
+   "bg": "hospital",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.6,
+     "hair": "curly",
+     "hair_color": [
+      60,
+      45,
+      30
+     ],
+     "mood": "sly",
+     "path": [
+      [
+       0,
+       1.3
+      ],
+      [
+       0.5,
+       1.3
+      ],
+      [
+       0.8,
+       0.6
+      ]
+     ]
+    },
+    {
+     "outfit": "suit",
+     "x": 0.6,
+     "hair": "short",
+     "hair_color": [
+      110,
+      80,
+      50
+     ],
+     "skin": 0,
+     "mood": "neutral",
+     "path": [
+      [
+       0,
+       0.6
+      ],
+      [
+       0.45,
+       0.6
+      ],
+      [
+       0.7,
+       -0.3
+      ]
+     ]
+    }
+   ],
+   "animation": "Show his face changing in a stylized montage, a map tracing his journey to Brazil, and extradition paperwork stamped as unsuccessful."
+  },
+  {
+   "say": "and eventually moved to Brazil.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "map",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.5,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "plane",
+     "x": 0.3,
+     "y": 0.6,
+     "scale": 0.35,
+     "at": 0.1,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0.1,
+       0.2,
+       0.65
+      ],
+      [
+       0.9,
+       0.78,
+       0.25
+      ]
+     ]
+    }
+   ],
+   "stamp": "BRAZIL",
+   "stamp_at": 0.7,
+   "animation": "Show his face changing in a stylized montage, a map tracing his journey to Brazil, and extradition paperwork stamped as unsuccessful."
+  },
+  {
+   "say": "British authorities wanted him returned, but Brazil wouldn\u2019t extradite him, partly because he had a Brazilian son.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "chart",
+     "x": 0.4,
+     "y": 0.42,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "RETURN"
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.78,
+     "hair": "curly",
+     "hair_color": [
+      60,
+      45,
+      30
+     ],
+     "mood": "happy",
+     "facing": "left"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.92,
+     "scale": 0.6,
+     "mood": "happy",
+     "facing": "left",
+     "show_at": 0.7
+    }
+   ],
+   "stamp": "DENIED",
+   "stamp_at": 0.5,
+   "animation": "Show his face changing in a stylized montage, a map tracing his journey to Brazil, and extradition paperwork stamped as unsuccessful."
+  },
+  {
+   "say": "Then, in 2001, Biggs made a surprising decision.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.2,
+     "scale": 0.4,
+     "at": 0.4,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "hair": "short",
+     "hair_color": [
+      215,
+      215,
+      220
+     ],
+     "skin": 0,
+     "mood": "worried"
+    }
+   ],
+   "stamp": "2001",
+   "stamp_at": 0.05,
+   "animation": "Show an older Biggs boarding an airplane, landing in England, and officers waiting at the arrival gate."
+  },
+  {
+   "say": "Old and unwell, he flew back to England voluntarily.",
+   "bg": "sky_night",
+   "props": [
+    {
+     "kind": "plane",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       1.2,
+       0.45
+      ],
+      [
+       1,
+       -0.2,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "animation": "Show an older Biggs boarding an airplane, landing in England, and officers waiting at the arrival gate."
+  },
+  {
+   "say": "Police arrested him as soon as he landed.",
+   "bg": "airport_night",
+   "props": [
+    {
+     "kind": "handcuffs",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.6,
+     "at": 0.5,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.45,
+     "hair": "short",
+     "hair_color": [
+      215,
+      215,
+      220
+     ],
+     "skin": 0,
+     "mood": "worried",
+     "path": [
+      [
+       0,
+       0.1
+      ],
+      [
+       0.4,
+       0.45
+      ]
+     ]
+    },
+    {
+     "outfit": "police",
+     "x": 0.75,
+     "mood": "angry",
+     "facing": "left"
+    },
+    {
+     "outfit": "police",
+     "x": 0.92,
+     "mood": "sly",
+     "facing": "left"
+    }
+   ],
+   "animation": "Show an older Biggs boarding an airplane, landing in England, and officers waiting at the arrival gate."
+  },
+  {
+   "say": "After decades avoiding capture, he finally came home by choice.",
+   "bg": "airport_night",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "hair": "short",
+     "hair_color": [
+      215,
+      215,
+      220
+     ],
+     "skin": 0,
+     "mood": "happy",
+     "eyes": "closed"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.4,
+     0.5,
+     0.4
+    ]
+   ],
+   "animation": "Show an older Biggs boarding an airplane, landing in England, and officers waiting at the arrival gate."
+  }
+ ],
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
+}

@@ -1,6 +1,6 @@
 {
  "id": "026_mona_lisa_theft_1911",
- "title": "The Mona Lisa Wasn't Famous Until It Was Stolen",
+ "title": "He Walked Out With the Mona Lisa",
  "description": "On 21 August 1911, Louvre worker Vincenzo Peruggia walked out with the Mona Lisa under his smock. It was recovered in Florence in 1913, and the theft made it world famous.",
  "tags": [
   "mona lisa theft",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "One man stole the Mona Lisa by walking out of the Louvre with it hidden under his clothes.",
+   "say": "In 1911, a man stole the Mona Lisa by hiding it under his clothes, and it made the painting world famous.",
    "bg": "museum_empty",
    "props": [
     {
@@ -75,84 +75,7 @@
    "animation": "Open on the Mona Lisa disappearing from a gallery wall, followed by crowds and headlines."
   },
   {
-   "say": "The theft helped turn the painting into a worldwide obsession.",
-   "bg": "street_night",
-   "props": [
-    {
-     "kind": "newspaper",
-     "x": 0.3,
-     "y": 0.35,
-     "scale": 0.6,
-     "at": 0.0,
-     "bob": 0,
-     "wobble": 6
-    },
-    {
-     "kind": "newspaper",
-     "x": 0.7,
-     "y": 0.3,
-     "scale": 0.6,
-     "at": 0.25,
-     "bob": 0,
-     "wobble": 6
-    },
-    {
-     "kind": "mona",
-     "x": 0.5,
-     "y": 0.55,
-     "scale": 0.6,
-     "at": 0.5,
-     "bob": 0
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.1,
-     "scale": 0.75,
-     "silhouette": true,
-     "y": 0.9
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.26,
-     "scale": 0.75,
-     "silhouette": true,
-     "y": 0.9
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.42000000000000004,
-     "scale": 0.75,
-     "silhouette": true,
-     "y": 0.9
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.58,
-     "scale": 0.75,
-     "silhouette": true,
-     "y": 0.9
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.74,
-     "scale": 0.75,
-     "silhouette": true,
-     "y": 0.9
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.9,
-     "scale": 0.75,
-     "silhouette": true,
-     "y": 0.9
-    }
-   ],
-   "animation": "Open on the Mona Lisa disappearing from a gallery wall, followed by crowds and headlines."
-  },
-  {
-   "say": "In 1911, former museum worker Vincenzo Peruggia hid inside the Louvre overnight.",
+   "say": "Vincenzo Peruggia, a former Louvre worker, hid inside the museum overnight.",
    "bg": "museum_empty",
    "props": [
     {
@@ -186,7 +109,7 @@
    "animation": "Show a dark museum corridor, then Peruggia appearing in a white work smock among other staff."
   },
   {
-   "say": "The next morning, he wore a white smock like the museum staff.",
+   "say": "In the morning, he put on a white smock, like the staff.",
    "bg": "museum_empty",
    "props": [
     {
@@ -226,7 +149,7 @@
    "animation": "Show a dark museum corridor, then Peruggia appearing in a white work smock among other staff."
   },
   {
-   "say": "He removed the painting from the wall, concealed it under his smock, and walked outside.",
+   "say": "He took the painting off the wall, hid it under his smock, and walked out.",
    "bg": "museum_empty",
    "props": [
     {
@@ -287,7 +210,7 @@
    "animation": "Show the empty wall unnoticed, a clock advancing a day, then detectives studying a growing list of leads."
   },
   {
-   "say": "Remarkably, the museum didn\u2019t realize it was missing for a full day.",
+   "say": "The museum didn’t notice it was missing for a full day.",
    "bg": "museum_empty",
    "props": [
     {
@@ -343,7 +266,7 @@
    "animation": "Show the empty wall unnoticed, a clock advancing a day, then detectives studying a growing list of leads."
   },
   {
-   "say": "Police even questioned Pablo Picasso during the investigation.",
+   "say": "Police even questioned Pablo Picasso.",
    "bg": "office",
    "chars": [
     {
@@ -376,7 +299,7 @@
    "animation": "Show the empty wall unnoticed, a clock advancing a day, then detectives studying a growing list of leads."
   },
   {
-   "say": "Two years later, Peruggia tried to sell the painting to an art dealer in Italy.",
+   "say": "Two years later, Peruggia tried to sell it to an art dealer in Italy.",
    "bg": "desk",
    "props": [
     {
@@ -416,7 +339,7 @@
    "animation": "Show a meeting with an Italian art dealer, a police phone call, then the painting returning to a crowded gallery."
   },
   {
-   "say": "The dealer contacted police,",
+   "say": "The dealer called the police,",
    "bg": "desk",
    "props": [
     {
@@ -441,7 +364,7 @@
    "animation": "Show a meeting with an Italian art dealer, a police phone call, then the painting returning to a crowded gallery."
   },
   {
-   "say": "and the Mona Lisa returned to Paris.",
+   "say": "and the Mona Lisa went home to Paris, more famous than ever.",
    "bg": "museum_empty",
    "props": [
     {
@@ -484,101 +407,12 @@
     }
    ],
    "animation": "Show a meeting with an Italian art dealer, a police phone call, then the painting returning to a crowded gallery."
-  },
-  {
-   "say": "By then, news of the theft had made it even more famous.",
-   "bg": "museum_empty",
-   "props": [
-    {
-     "kind": "mona",
-     "x": 0.5,
-     "y": 0.186,
-     "scale": 0.5,
-     "at": 0.0,
-     "bob": 0
-    },
-    {
-     "kind": "newspaper",
-     "x": 0.2,
-     "y": 0.5,
-     "scale": 0.5,
-     "at": 0.2,
-     "bob": 0,
-     "wobble": 6
-    },
-    {
-     "kind": "newspaper",
-     "x": 0.8,
-     "y": 0.5,
-     "scale": 0.5,
-     "at": 0.35,
-     "bob": 0,
-     "wobble": 6
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.1,
-     "scale": 0.75,
-     "silhouette": true,
-     "y": 0.9
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.26,
-     "scale": 0.75,
-     "silhouette": true,
-     "y": 0.9
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.42000000000000004,
-     "scale": 0.75,
-     "silhouette": true,
-     "y": 0.9
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.58,
-     "scale": 0.75,
-     "silhouette": true,
-     "y": 0.9
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.74,
-     "scale": 0.75,
-     "silhouette": true,
-     "y": 0.9
-    },
-    {
-     "outfit": "civilian",
-     "x": 0.9,
-     "scale": 0.75,
-     "silhouette": true,
-     "y": 0.9
-    }
-   ],
-   "stamp": "FAMOUS",
-   "stamp_at": 0.6,
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.5,
-     0.5,
-     0.25
-    ]
-   ],
-   "animation": "Show a meeting with an Italian art dealer, a police phone call, then the painting returning to a crowded gallery."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "HID IT UNDER HIS CLOTHES?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

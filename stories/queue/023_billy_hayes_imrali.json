@@ -1,6 +1,6 @@
 {
  "id": "023_billy_hayes_imrali",
- "title": "He Escaped a Prison Island by Rowing Through a Storm",
+ "title": "He Rowed Out of Prison in a Storm",
  "description": "In October 1975, American Billy Hayes escaped the Imrali island prison in Turkey by rowing a dinghy through a storm, then reached Greece. His story became Midnight Express.",
  "tags": [
   "billy hayes",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "A prisoner reached the end of a four-year sentence, only to be told he might spend the rest of his life behind bars.",
+   "say": "An American caught smuggling hashish in Turkey escaped an island prison by rowing through a storm.",
    "bg": "office",
    "props": [
     {
@@ -43,92 +43,7 @@
    "animation": "Open on a sentence document changing from four years to life, then a tiny boat on rough, dark water."
   },
   {
-   "say": "So he escaped an island prison during a storm.",
-   "bg": "sea_storm",
-   "props": [
-    {
-     "kind": "rowboat",
-     "x": 0.2,
-     "y": 0.55,
-     "scale": 0.9,
-     "at": 0.0,
-     "bob": 0,
-     "rattle": true,
-     "wobble": 8,
-     "path": [
-      [
-       0,
-       0.18,
-       0.5
-      ],
-      [
-       1,
-       0.82,
-       0.48
-      ]
-     ]
-    }
-   ],
-   "animation": "Open on a sentence document changing from four years to life, then a tiny boat on rough, dark water."
-  },
-  {
-   "say": "In 1970, American Billy Hayes was caught at Istanbul airport trying to smuggle hashish.",
-   "bg": "airport_night",
-   "props": [
-    {
-     "kind": "suitcase",
-     "x": 0.42,
-     "y": 0.72,
-     "scale": 0.35,
-     "at": 0.0,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.3,
-     "hair": "short",
-     "hair_color": [
-      130,
-      95,
-      60
-     ],
-     "skin": 0,
-     "mood": "shock",
-     "eyes": "wide",
-     "pose": "up",
-     "react": [
-      [
-       0,
-       "neutral",
-       "open",
-       "down"
-      ],
-      [
-       0.4,
-       "shock",
-       "wide",
-       "up"
-      ]
-     ]
-    },
-    {
-     "outfit": "police",
-     "x": 0.72,
-     "mood": "angry",
-     "facing": "left",
-     "pose": "point",
-     "show_at": 0.3
-    }
-   ],
-   "stamp": "1970",
-   "stamp_at": 0.0,
-   "animation": "Show an airport security stop, a courtroom calendar counting toward the end of four years, and a judge\u2019s decision changing the timeline."
-  },
-  {
-   "say": "He was sentenced to four years.",
+   "say": "Billy Hayes was first sentenced to four years.",
    "bg": "cell",
    "chars": [
     {
@@ -146,10 +61,10 @@
    ],
    "stamp": "4 YEARS",
    "stamp_at": 0.3,
-   "animation": "Show an airport security stop, a courtroom calendar counting toward the end of four years, and a judge\u2019s decision changing the timeline."
+   "animation": "Show an airport security stop, a courtroom calendar counting toward the end of four years, and a judge’s decision changing the timeline."
   },
   {
-   "say": "But near the end of that term, a court increased the sentence to life.",
+   "say": "But near the end, a court changed it to life.",
    "bg": "office",
    "props": [
     {
@@ -195,10 +110,10 @@
    ],
    "stamp": "LIFE",
    "stamp_at": 0.7,
-   "animation": "Show an airport security stop, a courtroom calendar counting toward the end of four years, and a judge\u2019s decision changing the timeline."
+   "animation": "Show an airport security stop, a courtroom calendar counting toward the end of four years, and a judge’s decision changing the timeline."
   },
   {
-   "say": "After being moved to a prison on an island, Hayes began planning to escape.",
+   "say": "Then he was moved to a prison on an island.",
    "bg": "sea_storm",
    "cam": [
     [
@@ -217,7 +132,7 @@
    "animation": "Show the isolated prison surrounded by water, a storm arriving, and Hayes rowing against waves in a wide map-style scene."
   },
   {
-   "say": "During a storm, he took a small boat and rowed about seventeen miles to the mainland.",
+   "say": "So during a storm, he took a small boat and rowed about seventeen miles to the mainland.",
    "bg": "sea_storm",
    "props": [
     {
@@ -248,7 +163,7 @@
    "animation": "Show the isolated prison surrounded by water, a storm arriving, and Hayes rowing against waves in a wide map-style scene."
   },
   {
-   "say": "He then crossed Turkey and swam across a river into Greece.",
+   "say": "Then he crossed Turkey, and swam a river into Greece.",
    "bg": "river_day",
    "props": [
     {
@@ -296,7 +211,7 @@
    "animation": "Show a simple route map across Turkey and the border river, with a final silhouette emerging onto shore."
   },
   {
-   "say": "His story later inspired the film Midnight Express.",
+   "say": "His story became the movie Midnight Express.",
    "bg": "theater_night",
    "props": [
     {
@@ -311,51 +226,12 @@
    "stamp": "MIDNIGHT EXPRESS",
    "stamp_at": 0.4,
    "animation": "Show a simple route map across Turkey and the border river, with a final silhouette emerging onto shore."
-  },
-  {
-   "say": "He had been surrounded by water, but used the storm as his chance to get away.",
-   "bg": "sea_storm",
-   "props": [
-    {
-     "kind": "rowboat",
-     "x": 0.7,
-     "y": 0.5,
-     "scale": 0.9,
-     "at": 0.0,
-     "bob": 0,
-     "rattle": true,
-     "wobble": 8,
-     "path": [
-      [
-       0,
-       0.6,
-       0.5
-      ],
-      [
-       1,
-       0.9,
-       0.47
-      ]
-     ]
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.2,
-     0.6,
-     0.45
-    ]
-   ],
-   "animation": "Show a simple route map across Turkey and the border river, with a final silhouette emerging onto shore."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "ROWED AWAY IN A STORM?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

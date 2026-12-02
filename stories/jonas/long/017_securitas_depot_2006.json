@@ -1,0 +1,794 @@
+{
+ "id": "017_securitas_depot_2006",
+ "title": "Fake Cops Pulled Him Over. It Cost \u00a353 Million.",
+ "description": "In February 2006, robbers posing as police kidnapped the manager of the Securitas depot in Tonbridge, Kent, and stole \u00a353 million, the largest cash robbery in British history.",
+ "tags": [
+  "securitas robbery",
+  "tonbridge",
+  "uk heist",
+  "true story"
+ ],
+ "sources": [
+  "BBC News: Securitas depot robbery",
+  "Kent Police"
+ ],
+ "scenes": [
+  {
+   "say": "A man was pulled over by what looked like the police.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "mirror",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 1.0,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "car",
+     "x": 0.4,
+     "y": 0.75,
+     "scale": 1.2,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "police_car",
+     "x": 0.75,
+     "y": 0.75,
+     "scale": 1.2,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       1.4,
+       0.75
+      ],
+      [
+       0.5,
+       0.9,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "alarm": [
+    0.3,
+    1.0
+   ],
+   "animation": "Open with flashing lights in a rearview mirror, then smash-cut to stacks of banknotes being loaded into a truck."
+  },
+  {
+   "say": "By the next day, thieves had taken fifty-three million pounds from the place he managed.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "lorry",
+     "x": 0.5,
+     "y": 0.72,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "money",
+     "x": 0.2,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.1,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.35,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.18,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.26,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.6499999999999999,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.33999999999999997,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.8,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.42000000000000004,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.2,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.5,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.35,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.58,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.66,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "stamp": "\u00a353 MILLION",
+   "stamp_at": 0.6,
+   "animation": "Open with flashing lights in a rearview mirror, then smash-cut to stacks of banknotes being loaded into a truck."
+  },
+  {
+   "say": "The man managed a cash depot in Kent, England.",
+   "bg": "depot_night",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.25,
+     "hair": "short",
+     "hair_color": [
+      90,
+      70,
+      50
+     ],
+     "skin": 0,
+     "mood": "neutral",
+     "pose": "hips",
+     "y": 0.9
+    }
+   ],
+   "animation": "Show the roadside stop, a fake police insignia, and a restrained silhouette of the family being taken. Keep the family\u2019s distress non-graphic."
+  },
+  {
+   "say": "One evening, men pretending to be police stopped him on his way home and kidnapped him.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "car",
+     "x": 0.3,
+     "y": 0.76,
+     "scale": 1.2,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "police_car",
+     "x": 0.75,
+     "y": 0.76,
+     "scale": 1.2,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.45,
+     "hair": "short",
+     "hair_color": [
+      90,
+      70,
+      50
+     ],
+     "skin": 0,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up",
+     "react": [
+      [
+       0,
+       "neutral"
+      ],
+      [
+       0.3,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ]
+    },
+    {
+     "outfit": "police",
+     "x": 0.7,
+     "silhouette": true,
+     "pose": "point",
+     "facing": "left",
+     "show_at": 0.15
+    },
+    {
+     "outfit": "police",
+     "x": 0.88,
+     "silhouette": true,
+     "facing": "left",
+     "show_at": 0.3
+    }
+   ],
+   "stamp": "FAKE COPS",
+   "stamp_at": 0.65,
+   "animation": "Show the roadside stop, a fake police insignia, and a restrained silhouette of the family being taken. Keep the family\u2019s distress non-graphic."
+  },
+  {
+   "say": "They also took his wife and young son hostage.",
+   "bg": "house_night",
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.35,
+     "hair": "long",
+     "hair_color": [
+      120,
+      80,
+      50
+     ],
+     "silhouette": true,
+     "pose": "cover"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.55,
+     "silhouette": true,
+     "scale": 0.75,
+     "pose": "cover"
+    }
+   ],
+   "animation": "Show the roadside stop, a fake police insignia, and a restrained silhouette of the family being taken. Keep the family\u2019s distress non-graphic."
+  },
+  {
+   "say": "With his family threatened, the manager helped the gang enter the depot.",
+   "bg": "depot_night",
+   "props": [
+    {
+     "kind": "key",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 0.4,
+     "at": 0.3,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.35,
+     "hair": "short",
+     "hair_color": [
+      90,
+      70,
+      50
+     ],
+     "skin": 0,
+     "mood": "worried",
+     "y": 0.9,
+     "path": [
+      [
+       0,
+       0.15
+      ],
+      [
+       0.6,
+       0.42
+      ]
+     ]
+    },
+    {
+     "outfit": "thief",
+     "x": 0.8,
+     "silhouette": true,
+     "facing": "left",
+     "y": 0.9
+    }
+   ],
+   "animation": "Show the depot doors opening, bundles stacked into the truck, and the vehicle filling until there is no space left."
+  },
+  {
+   "say": "Inside, they loaded a truck with bundles of cash.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "lorry",
+     "x": 0.5,
+     "y": 0.72,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "money",
+     "x": 0.2,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.05,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.35,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.13,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.21000000000000002,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.6499999999999999,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.29,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.8,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.37,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.2,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.45,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.35,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.53,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.6100000000000001,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.6499999999999999,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.6900000000000001,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.8,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.77,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.15,
+     "silhouette": true,
+     "pose": "hold"
+    },
+    {
+     "outfit": "thief",
+     "x": 0.85,
+     "silhouette": true,
+     "pose": "hold",
+     "facing": "left"
+    }
+   ],
+   "animation": "Show the depot doors opening, bundles stacked into the truck, and the vehicle filling until there is no space left."
+  },
+  {
+   "say": "They took fifty-three million pounds",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "lorry",
+     "x": 0.5,
+     "y": 0.72,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "money",
+     "x": 0.2,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.35,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.6499999999999999,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.8,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.2,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.35,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.6499999999999999,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.8,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "stamp": "\u00a353 MILLION",
+   "stamp_at": 0.3,
+   "animation": "Show the depot doors opening, bundles stacked into the truck, and the vehicle filling until there is no space left."
+  },
+  {
+   "say": "and left more than a hundred million behind because the vehicle was full.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "lorry",
+     "x": 0.5,
+     "y": 0.72,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.5,
+       0.72
+      ],
+      [
+       0.5,
+       0.5,
+       0.72
+      ],
+      [
+       1,
+       1.4,
+       0.72
+      ]
+     ]
+    },
+    {
+     "kind": "money",
+     "x": 0.2,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.35,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.6499999999999999,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.8,
+     "y": 0.5,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.2,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.35,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.6499999999999999,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "money",
+     "x": 0.8,
+     "y": 0.58,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "stamp": "TRUCK FULL",
+   "stamp_at": 0.25,
+   "animation": "Show the depot doors opening, bundles stacked into the truck, and the vehicle filling until there is no space left."
+  },
+  {
+   "say": "The family returned safely, and police eventually caught several members of the gang.",
+   "bg": "house_night",
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.3,
+     "hair": "long",
+     "hair_color": [
+      120,
+      80,
+      50
+     ],
+     "mood": "happy"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.47,
+     "mood": "happy",
+     "scale": 0.75
+    },
+    {
+     "outfit": "suit",
+     "x": 0.64,
+     "hair": "short",
+     "hair_color": [
+      90,
+      70,
+      50
+     ],
+     "skin": 0,
+     "mood": "happy",
+     "facing": "left"
+    },
+    {
+     "outfit": "police",
+     "x": 0.88,
+     "mood": "sly",
+     "facing": "left",
+     "show_at": 0.6
+    }
+   ],
+   "animation": "Show the family safely reunited, officers following clues on a board, and a final graphic showing the unrecovered amount."
+  },
+  {
+   "say": "But more than thirty million pounds was never recovered.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.5,
+       0.45
+      ],
+      [
+       0.4,
+       0.5,
+       0.45
+      ],
+      [
+       1,
+       0.5,
+       1.4
+      ]
+     ]
+    }
+   ],
+   "stamp": "\u00a330M+ MISSING",
+   "stamp_at": 0.45,
+   "animation": "Show the family safely reunited, officers following clues on a board, and a final graphic showing the unrecovered amount."
+  },
+  {
+   "say": "The robbers got into a high-security cash depot by first targeting the one person who could open it.",
+   "bg": "depot_night",
+   "props": [
+    {
+     "kind": "key",
+     "x": 0.45,
+     "y": 0.6,
+     "scale": 0.35,
+     "at": 0.4,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "hair": "short",
+     "hair_color": [
+      90,
+      70,
+      50
+     ],
+     "skin": 0,
+     "mood": "worried",
+     "y": 0.9,
+     "pose": "hold"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.4,
+     0.5,
+     0.55
+    ]
+   ],
+   "animation": "Show the family safely reunited, officers following clues on a board, and a final graphic showing the unrecovered amount."
+  }
+ ],
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
+}

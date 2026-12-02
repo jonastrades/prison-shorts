@@ -1,0 +1,496 @@
+{
+ "id": "013_choi_gap_bok_food_slot",
+ "title": "He Escaped a Jail Cell Through the Food Slot",
+ "description": "In September 2012, Choi Gap-bok greased himself with skin ointment and slipped out of a South Korean police cell through a tiny food slot.",
+ "tags": [
+  "choi gap bok",
+  "south korea",
+  "prison escape",
+  "true story"
+ ],
+ "sources": [
+  "The Korea Herald, September 2012",
+  "BBC News: Korean suspect escapes through food slot"
+ ],
+ "scenes": [
+  {
+   "say": "A prisoner escaped from a police cell through a gap barely tall enough for a dinner tray.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "tray",
+     "x": 0.5,
+     "y": 0.55825,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       1.05,
+       0.55825
+      ],
+      [
+       0.1,
+       1.05,
+       0.55825
+      ],
+      [
+       0.7,
+       -0.1,
+       0.55825
+      ]
+     ]
+    },
+    {
+     "kind": "door_slot",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.57125
+    ]
+   ],
+   "animation": "Open on a tiny food slot with a ruler indicating 15 cm, then cut to an empty cell."
+  },
+  {
+   "say": "The opening was only fifteen centimeters high.",
+   "bg": "corridor",
+   "props": [
+    {
+     "kind": "door_slot",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "ruler",
+     "x": 0.72,
+     "y": 0.57125,
+     "scale": 0.3,
+     "at": 0.1,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "stamp": "15 CM",
+   "stamp_at": 0.45,
+   "cam": [
+    [
+     0,
+     1.4,
+     0.55,
+     0.57125
+    ],
+    [
+     1,
+     1.6,
+     0.6,
+     0.57125
+    ]
+   ],
+   "animation": "Open on a tiny food slot with a ruler indicating 15 cm, then cut to an empty cell."
+  },
+  {
+   "say": "In 2012, a man named Choi was being held in a South Korean police station while awaiting trial.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.55,
+     "hair": "short",
+     "hair_color": [
+      25,
+      22,
+      20
+     ],
+     "skin": 0,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "stamp": "2012",
+   "stamp_at": 0.05,
+   "animation": "Show the station, Choi in his cell, and a close-up of the food slot as a meal tray passes through."
+  },
+  {
+   "say": "His cell door had a narrow slot for meals.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "tray",
+     "x": 0.5,
+     "y": 0.55825,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       1.05,
+       0.55825
+      ],
+      [
+       0.0,
+       1.05,
+       0.55825
+      ],
+      [
+       0.6,
+       -0.1,
+       0.55825
+      ]
+     ]
+    },
+    {
+     "kind": "door_slot",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "animation": "Show the station, Choi in his cell, and a close-up of the food slot as a meal tray passes through."
+  },
+  {
+   "say": "Most people would never consider it a way out.",
+   "bg": "corridor",
+   "props": [
+    {
+     "kind": "door_slot",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.15,
+     "scale": 0.4,
+     "at": 0.2,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.15,
+     "mood": "happy",
+     "pose": "hips",
+     "facing": "right",
+     "scale": 1.0
+    }
+   ],
+   "animation": "Show the station, Choi in his cell, and a close-up of the food slot as a meal tray passes through."
+  },
+  {
+   "say": "But Choi practiced yoga and was unusually flexible.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "hair": "short",
+     "hair_color": [
+      25,
+      22,
+      20
+     ],
+     "skin": 0,
+     "mood": "happy",
+     "react": [
+      [
+       0,
+       "happy",
+       "open",
+       "up"
+      ],
+      [
+       0.25,
+       "happy",
+       "closed",
+       "hips"
+      ],
+      [
+       0.5,
+       "happy",
+       "open",
+       "up"
+      ],
+      [
+       0.75,
+       "happy",
+       "closed",
+       "cover"
+      ]
+     ]
+    }
+   ],
+   "stamp": "YOGA",
+   "stamp_at": 0.4,
+   "animation": "Show an exaggerated yet clear silhouette animation depicting flexibility, then focus on officers dozing and the surprising moment Choi emerges. Avoid anatomical gore."
+  },
+  {
+   "say": "He covered his body with skin ointment and,",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "ointment",
+     "x": 0.75,
+     "y": 0.55,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "wobble": 10
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.4,
+     "hair": "short",
+     "hair_color": [
+      25,
+      22,
+      20
+     ],
+     "skin": 0,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ],
+   "animation": "Show an exaggerated yet clear silhouette animation depicting flexibility, then focus on officers dozing and the surprising moment Choi emerges. Avoid anatomical gore."
+  },
+  {
+   "say": "while officers were dozing,",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "zzz",
+     "x": 0.3,
+     "y": 0.25,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "zzz",
+     "x": 0.75,
+     "y": 0.25,
+     "scale": 0.5,
+     "at": 0.2,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.28,
+     "mood": "neutral",
+     "eyes": "closed",
+     "scale": 1.05
+    },
+    {
+     "outfit": "police",
+     "x": 0.72,
+     "mood": "neutral",
+     "eyes": "closed",
+     "facing": "left",
+     "scale": 1.05
+    }
+   ],
+   "animation": "Show an exaggerated yet clear silhouette animation depicting flexibility, then focus on officers dozing and the surprising moment Choi emerges. Avoid anatomical gore."
+  },
+  {
+   "say": "slowly squeezed headfirst through the opening.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "stretch",
+     "x": 0.3,
+     "y": 0.52225,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.0,
+       0.52225
+      ],
+      [
+       1,
+       1.0,
+       0.52225
+      ]
+     ]
+    },
+    {
+     "kind": "door_slot",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.3,
+     0.55,
+     0.57125
+    ],
+    [
+     1,
+     1.3,
+     0.6,
+     0.57125
+    ]
+   ],
+   "animation": "Show an exaggerated yet clear silhouette animation depicting flexibility, then focus on officers dozing and the surprising moment Choi emerges. Avoid anatomical gore."
+  },
+  {
+   "say": "He stood up on the other side and simply walked out of the station.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.3,
+     "hair": "short",
+     "hair_color": [
+      25,
+      22,
+      20
+     ],
+     "skin": 0,
+     "mood": "happy",
+     "path": [
+      [
+       0,
+       0.3
+      ],
+      [
+       0.3,
+       0.3
+      ],
+      [
+       1,
+       1.3
+      ]
+     ]
+    }
+   ],
+   "animation": "Show the empty cell, a bewildered officer, a calendar flipping six days, and the tiny slot again as the last image."
+  },
+  {
+   "say": "It took police six days to track him down and lock him up again.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "DAY 1"
+      ],
+      [
+       0.15,
+       "DAY 2"
+      ],
+      [
+       0.3,
+       "DAY 3"
+      ],
+      [
+       0.45,
+       "DAY 4"
+      ],
+      [
+       0.6,
+       "DAY 5"
+      ],
+      [
+       0.75,
+       "DAY 6"
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.25,
+     "mood": "worried",
+     "pose": "hips",
+     "scale": 1.0
+    }
+   ],
+   "stamp": "CAUGHT",
+   "stamp_at": 0.85,
+   "animation": "Show the empty cell, a bewildered officer, a calendar flipping six days, and the tiny slot again as the last image."
+  },
+  {
+   "say": "A door built to keep him inside had one very unexpected weakness.",
+   "bg": "corridor",
+   "props": [
+    {
+     "kind": "door_slot",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.9,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.7,
+     0.5,
+     0.57125
+    ]
+   ],
+   "animation": "Show the empty cell, a bewildered officer, a calendar flipping six days, and the tiny slot again as the last image."
+  }
+ ],
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
+}

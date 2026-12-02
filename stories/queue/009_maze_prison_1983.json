@@ -1,6 +1,6 @@
 {
  "id": "009_maze_prison_1983",
- "title": "38 Prisoners Broke Out by Hijacking a Food Truck",
+ "title": "38 Prisoners Escaped in a Food Truck",
  "description": "On 25 September 1983, 38 prisoners broke out of HMP Maze in Northern Ireland, the biggest prison escape in UK history.",
  "tags": [
   "maze prison escape",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "Thirty-eight prisoners planned to escape one of Europe\u2019s most secure prisons.",
+   "say": "In 1983, thirty-eight prisoners broke out of one of Europe’s most secure prisons by hijacking a food truck.",
    "bg": "prison_gate",
    "props": [
     {
@@ -53,133 +53,7 @@
    "animation": "Open with a delivery truck rolling toward a heavily guarded gate. Cut to prisoners watching from behind bars."
   },
   {
-   "say": "Instead of digging a tunnel, they waited for a food truck.",
-   "bg": "cell_block",
-   "props": [
-    {
-     "kind": "shovel",
-     "x": 0.5,
-     "y": 0.35,
-     "scale": 0.6,
-     "at": 0.0,
-     "bob": 0
-    },
-    {
-     "kind": "truck",
-     "x": 0.5,
-     "y": 0.3,
-     "scale": 0.6,
-     "at": 0.5,
-     "bob": 0
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "prisoner",
-     "x": 0.25,
-     "mood": "sly",
-     "facing": "right"
-    },
-    {
-     "outfit": "prisoner",
-     "x": 0.75,
-     "mood": "sly",
-     "facing": "left"
-    }
-   ],
-   "front": [
-    [
-     0.08,
-     0.0,
-     0.098,
-     1.0,
-     [
-      60,
-      62,
-      68
-     ]
-    ],
-    [
-     0.3,
-     0.0,
-     0.318,
-     1.0,
-     [
-      60,
-      62,
-      68
-     ]
-    ],
-    [
-     0.52,
-     0.0,
-     0.538,
-     1.0,
-     [
-      60,
-      62,
-      68
-     ]
-    ],
-    [
-     0.74,
-     0.0,
-     0.758,
-     1.0,
-     [
-      60,
-      62,
-      68
-     ]
-    ],
-    [
-     0.94,
-     0.0,
-     0.958,
-     1.0,
-     [
-      60,
-      62,
-      68
-     ]
-    ]
-   ],
-   "animation": "Open with a delivery truck rolling toward a heavily guarded gate. Cut to prisoners watching from behind bars."
-  },
-  {
-   "say": "In 1983, the Maze prison in Northern Ireland held members of the Irish Republican Army.",
-   "bg": "prison_gate",
-   "props": [
-    {
-     "kind": "hblock",
-     "x": 0.5,
-     "y": 0.5,
-     "scale": 1.4,
-     "at": 0.3,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "stamp": "1983",
-   "stamp_at": 0.0,
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.2,
-     0.5,
-     0.4
-    ]
-   ],
-   "animation": "Show an exterior establishing shot, a simple diagram of the cell block, and a quick, non-graphic takeover. Avoid instruction-level security detail."
-  },
-  {
-   "say": "Six pistols had been smuggled into the prison.",
+   "say": "Six pistols had been smuggled inside.",
    "bg": "cell",
    "props": [
     {
@@ -236,7 +110,7 @@
    "animation": "Show an exterior establishing shot, a simple diagram of the cell block, and a quick, non-graphic takeover. Avoid instruction-level security detail."
   },
   {
-   "say": "One afternoon, inmates used them to seize control of their cell block and overpower the guards.",
+   "say": "One afternoon, inmates used them to take over their cell block.",
    "bg": "cell_block",
    "alarm": [
     0.3,
@@ -330,7 +204,7 @@
    "animation": "Show an exterior establishing shot, a simple diagram of the cell block, and a quick, non-graphic takeover. Avoid instruction-level security detail."
   },
   {
-   "say": "Then they waited for the delivery vehicle.",
+   "say": "Then they waited for the delivery.",
    "bg": "cell_block",
    "props": [
     {
@@ -366,7 +240,7 @@
    "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
   },
   {
-   "say": "When the food truck arrived, the prisoners took control of it and drove toward the main gate.",
+   "say": "When the food truck arrived, they took it and drove toward the main gate.",
    "bg": "prison_gate",
    "props": [
     {
@@ -441,7 +315,7 @@
    "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
   },
   {
-   "say": "For a moment, it looked as if they might simply drive out.",
+   "say": "For a moment, it looked like they’d just drive right out.",
    "bg": "prison_gate",
    "front": [
     [
@@ -516,7 +390,7 @@
    "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
   },
   {
-   "say": "But the guards realized something was wrong.",
+   "say": "But the guards realized something was wrong,",
    "bg": "prison_gate",
    "props": [
     {
@@ -565,7 +439,7 @@
    "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
   },
   {
-   "say": "Prisoners jumped from the truck and ran toward the fences.",
+   "say": "so the prisoners jumped out and ran for the fences.",
    "bg": "prison_gate",
    "alarm": [
     0,
@@ -666,7 +540,7 @@
    "animation": "Show prisoners watching the clock, the truck approaching, and a tense shot through its windshield toward the gate."
   },
   {
-   "say": "About half were caught within days; the others escaped.",
+   "say": "About half were caught within days. The rest got away.",
    "bg": "prison_gate",
    "props": [
     {
@@ -740,7 +614,7 @@
    "animation": "Show alarms and running silhouettes, then a simple split graphic showing those recaptured and those who got away. End with the empty food truck."
   },
   {
-   "say": "It became the largest prison break in British history.",
+   "say": "It’s still the biggest prison break in British history.",
    "bg": "prison_gate",
    "props": [
     {
@@ -772,5 +646,9 @@
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "38 PRISONERS, ONE FOOD TRUCK?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

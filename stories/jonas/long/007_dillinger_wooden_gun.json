@@ -1,0 +1,681 @@
+{
+ "id": "007_dillinger_wooden_gun",
+ "title": "He Escaped Jail With a Fake Gun. Then Took the Sheriff's Car.",
+ "description": "In March 1934, bank robber John Dillinger broke out of the 'escape-proof' Crown Point jail in Indiana with a fake wooden gun.",
+ "tags": [
+  "john dillinger",
+  "crown point",
+  "wooden gun",
+  "jailbreak",
+  "true story"
+ ],
+ "sources": [
+  "FBI: John Dillinger (fbi.gov/history/famous-cases/john-dillinger)"
+ ],
+ "scenes": [
+  {
+   "say": "A notorious bank robber walked out of a supposedly escape-proof jail with a gun.",
+   "bg": "cell_block",
+   "props": [
+    {
+     "kind": "pistol",
+     "x": 0.5,
+     "y": 0.36,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0,
+     "wobble": 4
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "hair": "short",
+     "hair_color": [
+      45,
+      35,
+      28
+     ],
+     "skin": 0,
+     "silhouette": true,
+     "pose": "point",
+     "path": [
+      [
+       0,
+       0.2
+      ],
+      [
+       1,
+       0.75
+      ]
+     ]
+    }
+   ],
+   "alarm": [
+    0.0,
+    1.0
+   ],
+   "cam": [
+    [
+     0,
+     1.7,
+     0.5,
+     0.36
+    ],
+    [
+     0.45,
+     1.7,
+     0.5,
+     0.36
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "animation": "Open on a threatening gun silhouette; rotate it to reveal carved wood grain."
+  },
+  {
+   "say": "There was just one problem with the gun: it wasn\u2019t real.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "pistol",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.5,
+     "at": 0.0,
+     "bob": 0,
+     "rot_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       0.4,
+       25
+      ]
+     ],
+     "path": [
+      [
+       0,
+       0.5,
+       0.45
+      ],
+      [
+       1,
+       0.5,
+       0.45
+      ]
+     ]
+    },
+    {
+     "kind": "pistol_wood",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.5,
+     "at": 0.45,
+     "bob": 0,
+     "wobble": 6
+    }
+   ],
+   "stamp": "FAKE",
+   "stamp_at": 0.7,
+   "animation": "Open on a threatening gun silhouette; rotate it to reveal carved wood grain."
+  },
+  {
+   "say": "In 1934, John Dillinger was locked in a small-town Indiana jail.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.55,
+     "hair": "short",
+     "hair_color": [
+      45,
+      35,
+      28
+     ],
+     "skin": 0,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "stamp": "1934",
+   "stamp_at": 0.1,
+   "animation": "Show Dillinger in a cell, carving a crude wooden pistol, applying dark polish, and a guard reacting to it. Do not turn the sequence into step-by-step instructions."
+  },
+  {
+   "say": "He later said he\u2019d carved a pistol from wood and darkened it with shoe polish.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "wood",
+     "x": 0.7,
+     "y": 0.45,
+     "scale": 0.7,
+     "at": 0.05,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "pistol_wood",
+     "x": 0.7,
+     "y": 0.45,
+     "scale": 0.7,
+     "at": 0.35,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "polish",
+     "x": 0.66,
+     "y": 0.6,
+     "scale": 0.45,
+     "at": 0.6,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "pistol",
+     "x": 0.7,
+     "y": 0.45,
+     "scale": 0.7,
+     "at": 0.8,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.22,
+     "hair": "short",
+     "hair_color": [
+      45,
+      35,
+      28
+     ],
+     "skin": 0,
+     "mood": "sly",
+     "pose": "hold",
+     "react": [
+      [
+       0.82,
+       "happy",
+       "open",
+       "point"
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.6,
+     0.5
+    ]
+   ],
+   "animation": "Show Dillinger in a cell, carving a crude wooden pistol, applying dark polish, and a guard reacting to it. Do not turn the sequence into step-by-step instructions."
+  },
+  {
+   "say": "When he pointed it at a guard, the guard believed it was genuine.",
+   "bg": "cell_block",
+   "props": [
+    {
+     "kind": "pistol",
+     "x": 0.42,
+     "y": 0.5,
+     "scale": 0.45,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.25,
+     "hair": "short",
+     "hair_color": [
+      45,
+      35,
+      28
+     ],
+     "skin": 0,
+     "mood": "angry",
+     "pose": "point",
+     "facing": "right"
+    },
+    {
+     "outfit": "guard",
+     "x": 0.78,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up",
+     "facing": "left",
+     "freeze": [
+      [
+       0.3,
+       1.0
+      ]
+     ],
+     "react": [
+      [
+       0,
+       "neutral",
+       "open",
+       "down"
+      ],
+      [
+       0.25,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ],
+     "alert": [
+      [
+       0.25,
+       0.55
+      ]
+     ]
+    }
+   ],
+   "animation": "Show Dillinger in a cell, carving a crude wooden pistol, applying dark polish, and a guard reacting to it. Do not turn the sequence into step-by-step instructions."
+  },
+  {
+   "say": "Dillinger forced the guards into cells,",
+   "bg": "cell_block",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.6,
+     "mood": "worried",
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.6
+      ],
+      [
+       1,
+       1.3
+      ]
+     ]
+    },
+    {
+     "outfit": "guard",
+     "x": 0.8,
+     "mood": "worried",
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.8
+      ],
+      [
+       1,
+       1.5
+      ]
+     ]
+    },
+    {
+     "outfit": "striped",
+     "x": 0.25,
+     "hair": "short",
+     "hair_color": [
+      45,
+      35,
+      28
+     ],
+     "skin": 0,
+     "mood": "sly",
+     "pose": "point",
+     "path": [
+      [
+       0,
+       0.2
+      ],
+      [
+       1,
+       0.45
+      ]
+     ]
+    }
+   ],
+   "stamp": "LOCKED IN",
+   "stamp_at": 0.75,
+   "animation": "Show doors shutting behind guards, a quick non-detailed weapons silhouette, keys taken from a hook, and a car marked as the sheriff\u2019s pulling away."
+  },
+  {
+   "say": "took two real machine guns,",
+   "bg": "corridor",
+   "props": [
+    {
+     "kind": "rifle",
+     "x": 0.3,
+     "y": 0.35,
+     "scale": 0.9,
+     "at": 0.1,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "rifle",
+     "x": 0.7,
+     "y": 0.55,
+     "scale": 0.9,
+     "at": 0.35,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "hair": "short",
+     "hair_color": [
+      45,
+      35,
+      28
+     ],
+     "skin": 0,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "animation": "Show doors shutting behind guards, a quick non-detailed weapons silhouette, keys taken from a hook, and a car marked as the sheriff\u2019s pulling away."
+  },
+  {
+   "say": "and headed for the exit.",
+   "bg": "corridor",
+   "props": [
+    {
+     "kind": "key",
+     "x": 0.85,
+     "y": 0.35,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.85,
+       0.35
+      ],
+      [
+       0.3,
+       0.85,
+       0.35
+      ],
+      [
+       0.6,
+       0.55,
+       0.5
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.3,
+     "hair": "short",
+     "hair_color": [
+      45,
+      35,
+      28
+     ],
+     "skin": 0,
+     "mood": "happy",
+     "pose": "hold",
+     "path": [
+      [
+       0,
+       0.3
+      ],
+      [
+       0.55,
+       0.5
+      ],
+      [
+       1,
+       1.2
+      ]
+     ]
+    }
+   ],
+   "animation": "Show doors shutting behind guards, a quick non-detailed weapons silhouette, keys taken from a hook, and a car marked as the sheriff\u2019s pulling away."
+  },
+  {
+   "say": "And his choice of getaway vehicle made the whole escape even more outrageous:",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.4,
+     "at": 0.2,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "hair": "short",
+     "hair_color": [
+      45,
+      35,
+      28
+     ],
+     "skin": 0,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "animation": "Show doors shutting behind guards, a quick non-detailed weapons silhouette, keys taken from a hook, and a car marked as the sheriff\u2019s pulling away."
+  },
+  {
+   "say": "he drove off in the sheriff\u2019s own car.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "car",
+     "x": 0.5,
+     "y": 0.72,
+     "scale": 1.6,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "SHERIFF"
+      ]
+     ],
+     "rattle": true,
+     "path": [
+      [
+       0,
+       0.55,
+       0.72
+      ],
+      [
+       0.55,
+       0.55,
+       0.72
+      ],
+      [
+       1,
+       1.4,
+       0.72
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.3,
+     0.55,
+     0.65
+    ],
+    [
+     0.55,
+     1.3,
+     0.55,
+     0.65
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.15,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up",
+     "react": [
+      [
+       0.4,
+       "angry",
+       "open",
+       "up"
+      ]
+     ],
+     "alert": [
+      [
+       0.4,
+       0.7
+      ]
+     ]
+    }
+   ],
+   "animation": "Show doors shutting behind guards, a quick non-detailed weapons silhouette, keys taken from a hook, and a car marked as the sheriff\u2019s pulling away."
+  },
+  {
+   "say": "But his freedom didn\u2019t last.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 1.1,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "MARCH"
+      ],
+      [
+       0.25,
+       "APRIL"
+      ],
+      [
+       0.5,
+       "MAY"
+      ],
+      [
+       0.7,
+       "JUNE"
+      ],
+      [
+       0.88,
+       "JULY"
+      ]
+     ]
+    }
+   ],
+   "animation": "Show a calendar advancing four months and the outside of a period movie theater, ending on a newspaper headline. No graphic shooting."
+  },
+  {
+   "say": "Four months later, FBI agents shot him outside a Chicago movie theater.",
+   "bg": "theater_night",
+   "chars": [
+    {
+     "outfit": "agent",
+     "x": 0.12,
+     "mood": "angry",
+     "facing": "right",
+     "silhouette": true,
+     "show_at": 0.1
+    },
+    {
+     "outfit": "agent",
+     "x": 0.88,
+     "mood": "angry",
+     "facing": "left",
+     "silhouette": true,
+     "show_at": 0.25
+    }
+   ],
+   "flash": [
+    0.7
+   ],
+   "stamp": "JULY 1934",
+   "stamp_at": 0.75,
+   "animation": "Show a calendar advancing four months and the outside of a period movie theater, ending on a newspaper headline. No graphic shooting."
+  },
+  {
+   "say": "The fake-gun escape became one of the most famous moments of his criminal career.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "newspaper",
+     "x": 0.45,
+     "y": 0.5,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "pistol_wood",
+     "x": 0.7,
+     "y": 0.72,
+     "scale": 0.6,
+     "at": 0.4,
+     "bob": 0,
+     "wobble": 6
+    }
+   ],
+   "stamp": "FAMOUS",
+   "stamp_at": 0.6,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.2,
+     0.5,
+     0.5
+    ]
+   ],
+   "animation": "Show a calendar advancing four months and the outside of a period movie theater, ending on a newspaper headline. No graphic shooting."
+  }
+ ],
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
+}

@@ -1,6 +1,6 @@
 {
  "id": "022_escobar_la_catedral",
- "title": "He Built His Own Prison. Then Walked Right Out.",
+ "title": "He Built His Own Prison",
  "description": "In 1991, drug lord Pablo Escobar surrendered on the condition he serve time in La Catedral, a prison he built himself. In July 1992 he walked out.",
  "tags": [
   "pablo escobar",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "A drug lord agreed to go to prison, but only after the government let him build it himself.",
+   "say": "In 1991, Pablo Escobar agreed to go to prison, but only if Colombia let him build it himself.",
    "bg": "compound",
    "props": [
     {
@@ -106,66 +106,7 @@
    "animation": "Open on a luxury-looking prison compound with a soccer field and bar, then reveal walls and guard posts."
   },
   {
-   "say": "In 1991, Pablo Escobar was Colombia\u2019s most wanted man.",
-   "bg": "office",
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.5,
-     "hair": "curly",
-     "hair_color": [
-      30,
-      25,
-      22
-     ],
-     "skin": 1,
-     "mood": "angry",
-     "pose": "hips"
-    }
-   ],
-   "stamp": "MOST WANTED",
-   "stamp_at": 0.4,
-   "animation": "Show negotiations represented by papers on a desk, followed by a construction montage of the compound."
-  },
-  {
-   "say": "He negotiated his surrender on the condition that he could build the prison where he would be held.",
-   "bg": "desk",
-   "props": [
-    {
-     "kind": "chart",
-     "x": 0.3,
-     "y": 0.45,
-     "scale": 0.8,
-     "at": 0.0,
-     "bob": 0,
-     "text_keys": [
-      [
-       0,
-       "SURRENDER"
-      ]
-     ]
-    },
-    {
-     "kind": "chart",
-     "x": 0.7,
-     "y": 0.45,
-     "scale": 0.8,
-     "at": 0.4,
-     "bob": 0,
-     "text_keys": [
-      [
-       0,
-       "HIS PRISON"
-      ]
-     ]
-    }
-   ],
-   "stamp": "DEAL",
-   "stamp_at": 0.75,
-   "animation": "Show negotiations represented by papers on a desk, followed by a construction montage of the compound."
-  },
-  {
-   "say": "Inside, he had a bar, a soccer field, and guards he had chosen.",
+   "say": "Inside, he had a bar, a soccer field, and guards he chose.",
    "bg": "compound",
    "props": [
     {
@@ -206,7 +147,7 @@
    "animation": "Tour the unusual prison amenities, then show government officials reviewing reports and ordering a transfer."
   },
   {
-   "say": "He even continued operating his drug business.",
+   "say": "He even kept running his drug business.",
    "bg": "compound",
    "props": [
     {
@@ -238,7 +179,7 @@
    "animation": "Tour the unusual prison amenities, then show government officials reviewing reports and ordering a transfer."
   },
   {
-   "say": "Eventually, the government decided he needed to be moved to a real prison.",
+   "say": "So the government decided to move him to a real prison.",
    "bg": "office",
    "props": [
     {
@@ -270,7 +211,7 @@
    "animation": "Tour the unusual prison amenities, then show government officials reviewing reports and ordering a transfer."
   },
   {
-   "say": "When soldiers arrived, Escobar slipped out through the fence and vanished.",
+   "say": "But when soldiers arrived, he slipped out through the fence and vanished.",
    "bg": "compound",
    "chars": [
     {
@@ -377,38 +318,12 @@
     }
    ],
    "animation": "Show troops approaching, an empty compound, a figure slipping beyond the perimeter, then an exterior rooftop scene and a concluding newspaper headline. No graphic death."
-  },
-  {
-   "say": "The prison built to hold him had been one he controlled all along.",
-   "bg": "compound",
-   "props": [
-    {
-     "kind": "newspaper",
-     "x": 0.5,
-     "y": 0.62,
-     "scale": 0.8,
-     "at": 0.35,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.2,
-     0.5,
-     0.45
-    ]
-   ],
-   "animation": "Show troops approaching, an empty compound, a figure slipping beyond the perimeter, then an exterior rooftop scene and a concluding newspaper headline. No graphic death."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "HE BUILT HIS OWN PRISON?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

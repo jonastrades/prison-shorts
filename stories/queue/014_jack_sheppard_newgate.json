@@ -1,6 +1,6 @@
 {
  "id": "014_jack_sheppard_newgate",
- "title": "They Chained Him to the Floor. He Still Escaped.",
+ "title": "Chained to the Floor. Still Escaped.",
  "description": "In 1724, thief Jack Sheppard escaped London jails four times, including from a locked room in Newgate Prison while chained to the floor.",
  "tags": [
   "jack sheppard",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Prison guards chained a repeat escapee to the floor.",
+   "say": "In 1724, guards chained a thief to the floor of a London prison, and he still escaped.",
    "bg": "cell",
    "props": [
     {
@@ -66,33 +66,7 @@
    "animation": "Open on an ankle chain bolted to stone, then reveal the cell empty except for the chain."
   },
   {
-   "say": "Somehow, that still wasn\u2019t enough to keep him locked up.",
-   "bg": "cell",
-   "props": [
-    {
-     "kind": "chain",
-     "x": 0.58,
-     "y": 0.83,
-     "scale": 1.1,
-     "at": 0.0,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.3,
-     "scale": 0.4,
-     "at": 0.3,
-     "bob": 0
-    }
-   ],
-   "stamp": "GONE",
-   "stamp_at": 0.55,
-   "animation": "Open on an ankle chain bolted to stone, then reveal the cell empty except for the chain."
-  },
-  {
-   "say": "In 1724, a young English thief named Jack Sheppard had already escaped from jail three times.",
+   "say": "Jack Sheppard had already broken out of jail three times.",
    "bg": "cell_block",
    "stamp": "1724",
    "stamp_at": 0.0,
@@ -141,38 +115,7 @@
    "animation": "Show three small escape icons on a record, guards securing chains, and a locked cell door."
   },
   {
-   "say": "When he was caught again, Newgate Prison decided to take no chances.",
-   "bg": "cell_block",
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.5,
-     "hair": "curly",
-     "hair_color": [
-      90,
-      60,
-      35
-     ],
-     "skin": 0,
-     "mood": "worried"
-    },
-    {
-     "outfit": "guard",
-     "x": 0.2,
-     "mood": "angry",
-     "facing": "right"
-    },
-    {
-     "outfit": "guard",
-     "x": 0.8,
-     "mood": "angry",
-     "facing": "left"
-    }
-   ],
-   "animation": "Show three small escape icons on a record, guards securing chains, and a locked cell door."
-  },
-  {
-   "say": "They chained him to the floor.",
+   "say": "So this time, they chained him down.",
    "bg": "cell",
    "props": [
     {
@@ -205,7 +148,7 @@
    "animation": "Show three small escape icons on a record, guards securing chains, and a locked cell door."
   },
   {
-   "say": "But Sheppard picked the locks on his restraints with a small nail.",
+   "say": "But he picked the locks with a small nail.",
    "bg": "cell",
    "props": [
     {
@@ -374,7 +317,7 @@
    "animation": "Show a stylized prison cross-section with a dotted path rising through a chimney, six doors unlocking in sequence, and a silhouette descending the outer wall."
   },
   {
-   "say": "From there, he climbed down using a blanket.",
+   "say": "He climbed down on a blanket and was free again.",
    "bg": "newgate_cut",
    "props": [
     {
@@ -430,48 +373,7 @@
    "animation": "Show a stylized prison cross-section with a dotted path rising through a chimney, six doors unlocking in sequence, and a silhouette descending the outer wall."
   },
   {
-   "say": "He was free again, though not for long.",
-   "bg": "street_night",
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.2,
-     "hair": "curly",
-     "hair_color": [
-      90,
-      60,
-      35
-     ],
-     "skin": 0,
-     "mood": "happy",
-     "path": [
-      [
-       0,
-       -0.2
-      ],
-      [
-       0.6,
-       0.5
-      ],
-      [
-       1,
-       0.6
-      ]
-     ],
-     "react": [
-      [
-       0.7,
-       "worried",
-       "open",
-       "down"
-      ]
-     ]
-    }
-   ],
-   "animation": "Show a stylized prison cross-section with a dotted path rising through a chimney, six doors unlocking in sequence, and a silhouette descending the outer wall."
-  },
-  {
-   "say": "Two weeks later he was caught drunk.",
+   "say": "Two weeks later, he was caught drunk.",
    "bg": "street_night",
    "props": [
     {
@@ -547,7 +449,7 @@
    "animation": "Show a two-week calendar flip, a busy tavern exterior, and a historical crowd seen from a distance. Avoid depicting the execution."
   },
   {
-   "say": "When he was later hanged, a huge crowd gathered to watch.",
+   "say": "When he was hanged, a huge crowd came to watch.",
    "bg": "yard",
    "chars": [
     {
@@ -678,38 +580,12 @@
     ]
    ],
    "animation": "Show a two-week calendar flip, a busy tavern exterior, and a historical crowd seen from a distance. Avoid depicting the execution."
-  },
-  {
-   "say": "Chaining him to the floor had only made his escape more extraordinary.",
-   "bg": "cell",
-   "props": [
-    {
-     "kind": "chain",
-     "x": 0.58,
-     "y": 0.83,
-     "scale": 1.1,
-     "at": 0.0,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.7,
-     0.6,
-     0.78
-    ]
-   ],
-   "animation": "Show a two-week calendar flip, a busy tavern exterior, and a historical crowd seen from a distance. Avoid depicting the execution."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "CHAINED TO THE FLOOR?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

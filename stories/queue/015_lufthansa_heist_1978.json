@@ -1,6 +1,6 @@
 {
  "id": "015_lufthansa_heist_1978",
- "title": "They Stole $5 Million. Then the Robbers Started Disappearing.",
+ "title": "After the $5 Million Heist, People Vanished",
  "description": "On 11 December 1978, robbers took about $5 million in cash and $875,000 in jewelry from a Lufthansa cargo vault at JFK Airport. Most of those involved were later killed.",
  "tags": [
   "lufthansa heist",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "A gang stole millions from an airport vault.",
+   "say": "In 1978, a gang stole five million dollars from New York’s JFK Airport, and then the people who knew about it started disappearing.",
    "bg": "vault",
    "props": [
     {
@@ -81,145 +81,7 @@
    "animation": "Open on a money-filled cargo vault, then a crime-board photograph fading to black."
   },
   {
-   "say": "But afterward, people connected to the robbery began disappearing.",
-   "bg": "office",
-   "props": [
-    {
-     "kind": "board",
-     "x": 0.5,
-     "y": 0.42,
-     "scale": 1.4,
-     "at": 0.0,
-     "bob": 0
-    },
-    {
-     "kind": "photo",
-     "x": 0.26,
-     "y": 0.33,
-     "scale": 0.3,
-     "at": 0.0,
-     "bob": 0,
-     "path": [
-      [
-       0,
-       0.26,
-       0.33
-      ],
-      [
-       0.35,
-       0.26,
-       0.33
-      ],
-      [
-       0.47,
-       0.26,
-       1.3
-      ]
-     ]
-    },
-    {
-     "kind": "photo",
-     "x": 0.5,
-     "y": 0.29,
-     "scale": 0.3,
-     "at": 0.0,
-     "bob": 0,
-     "path": [
-      [
-       0,
-       0.5,
-       0.29
-      ],
-      [
-       0.55,
-       0.5,
-       0.29
-      ],
-      [
-       0.67,
-       0.5,
-       1.3
-      ]
-     ]
-    },
-    {
-     "kind": "photo",
-     "x": 0.74,
-     "y": 0.34,
-     "scale": 0.3,
-     "at": 0.0,
-     "bob": 0,
-     "path": [
-      [
-       0,
-       0.74,
-       0.34
-      ],
-      [
-       0.75,
-       0.74,
-       0.34
-      ],
-      [
-       0.87,
-       0.74,
-       1.3
-      ]
-     ]
-    },
-    {
-     "kind": "photo",
-     "x": 0.36,
-     "y": 0.52,
-     "scale": 0.3,
-     "at": 0.0,
-     "bob": 0
-    },
-    {
-     "kind": "photo",
-     "x": 0.64,
-     "y": 0.54,
-     "scale": 0.3,
-     "at": 0.0,
-     "bob": 0
-    }
-   ],
-   "animation": "Open on a money-filled cargo vault, then a crime-board photograph fading to black."
-  },
-  {
-   "say": "In 1978, a cargo building at New York\u2019s JFK Airport held millions of dollars in cash.",
-   "bg": "airport_night",
-   "props": [
-    {
-     "kind": "money",
-     "x": 0.38,
-     "y": 0.62,
-     "scale": 0.5,
-     "at": 0.5,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "stamp": "1978",
-   "stamp_at": 0.05,
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.2,
-     0.38,
-     0.6
-    ]
-   ],
-   "animation": "Show JFK cargo buildings, a vault, a clock spinning through one hour, and heavy bags leaving the building."
-  },
-  {
-   "say": "A group of thieves broke in and escaped with around five million dollars, plus jewelry, in roughly an hour.",
+   "say": "The thieves broke into a cargo building and were out in about an hour.",
    "bg": "vault",
    "props": [
     {
@@ -306,7 +168,7 @@
    "animation": "Show JFK cargo buildings, a vault, a clock spinning through one hour, and heavy bags leaving the building."
   },
   {
-   "say": "At first, it seemed like a spectacular success.",
+   "say": "At first, it looked like the perfect job.",
    "bg": "street_night",
    "props": [
     {
@@ -337,7 +199,7 @@
    "animation": "Show JFK cargo buildings, a vault, a clock spinning through one hour, and heavy bags leaving the building."
   },
   {
-   "say": "But the man behind the robbery began worrying that anyone who knew about it might talk to police.",
+   "say": "But the man behind it began to worry someone would talk to police.",
    "bg": "office",
    "props": [
     {
@@ -416,7 +278,7 @@
    "animation": "Show the organizer studying a wall of crew photographs, with shadows lengthening across the room."
   },
   {
-   "say": "In the months that followed, several people tied to the robbery were found dead or vanished.",
+   "say": "In the months after, several people tied to the robbery were found dead, or vanished.",
    "bg": "office",
    "props": [
     {
@@ -556,7 +418,7 @@
    "animation": "Show photographs being removed from the board one by one, an abandoned suitcase, and a stack of missing cash dissolving into darkness. Keep deaths non-graphic."
   },
   {
-   "say": "Almost none of the stolen money was ever recovered.",
+   "say": "And almost none of the money was ever found.",
    "bg": "black",
    "props": [
     {
@@ -596,45 +458,12 @@
    "stamp": "NEVER FOUND",
    "stamp_at": 0.55,
    "animation": "Show photographs being removed from the board one by one, an abandoned suitcase, and a stack of missing cash dissolving into darkness. Keep deaths non-graphic."
-  },
-  {
-   "say": "What began as a huge payday became a story of suspicion and fear.",
-   "bg": "office",
-   "props": [
-    {
-     "kind": "board",
-     "x": 0.5,
-     "y": 0.42,
-     "scale": 1.4,
-     "at": 0.0,
-     "bob": 0
-    },
-    {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.42,
-     "scale": 0.4,
-     "at": 0.3,
-     "bob": 0
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.4,
-     0.5,
-     0.42
-    ]
-   ],
-   "animation": "Show photographs being removed from the board one by one, an abandoned suitcase, and a stack of missing cash dissolving into darkness. Keep deaths non-graphic."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "WHY DID THEY DISAPPEAR?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

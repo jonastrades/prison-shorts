@@ -1,6 +1,6 @@
 {
  "id": "011_dannemora_2015",
- "title": "Two Killers Escaped With Tools Hidden in Hamburger Meat",
+ "title": "Two Killers, Tools Hidden in Meat",
  "description": "In June 2015, Richard Matt and David Sweat cut their way out of Clinton Correctional Facility in Dannemora, New York using tools smuggled in hamburger meat.",
  "tags": [
   "dannemora escape",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Two convicted killers escaped from a New York prison",
+   "say": "In 2015, two killers broke out of a New York prison using tools hidden in hamburger meat,",
    "bg": "cell",
    "props": [
     {
@@ -46,63 +46,7 @@
    "animation": "Open on a package of frozen hamburger meat, then a quick cut to an empty prison bed and a dark wooded road."
   },
   {
-   "say": "using tools smuggled inside hamburger meat.",
-   "bg": "desk",
-   "props": [
-    {
-     "kind": "hacksaw",
-     "x": 0.5,
-     "y": 0.48,
-     "scale": 0.9,
-     "at": 0.0,
-     "bob": 0,
-     "path": [
-      [
-       0,
-       0.5,
-       0.48
-      ],
-      [
-       0.4,
-       0.5,
-       0.48
-      ],
-      [
-       0.8,
-       0.5,
-       0.3
-      ]
-     ]
-    },
-    {
-     "kind": "meat",
-     "x": 0.5,
-     "y": 0.5,
-     "scale": 1.4,
-     "at": 0.0,
-     "bob": 0,
-     "layer": "front",
-     "wobble": 3
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.4,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.0,
-     0.5,
-     0.45
-    ]
-   ],
-   "animation": "Open on a package of frozen hamburger meat, then a quick cut to an empty prison bed and a dark wooded road."
-  },
-  {
-   "say": "But the moment they got outside, their plan fell apart.",
+   "say": "and then their getaway driver never showed up.",
    "bg": "woods_night",
    "props": [
     {
@@ -153,7 +97,7 @@
    "animation": "Open on a package of frozen hamburger meat, then a quick cut to an empty prison bed and a dark wooded road."
   },
   {
-   "say": "A prison employee had grown close to the inmates and agreed to help them.",
+   "say": "A prison worker had grown close to them and agreed to help.",
    "bg": "cell_block",
    "chars": [
     {
@@ -192,7 +136,7 @@
    "animation": "Show a sealed food package moving through a prison kitchen, then a restrained glimpse of hidden metal tools. Avoid procedural detail."
   },
   {
-   "say": "Hacksaw blades and drill bits were hidden inside frozen meat and passed into the prison.",
+   "say": "Hacksaw blades and drill bits were hidden in frozen meat and passed inside.",
    "bg": "desk",
    "props": [
     {
@@ -245,7 +189,7 @@
    "animation": "Show a sealed food package moving through a prison kitchen, then a restrained glimpse of hidden metal tools. Avoid procedural detail."
   },
   {
-   "say": "At night, the men cut through the backs of their cells and moved through utility spaces until they reached the outside.",
+   "say": "At night, the men cut through the backs of their cells and squeezed through the prison’s pipes and tunnels to the outside.",
    "bg": "earth",
    "bore": {
     "x0": 0.2,
@@ -295,56 +239,7 @@
    "animation": "Use a simplified cutaway diagram of the escape route, an empty cell, and a guard briefly passing a bed stuffed with clothes."
   },
   {
-   "say": "They stuffed their beds with clothing to make it look as though they were still asleep.",
-   "bg": "cell",
-   "props": [
-    {
-     "kind": "dummy_head",
-     "x": 0.16,
-     "y": 0.66,
-     "scale": 0.5,
-     "at": 0.0,
-     "bob": 0
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "guard",
-     "x": 0.6,
-     "mood": "neutral",
-     "facing": "left",
-     "path": [
-      [
-       0,
-       1.2
-      ],
-      [
-       0.5,
-       0.6
-      ],
-      [
-       0.65,
-       0.6
-      ],
-      [
-       1,
-       -0.2
-      ]
-     ],
-     "react": [
-      [
-       0.45,
-       "sly",
-       "closed",
-       "down"
-      ]
-     ]
-    }
-   ],
-   "animation": "Use a simplified cutaway diagram of the escape route, an empty cell, and a guard briefly passing a bed stuffed with clothes."
-  },
-  {
-   "say": "But the employee who\u2019d promised to collect them never arrived.",
+   "say": "But the worker who promised to drive them never came.",
    "bg": "woods_night",
    "props": [
     {
@@ -383,7 +278,7 @@
    "animation": "Show an empty roadside pickup spot and the prisoners looking down the road, then a calendar advancing three weeks and distant police lights. Avoid graphic violence."
   },
   {
-   "say": "Suddenly, they were on foot in the woods, with no getaway car.",
+   "say": "Now they were on foot in the woods, with no car.",
    "bg": "woods_night",
    "stamp": "NO CAR",
    "stamp_at": 0.6,
@@ -430,7 +325,7 @@
    "animation": "Show an empty roadside pickup spot and the prisoners looking down the road, then a calendar advancing three weeks and distant police lights. Avoid graphic violence."
   },
   {
-   "say": "After three weeks, police shot and killed one escapee.",
+   "say": "After three weeks, police shot and killed one of them.",
    "bg": "woods_night",
    "props": [
     {
@@ -476,7 +371,7 @@
    "animation": "Show an empty roadside pickup spot and the prisoners looking down the road, then a calendar advancing three weeks and distant police lights. Avoid graphic violence."
   },
   {
-   "say": "Two days later, officers shot and captured the other.",
+   "say": "Two days later, they shot and caught the other.",
    "bg": "woods_night",
    "props": [
     {
@@ -508,5 +403,9 @@
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "TOOLS HIDDEN IN MEAT?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

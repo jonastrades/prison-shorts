@@ -1,6 +1,6 @@
 {
  "id": "016_baker_street_robbery",
- "title": "A Man Heard a Bank Robbery Live on His Radio",
+ "title": "He Heard a Bank Robbery on His Radio",
  "description": "In September 1971, a gang tunneled into Lloyds Bank on Baker Street, London. An amateur radio operator overheard their walkie-talkies, but police couldn't find which bank.",
  "tags": [
   "baker street robbery",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "A man sitting at home accidentally heard robbers talking inside a bank vault.",
+   "say": "In 1971, a man at home heard a bank robbery happening live on his radio, and police still couldn’t stop it.",
    "bg": "desk",
    "props": [
     {
@@ -79,62 +79,7 @@
    "animation": "Open on a radio dial picking up crackling voices. Cut to a maze of bank locations lighting up across London."
   },
   {
-   "say": "He called the police.",
-   "bg": "desk",
-   "props": [
-    {
-     "kind": "phone",
-     "x": 0.62,
-     "y": 0.6,
-     "scale": 0.5,
-     "at": 0.0,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "civilian",
-     "x": 0.35,
-     "hair": "short",
-     "hair_color": [
-      70,
-      50,
-      35
-     ],
-     "skin": 0,
-     "mood": "worried",
-     "pose": "hold",
-     "mouth": "open"
-    }
-   ],
-   "animation": "Open on a radio dial picking up crackling voices. Cut to a maze of bank locations lighting up across London."
-  },
-  {
-   "say": "But they still couldn\u2019t find the right bank.",
-   "bg": "office",
-   "props": [
-    {
-     "kind": "citymap",
-     "x": 0.5,
-     "y": 0.42,
-     "scale": 1.4,
-     "at": 0.0,
-     "bob": 0
-    },
-    {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.42,
-     "scale": 0.4,
-     "at": 0.5,
-     "bob": 0
-    }
-   ],
-   "animation": "Open on a radio dial picking up crackling voices. Cut to a maze of bank locations lighting up across London."
-  },
-  {
-   "say": "In 1971, a gang rented a shop in London, two doors from a bank.",
+   "say": "A gang had rented a shop in London, two doors from a bank.",
    "bg": "shops_cut",
    "stamp": "1971",
    "stamp_at": 0.05,
@@ -165,7 +110,7 @@
    "animation": "Show a row of three storefronts, then an animated underground cross-section tracing the tunnel from shop to bank."
   },
   {
-   "say": "From that shop, they dug a tunnel beneath the neighboring restaurant and into the bank\u2019s vault.",
+   "say": "They dug a tunnel under the restaurant next door, and into the vault.",
    "bg": "shops_cut",
    "bore": {
     "x0": 0.17,
@@ -202,7 +147,7 @@
    "animation": "Show a row of three storefronts, then an animated underground cross-section tracing the tunnel from shop to bank."
   },
   {
-   "say": "A lookout on a nearby roof communicated with the thieves over a walkie-talkie.",
+   "say": "A lookout on a roof talked to them by walkie-talkie.",
    "bg": "roof",
    "props": [
     {
@@ -227,7 +172,7 @@
    "animation": "Show the rooftop lookout, radio waves spreading, the listener leaning toward his radio in surprise, and a police telephone ringing."
   },
   {
-   "say": "Somehow, a man listening to his home radio picked up their conversation.",
+   "say": "And somehow, a man’s home radio picked up their conversation.",
    "bg": "desk",
    "props": [
     {
@@ -260,7 +205,7 @@
    "animation": "Show the rooftop lookout, radio waves spreading, the listener leaning toward his radio in surprise, and a police telephone ringing."
   },
   {
-   "say": "He alerted police immediately.",
+   "say": "He called the police right away.",
    "bg": "office",
    "props": [
     {
@@ -291,7 +236,7 @@
    "animation": "Show the rooftop lookout, radio waves spreading, the listener leaning toward his radio in surprise, and a police telephone ringing."
   },
   {
-   "say": "Officers raced around London checking hundreds of banks.",
+   "say": "Officers raced around London, checking hundreds of banks.",
    "bg": "office",
    "props": [
     {
@@ -360,7 +305,7 @@
    "animation": "Show an urgent map search with bank pins, police cars moving between locations, then the tunnel emptying. End on the little home radio."
   },
   {
-   "say": "But they couldn\u2019t locate the robbery in time.",
+   "say": "But they couldn’t find the right one in time.",
    "bg": "vault",
    "props": [
     {
@@ -400,7 +345,7 @@
    "animation": "Show an urgent map search with bank pins, police cars moving between locations, then the tunnel emptying. End on the little home radio."
   },
   {
-   "say": "The gang escaped with the loot, though four members were arrested weeks later.",
+   "say": "The gang got away with the loot, though four were arrested weeks later.",
    "bg": "street_night",
    "props": [
     {
@@ -430,54 +375,12 @@
    "stamp": "4 ARRESTED",
    "stamp_at": 0.7,
    "animation": "Show an urgent map search with bank pins, police cars moving between locations, then the tunnel emptying. End on the little home radio."
-  },
-  {
-   "say": "The most remarkable part?",
-   "bg": "desk",
-   "props": [
-    {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.4,
-     "scale": 0.5,
-     "at": 0.0,
-     "bob": 0
-    }
-   ],
-   "animation": "Show an urgent map search with bank pins, police cars moving between locations, then the tunnel emptying. End on the little home radio."
-  },
-  {
-   "say": "Someone had overheard the crime while it was happening.",
-   "bg": "desk",
-   "props": [
-    {
-     "kind": "radio",
-     "x": 0.5,
-     "y": 0.5,
-     "scale": 1.1,
-     "at": 0.0,
-     "bob": 0,
-     "layer": "front",
-     "rattle": true
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.4,
-     0.5,
-     0.5
-    ]
-   ],
-   "animation": "Show an urgent map search with bank pins, police cars moving between locations, then the tunnel emptying. End on the little home radio."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "HEARD A ROBBERY ON THE RADIO?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

@@ -1,0 +1,622 @@
+{
+ "id": "008_gardner_museum_heist",
+ "title": "Two Fake Cops Stole $500 Million of Art. It's Still Missing.",
+ "description": "In March 1990, two men dressed as police tricked their way into Boston's Isabella Stewart Gardner Museum. The 13 artworks are still missing.",
+ "tags": [
+  "gardner museum heist",
+  "art heist",
+  "boston",
+  "unsolved",
+  "true story"
+ ],
+ "sources": [
+  "FBI: Isabella Stewart Gardner Museum Theft",
+  "Isabella Stewart Gardner Museum: The Theft"
+ ],
+ "scenes": [
+  {
+   "say": "Two police officers knocked on a museum door in the middle of the night.",
+   "bg": "museum_door",
+   "props": [
+    {
+     "kind": "cctv",
+     "x": 0.2,
+     "y": 0.3,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "beam": 0.5,
+     "rot_keys": [
+      [
+       0,
+       -30
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.36,
+     "mood": "sly",
+     "scale": 1.05,
+     "facing": "right",
+     "pose": "point",
+     "alert": [
+      [
+       0.45,
+       0.65
+      ]
+     ]
+    },
+    {
+     "outfit": "police",
+     "x": 0.18,
+     "mood": "sly",
+     "scale": 1.05,
+     "facing": "right"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.6,
+     0.4,
+     0.55
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "animation": "Open on a museum security monitor showing two uniformed figures at the door, then empty frames on the wall."
+  },
+  {
+   "say": "By morning, thirteen masterpieces were gone.",
+   "bg": "museum_empty",
+   "props": [
+    {
+     "kind": "painting2",
+     "x": 0.186,
+     "y": 0.242,
+     "scale": 0.46,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.186,
+       0.242
+      ],
+      [
+       0.1,
+       0.186,
+       0.242
+      ],
+      [
+       0.25,
+       0.186,
+       1.3
+      ]
+     ]
+    },
+    {
+     "kind": "painting",
+     "x": 0.5,
+     "y": 0.186,
+     "scale": 0.46,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.5,
+       0.186
+      ],
+      [
+       0.25,
+       0.5,
+       0.186
+      ],
+      [
+       0.4,
+       0.5,
+       1.3
+      ]
+     ]
+    },
+    {
+     "kind": "painting2",
+     "x": 0.814,
+     "y": 0.242,
+     "scale": 0.46,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.814,
+       0.242
+      ],
+      [
+       0.4,
+       0.814,
+       0.242
+      ],
+      [
+       0.55,
+       0.814,
+       1.3
+      ]
+     ]
+    }
+   ],
+   "stamp": "13 GONE",
+   "stamp_at": 0.65,
+   "animation": "Open on a museum security monitor showing two uniformed figures at the door, then empty frames on the wall."
+  },
+  {
+   "say": "The officers weren\u2019t officers at all.",
+   "bg": "museum_door",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.35,
+     "mood": "sly",
+     "scale": 1.05,
+     "facing": "right",
+     "silhouette": true
+    },
+    {
+     "outfit": "police",
+     "x": 0.65,
+     "mood": "sly",
+     "scale": 1.05,
+     "facing": "left",
+     "silhouette": true
+    }
+   ],
+   "stamp": "FAKE COPS",
+   "stamp_at": 0.45,
+   "animation": "Open on a museum security monitor showing two uniformed figures at the door, then empty frames on the wall."
+  },
+  {
+   "say": "It was 1990, just after one in the morning, at a Boston museum.",
+   "bg": "museum_door",
+   "props": [
+    {
+     "kind": "time",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.8,
+     "at": 0.15,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "1:24 AM"
+      ]
+     ]
+    }
+   ],
+   "stamp": "1990",
+   "stamp_at": 0.0,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.15,
+     0.5,
+     0.45
+    ]
+   ],
+   "animation": "Open on a museum security monitor showing two uniformed figures at the door, then empty frames on the wall."
+  },
+  {
+   "say": "The men claimed they were responding to a call.",
+   "bg": "museum_door",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "sly",
+     "scale": 1.05,
+     "facing": "right",
+     "pose": "point",
+     "mouth": "open"
+    },
+    {
+     "outfit": "police",
+     "x": 0.12,
+     "mood": "sly",
+     "scale": 1.05,
+     "facing": "right",
+     "pose": "hips"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.3,
+     0.55,
+     0.55
+    ]
+   ],
+   "animation": "Show the guard watching the intercom, hesitating, then opening the door. Frame the uniforms without implying they are real police."
+  },
+  {
+   "say": "A young security guard let them inside, even though doing so broke the rules.",
+   "bg": "security_room",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "down",
+     "facing": "right",
+     "react": [
+      [
+       0,
+       "worried",
+       "open",
+       "down"
+      ],
+      [
+       0.35,
+       "neutral",
+       "open",
+       "point"
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.18,
+     "scale": 0.35,
+     "at": 0.05,
+     "bob": 0
+    }
+   ],
+   "stamp": "AGAINST THE RULES",
+   "stamp_at": 0.7,
+   "animation": "Show the guard watching the intercom, hesitating, then opening the door. Frame the uniforms without implying they are real police."
+  },
+  {
+   "say": "The men handcuffed both guards and left them tied up in the basement.",
+   "bg": "corridor",
+   "props": [
+    {
+     "kind": "handcuffs",
+     "x": 0.5,
+     "y": 0.22,
+     "scale": 0.8,
+     "at": 0.2,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.45,
+     "mood": "worried",
+     "pose": "down",
+     "facing": "left",
+     "path": [
+      [
+       0,
+       0.55
+      ],
+      [
+       1,
+       0.0
+      ]
+     ]
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7,
+     "mood": "worried",
+     "pose": "down",
+     "facing": "left",
+     "path": [
+      [
+       0,
+       0.8
+      ],
+      [
+       1,
+       0.3
+      ]
+     ]
+    },
+    {
+     "outfit": "police",
+     "x": 1.0,
+     "mood": "sly",
+     "scale": 1.05,
+     "facing": "left",
+     "path": [
+      [
+       0,
+       1.1
+      ],
+      [
+       1,
+       0.62
+      ]
+     ]
+    }
+   ],
+   "animation": "Show guards being led away without violence. Cut to a clock accelerating as gloved hands remove canvases from frames."
+  },
+  {
+   "say": "Then they spent more than an hour moving through the galleries, cutting paintings out of their frames.",
+   "bg": "museum_empty",
+   "props": [
+    {
+     "kind": "painting2",
+     "x": 0.186,
+     "y": 0.242,
+     "scale": 0.46,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.186,
+       0.242
+      ],
+      [
+       0.25,
+       0.186,
+       0.242
+      ],
+      [
+       0.4,
+       0.186,
+       1.3
+      ]
+     ]
+    },
+    {
+     "kind": "painting",
+     "x": 0.5,
+     "y": 0.186,
+     "scale": 0.46,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.5,
+       0.186
+      ],
+      [
+       0.5,
+       0.5,
+       0.186
+      ],
+      [
+       0.65,
+       0.5,
+       1.3
+      ]
+     ]
+    },
+    {
+     "kind": "painting2",
+     "x": 0.814,
+     "y": 0.242,
+     "scale": 0.46,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.814,
+       0.242
+      ],
+      [
+       0.75,
+       0.814,
+       0.242
+      ],
+      [
+       0.9,
+       0.814,
+       1.3
+      ]
+     ]
+    },
+    {
+     "kind": "time",
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 0.55,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "1:24"
+      ],
+      [
+       0.25,
+       "1:50"
+      ],
+      [
+       0.5,
+       "2:15"
+      ],
+      [
+       0.75,
+       "2:45"
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.2,
+     "mood": "sly",
+     "scale": 1.05,
+     "pose": "hold",
+     "path": [
+      [
+       0,
+       0.2
+      ],
+      [
+       0.3,
+       0.2
+      ],
+      [
+       0.55,
+       0.45
+      ],
+      [
+       0.8,
+       0.6
+      ]
+     ]
+    },
+    {
+     "outfit": "police",
+     "x": 0.85,
+     "mood": "sly",
+     "scale": 1.05,
+     "pose": "hold",
+     "facing": "left"
+    }
+   ],
+   "animation": "Show guards being led away without violence. Cut to a clock accelerating as gloved hands remove canvases from frames."
+  },
+  {
+   "say": "They carried away thirteen works of art.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "car",
+     "x": 0.6,
+     "y": 0.74,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.6,
+       0.74
+      ],
+      [
+       0.55,
+       0.6,
+       0.74
+      ],
+      [
+       1,
+       1.5,
+       0.74
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.25,
+     "mood": "sly",
+     "scale": 1.05,
+     "silhouette": true,
+     "pose": "hold",
+     "path": [
+      [
+       0,
+       0.1
+      ],
+      [
+       0.5,
+       0.45
+      ]
+     ]
+    }
+   ],
+   "stamp": "13 STOLEN",
+   "stamp_at": 0.6,
+   "animation": "Show a getaway silhouette, then slow pan across the empty museum frames. End on one empty frame held for a beat."
+  },
+  {
+   "say": "Decades later, none had been recovered, and the empty frames still hung on the museum walls.",
+   "bg": "museum_empty",
+   "cam": [
+    [
+     0,
+     1.6,
+     0.18,
+     0.25
+    ],
+    [
+     0.5,
+     1.6,
+     0.5,
+     0.2
+    ],
+    [
+     1,
+     1.6,
+     0.82,
+     0.25
+    ]
+   ],
+   "animation": "Show a getaway silhouette, then slow pan across the empty museum frames. End on one empty frame held for a beat."
+  },
+  {
+   "say": "The most haunting part of the robbery is what the thieves left behind: spaces where irreplaceable art should be.",
+   "bg": "museum_empty",
+   "props": [
+    {
+     "kind": "frame",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 1.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.42
+    ]
+   ],
+   "animation": "Show a getaway silhouette, then slow pan across the empty museum frames. End on one empty frame held for a beat."
+  }
+ ],
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
+}

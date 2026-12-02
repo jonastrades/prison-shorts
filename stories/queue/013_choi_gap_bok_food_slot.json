@@ -1,6 +1,6 @@
 {
  "id": "013_choi_gap_bok_food_slot",
- "title": "He Escaped a Jail Cell Through the Food Slot",
+ "title": "He Escaped Through the Food Slot",
  "description": "In September 2012, Choi Gap-bok greased himself with skin ointment and slipped out of a South Korean police cell through a tiny food slot.",
  "tags": [
   "choi gap bok",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "A prisoner escaped from a police cell through a gap barely tall enough for a dinner tray.",
+   "say": "In 2012, a prisoner in South Korea escaped his cell through the food slot.",
    "bg": "cell",
    "props": [
     {
@@ -110,29 +110,7 @@
    "animation": "Open on a tiny food slot with a ruler indicating 15 cm, then cut to an empty cell."
   },
   {
-   "say": "In 2012, a man named Choi was being held in a South Korean police station while awaiting trial.",
-   "bg": "cell",
-   "chars": [
-    {
-     "outfit": "prisoner",
-     "x": 0.55,
-     "hair": "short",
-     "hair_color": [
-      25,
-      22,
-      20
-     ],
-     "skin": 0,
-     "mood": "sly",
-     "pose": "hips"
-    }
-   ],
-   "stamp": "2012",
-   "stamp_at": 0.05,
-   "animation": "Show the station, Choi in his cell, and a close-up of the food slot as a meal tray passes through."
-  },
-  {
-   "say": "His cell door had a narrow slot for meals.",
+   "say": "It was made for meal trays. Nobody thought a person could fit.",
    "bg": "cell",
    "props": [
     {
@@ -173,41 +151,7 @@
    "animation": "Show the station, Choi in his cell, and a close-up of the food slot as a meal tray passes through."
   },
   {
-   "say": "Most people would never consider it a way out.",
-   "bg": "corridor",
-   "props": [
-    {
-     "kind": "door_slot",
-     "x": 0.5,
-     "y": 0.5,
-     "scale": 1.9,
-     "at": 0.0,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.15,
-     "scale": 0.4,
-     "at": 0.2,
-     "bob": 0
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "police",
-     "x": 0.15,
-     "mood": "happy",
-     "pose": "hips",
-     "facing": "right",
-     "scale": 1.0
-    }
-   ],
-   "animation": "Show the station, Choi in his cell, and a close-up of the food slot as a meal tray passes through."
-  },
-  {
-   "say": "But Choi practiced yoga and was unusually flexible.",
+   "say": "But Choi did yoga, and he was unusually flexible.",
    "bg": "cell",
    "chars": [
     {
@@ -254,7 +198,7 @@
    "animation": "Show an exaggerated yet clear silhouette animation depicting flexibility, then focus on officers dozing and the surprising moment Choi emerges. Avoid anatomical gore."
   },
   {
-   "say": "He covered his body with skin ointment and,",
+   "say": "He covered his body in skin ointment,",
    "bg": "cell",
    "props": [
     {
@@ -286,7 +230,7 @@
    "animation": "Show an exaggerated yet clear silhouette animation depicting flexibility, then focus on officers dozing and the surprising moment Choi emerges. Avoid anatomical gore."
   },
   {
-   "say": "while officers were dozing,",
+   "say": "waited until the officers dozed off,",
    "bg": "office",
    "props": [
     {
@@ -326,7 +270,7 @@
    "animation": "Show an exaggerated yet clear silhouette animation depicting flexibility, then focus on officers dozing and the surprising moment Choi emerges. Avoid anatomical gore."
   },
   {
-   "say": "slowly squeezed headfirst through the opening.",
+   "say": "and slowly squeezed through, head first.",
    "bg": "cell",
    "props": [
     {
@@ -376,7 +320,7 @@
    "animation": "Show an exaggerated yet clear silhouette animation depicting flexibility, then focus on officers dozing and the surprising moment Choi emerges. Avoid anatomical gore."
   },
   {
-   "say": "He stood up on the other side and simply walked out of the station.",
+   "say": "Then he stood up and simply walked out of the station.",
    "bg": "corridor",
    "chars": [
     {
@@ -409,7 +353,7 @@
    "animation": "Show the empty cell, a bewildered officer, a calendar flipping six days, and the tiny slot again as the last image."
   },
   {
-   "say": "It took police six days to track him down and lock him up again.",
+   "say": "It took police six days to find him.",
    "bg": "office",
    "props": [
     {
@@ -459,38 +403,12 @@
    "stamp": "CAUGHT",
    "stamp_at": 0.85,
    "animation": "Show the empty cell, a bewildered officer, a calendar flipping six days, and the tiny slot again as the last image."
-  },
-  {
-   "say": "A door built to keep him inside had one very unexpected weakness.",
-   "bg": "corridor",
-   "props": [
-    {
-     "kind": "door_slot",
-     "x": 0.5,
-     "y": 0.5,
-     "scale": 1.9,
-     "at": 0.0,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.7,
-     0.5,
-     0.57125
-    ]
-   ],
-   "animation": "Show the empty cell, a bewildered officer, a calendar flipping six days, and the tiny slot again as the last image."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "THROUGH THE FOOD SLOT?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

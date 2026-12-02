@@ -1,0 +1,483 @@
+{
+ "id": "016_baker_street_robbery",
+ "title": "A Man Heard a Bank Robbery Live on His Radio",
+ "description": "In September 1971, a gang tunneled into Lloyds Bank on Baker Street, London. An amateur radio operator overheard their walkie-talkies, but police couldn't find which bank.",
+ "tags": [
+  "baker street robbery",
+  "london",
+  "bank heist",
+  "true story"
+ ],
+ "sources": [
+  "The Guardian archive",
+  "Metropolitan Police history"
+ ],
+ "scenes": [
+  {
+   "say": "A man sitting at home accidentally heard robbers talking inside a bank vault.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "radio",
+     "x": 0.66,
+     "y": 0.55,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "rattle": true
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.25,
+     "hair": "short",
+     "hair_color": [
+      70,
+      50,
+      35
+     ],
+     "skin": 0,
+     "mood": "neutral",
+     "react": [
+      [
+       0.4,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ],
+     "alert": [
+      [
+       0.4,
+       0.7
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.6,
+     0.66,
+     0.55
+    ],
+    [
+     0.35,
+     1.6,
+     0.66,
+     0.55
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ],
+   "animation": "Open on a radio dial picking up crackling voices. Cut to a maze of bank locations lighting up across London."
+  },
+  {
+   "say": "He called the police.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "phone",
+     "x": 0.62,
+     "y": 0.6,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.35,
+     "hair": "short",
+     "hair_color": [
+      70,
+      50,
+      35
+     ],
+     "skin": 0,
+     "mood": "worried",
+     "pose": "hold",
+     "mouth": "open"
+    }
+   ],
+   "animation": "Open on a radio dial picking up crackling voices. Cut to a maze of bank locations lighting up across London."
+  },
+  {
+   "say": "But they still couldn\u2019t find the right bank.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "citymap",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 0.4,
+     "at": 0.5,
+     "bob": 0
+    }
+   ],
+   "animation": "Open on a radio dial picking up crackling voices. Cut to a maze of bank locations lighting up across London."
+  },
+  {
+   "say": "In 1971, a gang rented a shop in London, two doors from a bank.",
+   "bg": "shops_cut",
+   "stamp": "1971",
+   "stamp_at": 0.05,
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.16,
+     "y": 0.41,
+     "scale": 0.38,
+     "mood": "sly",
+     "show_at": 0.3
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.1,
+     0.5,
+     0.3
+    ],
+    [
+     1,
+     1.1,
+     0.5,
+     0.33
+    ]
+   ],
+   "animation": "Show a row of three storefronts, then an animated underground cross-section tracing the tunnel from shop to bank."
+  },
+  {
+   "say": "From that shop, they dug a tunnel beneath the neighboring restaurant and into the bank\u2019s vault.",
+   "bg": "shops_cut",
+   "bore": {
+    "x0": 0.17,
+    "y": 0.6,
+    "x1": 0.73,
+    "h": 0.03,
+    "until": 0.9
+   },
+   "front": [
+    [
+     0.15,
+     0.41,
+     0.19,
+     0.615,
+     [
+      20,
+      16,
+      14
+     ],
+     1
+    ]
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.2,
+     "y": 0.625,
+     "scale": 0.22,
+     "silhouette": true,
+     "dig": true,
+     "follow_bore": true
+    }
+   ],
+   "animation": "Show a row of three storefronts, then an animated underground cross-section tracing the tunnel from shop to bank."
+  },
+  {
+   "say": "A lookout on a nearby roof communicated with the thieves over a walkie-talkie.",
+   "bg": "roof",
+   "props": [
+    {
+     "kind": "walkie",
+     "x": 0.68,
+     "y": 0.48,
+     "scale": 0.6,
+     "at": 0.2,
+     "bob": 0,
+     "layer": "front",
+     "wobble": 8
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.4,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ],
+   "animation": "Show the rooftop lookout, radio waves spreading, the listener leaning toward his radio in surprise, and a police telephone ringing."
+  },
+  {
+   "say": "Somehow, a man listening to his home radio picked up their conversation.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "radio",
+     "x": 0.66,
+     "y": 0.55,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "rattle": true
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.25,
+     "hair": "short",
+     "hair_color": [
+      70,
+      50,
+      35
+     ],
+     "skin": 0,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "cover"
+    }
+   ],
+   "animation": "Show the rooftop lookout, radio waves spreading, the listener leaning toward his radio in surprise, and a police telephone ringing."
+  },
+  {
+   "say": "He alerted police immediately.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "phone",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "rattle": true
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.25,
+     "mood": "shock",
+     "eyes": "wide",
+     "alert": [
+      [
+       0.2,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "animation": "Show the rooftop lookout, radio waves spreading, the listener leaning toward his radio in surprise, and a police telephone ringing."
+  },
+  {
+   "say": "Officers raced around London checking hundreds of banks.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "citymap",
+     "x": 0.5,
+     "y": 0.42,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "police_car",
+     "x": 0.2,
+     "y": 0.3,
+     "scale": 0.22,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.2,
+       0.3
+      ],
+      [
+       0.5,
+       0.75,
+       0.38
+      ],
+      [
+       1,
+       0.3,
+       0.58
+      ]
+     ]
+    },
+    {
+     "kind": "police_car",
+     "x": 0.8,
+     "y": 0.55,
+     "scale": 0.22,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "path": [
+      [
+       0,
+       0.8,
+       0.55
+      ],
+      [
+       0.5,
+       0.35,
+       0.45
+      ],
+      [
+       1,
+       0.7,
+       0.25
+      ]
+     ]
+    }
+   ],
+   "stamp": "HUNDREDS OF BANKS",
+   "stamp_at": 0.6,
+   "animation": "Show an urgent map search with bank pins, police cars moving between locations, then the tunnel emptying. End on the little home radio."
+  },
+  {
+   "say": "But they couldn\u2019t locate the robbery in time.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "time",
+     "x": 0.82,
+     "y": 0.55,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "..."
+      ]
+     ],
+     "wobble": 6
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.3,
+     "mood": "happy",
+     "pose": "hold",
+     "path": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1,
+       -0.3
+      ]
+     ]
+    }
+   ],
+   "animation": "Show an urgent map search with bank pins, police cars moving between locations, then the tunnel emptying. End on the little home radio."
+  },
+  {
+   "say": "The gang escaped with the loot, though four members were arrested weeks later.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "moneybag",
+     "x": 0.62,
+     "y": 0.62,
+     "scale": 0.45,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.3,
+     "mood": "happy",
+     "pose": "hold"
+    },
+    {
+     "outfit": "police",
+     "x": 0.85,
+     "mood": "angry",
+     "facing": "left",
+     "show_at": 0.55
+    }
+   ],
+   "stamp": "4 ARRESTED",
+   "stamp_at": 0.7,
+   "animation": "Show an urgent map search with bank pins, police cars moving between locations, then the tunnel emptying. End on the little home radio."
+  },
+  {
+   "say": "The most remarkable part?",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "animation": "Show an urgent map search with bank pins, police cars moving between locations, then the tunnel emptying. End on the little home radio."
+  },
+  {
+   "say": "Someone had overheard the crime while it was happening.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "radio",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 1.1,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front",
+     "rattle": true
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.4,
+     0.5,
+     0.5
+    ]
+   ],
+   "animation": "Show an urgent map search with bank pins, police cars moving between locations, then the tunnel emptying. End on the little home radio."
+  }
+ ],
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
+}

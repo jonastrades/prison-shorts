@@ -1,7 +1,7 @@
 {
  "id": "025_louvre_jewels_2025",
- "title": "They Robbed the Louvre in 7 Minutes",
- "description": "On 19 October 2025, thieves used a truck-mounted lift to reach a window of the Louvre's Apollo Gallery and stole French crown jewels worth an estimated \u20ac88 million.",
+ "title": "They Robbed the Louvre, Dropped the Crown",
+ "description": "On 19 October 2025, thieves used a truck-mounted lift to reach a window of the Louvre's Apollo Gallery and stole French crown jewels worth an estimated €88 million.",
  "tags": [
   "louvre heist",
   "paris",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Thieves stole priceless French jewels from the Louvre in minutes.",
+   "say": "In 2025, thieves robbed the Louvre in minutes, and dropped an empress’s crown on their way out.",
    "bg": "museum_ext_day",
    "props": [
     {
@@ -45,43 +45,7 @@
    "animation": "Open on an ornate crown lying on a sidewalk, then cut to the Louvre exterior."
   },
   {
-   "say": "But during their getaway, they dropped something you\u2019d think would be impossible to lose: an empress\u2019s crown.",
-   "bg": "museum_ext_day",
-   "props": [
-    {
-     "kind": "crown",
-     "x": 0.5,
-     "y": 0.78,
-     "scale": 0.6,
-     "at": 0.55,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     0.5,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.8,
-     0.5,
-     0.75
-    ]
-   ],
-   "animation": "Open on an ornate crown lying on a sidewalk, then cut to the Louvre exterior."
-  },
-  {
-   "say": "In 2025, just after the Paris museum opened, a truck with a furniture lift pulled up outside.",
+   "say": "Just after the museum opened, a truck with a furniture lift pulled up outside.",
    "bg": "museum_ext_day",
    "props": [
     {
@@ -110,7 +74,7 @@
    "animation": "Show a museum exterior and a furniture lift rising toward a window, framed as a broad news-style reconstruction rather than detailed tactics."
   },
   {
-   "say": "Two men rode the lift toward an upper window.",
+   "say": "Two men rode the lift up to a window.",
    "bg": "museum_ext_day",
    "props": [
     {
@@ -179,7 +143,7 @@
    "animation": "Show a museum exterior and a furniture lift rising toward a window, framed as a broad news-style reconstruction rather than detailed tactics."
   },
   {
-   "say": "They broke through the glass and headed straight for a display of French crown jewels.",
+   "say": "They broke the glass and went straight for France’s crown jewels.",
    "bg": "museum_empty",
    "props": [
     {
@@ -224,7 +188,7 @@
    "animation": "Show a wide interior, shattered display, jewel silhouettes, and scooters pulling away."
   },
   {
-   "say": "They escaped with necklaces, earrings, and a tiara valued at about eighty-eight million euros,",
+   "say": "They took necklaces, earrings, and a tiara worth about eighty-eight million euros,",
    "bg": "museum_empty",
    "props": [
     {
@@ -296,12 +260,12 @@
      "pose": "hold"
     }
    ],
-   "stamp": "\u20ac88 MILLION",
+   "stamp": "€88 MILLION",
    "stamp_at": 0.7,
    "animation": "Show a wide interior, shattered display, jewel silhouettes, and scooters pulling away."
   },
   {
-   "say": "then sped away on scooters.",
+   "say": "and sped off on scooters.",
    "bg": "street_night",
    "props": [
     {
@@ -348,7 +312,7 @@
    "animation": "Show a wide interior, shattered display, jewel silhouettes, and scooters pulling away."
   },
   {
-   "say": "But in the rush, they dropped an empress\u2019s crown outside.",
+   "say": "But in the rush, they dropped the empress’s crown outside.",
    "bg": "museum_ext_day",
    "props": [
     {
@@ -400,7 +364,7 @@
    "animation": "Return to the crown on the pavement as museum guards arrive and look down in disbelief."
   },
   {
-   "say": "The extraordinary theft lasted only minutes,",
+   "say": "The whole theft took only minutes.",
    "bg": "museum_ext_day",
    "props": [
     {
@@ -423,74 +387,12 @@
     }
    ],
    "animation": "Return to the crown on the pavement as museum guards arrive and look down in disbelief."
-  },
-  {
-   "say": "and the crown left on the ground became one of its most unforgettable images.",
-   "bg": "museum_ext_day",
-   "props": [
-    {
-     "kind": "crown",
-     "x": 0.5,
-     "y": 0.78,
-     "scale": 0.6,
-     "at": 0.0,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "guard",
-     "x": 0.25,
-     "mood": "shock",
-     "eyes": "wide",
-     "facing": "right",
-     "path": [
-      [
-       0,
-       -0.2
-      ],
-      [
-       0.4,
-       0.25
-      ]
-     ]
-    },
-    {
-     "outfit": "guard",
-     "x": 0.78,
-     "mood": "shock",
-     "eyes": "wide",
-     "facing": "left",
-     "path": [
-      [
-       0,
-       1.2
-      ],
-      [
-       0.45,
-       0.76
-      ]
-     ]
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.3,
-     0.5,
-     0.65
-    ]
-   ],
-   "animation": "Return to the crown on the pavement as museum guards arrive and look down in disbelief."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "THEY DROPPED THE CROWN?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

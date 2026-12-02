@@ -1,6 +1,6 @@
 {
  "id": "018_db_cooper_1971",
- "title": "He Hijacked a Plane, Jumped Out With $200,000, and Vanished",
+ "title": "He Jumped Out of a Plane With $200,000",
  "description": "On 24 November 1971, a man known as D.B. Cooper hijacked a Northwest Orient flight, collected $200,000 ransom and parachuted into the night. He was never identified.",
  "tags": [
   "db cooper",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "A man boarded a passenger plane carrying a briefcase.",
+   "say": "In 1971, a man hijacked a plane, jumped out with two hundred thousand dollars, and was never seen again.",
    "bg": "airport_night",
    "props": [
     {
@@ -67,87 +67,7 @@
    "animation": "Open on a silhouette falling away from the rear of a plane at night, then cut to a calm passenger entering the cabin."
   },
   {
-   "say": "Hours later, he jumped from that same plane into the darkness with two hundred thousand dollars.",
-   "bg": "sky_night",
-   "props": [
-    {
-     "kind": "plane_stairs",
-     "x": 0.55,
-     "y": 0.3,
-     "scale": 1.4,
-     "at": 0.0,
-     "bob": 0,
-     "path": [
-      [
-       0,
-       0.9,
-       0.3
-      ],
-      [
-       1,
-       0.2,
-       0.3
-      ]
-     ]
-    },
-    {
-     "kind": "parachute",
-     "x": 0.7,
-     "y": 0.4,
-     "scale": 0.8,
-     "at": 0.3,
-     "bob": 0,
-     "path": [
-      [
-       0.3,
-       0.72,
-       0.38
-      ],
-      [
-       1,
-       0.62,
-       0.85
-      ]
-     ]
-    }
-   ],
-   "stamp": "$200,000",
-   "stamp_at": 0.7,
-   "animation": "Open on a silhouette falling away from the rear of a plane at night, then cut to a calm passenger entering the cabin."
-  },
-  {
-   "say": "Nobody knows for certain what happened to him.",
-   "bg": "sky_night",
-   "props": [
-    {
-     "kind": "question",
-     "x": 0.3,
-     "y": 0.7,
-     "scale": 0.4,
-     "at": 0.1,
-     "bob": 0
-    },
-    {
-     "kind": "question",
-     "x": 0.55,
-     "y": 0.62,
-     "scale": 0.5,
-     "at": 0.3,
-     "bob": 0
-    },
-    {
-     "kind": "question",
-     "x": 0.78,
-     "y": 0.72,
-     "scale": 0.35,
-     "at": 0.5,
-     "bob": 0
-    }
-   ],
-   "animation": "Open on a silhouette falling away from the rear of a plane at night, then cut to a calm passenger entering the cabin."
-  },
-  {
-   "say": "In 1971, a man in a suit handed a flight attendant a note claiming he had a bomb.",
+   "say": "He handed a flight attendant a note saying he had a bomb.",
    "bg": "cabin",
    "props": [
     {
@@ -216,10 +136,10 @@
    ],
    "stamp": "1971",
    "stamp_at": 0.0,
-   "animation": "Show the note passed across an airplane seat, the attendant\u2019s startled look, and a simple graphic of the demand."
+   "animation": "Show the note passed across an airplane seat, the attendant’s startled look, and a simple graphic of the demand."
   },
   {
-   "say": "He demanded two hundred thousand dollars and four parachutes.",
+   "say": "He demanded the money and four parachutes.",
    "bg": "cabin",
    "props": [
     {
@@ -265,10 +185,10 @@
    ],
    "stamp": "$200,000 + 4",
    "stamp_at": 0.75,
-   "animation": "Show the note passed across an airplane seat, the attendant\u2019s startled look, and a simple graphic of the demand."
+   "animation": "Show the note passed across an airplane seat, the attendant’s startled look, and a simple graphic of the demand."
   },
   {
-   "say": "The plane landed, and authorities supplied the money and parachutes.",
+   "say": "The plane landed, and he got both.",
    "bg": "airport_night",
    "props": [
     {
@@ -302,7 +222,7 @@
    "animation": "Show an airport exchange, the plane climbing into a dark sky, a close-up of the rear stairs opening, and the figure vanishing into clouds."
   },
   {
-   "say": "It took off again with the hijacker on board.",
+   "say": "Then it took off again, with him still on board.",
    "bg": "sky_night",
    "props": [
     {
@@ -339,7 +259,7 @@
    "animation": "Show an airport exchange, the plane climbing into a dark sky, a close-up of the rear stairs opening, and the figure vanishing into clouds."
   },
   {
-   "say": "Over the dark forests below, he opened the rear stairs and jumped out.",
+   "say": "Over dark forests, he opened the back stairs and jumped.",
    "bg": "sky_night",
    "props": [
     {
@@ -400,7 +320,7 @@
    "animation": "Show an airport exchange, the plane climbing into a dark sky, a close-up of the rear stairs opening, and the figure vanishing into clouds."
   },
   {
-   "say": "Nine years later, a boy discovered some of the money buried beside a river.",
+   "say": "Nine years later, a boy found some of the money buried by a river.",
    "bg": "river_day",
    "props": [
     {
@@ -441,7 +361,7 @@
    "animation": "Show a child finding weathered bills in sand, then a map fading into unanswered question marks over the forest."
   },
   {
-   "say": "But neither the man nor the rest of the cash was found.",
+   "say": "But the man, and the rest of the cash, were never found.",
    "bg": "sky_night",
    "props": [
     {
@@ -462,40 +382,12 @@
     }
    ],
    "animation": "Show a child finding weathered bills in sand, then a map fading into unanswered question marks over the forest."
-  },
-  {
-   "say": "The hijacker became known as D.B. Cooper, and his fate remains a mystery.",
-   "bg": "sky_night",
-   "chars": [
-    {
-     "outfit": "suit",
-     "x": 0.5,
-     "hair": "short",
-     "hair_color": [
-      30,
-      28,
-      26
-     ],
-     "skin": 0,
-     "silhouette": true,
-     "scale": 1.1
-    }
-   ],
-   "props": [
-    {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.3,
-     "scale": 0.5,
-     "at": 0.6,
-     "bob": 0
-    }
-   ],
-   "stamp": "D.B. COOPER",
-   "stamp_at": 0.3,
-   "animation": "Show a child finding weathered bills in sand, then a map fading into unanswered question marks over the forest."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "WHERE DID HE GO?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

@@ -1,6 +1,6 @@
 {
  "id": "012_steven_russell_fake_death",
- "title": "He Escaped Prison by Faking His Own Death",
+ "title": "He Faked His Own Death to Escape",
  "description": "Steven Jay Russell escaped Texas prisons four times, including in 1996 by faking a terminal illness and then his own death.",
  "tags": [
   "steven russell",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "A prisoner convinced the authorities he was dying.",
+   "say": "A Texas con man got out of prison by faking his own death, and then calling to report it.",
    "bg": "hospital",
    "props": [
     {
@@ -68,59 +68,10 @@
      0.5
     ]
    ],
-   "animation": "Open with a medical chart stamped \u201cdeceased,\u201d followed by a living man holding a telephone."
+   "animation": "Open with a medical chart stamped “deceased,” followed by a living man holding a telephone."
   },
   {
-   "say": "Then he made a phone call claiming he was already dead.",
-   "bg": "hospital",
-   "props": [
-    {
-     "kind": "chart",
-     "x": 0.25,
-     "y": 0.4,
-     "scale": 0.6,
-     "at": 0.0,
-     "bob": 0,
-     "text_keys": [
-      [
-       0,
-       "DECEASED"
-      ]
-     ]
-    },
-    {
-     "kind": "phone",
-     "x": 0.66,
-     "y": 0.5,
-     "scale": 0.4,
-     "at": 0.3,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "scrubs",
-     "x": 0.6,
-     "hair": "short",
-     "hair_color": [
-      120,
-      90,
-      60
-     ],
-     "skin": 0,
-     "mood": "sly",
-     "pose": "hold",
-     "mouth": "open",
-     "facing": "left"
-    }
-   ],
-   "stamp": "DEAD?",
-   "stamp_at": 0.6,
-   "animation": "Open with a medical chart stamped \u201cdeceased,\u201d followed by a living man holding a telephone."
-  },
-  {
-   "say": "Steven Russell was a Texas con man known for repeatedly escaping custody.",
+   "say": "Steven Russell kept escaping.",
    "bg": "cell",
    "chars": [
     {
@@ -156,7 +107,7 @@
    "animation": "Show Russell passing through a corridor in scrubs and a quick cut to him being returned to custody."
   },
   {
-   "say": "During one earlier escape, he walked out wearing medical scrubs he\u2019d dyed to resemble a doctor\u2019s uniform.",
+   "say": "Once, he walked out in medical scrubs he’d dyed to look like a doctor’s.",
    "bg": "corridor",
    "chars": [
     {
@@ -228,7 +179,7 @@
    "animation": "Show a stack of altered medical paperwork, a hospital-style bed, and a transfer vehicle arriving at a nursing home."
   },
   {
-   "say": "he falsified medical records to make it look as if he had a terminal illness.",
+   "say": "he faked his medical records to make it look like he was dying.",
    "bg": "desk",
    "props": [
     {
@@ -279,7 +230,7 @@
    "animation": "Show a stack of altered medical paperwork, a hospital-style bed, and a transfer vehicle arriving at a nursing home."
   },
   {
-   "say": "Officials moved him to a nursing home because they believed he was close to death.",
+   "say": "Believing it, officials moved him to a nursing home.",
    "bg": "street_night",
    "props": [
     {
@@ -315,7 +266,7 @@
    "animation": "Show a stack of altered medical paperwork, a hospital-style bed, and a transfer vehicle arriving at a nursing home."
   },
   {
-   "say": "Then Russell called the prison, posed as a doctor, and reported that Steven Russell had died.",
+   "say": "Then he called the prison, pretended to be a doctor, and said Steven Russell had died.",
    "bg": "hospital",
    "props": [
     {
@@ -355,7 +306,7 @@
    "animation": "Show a phone call with the prison official taking notes, a death notice stamped on a file, then the file being reopened when officers find him."
   },
   {
-   "say": "For a time, the story worked.",
+   "say": "For a while, it worked.",
    "bg": "office",
    "props": [
     {
@@ -378,7 +329,7 @@
    "animation": "Show a phone call with the prison official taking notes, a death notice stamped on a file, then the file being reopened when officers find him."
   },
   {
-   "say": "But he was soon caught again",
+   "say": "But he was caught again,",
    "bg": "street_night",
    "props": [
     {
@@ -434,7 +385,7 @@
    "animation": "Show a phone call with the prison official taking notes, a death notice stamped on a file, then the file being reopened when officers find him."
   },
   {
-   "say": "and eventually received a 144-year sentence.",
+   "say": "and got a 144-year sentence.",
    "bg": "cell",
    "chars": [
     {
@@ -453,53 +404,12 @@
    "stamp": "144 YEARS",
    "stamp_at": 0.4,
    "animation": "Show a phone call with the prison official taking notes, a death notice stamped on a file, then the file being reopened when officers find him."
-  },
-  {
-   "say": "His strangest escape involved convincing the prison he no longer existed.",
-   "bg": "office",
-   "props": [
-    {
-     "kind": "chart",
-     "x": 0.42,
-     "y": 0.45,
-     "scale": 0.9,
-     "at": 0.0,
-     "bob": 0,
-     "text_keys": [
-      [
-       0,
-       "DECEASED"
-      ]
-     ]
-    },
-    {
-     "kind": "question",
-     "x": 0.75,
-     "y": 0.25,
-     "scale": 0.35,
-     "at": 0.4,
-     "bob": 0
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "scrubs",
-     "x": 0.8,
-     "hair": "short",
-     "hair_color": [
-      120,
-      90,
-      60
-     ],
-     "skin": 0,
-     "mood": "sly",
-     "facing": "left",
-     "show_at": 0.55
-    }
-   ],
-   "animation": "Show a phone call with the prison official taking notes, a death notice stamped on a file, then the file being reopened when officers find him."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "HE FAKED HIS OWN DEATH?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

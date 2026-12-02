@@ -1,7 +1,7 @@
 {
  "id": "019_brinks_mat_gold",
- "title": "They Came for Cash. They Found 3 Tons of Gold.",
- "description": "On 26 November 1983, robbers broke into the Brink's-Mat warehouse at Heathrow expecting about \u00a33 million in cash and found \u00a326 million in gold bullion.",
+ "title": "They Came for Cash. They Found Gold.",
+ "description": "On 26 November 1983, robbers broke into the Brink's-Mat warehouse at Heathrow expecting about £3 million in cash and found £26 million in gold bullion.",
  "tags": [
   "brinks mat",
   "heathrow",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "A gang broke into a warehouse expecting to steal cash.",
+   "say": "In 1983, robbers broke into a London warehouse looking for cash, and found three tons of gold instead.",
    "bg": "warehouse_night",
    "chars": [
     {
@@ -65,113 +65,7 @@
    "animation": "Open with thieves opening a vault and freezing at rows of glowing gold bars."
   },
   {
-   "say": "Instead, they discovered something far heavier, and far more valuable.",
-   "bg": "vault",
-   "props": [
-    {
-     "kind": "goldbar",
-     "x": 0.2,
-     "y": 0.58,
-     "scale": 0.65,
-     "at": 0.25,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "goldbar",
-     "x": 0.5,
-     "y": 0.58,
-     "scale": 0.65,
-     "at": 0.3,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "goldbar",
-     "x": 0.8,
-     "y": 0.58,
-     "scale": 0.65,
-     "at": 0.35,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "goldbar",
-     "x": 0.2,
-     "y": 0.73,
-     "scale": 0.65,
-     "at": 0.4,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "goldbar",
-     "x": 0.5,
-     "y": 0.73,
-     "scale": 0.65,
-     "at": 0.45,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "goldbar",
-     "x": 0.8,
-     "y": 0.73,
-     "scale": 0.65,
-     "at": 0.5,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "thief",
-     "x": 0.15,
-     "mood": "sly",
-     "facing": "right",
-     "react": [
-      [
-       0.25,
-       "shock",
-       "wide",
-       "up"
-      ]
-     ],
-     "freeze": [
-      [
-       0.25,
-       1.0
-      ]
-     ]
-    },
-    {
-     "outfit": "thief",
-     "x": 0.85,
-     "mood": "sly",
-     "facing": "left",
-     "react": [
-      [
-       0.25,
-       "shock",
-       "wide",
-       "up"
-      ]
-     ],
-     "freeze": [
-      [
-       0.25,
-       1.0
-      ]
-     ]
-    }
-   ],
-   "flash": [
-    0.25
-   ],
-   "animation": "Open with thieves opening a vault and freezing at rows of glowing gold bars."
-  },
-  {
-   "say": "In 1983, near Heathrow Airport in London, a security guard secretly helped robbers get inside a warehouse.",
+   "say": "A security guard had secretly helped them get inside.",
    "bg": "warehouse_night",
    "stamp": "1983",
    "stamp_at": 0.0,
@@ -244,7 +138,7 @@
    "animation": "Show an industrial warehouse, a guard discreetly opening access, and robbers entering with bags meant for cash."
   },
   {
-   "say": "But when they reached the vault, they found hardly any cash.",
+   "say": "But when they opened the vault, there was hardly any cash.",
    "bg": "vault",
    "props": [
     {
@@ -303,7 +197,7 @@
    "animation": "Contrast a nearly empty cash shelf with enormous stacks of gold. Show the van sagging slightly under the weight in a stylized visual, without suggesting specific mechanics."
   },
   {
-   "say": "There were thousands of gold bars instead: about three tons of gold, worth twenty-six million pounds.",
+   "say": "Instead, there were thousands of gold bars, worth twenty-six million pounds.",
    "bg": "vault",
    "props": [
     {
@@ -366,7 +260,7 @@
    "animation": "Contrast a nearly empty cash shelf with enormous stacks of gold. Show the van sagging slightly under the weight in a stylized visual, without suggesting specific mechanics."
   },
   {
-   "say": "So they loaded the bars into a van.",
+   "say": "So they loaded it all into a van.",
    "bg": "street_night",
    "props": [
     {
@@ -431,7 +325,7 @@
    "animation": "Contrast a nearly empty cash shelf with enormous stacks of gold. Show the van sagging slightly under the weight in a stylized visual, without suggesting specific mechanics."
   },
   {
-   "say": "Much of the gold was never recovered.",
+   "say": "Much of the gold was never found.",
    "bg": "black",
    "props": [
     {
@@ -465,7 +359,7 @@
    "animation": "Show gold bars melting abstractly into anonymous jewelry silhouettes, then fade to a single gold ring with a question mark."
   },
   {
-   "say": "Investigators believed some had been melted down and sold, meaning pieces of the stolen gold may eventually have ended up in ordinary jewelry.",
+   "say": "Investigators believe a lot of it was melted down, so some may be in ordinary jewelry today.",
    "bg": "desk",
    "props": [
     {
@@ -502,45 +396,12 @@
     }
    ],
    "animation": "Show gold bars melting abstractly into anonymous jewelry silhouettes, then fade to a single gold ring with a question mark."
-  },
-  {
-   "say": "The thieves came for cash and left with an entirely different kind of fortune.",
-   "bg": "desk",
-   "props": [
-    {
-     "kind": "ring",
-     "x": 0.5,
-     "y": 0.48,
-     "scale": 0.9,
-     "at": 0.0,
-     "bob": 0
-    },
-    {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.2,
-     "scale": 0.4,
-     "at": 0.5,
-     "bob": 0
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.3,
-     0.5,
-     0.45
-    ]
-   ],
-   "animation": "Show gold bars melting abstractly into anonymous jewelry silhouettes, then fade to a single gold ring with a question mark."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "THEY FOUND 3 TONS OF GOLD?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

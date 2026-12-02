@@ -1,0 +1,546 @@
+{
+ "id": "019_brinks_mat_gold",
+ "title": "They Came for Cash. They Found 3 Tons of Gold.",
+ "description": "On 26 November 1983, robbers broke into the Brink's-Mat warehouse at Heathrow expecting about \u00a33 million in cash and found \u00a326 million in gold bullion.",
+ "tags": [
+  "brinks mat",
+  "heathrow",
+  "gold heist",
+  "uk heist",
+  "true story"
+ ],
+ "sources": [
+  "BBC News: Brink's-Mat robbery",
+  "Metropolitan Police"
+ ],
+ "scenes": [
+  {
+   "say": "A gang broke into a warehouse expecting to steal cash.",
+   "bg": "warehouse_night",
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.3,
+     "silhouette": true,
+     "y": 0.9,
+     "path": [
+      [
+       0,
+       -0.1
+      ],
+      [
+       1,
+       0.4
+      ]
+     ]
+    },
+    {
+     "outfit": "thief",
+     "x": 0.15,
+     "silhouette": true,
+     "y": 0.9,
+     "path": [
+      [
+       0,
+       -0.3
+      ],
+      [
+       1,
+       0.22
+      ]
+     ]
+    }
+   ],
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.7,
+     "y": 0.3,
+     "scale": 0.5,
+     "at": 0.3,
+     "bob": 0,
+     "wobble": 8
+    }
+   ],
+   "animation": "Open with thieves opening a vault and freezing at rows of glowing gold bars."
+  },
+  {
+   "say": "Instead, they discovered something far heavier, and far more valuable.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "goldbar",
+     "x": 0.2,
+     "y": 0.58,
+     "scale": 0.65,
+     "at": 0.25,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "goldbar",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 0.65,
+     "at": 0.3,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "goldbar",
+     "x": 0.8,
+     "y": 0.58,
+     "scale": 0.65,
+     "at": 0.35,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "goldbar",
+     "x": 0.2,
+     "y": 0.73,
+     "scale": 0.65,
+     "at": 0.4,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "goldbar",
+     "x": 0.5,
+     "y": 0.73,
+     "scale": 0.65,
+     "at": 0.45,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "goldbar",
+     "x": 0.8,
+     "y": 0.73,
+     "scale": 0.65,
+     "at": 0.5,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.15,
+     "mood": "sly",
+     "facing": "right",
+     "react": [
+      [
+       0.25,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ],
+     "freeze": [
+      [
+       0.25,
+       1.0
+      ]
+     ]
+    },
+    {
+     "outfit": "thief",
+     "x": 0.85,
+     "mood": "sly",
+     "facing": "left",
+     "react": [
+      [
+       0.25,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ],
+     "freeze": [
+      [
+       0.25,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "flash": [
+    0.25
+   ],
+   "animation": "Open with thieves opening a vault and freezing at rows of glowing gold bars."
+  },
+  {
+   "say": "In 1983, near Heathrow Airport in London, a security guard secretly helped robbers get inside a warehouse.",
+   "bg": "warehouse_night",
+   "stamp": "1983",
+   "stamp_at": 0.0,
+   "props": [
+    {
+     "kind": "key",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 0.35,
+     "at": 0.35,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "sly",
+     "y": 0.9,
+     "pose": "hold"
+    },
+    {
+     "outfit": "thief",
+     "x": 0.8,
+     "silhouette": true,
+     "y": 0.9,
+     "facing": "left",
+     "show_at": 0.55
+    },
+    {
+     "outfit": "thief",
+     "x": 0.92,
+     "silhouette": true,
+     "y": 0.9,
+     "facing": "left",
+     "show_at": 0.65
+    }
+   ],
+   "animation": "Show an industrial warehouse, a guard discreetly opening access, and robbers entering with bags meant for cash."
+  },
+  {
+   "say": "They expected a few million pounds in banknotes.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.8,
+     "at": 0.1,
+     "bob": 0,
+     "wobble": 8
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.15,
+     "mood": "sly",
+     "facing": "right"
+    },
+    {
+     "outfit": "thief",
+     "x": 0.85,
+     "mood": "sly",
+     "facing": "left"
+    }
+   ],
+   "animation": "Show an industrial warehouse, a guard discreetly opening access, and robbers entering with bags meant for cash."
+  },
+  {
+   "say": "But when they reached the vault, they found hardly any cash.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 0.25,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.15,
+     "mood": "sly",
+     "facing": "right",
+     "react": [
+      [
+       0.4,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ],
+     "freeze": [
+      [
+       0.4,
+       1.0
+      ]
+     ]
+    },
+    {
+     "outfit": "thief",
+     "x": 0.85,
+     "mood": "sly",
+     "facing": "left",
+     "react": [
+      [
+       0.4,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ],
+     "freeze": [
+      [
+       0.4,
+       1.0
+      ]
+     ]
+    }
+   ],
+   "stamp": "NO CASH?",
+   "stamp_at": 0.55,
+   "animation": "Contrast a nearly empty cash shelf with enormous stacks of gold. Show the van sagging slightly under the weight in a stylized visual, without suggesting specific mechanics."
+  },
+  {
+   "say": "There were thousands of gold bars instead: about three tons of gold, worth twenty-six million pounds.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "goldbar",
+     "x": 0.2,
+     "y": 0.58,
+     "scale": 0.65,
+     "at": 0.0,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "goldbar",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 0.65,
+     "at": 0.05,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "goldbar",
+     "x": 0.8,
+     "y": 0.58,
+     "scale": 0.65,
+     "at": 0.1,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "goldbar",
+     "x": 0.2,
+     "y": 0.73,
+     "scale": 0.65,
+     "at": 0.15000000000000002,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "goldbar",
+     "x": 0.5,
+     "y": 0.73,
+     "scale": 0.65,
+     "at": 0.2,
+     "bob": 0,
+     "layer": "front"
+    },
+    {
+     "kind": "goldbar",
+     "x": 0.8,
+     "y": 0.73,
+     "scale": 0.65,
+     "at": 0.25,
+     "bob": 0,
+     "layer": "front"
+    }
+   ],
+   "stamp": "3 TONS OF GOLD",
+   "stamp_at": 0.55,
+   "animation": "Contrast a nearly empty cash shelf with enormous stacks of gold. Show the van sagging slightly under the weight in a stylized visual, without suggesting specific mechanics."
+  },
+  {
+   "say": "So they loaded the bars into a van.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "lorry",
+     "x": 0.5,
+     "y": 0.74,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0,
+     "rot_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       0.7,
+       4
+      ]
+     ],
+     "path": [
+      [
+       0,
+       0.5,
+       0.74
+      ],
+      [
+       0.7,
+       0.5,
+       0.77
+      ]
+     ]
+    },
+    {
+     "kind": "goldbar",
+     "x": 0.2,
+     "y": 0.7,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.15,
+       0.72
+      ],
+      [
+       0.35,
+       0.45,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "thief",
+     "x": 0.12,
+     "mood": "worried",
+     "pose": "hold"
+    }
+   ],
+   "animation": "Contrast a nearly empty cash shelf with enormous stacks of gold. Show the van sagging slightly under the weight in a stylized visual, without suggesting specific mechanics."
+  },
+  {
+   "say": "Much of the gold was never recovered.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "goldbar",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.0,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.5,
+       0.45
+      ],
+      [
+       0.4,
+       0.5,
+       0.45
+      ],
+      [
+       1,
+       0.5,
+       1.4
+      ]
+     ]
+    }
+   ],
+   "stamp": "NEVER FOUND",
+   "stamp_at": 0.5,
+   "animation": "Show gold bars melting abstractly into anonymous jewelry silhouettes, then fade to a single gold ring with a question mark."
+  },
+  {
+   "say": "Investigators believed some had been melted down and sold, meaning pieces of the stolen gold may eventually have ended up in ordinary jewelry.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "goldbar",
+     "x": 0.3,
+     "y": 0.5,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "ring",
+     "x": 0.65,
+     "y": 0.4,
+     "scale": 0.6,
+     "at": 0.45,
+     "bob": 0
+    },
+    {
+     "kind": "ring",
+     "x": 0.78,
+     "y": 0.62,
+     "scale": 0.5,
+     "at": 0.6,
+     "bob": 0
+    },
+    {
+     "kind": "ring",
+     "x": 0.5,
+     "y": 0.7,
+     "scale": 0.45,
+     "at": 0.75,
+     "bob": 0
+    }
+   ],
+   "animation": "Show gold bars melting abstractly into anonymous jewelry silhouettes, then fade to a single gold ring with a question mark."
+  },
+  {
+   "say": "The thieves came for cash and left with an entirely different kind of fortune.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "ring",
+     "x": 0.5,
+     "y": 0.48,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.2,
+     "scale": 0.4,
+     "at": 0.5,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.3,
+     0.5,
+     0.45
+    ]
+   ],
+   "animation": "Show gold bars melting abstractly into anonymous jewelry silhouettes, then fade to a single gold ring with a question mark."
+  }
+ ],
+ "script_by": "Jonas",
+ "visuals": "v4-jonas-guide"
+}

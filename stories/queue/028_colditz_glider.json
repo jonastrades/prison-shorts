@@ -1,6 +1,6 @@
 {
  "id": "028_colditz_glider",
- "title": "Prisoners Secretly Built a Plane in a Castle Attic",
+ "title": "Prisoners Built a Plane in the Attic",
  "description": "In 1944-45, British prisoners at Colditz Castle secretly built a two-man glider in the attic from bed slats and sleeping bags. The war ended before it flew.",
  "tags": [
   "colditz",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Prisoners secretly built an airplane inside a castle.",
+   "say": "During World War Two, prisoners secretly built an airplane in the attic of a castle prison.",
    "bg": "desk",
    "props": [
     {
@@ -59,35 +59,7 @@
    "animation": "Open on a handmade glider hidden under a castle roof, then pull out to reveal the fortress."
   },
   {
-   "say": "Their escape plan was almost ready, until the war ended before they could try it.",
-   "bg": "castle",
-   "cam": [
-    [
-     0,
-     1.6,
-     0.5,
-     0.2
-    ],
-    [
-     1,
-     1.0,
-     0.5,
-     0.5
-    ]
-   ],
-   "stamp": "WAR OVER",
-   "stamp_at": 0.75,
-   "animation": "Open on a handmade glider hidden under a castle roof, then pull out to reveal the fortress."
-  },
-  {
-   "say": "During World War Two, Colditz Castle in Germany held Allied prisoners who had repeatedly attempted escapes.",
-   "bg": "castle",
-   "stamp": "WW2",
-   "stamp_at": 0.05,
-   "animation": "Show the castle on a steep hill, locked gates, and two prisoners studying the roofline."
-  },
-  {
-   "say": "The walls and guards made getting out extremely difficult.",
+   "say": "Colditz Castle’s walls and guards made escaping nearly impossible.",
    "bg": "castle",
    "chars": [
     {
@@ -105,7 +77,7 @@
    "animation": "Show the castle on a steep hill, locked gates, and two prisoners studying the roofline."
   },
   {
-   "say": "Two prisoners decided they needed to fly over them.",
+   "say": "So two prisoners decided to fly over them.",
    "bg": "castle",
    "props": [
     {
@@ -147,7 +119,7 @@
    "animation": "Show the castle on a steep hill, locked gates, and two prisoners studying the roofline."
   },
   {
-   "say": "In a hidden attic, they constructed a glider using wooden bed boards and sleeping bags.",
+   "say": "In a hidden attic, they built a glider from wooden bed boards and sleeping bags.",
    "bg": "desk",
    "props": [
     {
@@ -195,7 +167,7 @@
    "animation": "Show a broad, non-technical construction montage, the glider taking shape, and a simple conceptual illustration of the proposed launch."
   },
   {
-   "say": "To launch it, they planned to use a bathtub filled with concrete as a counterweight.",
+   "say": "To launch it, they planned to drop a bathtub full of concrete as a counterweight.",
    "bg": "desk",
    "props": [
     {
@@ -221,7 +193,7 @@
    "animation": "Show a broad, non-technical construction montage, the glider taking shape, and a simple conceptual illustration of the proposed launch."
   },
   {
-   "say": "But the war ended before they could test their creation.",
+   "say": "But the war ended before they could try it.",
    "bg": "castle",
    "props": [
     {
@@ -264,7 +236,7 @@
    "animation": "Show the wartime glider sitting unused, a calendar jumping to 2012, and a replica gliding beyond the castle walls."
   },
   {
-   "say": "Decades later, in 2012, a replica was launched from the same roof, and it worked.",
+   "say": "Then in 2012, a replica was launched from the same roof,",
    "bg": "castle",
    "props": [
     {
@@ -299,7 +271,7 @@
    "animation": "Show the wartime glider sitting unused, a calendar jumping to 2012, and a replica gliding beyond the castle walls."
   },
   {
-   "say": "The prisoners\u2019 wild idea had been possible after all.",
+   "say": "and it worked.",
    "bg": "castle",
    "props": [
     {
@@ -347,5 +319,9 @@
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "A PLANE IN THE ATTIC?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

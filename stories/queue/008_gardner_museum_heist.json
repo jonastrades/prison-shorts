@@ -1,6 +1,6 @@
 {
  "id": "008_gardner_museum_heist",
- "title": "Two Fake Cops Stole $500 Million of Art. It's Still Missing.",
+ "title": "Fake Cops Stole $500 Million in Art",
  "description": "In March 1990, two men dressed as police tricked their way into Boston's Isabella Stewart Gardner Museum. The 13 artworks are still missing.",
  "tags": [
   "gardner museum heist",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "Two police officers knocked on a museum door in the middle of the night.",
+   "say": "In 1990, two fake cops talked their way into a Boston museum and stole half a billion dollars in art. It’s still missing.",
    "bg": "museum_door",
    "props": [
     {
@@ -74,153 +74,7 @@
    "animation": "Open on a museum security monitor showing two uniformed figures at the door, then empty frames on the wall."
   },
   {
-   "say": "By morning, thirteen masterpieces were gone.",
-   "bg": "museum_empty",
-   "props": [
-    {
-     "kind": "painting2",
-     "x": 0.186,
-     "y": 0.242,
-     "scale": 0.46,
-     "at": 0.0,
-     "bob": 0,
-     "path": [
-      [
-       0,
-       0.186,
-       0.242
-      ],
-      [
-       0.1,
-       0.186,
-       0.242
-      ],
-      [
-       0.25,
-       0.186,
-       1.3
-      ]
-     ]
-    },
-    {
-     "kind": "painting",
-     "x": 0.5,
-     "y": 0.186,
-     "scale": 0.46,
-     "at": 0.0,
-     "bob": 0,
-     "path": [
-      [
-       0,
-       0.5,
-       0.186
-      ],
-      [
-       0.25,
-       0.5,
-       0.186
-      ],
-      [
-       0.4,
-       0.5,
-       1.3
-      ]
-     ]
-    },
-    {
-     "kind": "painting2",
-     "x": 0.814,
-     "y": 0.242,
-     "scale": 0.46,
-     "at": 0.0,
-     "bob": 0,
-     "path": [
-      [
-       0,
-       0.814,
-       0.242
-      ],
-      [
-       0.4,
-       0.814,
-       0.242
-      ],
-      [
-       0.55,
-       0.814,
-       1.3
-      ]
-     ]
-    }
-   ],
-   "stamp": "13 GONE",
-   "stamp_at": 0.65,
-   "animation": "Open on a museum security monitor showing two uniformed figures at the door, then empty frames on the wall."
-  },
-  {
-   "say": "The officers weren\u2019t officers at all.",
-   "bg": "museum_door",
-   "chars": [
-    {
-     "outfit": "police",
-     "x": 0.35,
-     "mood": "sly",
-     "scale": 1.05,
-     "facing": "right",
-     "silhouette": true
-    },
-    {
-     "outfit": "police",
-     "x": 0.65,
-     "mood": "sly",
-     "scale": 1.05,
-     "facing": "left",
-     "silhouette": true
-    }
-   ],
-   "stamp": "FAKE COPS",
-   "stamp_at": 0.45,
-   "animation": "Open on a museum security monitor showing two uniformed figures at the door, then empty frames on the wall."
-  },
-  {
-   "say": "It was 1990, just after one in the morning, at a Boston museum.",
-   "bg": "museum_door",
-   "props": [
-    {
-     "kind": "time",
-     "x": 0.5,
-     "y": 0.42,
-     "scale": 0.8,
-     "at": 0.15,
-     "bob": 0,
-     "text_keys": [
-      [
-       0,
-       "1:24 AM"
-      ]
-     ]
-    }
-   ],
-   "stamp": "1990",
-   "stamp_at": 0.0,
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.15,
-     0.5,
-     0.45
-    ]
-   ],
-   "animation": "Open on a museum security monitor showing two uniformed figures at the door, then empty frames on the wall."
-  },
-  {
-   "say": "The men claimed they were responding to a call.",
+   "say": "At one in the morning, they told the guard they were answering a call.",
    "bg": "museum_door",
    "chars": [
     {
@@ -258,7 +112,7 @@
    "animation": "Show the guard watching the intercom, hesitating, then opening the door. Frame the uniforms without implying they are real police."
   },
   {
-   "say": "A young security guard let them inside, even though doing so broke the rules.",
+   "say": "He let them in, even though that broke the rules.",
    "bg": "security_room",
    "chars": [
     {
@@ -298,7 +152,7 @@
    "animation": "Show the guard watching the intercom, hesitating, then opening the door. Frame the uniforms without implying they are real police."
   },
   {
-   "say": "The men handcuffed both guards and left them tied up in the basement.",
+   "say": "They handcuffed both guards and left them tied up in the basement.",
    "bg": "corridor",
    "props": [
     {
@@ -366,7 +220,7 @@
    "animation": "Show guards being led away without violence. Cut to a clock accelerating as gloved hands remove canvases from frames."
   },
   {
-   "say": "Then they spent more than an hour moving through the galleries, cutting paintings out of their frames.",
+   "say": "Then they spent over an hour cutting paintings out of their frames.",
    "bg": "museum_empty",
    "props": [
     {
@@ -509,7 +363,7 @@
    "animation": "Show guards being led away without violence. Cut to a clock accelerating as gloved hands remove canvases from frames."
   },
   {
-   "say": "They carried away thirteen works of art.",
+   "say": "They walked out with thirteen works of art.",
    "bg": "street_night",
    "props": [
     {
@@ -563,7 +417,7 @@
    "animation": "Show a getaway silhouette, then slow pan across the empty museum frames. End on one empty frame held for a beat."
   },
   {
-   "say": "Decades later, none had been recovered, and the empty frames still hung on the museum walls.",
+   "say": "Decades later, not one has been found,",
    "bg": "museum_empty",
    "cam": [
     [
@@ -588,7 +442,7 @@
    "animation": "Show a getaway silhouette, then slow pan across the empty museum frames. End on one empty frame held for a beat."
   },
   {
-   "say": "The most haunting part of the robbery is what the thieves left behind: spaces where irreplaceable art should be.",
+   "say": "and the museum still hangs the empty frames on its walls.",
    "bg": "museum_empty",
    "props": [
     {
@@ -618,5 +472,9 @@
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "$500 MILLION. STILL MISSING.",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }

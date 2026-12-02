@@ -1,7 +1,7 @@
 {
  "id": "017_securitas_depot_2006",
- "title": "Fake Cops Pulled Him Over. It Cost \u00a353 Million.",
- "description": "In February 2006, robbers posing as police kidnapped the manager of the Securitas depot in Tonbridge, Kent, and stole \u00a353 million, the largest cash robbery in British history.",
+ "title": "Fake Cops, One Traffic Stop, £53 Million",
+ "description": "In February 2006, robbers posing as police kidnapped the manager of the Securitas depot in Tonbridge, Kent, and stole £53 million, the largest cash robbery in British history.",
  "tags": [
   "securitas robbery",
   "tonbridge",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "A man was pulled over by what looked like the police.",
+   "say": "In 2006, fake cops pulled over a cash depot manager, and by the next day, fifty-three million pounds were gone.",
    "bg": "street_night",
    "props": [
     {
@@ -62,117 +62,7 @@
    "animation": "Open with flashing lights in a rearview mirror, then smash-cut to stacks of banknotes being loaded into a truck."
   },
   {
-   "say": "By the next day, thieves had taken fifty-three million pounds from the place he managed.",
-   "bg": "vault",
-   "props": [
-    {
-     "kind": "lorry",
-     "x": 0.5,
-     "y": 0.72,
-     "scale": 1.4,
-     "at": 0.0,
-     "bob": 0
-    },
-    {
-     "kind": "money",
-     "x": 0.2,
-     "y": 0.5,
-     "scale": 0.4,
-     "at": 0.1,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "money",
-     "x": 0.35,
-     "y": 0.5,
-     "scale": 0.4,
-     "at": 0.18,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "money",
-     "x": 0.5,
-     "y": 0.5,
-     "scale": 0.4,
-     "at": 0.26,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "money",
-     "x": 0.6499999999999999,
-     "y": 0.5,
-     "scale": 0.4,
-     "at": 0.33999999999999997,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "money",
-     "x": 0.8,
-     "y": 0.5,
-     "scale": 0.4,
-     "at": 0.42000000000000004,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "money",
-     "x": 0.2,
-     "y": 0.58,
-     "scale": 0.4,
-     "at": 0.5,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "money",
-     "x": 0.35,
-     "y": 0.58,
-     "scale": 0.4,
-     "at": 0.58,
-     "bob": 0,
-     "layer": "front"
-    },
-    {
-     "kind": "money",
-     "x": 0.5,
-     "y": 0.58,
-     "scale": 0.4,
-     "at": 0.66,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "stamp": "\u00a353 MILLION",
-   "stamp_at": 0.6,
-   "animation": "Open with flashing lights in a rearview mirror, then smash-cut to stacks of banknotes being loaded into a truck."
-  },
-  {
-   "say": "The man managed a cash depot in Kent, England.",
-   "bg": "depot_night",
-   "chars": [
-    {
-     "outfit": "suit",
-     "x": 0.25,
-     "hair": "short",
-     "hair_color": [
-      90,
-      70,
-      50
-     ],
-     "skin": 0,
-     "mood": "neutral",
-     "pose": "hips",
-     "y": 0.9
-    }
-   ],
-   "animation": "Show the roadside stop, a fake police insignia, and a restrained silhouette of the family being taken. Keep the family\u2019s distress non-graphic."
-  },
-  {
-   "say": "One evening, men pretending to be police stopped him on his way home and kidnapped him.",
+   "say": "They kidnapped him on his way home.",
    "bg": "street_night",
    "props": [
     {
@@ -237,7 +127,7 @@
    ],
    "stamp": "FAKE COPS",
    "stamp_at": 0.65,
-   "animation": "Show the roadside stop, a fake police insignia, and a restrained silhouette of the family being taken. Keep the family\u2019s distress non-graphic."
+   "animation": "Show the roadside stop, a fake police insignia, and a restrained silhouette of the family being taken. Keep the family’s distress non-graphic."
   },
   {
    "say": "They also took his wife and young son hostage.",
@@ -263,10 +153,10 @@
      "pose": "cover"
     }
    ],
-   "animation": "Show the roadside stop, a fake police insignia, and a restrained silhouette of the family being taken. Keep the family\u2019s distress non-graphic."
+   "animation": "Show the roadside stop, a fake police insignia, and a restrained silhouette of the family being taken. Keep the family’s distress non-graphic."
   },
   {
-   "say": "With his family threatened, the manager helped the gang enter the depot.",
+   "say": "With his family in danger, the manager had to let the gang into the depot.",
    "bg": "depot_night",
    "props": [
     {
@@ -314,7 +204,7 @@
    "animation": "Show the depot doors opening, bundles stacked into the truck, and the vehicle filling until there is no space left."
   },
   {
-   "say": "Inside, they loaded a truck with bundles of cash.",
+   "say": "Inside, they loaded a truck with cash.",
    "bg": "vault",
    "props": [
     {
@@ -434,7 +324,7 @@
    "animation": "Show the depot doors opening, bundles stacked into the truck, and the vehicle filling until there is no space left."
   },
   {
-   "say": "They took fifty-three million pounds",
+   "say": "They took fifty-three million pounds,",
    "bg": "vault",
    "props": [
     {
@@ -536,12 +426,12 @@
      "layer": "front"
     }
    ],
-   "stamp": "\u00a353 MILLION",
+   "stamp": "£53 MILLION",
    "stamp_at": 0.3,
    "animation": "Show the depot doors opening, bundles stacked into the truck, and the vehicle filling until there is no space left."
   },
   {
-   "say": "and left more than a hundred million behind because the vehicle was full.",
+   "say": "and left over a hundred million behind, because the truck was full.",
    "bg": "vault",
    "props": [
     {
@@ -665,7 +555,7 @@
    "animation": "Show the depot doors opening, bundles stacked into the truck, and the vehicle filling until there is no space left."
   },
   {
-   "say": "The family returned safely, and police eventually caught several members of the gang.",
+   "say": "The family came home safe, and police caught several of the gang.",
    "bg": "house_night",
    "chars": [
     {
@@ -709,7 +599,7 @@
    "animation": "Show the family safely reunited, officers following clues on a board, and a final graphic showing the unrecovered amount."
   },
   {
-   "say": "But more than thirty million pounds was never recovered.",
+   "say": "But over thirty million pounds was never found.",
    "bg": "black",
    "props": [
     {
@@ -738,57 +628,15 @@
      ]
     }
    ],
-   "stamp": "\u00a330M+ MISSING",
+   "stamp": "£30M+ MISSING",
    "stamp_at": 0.45,
-   "animation": "Show the family safely reunited, officers following clues on a board, and a final graphic showing the unrecovered amount."
-  },
-  {
-   "say": "The robbers got into a high-security cash depot by first targeting the one person who could open it.",
-   "bg": "depot_night",
-   "props": [
-    {
-     "kind": "key",
-     "x": 0.45,
-     "y": 0.6,
-     "scale": 0.35,
-     "at": 0.4,
-     "bob": 0,
-     "layer": "front"
-    }
-   ],
-   "chars": [
-    {
-     "outfit": "suit",
-     "x": 0.5,
-     "hair": "short",
-     "hair_color": [
-      90,
-      70,
-      50
-     ],
-     "skin": 0,
-     "mood": "worried",
-     "y": 0.9,
-     "pose": "hold"
-    }
-   ],
-   "cam": [
-    [
-     0,
-     1.0,
-     0.5,
-     0.5
-    ],
-    [
-     1,
-     1.4,
-     0.5,
-     0.55
-    ]
-   ],
    "animation": "Show the family safely reunited, officers following clues on a board, and a final graphic showing the unrecovered amount."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v4-jonas-guide"
+ "visuals": "v5-cold-open",
+ "hook_text": "£53 MILLION FROM ONE TRAFFIC STOP?",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5
 }
