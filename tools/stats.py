@@ -8,10 +8,14 @@ for f in sorted(glob.glob("posted/*.receipt.json")):
         req = urllib.request.Request(f"https://www.youtube.com/watch?v={vid}&hl=en",
             headers={"User-Agent": "Mozilla/5.0", "Accept-Language": "en-US"})
         h = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
-        m = re.search(r'"viewCount":"(\d+)"', h); row["views"] = int(m.group(1)) if m else None
-        m = re.search(r'"likeCount":"?(\d+)', h) or re.search(r'along with ([\d,]+) other', h)
-        row["likes"] = int(m.group(1).replace(",", "")) + (1 if m and "along" in m.group(0) else 0) if m else None
-        m = re.search(r'"lengthSeconds":"(\d+)"', h); row["seconds"] = int(m.group(1)) if m else None
+        vd = h.find('"videoDetails"'); seg = h[vd:vd+20000] if vd >= 0 else ""
+        m = re.search(r'"viewCount":"(\d+)"', seg); row["views"] = int(m.group(1)) if m else None
+        m = re.search(r'like this video along with ([\d,]+) other', h)
+        row["likes"] = int(m.group(1).replace(",", "")) + 1 if m else None
+        if row["likes"] is None:
+            m = re.search(r'"likeCount":"?(\d+)', h); row["likes_raw"] = int(m.group(1)) if m else None
+        row["debug"] = [h[max(0,i.start()-80):i.start()+60] for i in list(re.finditer(r'viewCount|likeCount|other people', h))[:6]]
+        m = re.search(r'"lengthSeconds":"(\d+)"', seg); row["seconds"] = int(m.group(1)) if m else None
     except Exception as e:
         row["error"] = str(e)[:200]
     out.append(row)
