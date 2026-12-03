@@ -263,6 +263,8 @@ def draw(sc, lt, dur):
         draw_zipper(d, im, g, f, lt)
     elif g["kind"] == "teeth":
         draw_teeth_closeup(d, g, f, lt)
+    elif g["kind"] == "elevator":
+        draw_elevator(d, im, g, f, lt)
     if g["kind"] == "toilet":
         dy = 110  # sit lower, clear of the hook text
         lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
@@ -713,3 +715,72 @@ def draw_teeth_closeup(d, g, f, t):
         d.rounded_rectangle([P(x - 150), P(y - 60), P(x + 150), P(y + 60)], radius=P(30), fill=TEETH + (255,), outline=OUT, width=P(7))
         d.ellipse([P(x - 42), P(y - 98), P(x + 42), P(y - 30)], fill=TEETH + (255,), outline=OUT, width=P(7))
         d.ellipse([P(x - 40), P(y + 22), P(x + 40), P(y + 58)], fill=(150, 110, 30, 255))
+
+
+# ---------------------------------------------------------------- elevator safety
+def draw_elevator(d, im, g, f, t):
+    cy_ = kv(g.get("car"), f, 1100.0)          # car top y
+    snapped = g.get("snap") is not None and f >= g["snap"]
+    brake = g.get("brake") is not None and f >= g["brake"]
+    sx0, sx1 = 170, 910
+    # shaft
+    d.rectangle([P(sx0), P(250), P(sx1), P(1850)], fill=(70, 76, 92, 255), outline=OUT, width=P(7))
+    for x in (250, 640):                          # guide rails for the car
+        d.rectangle([P(x - 10), P(250), P(x + 10), P(1850)], fill=(170, 176, 190, 255))
+    d.rectangle([P(800), P(250), P(820), P(1850)], fill=(150, 156, 170, 255))  # counterweight rail
+    # machine room: sheave (big wheel) + motor
+    rot = (1100 - cy_) * 0.9
+    sh_x, sh_y, sr = 615, 400, 170
+    d.ellipse([P(sh_x - sr), P(sh_y - sr), P(sh_x + sr), P(sh_y + sr)], fill=(150, 156, 170, 255), outline=OUT, width=P(7))
+    for k in range(4):
+        a = math.radians(rot + k * 90)
+        d.line([(P(sh_x), P(sh_y)), (P(sh_x + sr * math.cos(a)), P(sh_y + sr * math.sin(a)))], fill=OUT + (255,), width=P(6))
+    # governor wheel
+    gv_x = 230
+    d.ellipse([P(gv_x - 50), P(280), P(gv_x + 50), P(380)], fill=(230, 180, 60, 255), outline=OUT, width=P(6))
+    # counterweight moves opposite to the car
+    cw_y = 1650 - (cy_ - 420) * 0.95
+    cw_y = max(sh_y + 60, min(1580, cw_y))
+    # cables
+    if not snapped:
+        CAB = (215, 220, 230, 255)
+        for k in range(4):
+            xx = 432 + k * 9
+            d.line([(P(xx), P(sh_y)), (P(xx), P(cy_))], fill=CAB, width=P(5))
+            xx = 774 + k * 9
+            d.line([(P(xx), P(sh_y)), (P(xx), P(cw_y))], fill=CAB, width=P(5))
+        d.arc([P(sh_x - sr - 12), P(sh_y - sr - 12), P(sh_x + sr + 12), P(sh_y + sr + 12)], 180, 360, fill=CAB, width=P(14))
+    else:
+        k = min(1, (f - g["snap"]) / 0.15)
+        for j in range(4):  # snapped cable ends whipping up
+            xx = 432 + j * 9
+            d.line([(P(xx), P(sh_y)), (P(xx + 30 * math.sin(t * 20 + j)), P(sh_y + 200 - 80 * k))], fill=(215, 220, 230, 255), width=P(5))
+    d.ellipse([P(sh_x - sr), P(sh_y - sr), P(sh_x + sr), P(sh_y + sr)], fill=(150, 156, 170, 255), outline=OUT, width=P(7))
+    for k in range(4):
+        a = math.radians(rot + k * 90)
+        d.line([(P(sh_x), P(sh_y)), (P(sh_x + sr * math.cos(a)), P(sh_y + sr * math.sin(a)))], fill=OUT + (255,), width=P(8))
+    # governor rope down to the car's safety lever
+    d.line([(P(gv_x - 46), P(330)), (P(gv_x - 46), P(1850))], fill=(230, 180, 60, 255), width=P(5))
+    d.line([(P(gv_x + 46), P(330)), (P(gv_x + 46), P(cy_ + 40))], fill=(230, 180, 60, 255), width=P(5))
+    # counterweight
+    d.rectangle([P(720), P(cw_y), P(860), P(cw_y + 260)], fill=(90, 96, 110, 255), outline=OUT, width=P(6))
+    for k in range(5):
+        d.line([(P(720), P(cw_y + 50 * k + 30)), (P(860), P(cw_y + 50 * k + 30))], fill=OUT + (255,), width=P(3))
+    # car
+    d.rounded_rectangle([P(260), P(cy_), P(630), P(cy_ + 380)], radius=P(16), fill=(235, 238, 244, 255), outline=OUT, width=P(7))
+    d.rectangle([P(300), P(cy_ + 60), P(590), P(cy_ + 360)], fill=(205, 212, 224, 255), outline=OUT, width=P(4))
+    d.line([(P(445), P(cy_ + 60)), (P(445), P(cy_ + 360))], fill=OUT + (255,), width=P(4))
+    if g.get("people"):
+        for px in (360, 520):
+            d.ellipse([P(px - 28), P(cy_ + 120), P(px + 28), P(cy_ + 176)], fill=(250, 214, 180, 255), outline=OUT, width=P(4))
+            d.rounded_rectangle([P(px - 40), P(cy_ + 180), P(px + 40), P(cy_ + 340)], radius=P(20), fill=(90, 140, 220, 255), outline=OUT, width=P(4))
+    # safety brakes (wedges that grab the rails)
+    bc = (230, 60, 60) if brake else (120, 126, 140)
+    for x, side in ((250, -1), (640, 1)):
+        off_ = 0 if brake else 14
+        d.polygon([(P(x + side * (12 + off_)), P(cy_ + 340)), (P(x + side * (40 + off_)), P(cy_ + 340)),
+                   (P(x + side * (40 + off_)), P(cy_ + 400)), (P(x + side * (12 + off_)), P(cy_ + 380))], fill=bc + (255,), outline=OUT, width=P(4))
+        if brake and f < g["brake"] + 0.25:
+            for k in range(6):
+                a = math.radians(200 + k * 25) if side < 0 else math.radians(-20 - k * 25)
+                d.line([(P(x), P(cy_ + 390)), (P(x + 50 * math.cos(a)), P(cy_ + 390 - 50 * math.sin(a)))], fill=(255, 220, 60, 255), width=P(6))
