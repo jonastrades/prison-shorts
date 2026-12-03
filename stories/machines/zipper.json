@@ -1,0 +1,222 @@
+{
+ "title": "How a Zipper Actually Locks",
+ "kind": "machine",
+ "hook_text": "HOW DOES A ZIPPER LOCK?",
+ "hook_until": 2.6,
+ "lead": 0.05,
+ "tail": 0.5,
+ "speed": 1.08,
+ "description": "How a zipper works: offset teeth with a bump and a hollow, a Y-shaped slider that presses them together, and a wedge that pries them apart.",
+ "tags": [
+  "how it works",
+  "zipper",
+  "explained",
+  "engineering",
+  "design"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Zipper"
+ ],
+ "scenes": [
+  {
+   "say": "This is how a zipper actually locks together.",
+   "diagram": {
+    "kind": "zipper",
+    "slider": [
+     [
+      0,
+      1250
+     ],
+     [
+      1,
+      1000
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Each side has a row of tiny teeth, and every tooth has a bump on top and a hollow underneath.",
+   "diagram": {
+    "kind": "teeth",
+    "snap": [
+     [
+      0,
+      0
+     ]
+    ],
+    "labels": [
+     [
+      0.35,
+      "BUMP",
+      820,
+      470,
+      560,
+      640
+     ],
+     [
+      0.65,
+      "HOLLOW",
+      820,
+      1420,
+      580,
+      760
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "The two rows are offset, so every tooth lines up with a gap on the other side.",
+   "diagram": {
+    "kind": "zipper",
+    "slider": [
+     [
+      0,
+      1500
+     ]
+    ],
+    "open_max": 260
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.5,
+     0.5,
+     0.32
+    ]
+   ]
+  },
+  {
+   "say": "The slider is shaped like a Y. Pull it up, and it squeezes the two rows together,",
+   "diagram": {
+    "kind": "zipper",
+    "slider": [
+     [
+      0.1,
+      1450
+     ],
+     [
+      1,
+      900
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "so each bump snaps into the hollow of the tooth above it, and the whole row locks.",
+   "diagram": {
+    "kind": "teeth",
+    "snap": [
+     [
+      0.05,
+      0
+     ],
+     [
+      0.9,
+      1
+     ]
+    ],
+    "tag": [
+     0.9,
+     "LOCKED",
+     "green",
+     400
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Once they're locked, pulling the two sides apart won't open it, because every tooth is hooked to its neighbors.",
+   "diagram": {
+    "kind": "zipper",
+    "slider": [
+     [
+      0,
+      450
+     ]
+    ],
+    "tag": [
+     0.5,
+     "WON'T OPEN",
+     "red",
+     300
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.3,
+     0.5,
+     0.62
+    ]
+   ]
+  },
+  {
+   "say": "The only way to open it is the little wedge inside the slider, which pries the teeth apart one by one.",
+   "diagram": {
+    "kind": "zipper",
+    "slider": [
+     [
+      0.2,
+      500
+     ],
+     [
+      1,
+      1300
+     ]
+    ],
+    "wedge": true
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ]
+}

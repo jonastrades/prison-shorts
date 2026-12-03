@@ -259,6 +259,10 @@ def draw(sc, lt, dur):
         draw_engine(d, im, g, f, lt)
     elif g["kind"] == "fridge":
         draw_fridge(d, im, g, f, lt)
+    elif g["kind"] == "zipper":
+        draw_zipper(d, im, g, f, lt)
+    elif g["kind"] == "teeth":
+        draw_teeth_closeup(d, g, f, lt)
     if g["kind"] == "toilet":
         dy = 110  # sit lower, clear of the hook text
         lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
@@ -649,8 +653,63 @@ def draw_fridge(d, im, g, f, t):
         w = (t * 2) % 1
         for k in range(4):
             y0 = 640 + k * 230
-            arrow(960 + 40 * w, y0, 1030 + 40 * w, y0, (230, 60, 40))
+            arrow(965 + 25 * w, y0, 1015 + 25 * w, y0, (230, 60, 40))
     if hl:
         spot = {"valve": (760, 450), "evap": (655, 640), "comp": (880, 1590), "cond": (880, 1000)}[hl]
         r = 110 + 8 * math.sin(t * 8)
         d.ellipse([P(spot[0] - r), P(spot[1] - r), P(spot[0] + r), P(spot[1] + r)], outline=(255, 200, 0, 255), width=P(10))
+
+
+# ---------------------------------------------------------------- zipper
+TEETH = (250, 200, 70)
+
+
+def draw_zipper(d, im, g, f, t):
+    sy = kv(g.get("slider"), f, 1000.0)       # slider y: teeth below it are locked
+    cx = 540
+    open_max = g.get("open_max", 230)
+    tape_l, tape_r = (70, 110, 200), (200, 70, 90)
+    # tapes (fabric), drawn as polygons that spread above the slider
+    def off(y):
+        return min(open_max, max(0.0, (sy - y) * 0.42))
+    ys = list(range(240, 1800, 20))
+    left = [(cx - 40 - off(y), y) for y in ys]
+    right = [(cx + 40 + off(y), y) for y in ys]
+    d.polygon([(P(x - 300), P(y)) for x, y in left] + [(P(x), P(y)) for x, y in reversed(left)], fill=tape_l + (255,))
+    d.polygon([(P(x), P(y)) for x, y in right] + [(P(x + 300), P(y)) for x, y in reversed(right)], fill=tape_r + (255,))
+    # teeth
+    for i, y in enumerate(range(250, 1800, 64)):
+        for side in (-1, 1):
+            yy = y + (32 if side > 0 else 0)
+            o = off(yy)
+            x_in = cx + side * (o - 8)        # inner edge reaches past the centre when locked
+            x_out = cx + side * (o + 62)
+            x0_, x1_ = sorted((x_in, x_out))
+            d.rounded_rectangle([P(x0_), P(yy - 15), P(x1_), P(yy + 15)], radius=P(9), fill=TEETH + (255,), outline=OUT, width=P(4))
+            bx = x_in + side * 4
+            d.ellipse([P(bx - 9), P(yy - 9), P(bx + 9), P(yy + 9)], fill=(255, 235, 150, 255))
+    # slider (a Y-shaped body) with pull tab
+    d.polygon([(P(cx - 150), P(sy - 170)), (P(cx + 150), P(sy - 170)), (P(cx + 80), P(sy + 10)), (P(cx - 80), P(sy + 10))],
+              fill=(170, 176, 192, 255), outline=OUT, width=P(7))
+    d.polygon([(P(cx - 30), P(sy - 170)), (P(cx + 30), P(sy - 170)), (P(cx), P(sy - 70))], fill=(90, 96, 112, 255))  # the wedge
+    tab = kv(g.get("tab"), f, 0.0)
+    d.rounded_rectangle([P(cx - 40), P(sy - 60), P(cx + 40), P(sy + 150 + tab)], radius=P(30), fill=(140, 146, 162, 255), outline=OUT, width=P(6))
+    if g.get("wedge"):
+        r = 70 + 6 * math.sin(t * 8)
+        d.ellipse([P(cx - r), P(sy - 120 - r), P(cx + r), P(sy - 120 + r)], outline=(255, 200, 0, 255), width=P(9))
+
+
+def draw_teeth_closeup(d, g, f, t):
+    """Side view of three teeth: each bump nests into the hollow of the tooth above it."""
+    k = kv(g.get("snap"), f, 0.0)
+    d.rounded_rectangle([P(120), P(500), P(960), P(1300)], radius=P(40), fill=(255, 255, 255, 235), outline=OUT, width=P(6))
+    k1, k2 = min(1, k * 1.6), max(0, k * 1.6 - 0.6)
+    teeth = [(540, 720, (70, 110, 200)),
+             (800 - 260 * k1, 1010 - 150 * k1, (200, 70, 90)),
+             (280 + 260 * k2, 1160 - 150 * k2, (70, 110, 200))]
+    for x, y, tape in reversed(teeth):
+        tx = x - 260 if tape[0] < 100 else x + 160
+        d.rectangle([P(min(tx, tx + 100)), P(y - 40), P(max(tx, tx + 100)), P(y + 40)], fill=tape + (255,))
+        d.rounded_rectangle([P(x - 150), P(y - 60), P(x + 150), P(y + 60)], radius=P(30), fill=TEETH + (255,), outline=OUT, width=P(7))
+        d.ellipse([P(x - 42), P(y - 98), P(x + 42), P(y - 30)], fill=TEETH + (255,), outline=OUT, width=P(7))
+        d.ellipse([P(x - 40), P(y + 22), P(x + 40), P(y + 58)], fill=(150, 110, 30, 255))

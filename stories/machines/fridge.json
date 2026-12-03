@@ -3,30 +3,202 @@
  "kind": "machine",
  "hook_text": "HOW DOES A FRIDGE GET COLD?",
  "hook_until": 2.6,
- "lead": 0.05, "tail": 0.5, "speed": 1.08,
+ "lead": 0.05,
+ "tail": 0.5,
+ "speed": 1.08,
  "description": "How a refrigerator works: refrigerant boils inside the fridge to soak up heat, a compressor squeezes it hot, and coils on the back dump that heat into your kitchen.",
- "tags": ["how it works", "fridge", "refrigerator", "explained", "science"],
- "sources": ["https://en.wikipedia.org/wiki/Refrigerator", "https://en.wikipedia.org/wiki/Vapor-compression_refrigeration"],
+ "tags": [
+  "how it works",
+  "fridge",
+  "refrigerator",
+  "explained",
+  "science"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Refrigerator",
+  "https://en.wikipedia.org/wiki/Vapor-compression_refrigeration"
+ ],
  "scenes": [
-  {"say": "Your fridge doesn't actually make cold. It moves heat.",
-   "diagram": {"kind": "fridge", "flow": false}, "cam": [[0, 1.05, 0.5, 0.52], [1, 1.12, 0.5, 0.52]]},
-  {"say": "A special liquid flows through a loop of pipes, around and around.",
-   "diagram": {"kind": "fridge"}, "cam": [[0, 1.1, 0.55, 0.52]]},
-  {"say": "Inside the fridge, it's forced through a tiny opening, so the pressure drops and it starts to boil, even though it's freezing cold.",
-   "diagram": {"kind": "fridge", "highlight": "valve", "labels": [[0.2, "TINY OPENING", 380, 300, 760, 450]]},
-   "cam": [[0, 1.1, 0.55, 0.52], [0.3, 1.4, 0.62, 0.3], [1, 1.4, 0.62, 0.3]]},
-  {"say": "And boiling soaks up heat, so it pulls the warmth right out of your food.",
-   "diagram": {"kind": "fridge", "highlight": "evap", "heat_in": true, "food_heat": [[0, 0.8], [1, 0.0]]},
-   "cam": [[0, 1.15, 0.5, 0.48]]},
-  {"say": "Then a pump called a compressor squeezes that gas, which makes it really hot.",
-   "diagram": {"kind": "fridge", "highlight": "comp", "pump": true, "labels": [[0.2, "COMPRESSOR", 600, 1760, 880, 1600]]},
-   "cam": [[0, 1.15, 0.55, 0.55], [1, 1.35, 0.7, 0.75]]},
-  {"say": "It flows up the coils on the back, and dumps that heat into your kitchen.",
-   "diagram": {"kind": "fridge", "highlight": "cond", "heat_out": true}, "cam": [[0, 1.15, 0.62, 0.52]]},
-  {"say": "As it cools down, it turns back into a liquid, and the whole loop starts again.",
-   "diagram": {"kind": "fridge"}, "cam": [[0, 1.1, 0.55, 0.52]]},
-  {"say": "That's why the back of your fridge always feels warm.",
-   "diagram": {"kind": "fridge", "heat_out": true, "tag": [0.4, "THE HEAT GOES HERE", "red", 300]},
-   "cam": [[0, 1.1, 0.55, 0.52]]}
+  {
+   "say": "Your fridge doesn't actually make cold. It moves heat.",
+   "diagram": {
+    "kind": "fridge",
+    "flow": false
+   },
+   "cam": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.52
+    ],
+    [
+     1,
+     1.12,
+     0.5,
+     0.52
+    ]
+   ]
+  },
+  {
+   "say": "A special liquid flows through a loop of pipes, around and around.",
+   "diagram": {
+    "kind": "fridge"
+   },
+   "cam": [
+    [
+     0,
+     1.1,
+     0.55,
+     0.52
+    ]
+   ]
+  },
+  {
+   "say": "Inside the fridge, it's forced through a tiny opening, so the pressure drops and it starts to boil, even though it's freezing cold.",
+   "diagram": {
+    "kind": "fridge",
+    "highlight": "valve",
+    "labels": [
+     [
+      0.2,
+      "TINY OPENING",
+      560,
+      330,
+      760,
+      450
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.1,
+     0.55,
+     0.52
+    ],
+    [
+     0.3,
+     1.3,
+     0.58,
+     0.3
+    ],
+    [
+     1,
+     1.3,
+     0.58,
+     0.3
+    ]
+   ]
+  },
+  {
+   "say": "And boiling soaks up heat, so it pulls the warmth right out of your food.",
+   "diagram": {
+    "kind": "fridge",
+    "highlight": "evap",
+    "heat_in": true,
+    "food_heat": [
+     [
+      0,
+      0.8
+     ],
+     [
+      1,
+      0.0
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.15,
+     0.5,
+     0.48
+    ]
+   ]
+  },
+  {
+   "say": "Then a pump called a compressor squeezes that gas, which makes it really hot.",
+   "diagram": {
+    "kind": "fridge",
+    "highlight": "comp",
+    "pump": true,
+    "labels": [
+     [
+      0.2,
+      "COMPRESSOR",
+      560,
+      1730,
+      860,
+      1600
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.15,
+     0.55,
+     0.55
+    ],
+    [
+     1,
+     1.25,
+     0.62,
+     0.7
+    ]
+   ]
+  },
+  {
+   "say": "It flows up the coils on the back, and dumps that heat into your kitchen.",
+   "diagram": {
+    "kind": "fridge",
+    "highlight": "cond",
+    "heat_out": true
+   },
+   "cam": [
+    [
+     0,
+     1.1,
+     0.55,
+     0.52
+    ]
+   ]
+  },
+  {
+   "say": "As it cools down, it turns back into a liquid, and the whole loop starts again.",
+   "diagram": {
+    "kind": "fridge"
+   },
+   "cam": [
+    [
+     0,
+     1.1,
+     0.55,
+     0.52
+    ]
+   ]
+  },
+  {
+   "say": "That's why the back of your fridge always feels warm.",
+   "diagram": {
+    "kind": "fridge",
+    "heat_out": true,
+    "tag": [
+     0.4,
+     "THE HEAT GOES HERE",
+     "red",
+     300
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.1,
+     0.55,
+     0.52
+    ]
+   ]
+  }
  ]
 }
