@@ -257,6 +257,8 @@ def draw(sc, lt, dur):
         draw_molecules(d, g, f, lt)
     elif g["kind"] == "engine":
         draw_engine(d, im, g, f, lt)
+    elif g["kind"] == "fridge":
+        draw_fridge(d, im, g, f, lt)
     if g["kind"] == "toilet":
         dy = 110  # sit lower, clear of the hook text
         lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
@@ -559,3 +561,96 @@ def draw_engine(d, im, g, f, t):
         name = ["SUCK", "SQUEEZE", "BANG", "BLOW"][stroke]
         col = [(60, 140, 240), (80, 100, 220), RED, (110, 110, 120)][stroke]
         label(im, name, 540, 1640, col=col, size=84, fill=col)
+
+
+# ---------------------------------------------------------------- refrigerator (heat pump loop)
+def _fridge_path():
+    pts = [(880, 1585)]                              # compressor outlet
+    y = 1500
+    side = 0
+    while y > 520:                                   # condenser zigzag on the back
+        pts.append((830 if side else 930, y))
+        side ^= 1
+        y -= 70
+    pts += [(880, 470), (760, 450)]                  # over the top to the expansion valve
+    cond_end = len(pts)
+    y = 490
+    side = 0
+    while y < 790:                                   # evaporator zigzag inside the freezer
+        pts.append((720 if side else 590, y))
+        side ^= 1
+        y += 50
+    evap_end = len(pts)
+    pts += [(735, 820), (735, 1590), (840, 1600)]    # back down to the compressor
+    return pts, cond_end, evap_end
+
+
+FR_PTS, FR_COND, FR_EVAP = _fridge_path()
+
+
+def draw_fridge(d, im, g, f, t):
+    pts, ce, ee = FR_PTS, FR_COND, FR_EVAP
+    hl = g.get("highlight")  # "valve" | "evap" | "comp" | "cond"
+    # cabinet
+    d.rounded_rectangle([P(160), P(400), P(780), P(1660)], radius=P(36), fill=(245, 247, 250, 255), outline=OUT, width=P(7))
+    d.rectangle([P(200), P(440), P(745), P(850)], fill=(205, 228, 248, 255), outline=OUT, width=P(4))   # freezer
+    d.rectangle([P(200), P(880), P(745), P(1620)], fill=(222, 238, 250, 255), outline=OUT, width=P(4))  # fridge
+    for yy in (1120, 1370):
+        d.line([(P(200), P(yy)), (P(745), P(yy))], fill=(170, 186, 204, 255), width=P(6))
+    # food
+    food_h = kv(g.get("food_heat"), f, 0.0)
+    fc = (int(120 + 135 * food_h), int(200 - 60 * food_h), int(120 - 60 * food_h))
+    d.rounded_rectangle([P(260), P(980), P(420), P(1120)], radius=P(16), fill=fc + (255,), outline=OUT, width=P(5))
+    d.ellipse([P(470), P(1240), P(640), P(1370)], fill=(250, 140, 60, 255), outline=OUT, width=P(5))
+    # compressor
+    cpulse = 6 * math.sin(t * 30) if g.get("pump") else 0
+    d.rounded_rectangle([P(800 - cpulse), P(1520 - cpulse), P(960 + cpulse), P(1660)], radius=P(30),
+                        fill=(60, 66, 80, 255), outline=OUT, width=P(6))
+    # pipe loop
+    flow = g.get("flow", True)
+    for i, (a, b) in enumerate(zip(pts, pts[1:])):
+        if i < ce - 1:
+            col = (230, 80, 60)
+        elif i < ee - 1:
+            col = (60, 140, 240)
+        else:
+            col = (140, 190, 240)
+        d.line([(P(a[0]), P(a[1])), (P(b[0]), P(b[1]))], fill=OUT + (255,), width=P(22))
+        d.line([(P(a[0]), P(a[1])), (P(b[0]), P(b[1]))], fill=col + (255,), width=P(14))
+    # expansion valve (a tiny nozzle)
+    d.ellipse([P(745), P(435), P(775), P(465)], fill=(250, 210, 60, 255), outline=OUT, width=P(4))
+    # moving refrigerant dots
+    if flow:
+        segs = [math.dist(a, b) for a, b in zip(pts, pts[1:])]
+        tot = sum(segs)
+        for k in range(26):
+            s_ = ((t * 260 + k * tot / 26) % tot)
+            for i, L in enumerate(segs):
+                if s_ <= L:
+                    a, b = pts[i], pts[i + 1]
+                    x_, y_ = a[0] + (b[0] - a[0]) * s_ / L, a[1] + (b[1] - a[1]) * s_ / L
+                    hot = i < ce - 1
+                    d.ellipse([P(x_ - 8), P(y_ - 8), P(x_ + 8), P(y_ + 8)], fill=((255, 230, 180) if hot else (230, 245, 255)) + (255,))
+                    break
+                s_ -= L
+    # heat arrows
+    def arrow(x0, y0, x1, y1, col):
+        d.line([(P(x0), P(y0)), (P(x1), P(y1))], fill=col + (255,), width=P(14))
+        a = math.atan2(y1 - y0, x1 - x0)
+        d.polygon([(P(x1 + 26 * math.cos(a)), P(y1 + 26 * math.sin(a))),
+                   (P(x1 + 22 * math.cos(a + 2.3)), P(y1 + 22 * math.sin(a + 2.3))),
+                   (P(x1 + 22 * math.cos(a - 2.3)), P(y1 + 22 * math.sin(a - 2.3)))], fill=col + (255,))
+    if g.get("heat_in"):
+        w = (t * 2) % 1
+        for k in range(3):
+            y0 = 1000 + k * 130
+            arrow(430 + 40 * w, y0 - 200 * w, 520 + 40 * w, y0 - 260 - 200 * w, (240, 120, 40))
+    if g.get("heat_out"):
+        w = (t * 2) % 1
+        for k in range(4):
+            y0 = 640 + k * 230
+            arrow(960 + 40 * w, y0, 1030 + 40 * w, y0, (230, 60, 40))
+    if hl:
+        spot = {"valve": (760, 450), "evap": (655, 640), "comp": (880, 1590), "cond": (880, 1000)}[hl]
+        r = 110 + 8 * math.sin(t * 8)
+        d.ellipse([P(spot[0] - r), P(spot[1] - r), P(spot[0] + r), P(spot[1] + r)], outline=(255, 200, 0, 255), width=P(10))
