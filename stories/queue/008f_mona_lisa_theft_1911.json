@@ -1,6 +1,6 @@
 {
  "id": "026_mona_lisa_theft_1911",
- "title": "He Walked Out With the Mona Lisa",
+ "title": "How One Man Stole the Mona Lisa",
  "description": "On 21 August 1911, Louvre worker Vincenzo Peruggia walked out with the Mona Lisa under his smock. It was recovered in Florence in 1913, and the theft made it world famous.",
  "tags": [
   "mona lisa theft",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "In 1911, a man stole the Mona Lisa by hiding it under his clothes, and it made the painting world famous.",
+   "say": "This is how one man stole the Mona Lisa, by simply carrying it out the door.",
    "bg": "museum_empty",
    "props": [
     {
@@ -75,7 +75,7 @@
    "animation": "Open on the Mona Lisa disappearing from a gallery wall, followed by crowds and headlines."
   },
   {
-   "say": "Vincenzo Peruggia, a former Louvre worker, hid inside the museum overnight.",
+   "say": "In 1911, Vincenzo Peruggia, who used to work at the Louvre, hid inside a closet overnight.",
    "bg": "museum_empty",
    "props": [
     {
@@ -109,7 +109,7 @@
    "animation": "Show a dark museum corridor, then Peruggia appearing in a white work smock among other staff."
   },
   {
-   "say": "In the morning, he put on a white smock, like the staff.",
+   "say": "In the morning, he put on a white smock, the same kind the staff wore.",
    "bg": "museum_empty",
    "props": [
     {
@@ -149,7 +149,7 @@
    "animation": "Show a dark museum corridor, then Peruggia appearing in a white work smock among other staff."
   },
   {
-   "say": "He took the painting off the wall, hid it under his smock, and walked out.",
+   "say": "He lifted the painting off the wall, hid it under his smock, and walked out.",
    "bg": "museum_empty",
    "props": [
     {
@@ -210,7 +210,7 @@
    "animation": "Show the empty wall unnoticed, a clock advancing a day, then detectives studying a growing list of leads."
   },
   {
-   "say": "The museum didn’t notice it was missing for a full day.",
+   "say": "Nobody noticed it was gone for a whole day.",
    "bg": "museum_empty",
    "props": [
     {
@@ -299,7 +299,7 @@
    "animation": "Show the empty wall unnoticed, a clock advancing a day, then detectives studying a growing list of leads."
   },
   {
-   "say": "Two years later, Peruggia tried to sell it to an art dealer in Italy.",
+   "say": "Two years later, he tried to sell it to an art dealer in Italy.",
    "bg": "desk",
    "props": [
     {
@@ -364,7 +364,7 @@
    "animation": "Show a meeting with an Italian art dealer, a police phone call, then the painting returning to a crowded gallery."
   },
   {
-   "say": "and the Mona Lisa went home to Paris, more famous than ever.",
+   "say": "and the Mona Lisa went home, more famous than ever.",
    "bg": "museum_empty",
    "props": [
     {
@@ -410,9 +410,10 @@
   }
  ],
  "script_by": "Jonas",
- "visuals": "v5-cold-open",
- "hook_text": "HID IT UNDER HIS CLOTHES?",
+ "visuals": "v6-explainer",
+ "hook_text": "HOW DO YOU STEAL THE MONA LISA?",
  "hook_until": 3.0,
  "lead": 0.05,
- "tail": 0.5
+ "tail": 0.5,
+ "speed": 1.08
 }

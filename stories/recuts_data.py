@@ -248,3 +248,46 @@ RECUTS.update({
     (7, "They left with jewelry worth about eighty-five million euros."),
     (8, "Years later, police found some of it hidden in a drainpipe, and arrested members of the gang.")),
 })
+
+# 2026-12-03: Jonas asked for an explainer style ("this is how it worked", step by step),
+# like popular how-it-works Shorts. Original wording and visuals; voice a little faster.
+EXPLAIN = {
+"008c_louvre_jewels_2025.json": _r("How Thieves Robbed the Louvre in 7 Minutes", "HOW DID THEY ROB THE LOUVRE?",
+    (0, "This is how thieves robbed the Louvre in about seven minutes."),
+    (2, "First, they parked a truck with a furniture lift right under a window, just after the museum opened."),
+    (3, "Two men rode the lift straight up to the window."),
+    (4, "They cut through the glass, then broke open the display cases."),
+    (5, "In minutes, they grabbed jewels worth about eighty-eight million euros."),
+    (6, "Then they rode back down, and escaped on scooters."),
+    (7, "But in the rush, they dropped an empress’s crown on the way out.")),
+"008d_escobar_la_catedral.json": _r("How Escobar Built His Own Prison", "HOW DO YOU BUILD YOUR OWN PRISON?",
+    (0, "This is how Pablo Escobar built his own prison, and then walked out of it."),
+    (3, "In 1991, he agreed to surrender, but only if he could build the prison himself."),
+    (4, "So he did. It had a bar, a soccer field, and guards he picked."),
+    (5, "He even kept running his drug business from inside."),
+    (6, "When the government decided to move him to a real prison,"),
+    (7, "he slipped out through the fence, and vanished."),
+    (8, "About a year and a half later, police found him, and he was shot dead on a rooftop.")),
+"008e_db_cooper_1971.json": _r("How D.B. Cooper Vanished Mid-Flight", "HOW DID HE DISAPPEAR?",
+    (0, "This is how a man hijacked a plane with just a note, and disappeared forever."),
+    (3, "In 1971, he handed a flight attendant a note saying he had a bomb."),
+    (4, "He demanded two hundred thousand dollars and four parachutes."),
+    (5, "The plane landed, and he got both."),
+    (6, "Then he made the pilots take off again, and fly low and slow."),
+    (7, "Somewhere over the dark forests, he lowered the back stairs, and jumped."),
+    (8, "Nine years later, a boy found some of the cash buried by a river."),
+    (9, "But the man himself was never found.")),
+"008f_mona_lisa_theft_1911.json": _r("How One Man Stole the Mona Lisa", "HOW DO YOU STEAL THE MONA LISA?",
+    (0, "This is how one man stole the Mona Lisa, by simply carrying it out the door."),
+    (2, "In 1911, Vincenzo Peruggia, who used to work at the Louvre, hid inside a closet overnight."),
+    (3, "In the morning, he put on a white smock, the same kind the staff wore."),
+    (4, "He lifted the painting off the wall, hid it under his smock, and walked out."),
+    (5, "Nobody noticed it was gone for a whole day."),
+    (6, "Police even questioned Pablo Picasso."),
+    (7, "Two years later, he tried to sell it to an art dealer in Italy."),
+    (8, "The dealer called the police,"),
+    (9, "and the Mona Lisa went home, more famous than ever.")),
+}
+for _k, _v in EXPLAIN.items():
+    _v["speed"] = 1.08
+RECUTS.update(EXPLAIN)

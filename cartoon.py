@@ -1919,7 +1919,11 @@ def draw_scene(sc, t, fi):
     """Return world-size RGBA frame for scene `sc` at absolute time t."""
     lt = t - sc["start"]
     dur = sc["end"] - sc["start"]
-    frame = background(sc.get("bg", "black")).convert("RGBA")
+    if sc.get("diagram"):
+        import machines
+        frame = machines.draw(sc, lt, dur)
+    else:
+        frame = background(sc.get("bg", "black")).convert("RGBA")
     if sc.get("searchlight"):
         slo = sc["searchlight"]
         if isinstance(slo, dict):

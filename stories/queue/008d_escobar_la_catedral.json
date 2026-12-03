@@ -1,6 +1,6 @@
 {
  "id": "022_escobar_la_catedral",
- "title": "He Built His Own Prison",
+ "title": "How Escobar Built His Own Prison",
  "description": "In 1991, drug lord Pablo Escobar surrendered on the condition he serve time in La Catedral, a prison he built himself. In July 1992 he walked out.",
  "tags": [
   "pablo escobar",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "In 1991, Pablo Escobar agreed to go to prison, but only if Colombia let him build it himself.",
+   "say": "This is how Pablo Escobar built his own prison, and then walked out of it.",
    "bg": "compound",
    "props": [
     {
@@ -76,37 +76,44 @@
    "animation": "Open on a luxury-looking prison compound with a soccer field and bar, then reveal walls and guard posts."
   },
   {
-   "say": "You can probably guess how that went.",
-   "bg": "compound",
+   "say": "In 1991, he agreed to surrender, but only if he could build the prison himself.",
+   "bg": "desk",
    "props": [
     {
-     "kind": "question",
-     "x": 0.5,
-     "y": 0.2,
-     "scale": 0.4,
-     "at": 0.1,
-     "bob": 0
-    }
-   ],
-   "chars": [
+     "kind": "chart",
+     "x": 0.3,
+     "y": 0.45,
+     "scale": 0.8,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "SURRENDER"
+      ]
+     ]
+    },
     {
-     "outfit": "civilian",
-     "x": 0.55,
-     "hair": "curly",
-     "hair_color": [
-      30,
-      25,
-      22
-     ],
-     "skin": 1,
-     "mood": "happy",
-     "pose": "up"
+     "kind": "chart",
+     "x": 0.7,
+     "y": 0.45,
+     "scale": 0.8,
+     "at": 0.4,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "HIS PRISON"
+      ]
+     ]
     }
    ],
-   "animation": "Open on a luxury-looking prison compound with a soccer field and bar, then reveal walls and guard posts."
+   "stamp": "DEAL",
+   "stamp_at": 0.75,
+   "animation": "Show negotiations represented by papers on a desk, followed by a construction montage of the compound."
   },
   {
-   "say": "Inside, he had a bar, a soccer field, and guards he chose.",
+   "say": "So he did. It had a bar, a soccer field, and guards he picked.",
    "bg": "compound",
    "props": [
     {
@@ -147,7 +154,7 @@
    "animation": "Tour the unusual prison amenities, then show government officials reviewing reports and ordering a transfer."
   },
   {
-   "say": "He even kept running his drug business.",
+   "say": "He even kept running his drug business from inside.",
    "bg": "compound",
    "props": [
     {
@@ -179,7 +186,7 @@
    "animation": "Tour the unusual prison amenities, then show government officials reviewing reports and ordering a transfer."
   },
   {
-   "say": "So the government decided to move him to a real prison.",
+   "say": "When the government decided to move him to a real prison,",
    "bg": "office",
    "props": [
     {
@@ -211,7 +218,7 @@
    "animation": "Tour the unusual prison amenities, then show government officials reviewing reports and ordering a transfer."
   },
   {
-   "say": "But when soldiers arrived, he slipped out through the fence and vanished.",
+   "say": "he slipped out through the fence, and vanished.",
    "bg": "compound",
    "chars": [
     {
@@ -321,9 +328,10 @@
   }
  ],
  "script_by": "Jonas",
- "visuals": "v5-cold-open",
- "hook_text": "HE BUILT HIS OWN PRISON?",
+ "visuals": "v6-explainer",
+ "hook_text": "HOW DO YOU BUILD YOUR OWN PRISON?",
  "hook_until": 3.0,
  "lead": 0.05,
- "tail": 0.5
+ "tail": 0.5,
+ "speed": 1.08
 }

@@ -32,7 +32,9 @@ def recut(fname, spec):
     st["hook_until"] = spec.get("hook_until", 3.0)
     st["lead"] = 0.05
     st["tail"] = 0.5
-    st["visuals"] = "v5-cold-open"
+    st["visuals"] = "v6-explainer" if "speed" in spec else "v5-cold-open"
+    if "speed" in spec:
+        st["speed"] = spec["speed"]
     f.write_text(json.dumps(st, indent=1, ensure_ascii=False))
     words = sum(len(s["say"].split()) for s in scenes)
     print(f"{fname}: {len(scenes)} scenes, {words} words (~{words / 2.7:.0f} s)")

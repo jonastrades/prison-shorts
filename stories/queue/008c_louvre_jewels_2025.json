@@ -1,6 +1,6 @@
 {
  "id": "025_louvre_jewels_2025",
- "title": "They Robbed the Louvre, Dropped the Crown",
+ "title": "How Thieves Robbed the Louvre in 7 Minutes",
  "description": "On 19 October 2025, thieves used a truck-mounted lift to reach a window of the Louvre's Apollo Gallery and stole French crown jewels worth an estimated €88 million.",
  "tags": [
   "louvre heist",
@@ -15,7 +15,7 @@
  ],
  "scenes": [
   {
-   "say": "In 2025, thieves robbed the Louvre in minutes, and dropped an empress’s crown on their way out.",
+   "say": "This is how thieves robbed the Louvre in about seven minutes.",
    "bg": "museum_ext_day",
    "props": [
     {
@@ -45,7 +45,7 @@
    "animation": "Open on an ornate crown lying on a sidewalk, then cut to the Louvre exterior."
   },
   {
-   "say": "Just after the museum opened, a truck with a furniture lift pulled up outside.",
+   "say": "First, they parked a truck with a furniture lift right under a window, just after the museum opened.",
    "bg": "museum_ext_day",
    "props": [
     {
@@ -74,7 +74,7 @@
    "animation": "Show a museum exterior and a furniture lift rising toward a window, framed as a broad news-style reconstruction rather than detailed tactics."
   },
   {
-   "say": "Two men rode the lift up to a window.",
+   "say": "Two men rode the lift straight up to the window.",
    "bg": "museum_ext_day",
    "props": [
     {
@@ -143,7 +143,7 @@
    "animation": "Show a museum exterior and a furniture lift rising toward a window, framed as a broad news-style reconstruction rather than detailed tactics."
   },
   {
-   "say": "They broke the glass and went straight for France’s crown jewels.",
+   "say": "They cut through the glass, then broke open the display cases.",
    "bg": "museum_empty",
    "props": [
     {
@@ -188,7 +188,7 @@
    "animation": "Show a wide interior, shattered display, jewel silhouettes, and scooters pulling away."
   },
   {
-   "say": "They took necklaces, earrings, and a tiara worth about eighty-eight million euros,",
+   "say": "In minutes, they grabbed jewels worth about eighty-eight million euros.",
    "bg": "museum_empty",
    "props": [
     {
@@ -265,7 +265,7 @@
    "animation": "Show a wide interior, shattered display, jewel silhouettes, and scooters pulling away."
   },
   {
-   "say": "and sped off on scooters.",
+   "say": "Then they rode back down, and escaped on scooters.",
    "bg": "street_night",
    "props": [
     {
@@ -312,7 +312,7 @@
    "animation": "Show a wide interior, shattered display, jewel silhouettes, and scooters pulling away."
   },
   {
-   "say": "But in the rush, they dropped the empress’s crown outside.",
+   "say": "But in the rush, they dropped an empress’s crown on the way out.",
    "bg": "museum_ext_day",
    "props": [
     {
@@ -362,37 +362,13 @@
     ]
    ],
    "animation": "Return to the crown on the pavement as museum guards arrive and look down in disbelief."
-  },
-  {
-   "say": "The whole theft took only minutes.",
-   "bg": "museum_ext_day",
-   "props": [
-    {
-     "kind": "time",
-     "x": 0.5,
-     "y": 0.3,
-     "scale": 0.6,
-     "at": 0.0,
-     "bob": 0,
-     "text_keys": [
-      [
-       0,
-       "9:30"
-      ],
-      [
-       0.6,
-       "9:38"
-      ]
-     ]
-    }
-   ],
-   "animation": "Return to the crown on the pavement as museum guards arrive and look down in disbelief."
   }
  ],
  "script_by": "Jonas",
- "visuals": "v5-cold-open",
- "hook_text": "THEY DROPPED THE CROWN?",
+ "visuals": "v6-explainer",
+ "hook_text": "HOW DID THEY ROB THE LOUVRE?",
  "hook_until": 3.0,
  "lead": 0.05,
- "tail": 0.5
+ "tail": 0.5,
+ "speed": 1.08
 }

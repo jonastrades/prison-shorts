@@ -1,6 +1,6 @@
 {
  "id": "018_db_cooper_1971",
- "title": "He Jumped Out of a Plane With $200,000",
+ "title": "How D.B. Cooper Vanished Mid-Flight",
  "description": "On 24 November 1971, a man known as D.B. Cooper hijacked a Northwest Orient flight, collected $200,000 ransom and parachuted into the night. He was never identified.",
  "tags": [
   "db cooper",
@@ -14,7 +14,7 @@
  ],
  "scenes": [
   {
-   "say": "In 1971, a man hijacked a plane, jumped out with two hundred thousand dollars, and was never seen again.",
+   "say": "This is how a man hijacked a plane with just a note, and disappeared forever.",
    "bg": "airport_night",
    "props": [
     {
@@ -67,7 +67,7 @@
    "animation": "Open on a silhouette falling away from the rear of a plane at night, then cut to a calm passenger entering the cabin."
   },
   {
-   "say": "He handed a flight attendant a note saying he had a bomb.",
+   "say": "In 1971, he handed a flight attendant a note saying he had a bomb.",
    "bg": "cabin",
    "props": [
     {
@@ -139,7 +139,7 @@
    "animation": "Show the note passed across an airplane seat, the attendant’s startled look, and a simple graphic of the demand."
   },
   {
-   "say": "He demanded the money and four parachutes.",
+   "say": "He demanded two hundred thousand dollars and four parachutes.",
    "bg": "cabin",
    "props": [
     {
@@ -222,7 +222,7 @@
    "animation": "Show an airport exchange, the plane climbing into a dark sky, a close-up of the rear stairs opening, and the figure vanishing into clouds."
   },
   {
-   "say": "Then it took off again, with him still on board.",
+   "say": "Then he made the pilots take off again, and fly low and slow.",
    "bg": "sky_night",
    "props": [
     {
@@ -259,7 +259,7 @@
    "animation": "Show an airport exchange, the plane climbing into a dark sky, a close-up of the rear stairs opening, and the figure vanishing into clouds."
   },
   {
-   "say": "Over dark forests, he opened the back stairs and jumped.",
+   "say": "Somewhere over the dark forests, he lowered the back stairs, and jumped.",
    "bg": "sky_night",
    "props": [
     {
@@ -320,7 +320,7 @@
    "animation": "Show an airport exchange, the plane climbing into a dark sky, a close-up of the rear stairs opening, and the figure vanishing into clouds."
   },
   {
-   "say": "Nine years later, a boy found some of the money buried by a river.",
+   "say": "Nine years later, a boy found some of the cash buried by a river.",
    "bg": "river_day",
    "props": [
     {
@@ -361,7 +361,7 @@
    "animation": "Show a child finding weathered bills in sand, then a map fading into unanswered question marks over the forest."
   },
   {
-   "say": "But the man, and the rest of the cash, were never found.",
+   "say": "But the man himself was never found.",
    "bg": "sky_night",
    "props": [
     {
@@ -385,9 +385,10 @@
   }
  ],
  "script_by": "Jonas",
- "visuals": "v5-cold-open",
- "hook_text": "WHERE DID HE GO?",
+ "visuals": "v6-explainer",
+ "hook_text": "HOW DID HE DISAPPEAR?",
  "hook_until": 3.0,
  "lead": 0.05,
- "tail": 0.5
+ "tail": 0.5,
+ "speed": 1.08
 }
