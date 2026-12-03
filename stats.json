@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-02T14:53:47.390210Z",
+ "checked_at": "2026-12-03T18:35:23.880579Z",
  "videos": [
   {
    "file": "001_alcatraz_1962.receipt.json",
@@ -15,7 +15,7 @@
    "id": "YvAz5nYa9_U",
    "title": "He Stepped Into the Shower... and Vanished",
    "uploaded_at": "2026-11-30T16:33:49+00:00",
-   "views": 1347,
+   "views": 1348,
    "likes": 49,
    "seconds": null
   },
@@ -24,7 +24,7 @@
    "id": "jchGEdMUgdo",
    "title": "Why France Keeps Moving This Prisoner Around",
    "uploaded_at": "2026-11-30T20:38:56.497935+00:00",
-   "views": 1277,
+   "views": 1279,
    "likes": 21,
    "seconds": null
   },
@@ -33,7 +33,7 @@
    "id": "AY_8nDY9RDE",
    "title": "He Asked Police for Honest Advice. Big Mistake.",
    "uploaded_at": "2026-12-01T00:24:02.790161+00:00",
-   "views": 1949,
+   "views": 1952,
    "likes": 75,
    "seconds": null
   },
@@ -42,8 +42,8 @@
    "id": "wwLRMDRuQZk",
    "title": "A Half-Eaten Sandwich Ruined a $100M Heist",
    "uploaded_at": "2026-12-01T17:43:23.635089+00:00",
-   "views": 1042,
-   "likes": 22,
+   "views": 1211,
+   "likes": 24,
    "seconds": null
   },
   {
@@ -51,8 +51,8 @@
    "id": "m2sGQpyEGG8",
    "title": "He Escaped Across the Ocean. A Telegram Was Faster.",
    "uploaded_at": "2026-12-01T20:21:23.438041+00:00",
-   "views": 953,
-   "likes": 33,
+   "views": 1202,
+   "likes": 39,
    "seconds": null
   },
   {
@@ -60,9 +60,45 @@
    "id": "roGV3MdHdb4",
    "title": "76 Men Escaped a Nazi Camp. Only 3 Made It Home.",
    "uploaded_at": "2026-12-02T00:26:02.628145+00:00",
-   "views": 231,
-   "likes": 9,
+   "views": 286,
+   "likes": 11,
    "seconds": null
+  },
+  {
+   "file": "005b_m03_son_of_sam.receipt.json",
+   "id": "OpLH2vnHEWA",
+   "title": "New York's Biggest Manhunt Came Down to a Parking Ticket",
+   "uploaded_at": "2026-12-02T16:28:09.313067+00:00",
+   "views": 37,
+   "likes": 2,
+   "seconds": null
+  },
+  {
+   "file": "006_hatton_garden_2015.receipt.json",
+   "id": "HlL2IRFC7F0",
+   "title": "Grandpa Thieves Got Caught Bragging",
+   "uploaded_at": "2026-12-02T20:25:15.789656+00:00",
+   "views": 1242,
+   "likes": 35,
+   "seconds": null
+  },
+  {
+   "file": "007_dillinger_wooden_gun.receipt.json",
+   "id": "STNotxOaw_Y",
+   "title": "He Escaped Jail With a Wooden Gun",
+   "uploaded_at": "2026-12-03T00:26:27.385691+00:00",
+   "views": 896,
+   "likes": 15,
+   "seconds": null
+  },
+  {
+   "file": "008_gardner_museum_heist.receipt.json",
+   "id": "wl4cEXRdpPE",
+   "title": "Fake Cops Stole $500 Million in Art",
+   "uploaded_at": "2026-12-03T16:26:38.358947+00:00",
+   "views": 455,
+   "likes": 20,
+   "seconds": 30
   }
  ]
 }
