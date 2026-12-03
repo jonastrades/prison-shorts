@@ -778,8 +778,8 @@ def draw_elevator(d, im, g, f, t):
     bc = (230, 60, 60) if brake else (120, 126, 140)
     for x, side in ((250, -1), (640, 1)):
         off_ = 0 if brake else 14
-        d.polygon([(P(x + side * (12 + off_)), P(cy_ + 340)), (P(x + side * (40 + off_)), P(cy_ + 340)),
-                   (P(x + side * (40 + off_)), P(cy_ + 400)), (P(x + side * (12 + off_)), P(cy_ + 380))], fill=bc + (255,), outline=OUT, width=P(4))
+        d.polygon([(P(x + side * (12 + off_)), P(cy_ + 300)), (P(x + side * (70 + off_)), P(cy_ + 300)),
+                   (P(x + side * (70 + off_)), P(cy_ + 420)), (P(x + side * (12 + off_)), P(cy_ + 380))], fill=bc + (255,), outline=OUT, width=P(5))
         if brake and f < g["brake"] + 0.25:
             for k in range(6):
                 a = math.radians(200 + k * 25) if side < 0 else math.radians(-20 - k * 25)

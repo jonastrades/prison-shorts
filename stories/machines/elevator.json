@@ -3,34 +3,299 @@
  "kind": "machine",
  "hook_text": "WHAT IF THE CABLES SNAP?",
  "hook_until": 2.6,
- "lead": 0.05, "tail": 0.5, "speed": 1.08,
+ "lead": 0.05,
+ "tail": 0.5,
+ "speed": 1.08,
  "description": "How elevators stay safe: the counterweight, several steel cables, and the overspeed governor that triggers safety brakes on the rails.",
- "tags": ["how it works", "elevator", "explained", "engineering", "safety"],
- "sources": ["https://en.wikipedia.org/wiki/Elevator", "https://en.wikipedia.org/wiki/Elevator#Safety"],
+ "tags": [
+  "how it works",
+  "elevator",
+  "explained",
+  "engineering",
+  "safety"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Elevator",
+  "https://en.wikipedia.org/wiki/Elevator#Safety"
+ ],
  "scenes": [
-  {"say": "This is why elevators almost never fall.",
-   "diagram": {"kind": "elevator", "car": [[0, 1100], [1, 900]], "people": true}, "cam": [[0, 1.05, 0.5, 0.5]]},
-  {"say": "The car hangs from steel cables that loop over a big wheel at the top, with a heavy counterweight on the other side.",
-   "diagram": {"kind": "elevator", "car": [[0, 900], [0.5, 600], [1, 1100]], "people": true,
-               "labels": [[0.3, "COUNTERWEIGHT", 700, 1650, 790, 1450]]},
-   "cam": [[0, 1.05, 0.5, 0.5]]},
-  {"say": "The counterweight balances the car, so the motor only has to lift the difference.",
-   "diagram": {"kind": "elevator", "car": [[0, 1100], [1, 700]], "people": true, "tag": [0.5, "BALANCED", "green", 1750]},
-   "cam": [[0, 1.05, 0.5, 0.5]]},
-  {"say": "And there isn't just one cable. There are several, and each one could hold the car on its own.",
-   "diagram": {"kind": "elevator", "car": [[0, 700]], "people": true}, "cam": [[0, 1.0, 0.5, 0.5], [0.4, 1.6, 0.42, 0.33], [1, 1.6, 0.42, 0.33]]},
-  {"say": "But say every single cable snapped.",
-   "diagram": {"kind": "elevator", "car": [[0, 700], [0.6, 700], [1, 820]], "snap": 0.55, "people": true}, "flash": [0.55],
-   "cam": [[0, 1.05, 0.5, 0.5]]},
-  {"say": "A spinning wheel at the top, called a governor, is connected to the car by its own rope.",
-   "diagram": {"kind": "elevator", "car": [[0, 820], [1, 1000]], "snap": 0.0, "people": true,
-               "labels": [[0.25, "GOVERNOR", 420, 240, 250, 320]]},
-   "cam": [[0, 1.05, 0.5, 0.5], [0.4, 1.3, 0.35, 0.35]]},
-  {"say": "If the car falls too fast, the governor locks up and yanks that rope,",
-   "diagram": {"kind": "elevator", "car": [[0, 1000], [1, 1250]], "snap": 0.0, "people": true}, "cam": [[0, 1.05, 0.5, 0.5]]},
-  {"say": "which jams steel wedges against the rails, and the car clamps to a stop.",
-   "diagram": {"kind": "elevator", "car": [[0, 1250], [0.3, 1330], [1, 1330]], "snap": 0.0, "brake": 0.3, "people": true,
-               "tag": [0.45, "STOPPED", "green", 1780]},
-   "cam": [[0, 1.05, 0.5, 0.5], [0.35, 1.4, 0.45, 0.82], [1, 1.4, 0.45, 0.82]]}
+  {
+   "say": "This is why elevators almost never fall.",
+   "diagram": {
+    "kind": "elevator",
+    "car": [
+     [
+      0,
+      1100
+     ],
+     [
+      1,
+      900
+     ]
+    ],
+    "people": true
+   },
+   "cam": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "The car hangs from steel cables that loop over a big wheel at the top, with a heavy counterweight on the other side.",
+   "diagram": {
+    "kind": "elevator",
+    "car": [
+     [
+      0,
+      900
+     ],
+     [
+      0.5,
+      600
+     ],
+     [
+      1,
+      1100
+     ]
+    ],
+    "people": true,
+    "labels": [
+     [
+      0.3,
+      "COUNTERWEIGHT",
+      700,
+      1650,
+      790,
+      1450
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "The counterweight balances the car, so the motor only has to lift the difference.",
+   "diagram": {
+    "kind": "elevator",
+    "car": [
+     [
+      0,
+      1100
+     ],
+     [
+      1,
+      700
+     ]
+    ],
+    "people": true,
+    "tag": [
+     0.5,
+     "BALANCED",
+     "green",
+     1750
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "And there isn't just one cable. There are several, and each one could hold the car on its own.",
+   "diagram": {
+    "kind": "elevator",
+    "car": [
+     [
+      0,
+      700
+     ]
+    ],
+    "people": true
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.4,
+     1.6,
+     0.42,
+     0.33
+    ],
+    [
+     1,
+     1.6,
+     0.42,
+     0.33
+    ]
+   ]
+  },
+  {
+   "say": "But say every single cable snapped.",
+   "diagram": {
+    "kind": "elevator",
+    "car": [
+     [
+      0,
+      700
+     ],
+     [
+      0.6,
+      700
+     ],
+     [
+      1,
+      820
+     ]
+    ],
+    "snap": 0.55,
+    "people": true
+   },
+   "flash": [
+    0.55
+   ],
+   "cam": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "A spinning wheel at the top, called a governor, is connected to the car by its own rope.",
+   "diagram": {
+    "kind": "elevator",
+    "car": [
+     [
+      0,
+      820
+     ],
+     [
+      1,
+      1000
+     ]
+    ],
+    "snap": 0.0,
+    "people": true,
+    "labels": [
+     [
+      0.25,
+      "GOVERNOR",
+      420,
+      240,
+      250,
+      320
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ],
+    [
+     0.4,
+     1.3,
+     0.35,
+     0.35
+    ]
+   ]
+  },
+  {
+   "say": "If the car falls too fast, the governor locks up and yanks that rope,",
+   "diagram": {
+    "kind": "elevator",
+    "car": [
+     [
+      0,
+      1000
+     ],
+     [
+      1,
+      1250
+     ]
+    ],
+    "snap": 0.0,
+    "people": true
+   },
+   "cam": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "which jams steel wedges against the rails, and the car clamps to a stop.",
+   "diagram": {
+    "kind": "elevator",
+    "car": [
+     [
+      0,
+      1250
+     ],
+     [
+      0.3,
+      1330
+     ],
+     [
+      1,
+      1330
+     ]
+    ],
+    "snap": 0.0,
+    "brake": 0.3,
+    "people": true,
+    "tag": [
+     0.45,
+     "STOPPED",
+     "green",
+     1180
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ],
+    [
+     0.35,
+     1.3,
+     0.45,
+     0.75
+    ],
+    [
+     1,
+     1.3,
+     0.45,
+     0.75
+    ]
+   ]
+  }
  ]
 }
