@@ -1,0 +1,434 @@
+{
+ "title": "What Really Happens When You Flush",
+ "kind": "machine",
+ "hook_text": "WHERE DOES IT ALL GO?",
+ "hook_until": 2.6,
+ "lead": 0.05,
+ "tail": 0.5,
+ "speed": 1.08,
+ "description": "How a siphon toilet flushes: the flapper, the S-shaped trapway, the siphon that empties the bowl, and the float that refills the tank.",
+ "tags": [
+  "how it works",
+  "toilet",
+  "explained",
+  "siphon",
+  "engineering"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Flush_toilet",
+  "https://en.wikipedia.org/wiki/Siphon"
+ ],
+ "scenes": [
+  {
+   "say": "This is what actually happens when you flush a toilet.",
+   "diagram": {
+    "kind": "toilet"
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.08,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Pushing the handle lifts a rubber flap at the bottom of the tank.",
+   "diagram": {
+    "kind": "toilet",
+    "handle": [
+     [
+      0.15,
+      0
+     ],
+     [
+      0.45,
+      30
+     ]
+    ],
+    "flap": [
+     [
+      0.4,
+      0
+     ],
+     [
+      0.7,
+      65
+     ]
+    ],
+    "labels": [
+     [
+      0.3,
+      "HANDLE",
+      360,
+      560,
+      600,
+      400
+     ],
+     [
+      0.65,
+      "RUBBER FLAP",
+      420,
+      780,
+      760,
+      860
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.35,
+     0.72,
+     0.33
+    ]
+   ]
+  },
+  {
+   "say": "All that water dumps into the bowl in just a few seconds.",
+   "diagram": {
+    "kind": "toilet",
+    "handle": [
+     [
+      0,
+      30
+     ]
+    ],
+    "flap": [
+     [
+      0,
+      65
+     ]
+    ],
+    "tank": [
+     [
+      0,
+      1.0
+     ],
+     [
+      1,
+      0.15
+     ]
+    ],
+    "bowl": [
+     [
+      0,
+      0.0
+     ],
+     [
+      1,
+      0.9
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "But the clever part is this pipe behind the bowl. It goes up, then down.",
+   "diagram": {
+    "kind": "toilet",
+    "labels": [
+     [
+      0.35,
+      "UP",
+      470,
+      1420,
+      560,
+      1360
+     ],
+     [
+      0.6,
+      "THEN DOWN",
+      860,
+      1560,
+      700,
+      1560
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.3,
+     1.45,
+     0.45,
+     0.72
+    ],
+    [
+     1,
+     1.45,
+     0.45,
+     0.72
+    ]
+   ]
+  },
+  {
+   "say": "The bowl fills so fast that water spills over the top of the bend,",
+   "diagram": {
+    "kind": "toilet",
+    "flap": [
+     [
+      0,
+      65
+     ]
+    ],
+    "tank": [
+     [
+      0,
+      0.15
+     ]
+    ],
+    "bowl": [
+     [
+      0,
+      0.7
+     ],
+     [
+      0.6,
+      1.0
+     ]
+    ],
+    "pipe": [
+     [
+      0.3,
+      0.0
+     ],
+     [
+      1,
+      0.5
+     ]
+    ],
+    "flow": true
+   },
+   "cam": [
+    [
+     0,
+     1.3,
+     0.45,
+     0.68
+    ]
+   ]
+  },
+  {
+   "say": "and once the pipe is full, it becomes a siphon and sucks everything down at once.",
+   "diagram": {
+    "kind": "toilet",
+    "bowl": [
+     [
+      0,
+      1.0
+     ],
+     [
+      0.85,
+      -1
+     ]
+    ],
+    "pipe": [
+     [
+      0,
+      0.5
+     ],
+     [
+      0.25,
+      1.0
+     ],
+     [
+      0.85,
+      1.0
+     ],
+     [
+      1,
+      0.2
+     ]
+    ],
+    "flow": true,
+    "labels": [
+     [
+      0.45,
+      "SIPHON",
+      860,
+      1250,
+      700,
+      1400
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.3,
+     0.45,
+     0.68
+    ],
+    [
+     1,
+     1.1,
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "say": "That gurgle at the end? It's air getting in and breaking the siphon.",
+   "diagram": {
+    "kind": "toilet",
+    "bowl": [
+     [
+      0,
+      -1
+     ]
+    ],
+    "pipe": [
+     [
+      0,
+      0.25
+     ],
+     [
+      0.5,
+      0.0
+     ]
+    ],
+    "flow": true,
+    "labels": [
+     [
+      0.2,
+      "AIR!",
+      300,
+      1150,
+      340,
+      1400
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.2,
+     0.45,
+     0.66
+    ]
+   ]
+  },
+  {
+   "say": "Then the float in the tank drops, which opens a valve to refill it,",
+   "diagram": {
+    "kind": "toilet",
+    "bowl": [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -0.4
+     ]
+    ],
+    "tank": [
+     [
+      0,
+      0.15
+     ],
+     [
+      1,
+      0.55
+     ]
+    ],
+    "refill": 0.2,
+    "labels": [
+     [
+      0.25,
+      "FLOAT",
+      520,
+      620,
+      800,
+      740
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.3,
+     0.72,
+     0.33
+    ]
+   ]
+  },
+  {
+   "say": "and when the water rises, the float lifts and shuts it off.",
+   "diagram": {
+    "kind": "toilet",
+    "bowl": [
+     [
+      0,
+      -0.4
+     ],
+     [
+      0.7,
+      0.0
+     ]
+    ],
+    "tank": [
+     [
+      0,
+      0.55
+     ],
+     [
+      0.75,
+      1.0
+     ]
+    ],
+    "refill": 0.0,
+    "labels": [
+     [
+      0.8,
+      "OFF",
+      520,
+      360,
+      800,
+      440
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.3,
+     0.72,
+     0.33
+    ],
+    [
+     1,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ]
+}

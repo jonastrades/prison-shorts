@@ -127,11 +127,12 @@ def to_timeline(story, spans, words, voice_file):
 def metadata(story):
     desc = story.get("description", "").strip()
     src = story.get("sources", [])
-    body = desc + "\n\nA cartoon retelling of real events."
+    body = desc + ("" if story.get("kind") == "machine" else "\n\nA cartoon retelling of real events.")
     if src:
         body += "\n\nSources:\n" + "\n".join(f"- {s}" for s in src)
-    body += ("\n\n#shorts #truecrime #solvedcase #truestory" if story.get("kind") == "murder"
-             else "\n\n#shorts #prisonbreak #truestory #history")
+    tags_ = {"murder": "#shorts #truecrime #solvedcase #truestory",
+             "machine": "#shorts #howitworks #engineering #explained"}
+    body += "\n\n" + tags_.get(story.get("kind"), "#shorts #prisonbreak #truestory #history")
     return {"title": story["title"][:100], "description": body[:4900], "tags": story.get("tags", []),
             "privacy": story.get("privacy", "public"), "category_id": "27", "made_for_kids": False}
 

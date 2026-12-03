@@ -250,6 +250,8 @@ def draw(sc, lt, dur):
         states = draw_lock(d, im, g, f)
         if g.get("endview"):
             draw_endview(d, g, f, states)
+    elif g["kind"] == "toilet":
+        draw_toilet(d, im, g, f, lt)
     for lb in g.get("labels", []):  # [at, text, x, y, tx, ty]
         if f >= lb[0]:
             label(im, lb[1], *lb[2:6], k=(f - lb[0]) / 0.15 if f < lb[0] + 0.15 else 1.0)
@@ -266,3 +268,113 @@ def draw(sc, lt, dur):
 @lru_cache(maxsize=1)
 def world_bg():
     return bg_image().reduce(S).resize(WORLD, Image.BILINEAR)
+
+
+# ---------------------------------------------------------------- flush toilet (siphon)
+WATER = (64, 156, 236)
+WATER_D = (40, 112, 200)
+PORC = (250, 250, 252)
+PORC_S = (205, 212, 224)
+
+TANK = (600, 330, 990, 880)          # x0, y0, x1, y1 (inside)
+TRAP = [(330, 1440), (300, 1520), (380, 1560), (520, 1500), (585, 1330), (650, 1300),
+        (700, 1360), (700, 1500), (700, 1800)]  # trapway centerline: bowl outlet -> crest -> drain
+
+
+def _poly_mask(size, pts):
+    m = Image.new("L", size, 0)
+    ImageDraw.Draw(m).polygon([(P(x), P(y)) for x, y in pts], fill=255)
+    return m
+
+
+def _path_pts(pts, frac):
+    """Polyline from start to `frac` of its length."""
+    segs = [math.dist(a, b) for a, b in zip(pts, pts[1:])]
+    tot, want, out = sum(segs), sum(segs) * max(0.0, min(1.0, frac)), [pts[0]]
+    for (a, b), L in zip(zip(pts, pts[1:]), segs):
+        if want >= L:
+            out.append(b)
+            want -= L
+        else:
+            k = want / L
+            out.append((a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k))
+            break
+    return out
+
+
+def draw_toilet(d, im, g, f, t):
+    tl = kv(g.get("tank"), f, 1.0)          # tank water 0..1
+    bowl = kv(g.get("bowl"), f, 0.0)        # bowl water 0 (normal) .. 1 (up to the crest) or -1 (emptied)
+    pipe = kv(g.get("pipe"), f, 0.0)        # trapway filled past the crest 0..1
+    flap = kv(g.get("flap"), f, 0.0)        # flapper open angle 0..70
+    handle = kv(g.get("handle"), f, 0.0)
+    x0, y0, x1, y1 = TANK
+    # drain pipe in the floor/wall
+    d.rectangle([P(0), P(1760), P(W), P(H)], fill=(170, 150, 130, 255))
+    # trapway (pipe walls then inside)
+    tp = [(P(x), P(y)) for x, y in TRAP]
+    d.line(tp, fill=OUT + (255,), width=P(96), joint="curve")
+    d.line(tp, fill=(236, 238, 244, 255), width=P(80), joint="curve")
+    # water sitting in the trap's low part (always, so sewer gas can't come up)
+    low = TRAP[:4]
+    d.line([(P(x), P(y)) for x, y in low], fill=WATER + (255,), width=P(80), joint="curve")
+    if pipe > 0:
+        seg = _path_pts(TRAP, 0.35 + 0.65 * pipe)
+        d.line([(P(x), P(y)) for x, y in seg], fill=WATER + (255,), width=P(80), joint="curve")
+        if g.get("flow"):  # moving streaks inside the pipe
+            for k in range(6):
+                fr = 0.35 + ((t * 0.9 + k / 6) % 1) * 0.65 * pipe
+                a = _path_pts(TRAP, fr)[-1]
+                d.ellipse([P(a[0] - 14), P(a[1] - 14), P(a[0] + 14), P(a[1] + 14)], fill=(190, 225, 255, 255))
+    # bowl (porcelain shell, then the basin)
+    shell = [(110, 980), (620, 980), (600, 1120), (520, 1330), (430, 1470), (250, 1480), (150, 1300), (110, 1100)]
+    d.polygon([(P(x), P(y)) for x, y in shell], fill=PORC + (255,), outline=OUT, width=P(7))
+    basin = [(150, 1010), (580, 1010), (560, 1110), (470, 1290), (360, 1420), (300, 1430), (200, 1290), (160, 1130)]
+    d.polygon([(P(x), P(y)) for x, y in basin], fill=PORC_S + (255,), outline=OUT, width=P(5))
+    lvl = 1290 - 130 * max(0.0, bowl) + (140 * min(0.0, bowl) * -1)  # normal level 1290, rises to 1160
+    if lvl < 1430:
+        m = _poly_mask(im.size, basin)
+        r = Image.new("L", im.size, 0)
+        ImageDraw.Draw(r).rectangle([0, P(lvl), im.size[0], im.size[1]], fill=255)
+        from PIL import ImageChops
+        m = ImageChops.multiply(m, r)
+        wl = Image.new("RGBA", im.size, WATER + (235,))
+        im.alpha_composite(Image.composite(wl, Image.new("RGBA", im.size, (0, 0, 0, 0)), m))
+        d = ImageDraw.Draw(im)
+    # seat
+    d.rounded_rectangle([P(90), P(950), P(640), P(995)], radius=P(20), fill=(245, 245, 250, 255), outline=OUT, width=P(6))
+    # tank shell
+    d.rounded_rectangle([P(x0 - 24), P(y0 - 40), P(x1 + 24), P(y1 + 24)], radius=P(30), fill=PORC + (255,), outline=OUT, width=P(7))
+    d.rectangle([P(x0), P(y0), P(x1), P(y1)], fill=(226, 232, 240, 255))
+    wy = y1 - (y1 - y0 - 120) * tl
+    d.rectangle([P(x0), P(wy), P(x1), P(y1)], fill=WATER + (255,))
+    for k in range(5):  # little surface ripples
+        xx = x0 + 30 + k * 75 + 10 * math.sin(t * 3 + k)
+        d.arc([P(xx), P(wy - 8), P(xx + 40), P(wy + 8)], 200, 340, fill=(200, 230, 255, 255), width=P(4))
+    # pipe from tank to bowl rim
+    d.rectangle([P(745), P(y1), P(815), P(1000)], fill=(236, 238, 244, 255), outline=OUT, width=P(5))
+    if flap > 3 and tl > 0.02:
+        for k in range(5):
+            yy = y1 + ((t * 2.5 + k / 5) % 1) * 120
+            d.ellipse([P(760), P(yy), P(800), P(yy + 30)], fill=WATER + (255,))
+        d.polygon([(P(620), P(1000)), (P(800), P(1000)), (P(560), P(1060))], fill=WATER + (200,))
+    # flapper: hinged rubber flap over the hole at the tank bottom
+    hx, hy = 730, y1 - 8
+    a = math.radians(-flap)
+    fx, fy = hx + 100 * math.cos(a), hy + 100 * math.sin(a)
+    d.line([(P(hx), P(hy)), (P(fx), P(fy))], fill=(200, 60, 60, 255), width=P(22))
+    # chain + handle lever
+    lx = 650 + 200 * math.cos(math.radians(-handle))
+    ly = 400 + 200 * math.sin(math.radians(-handle))
+    d.line([(P(610), P(400)), (P(lx), P(ly))], fill=(90, 96, 110, 255), width=P(16))
+    d.line([(P(lx), P(ly)), (P(fx - 30), P(fy - 10))], fill=(120, 126, 140, 255), width=P(5))
+    d.rounded_rectangle([P(560), P(375), P(620), P(425)], radius=P(10), fill=(170, 176, 190, 255), outline=OUT, width=P(5))
+    # fill valve with float on an arm
+    d.rectangle([P(905), P(420), P(945), P(y1)], fill=(150, 156, 170, 255), outline=OUT, width=P(4))
+    fy_ = max(wy - 30, y0 + 40)
+    d.line([(P(925), P(440)), (P(820), P(fy_))], fill=(110, 116, 130, 255), width=P(10))
+    d.ellipse([P(760), P(fy_ - 40), P(880), P(fy_ + 40)], fill=(255, 170, 60, 255), outline=OUT, width=P(5))
+    if g.get("refill") and f >= g["refill"] and tl < 0.98:  # water spraying in
+        for k in range(6):
+            yy = 450 + ((t * 3 + k / 6) % 1) * (wy - 450)
+            d.ellipse([P(915), P(yy), P(935), P(yy + 26)], fill=WATER + (255,))
