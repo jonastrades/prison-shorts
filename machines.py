@@ -250,11 +250,16 @@ def draw(sc, lt, dur):
         states = draw_lock(d, im, g, f)
         if g.get("endview"):
             draw_endview(d, g, f, states)
-    elif g["kind"] == "toilet":
-        draw_toilet(d, im, g, f, lt)
+    dy = 0
+    if g["kind"] == "toilet":
+        dy = 110  # sit lower, clear of the hook text
+        lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
+        draw_toilet(ImageDraw.Draw(lay), lay, g, f, lt)
+        im.alpha_composite(lay, (0, P(dy)))
+        d = ImageDraw.Draw(im)
     for lb in g.get("labels", []):  # [at, text, x, y, tx, ty]
         if f >= lb[0]:
-            label(im, lb[1], *lb[2:6], k=(f - lb[0]) / 0.15 if f < lb[0] + 0.15 else 1.0)
+            label(im, lb[1], lb[2], lb[3] + dy, lb[4], lb[5] + dy, k=(f - lb[0]) / 0.15 if f < lb[0] + 0.15 else 1.0)
     tg = g.get("tag")  # [at, text, "red"|"green"] big pill above the diagram
     if tg and f >= tg[0]:
         col = {"red": RED, "green": GREEN}.get(tg[2], (30, 34, 48))
