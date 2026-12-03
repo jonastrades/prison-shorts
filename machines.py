@@ -251,6 +251,10 @@ def draw(sc, lt, dur):
         if g.get("endview"):
             draw_endview(d, g, f, states)
     dy = 0
+    if g["kind"] == "microwave":
+        draw_microwave(d, im, g, f, lt)
+    elif g["kind"] == "molecules":
+        draw_molecules(d, g, f, lt)
     if g["kind"] == "toilet":
         dy = 110  # sit lower, clear of the hook text
         lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
@@ -383,3 +387,99 @@ def draw_toilet(d, im, g, f, t):
         for k in range(6):
             yy = 450 + ((t * 3 + k / 6) % 1) * (wy - 450)
             d.ellipse([P(915), P(yy), P(935), P(yy + 26)], fill=WATER + (255,))
+
+
+# ---------------------------------------------------------------- microwave oven
+MW = dict(x0=110, y0=640, x1=970, y1=1240, cav=(160, 700, 700, 1180))
+
+
+def _molecule(d, x, y, ang, s=1.0, hot=0.0):
+    """Water molecule: one red oxygen, two white hydrogens; tilts with the field."""
+    a = math.radians(ang)
+    col = (int(220 + 35 * hot), int(60 - 20 * hot), int(60 - 20 * hot))
+    for side in (-1, 1):
+        b = a + side * math.radians(52)
+        hx, hy = x + 30 * s * math.cos(b), y + 30 * s * math.sin(b)
+        d.ellipse([P(hx - 12 * s), P(hy - 12 * s), P(hx + 12 * s), P(hy + 12 * s)], fill=(250, 250, 255, 255), outline=OUT, width=P(3))
+    d.ellipse([P(x - 20 * s), P(y - 20 * s), P(x + 20 * s), P(y + 20 * s)], fill=col + (255,), outline=OUT, width=P(3))
+
+
+def draw_microwave(d, im, g, f, t):
+    x0, y0, x1, y1 = MW["x0"], MW["y0"], MW["x1"], MW["y1"]
+    cx0, cy0, cx1, cy1 = MW["cav"]
+    on = g.get("on", False)
+    # body
+    d.rounded_rectangle([P(x0), P(y0), P(x1), P(y1)], radius=P(34), fill=(70, 76, 92, 255), outline=OUT, width=P(7))
+    glow = (255, 236, 170) if on else (40, 44, 56)
+    d.rectangle([P(cx0), P(cy0), P(cx1), P(cy1)], fill=glow + (255,), outline=OUT, width=P(6))
+    # control panel and magnetron box at the side
+    d.rectangle([P(cx1 + 30), P(cy0), P(x1 - 40), P(cy1)], fill=(52, 56, 70, 255), outline=OUT, width=P(5))
+    mg = g.get("magnetron")
+    if mg is not None:
+        a = min(1.0, max(0.0, (f - mg) / 0.1)) if f >= mg else 0
+        if a:
+            d.rounded_rectangle([P(cx1 + 50), P(cy0 + 30), P(x1 - 60), P(cy0 + 200)], radius=P(14),
+                                fill=(200, 120, 60, int(255 * a)), outline=OUT, width=P(5))
+            d.rectangle([P(cx1 - 2), P(cy0 + 60), P(cx1 + 50), P(cy0 + 150)], fill=(150, 156, 170, int(255 * a)))
+    else:
+        for k in range(4):
+            d.ellipse([P(cx1 + 70), P(cy0 + 60 + k * 110), P(cx1 + 160), P(cy0 + 150 + k * 110)], fill=(90, 96, 112, 255), outline=OUT, width=P(4))
+    # turntable + food (a mug of water / a bowl)
+    spin = t * 60 if g.get("spin") else 0
+    d.ellipse([P(cx0 + 60), P(cy1 - 60), P(cx1 - 60), P(cy1 - 20)], fill=(210, 230, 240, 200), outline=OUT, width=P(4))
+    fx = (cx0 + cx1) / 2 + (120 * math.sin(math.radians(spin)) if g.get("spin") else 0)
+    heat = kv(g.get("heat"), f, 0.0)
+    food = (int(120 + 120 * heat), int(150 - 40 * heat), int(220 - 160 * heat))
+    d.rounded_rectangle([P(fx - 110), P(cy1 - 240), P(fx + 110), P(cy1 - 40)], radius=P(30), fill=food + (255,), outline=OUT, width=P(6))
+    if heat > 0.5:  # steam
+        for k in range(3):
+            yy = cy1 - 270 - ((t * 60 + k * 40) % 120)
+            d.arc([P(fx - 60 + k * 50), P(yy - 30), P(fx - 20 + k * 50), P(yy + 30)], 100, 260, fill=(255, 255, 255, 220), width=P(7))
+    # microwaves bouncing around the box
+    if g.get("waves"):
+        n = 3
+        for k in range(n):
+            ph = t * 6 + k * 2.1
+            pts = []
+            yy = cy0 + 80 + k * 140
+            for xx in range(cx0 + 10, cx1 - 10, 8):
+                pts.append((P(xx), P(yy + 26 * math.sin(xx / 34 - ph))))
+            d.line(pts, fill=(140, 90, 255, 230), width=P(7))
+    # hot / cold spots (standing waves)
+    if g.get("spots"):
+        for i in range(4):
+            for j in range(3):
+                hx = cx0 + 80 + i * 150
+                hy = cy0 + 90 + j * 150
+                hot = (i + j) % 2 == 0
+                c = (255, 80, 60, 140) if hot else (80, 160, 255, 140)
+                r = 46 + 6 * math.sin(t * 5 + i + j)
+                d.ellipse([P(hx - r), P(hy - r), P(hx + r), P(hy + r)], fill=c)
+    # door mesh close-up
+    if g.get("mesh"):
+        d.rectangle([P(cx0), P(cy0), P(cx1), P(cy1)], fill=(30, 32, 40, 255))
+        for xx in range(cx0 + 20, cx1 - 10, 44):
+            for yy in range(cy0 + 20, cy1 - 10, 44):
+                d.ellipse([P(xx), P(yy), P(xx + 26), P(yy + 26)], fill=(255, 236, 170, 255))
+    # handle
+    d.rounded_rectangle([P(cx1 - 30), P(cy0 + 40), P(cx1 - 6), P(cy1 - 40)], radius=P(10), fill=(150, 156, 170, 255), outline=OUT, width=P(4))
+
+
+def draw_molecules(d, g, f, t):
+    """Big close-up of water molecules flipping with the field."""
+    wig = kv(g.get("flip"), f, 0.0)          # 0 = still, 1 = flipping fast
+    heat = kv(g.get("heat"), f, 0.0)
+    d.rounded_rectangle([P(110), P(560), P(970), P(1300)], radius=P(40), fill=(255, 255, 255, 235), outline=OUT, width=P(6))
+    for i in range(4):
+        for j in range(4):
+            x = 230 + i * 205 + (j % 2) * 60
+            y = 680 + j * 165
+            base = (i * 47 + j * 83) % 360
+            ang = base * (1 - wig) + wig * (90 + 70 * math.sin(t * 22 + (i + j) * 0.3))
+            if heat:
+                x += 10 * heat * math.sin(t * 40 + i * 3 + j)
+                y += 10 * heat * math.cos(t * 37 + j * 5 + i)
+            _molecule(d, x, y, ang, 1.5, hot=heat)
+    if g.get("field"):
+        sgn = 1 if math.sin(t * 22) > 0 else -1
+        d.text((P(540), P(1240)), "+   FIELD FLIPS   -" if sgn > 0 else "-   FIELD FLIPS   +", font=_font(44), fill=(120, 80, 230, 255), anchor="mm")
