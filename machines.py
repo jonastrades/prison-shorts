@@ -255,6 +255,8 @@ def draw(sc, lt, dur):
         draw_microwave(d, im, g, f, lt)
     elif g["kind"] == "molecules":
         draw_molecules(d, g, f, lt)
+    elif g["kind"] == "engine":
+        draw_engine(d, im, g, f, lt)
     if g["kind"] == "toilet":
         dy = 110  # sit lower, clear of the hook text
         lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
@@ -267,7 +269,7 @@ def draw(sc, lt, dur):
     tg = g.get("tag")  # [at, text, "red"|"green"] big pill above the diagram
     if tg and f >= tg[0]:
         col = {"red": RED, "green": GREEN}.get(tg[2], (30, 34, 48))
-        label(im, tg[1], 540, 470, k=(f - tg[0]) / 0.15 if f < tg[0] + 0.15 else 1.0, col=col, size=78, fill=col)
+        label(im, tg[1], 540, tg[3] if len(tg) > 3 else 470, k=(f - tg[0]) / 0.15 if f < tg[0] + 0.15 else 1.0, col=col, size=78, fill=col)
     small = im.reduce(S)
     world = world_bg().copy()
     world.paste(small, ((WORLD[0] - W) // 2, (WORLD[1] - H) // 2))
@@ -469,11 +471,11 @@ def draw_molecules(d, g, f, t):
     """Big close-up of water molecules flipping with the field."""
     wig = kv(g.get("flip"), f, 0.0)          # 0 = still, 1 = flipping fast
     heat = kv(g.get("heat"), f, 0.0)
-    d.rounded_rectangle([P(110), P(560), P(970), P(1300)], radius=P(40), fill=(255, 255, 255, 235), outline=OUT, width=P(6))
+    d.rounded_rectangle([P(110), P(500), P(970), P(1240)], radius=P(40), fill=(255, 255, 255, 235), outline=OUT, width=P(6))
     for i in range(4):
         for j in range(4):
             x = 230 + i * 205 + (j % 2) * 60
-            y = 680 + j * 165
+            y = 640 + j * 160
             base = (i * 47 + j * 83) % 360
             ang = base * (1 - wig) + wig * (90 + 70 * math.sin(t * 22 + (i + j) * 0.3))
             if heat:
@@ -482,4 +484,78 @@ def draw_molecules(d, g, f, t):
             _molecule(d, x, y, ang, 1.5, hot=heat)
     if g.get("field"):
         sgn = 1 if math.sin(t * 22) > 0 else -1
-        d.text((P(540), P(1240)), "+   FIELD FLIPS   -" if sgn > 0 else "-   FIELD FLIPS   +", font=_font(44), fill=(120, 80, 230, 255), anchor="mm")
+        d.text((P(540), P(440)), "+   FIELD FLIPS   -" if sgn > 0 else "-   FIELD FLIPS   +", font=_font(60), fill=(120, 80, 230, 255), anchor="mm")
+
+
+# ---------------------------------------------------------------- four-stroke engine
+ENG = dict(cx=540, cyl_top=520, bore=300, crank_y=1330, r=140, rod=380, head=140)
+
+
+def draw_engine(d, im, g, f, t):
+    cx, top, bore, cy, r, L = ENG["cx"], ENG["cyl_top"], ENG["bore"], ENG["crank_y"], ENG["r"], ENG["rod"]
+    ang = kv(g.get("crank"), f, 0.0)
+    if g.get("fast"):
+        ang = t * 1500
+    th = math.radians(ang)
+    pin_x, pin_y = cx + r * math.sin(th), cy - r * math.cos(th)
+    pis_y = pin_y - math.sqrt(max(1, L * L - (pin_x - cx) ** 2))  # piston pin
+    cyc = ang % 720
+    stroke = int(cyc // 180)                  # 0 intake, 1 compression, 2 power, 3 exhaust
+    head_bot = top + ENG["head"]
+    p_top = pis_y - 70
+    # block
+    d.rounded_rectangle([P(cx - bore / 2 - 90), P(top - 40), P(cx + bore / 2 + 90), P(cy - r - 60)], radius=P(30),
+                        fill=(150, 160, 176, 255), outline=OUT, width=P(7))
+    d.rectangle([P(cx - bore / 2), P(head_bot), P(cx + bore / 2), P(cy - r - 60)], fill=(60, 66, 80, 255))
+    # gas in the chamber
+    gas = {0: (120, 190, 255), 1: (90, 150, 245), 2: (255, 150, 50), 3: (150, 150, 160)}[stroke]
+    if g.get("fast"):
+        gas = (120, 170, 230)
+    if stroke == 2 and not g.get("fast"):
+        k = (cyc - 360) / 180
+        gas = (255, int(120 + 100 * k), int(40 + 120 * k))
+    d.rectangle([P(cx - bore / 2), P(head_bot), P(cx + bore / 2), P(p_top)], fill=gas + (255,))
+    # ports and valves (intake left, exhaust right)
+    iv = math.sin(math.radians((cyc % 720) * 1.0)) if stroke == 0 else 0.0
+    ev = math.sin(math.radians((cyc - 540) * 1.0)) if stroke == 3 else 0.0
+    for side, open_, col in ((-1, max(0, iv), (120, 190, 255)), (1, max(0, ev), (150, 150, 160))):
+        px = cx + side * 80
+        d.line([(P(px), P(head_bot - 30)), (P(px + side * 60), P(top - 40)), (P(px + side * 190), P(top - 150))],
+               fill=OUT + (255,), width=P(86), joint="curve")
+        d.line([(P(px), P(head_bot - 30)), (P(px + side * 60), P(top - 40)), (P(px + side * 190), P(top - 150))],
+               fill=(60, 66, 80, 255), width=P(72), joint="curve")
+        if open_ > 0.05 and not g.get("fast"):
+            for k in range(4):  # moving gas dots
+                u = (t * 2 + k / 4) % 1
+                if side < 0:
+                    x_, y_ = px - 190 + 190 * u, top - 150 + (head_bot - 30 - top + 150) * u
+                else:
+                    x_, y_ = px + 190 * u, head_bot - 30 - (head_bot - 30 - top + 150) * u
+                d.ellipse([P(x_ - 14), P(y_ - 14), P(x_ + 14), P(y_ + 14)], fill=col + (255,))
+        vy = head_bot - 10 + 50 * open_
+        d.line([(P(px), P(top - 120)), (P(px), P(vy))], fill=(200, 205, 215, 255), width=P(14))
+        d.polygon([(P(px - 46), P(vy)), (P(px + 46), P(vy)), (P(px + 26), P(vy - 22)), (P(px - 26), P(vy - 22))],
+                  fill=(200, 205, 215, 255), outline=OUT, width=P(3))
+    # spark plug
+    d.rectangle([P(cx - 22), P(top - 160), P(cx + 22), P(head_bot - 4)], fill=(240, 240, 245, 255), outline=OUT, width=P(4))
+    sp = g.get("spark")
+    if (sp is not None and f >= sp and f < sp + 0.12) or (g.get("fast") and int(t * 25) % 2 == 0):
+        for k in range(8):
+            a = math.radians(k * 45 + 10)
+            d.line([(P(cx), P(head_bot + 8)), (P(cx + 60 * math.cos(a)), P(head_bot + 8 + 60 * math.sin(a)))],
+                   fill=(255, 240, 80, 255), width=P(8))
+    # piston, rod, crank
+    d.rounded_rectangle([P(cx - bore / 2 + 6), P(p_top), P(cx + bore / 2 - 6), P(pis_y + 50)], radius=P(12),
+                        fill=(205, 210, 220, 255), outline=OUT, width=P(6))
+    for k in range(3):
+        d.line([(P(cx - bore / 2 + 6), P(p_top + 18 + k * 16)), (P(cx + bore / 2 - 6), P(p_top + 18 + k * 16))], fill=OUT + (255,), width=P(3))
+    d.line([(P(cx), P(pis_y)), (P(pin_x), P(pin_y))], fill=(120, 126, 140, 255), width=P(46))
+    d.line([(P(cx), P(pis_y)), (P(pin_x), P(pin_y))], fill=OUT + (255,), width=P(6))
+    d.ellipse([P(cx - r - 70), P(cy - r - 70), P(cx + r + 70), P(cy + r + 70)], fill=(110, 116, 132, 255), outline=OUT, width=P(7))
+    d.ellipse([P(cx - 40), P(cy - 40), P(cx + 40), P(cy + 40)], fill=(70, 76, 90, 255), outline=OUT, width=P(5))
+    d.ellipse([P(pin_x - 34), P(pin_y - 34), P(pin_x + 34), P(pin_y + 34)], fill=(200, 205, 215, 255), outline=OUT, width=P(5))
+    d.ellipse([P(cx - 12), P(pis_y - 12), P(cx + 12), P(pis_y + 12)], fill=OUT + (255,))
+    if g.get("strokes"):
+        name = ["SUCK", "SQUEEZE", "BANG", "BLOW"][stroke]
+        col = [(60, 140, 240), (80, 100, 220), RED, (110, 110, 120)][stroke]
+        label(im, name, 540, 1640, col=col, size=84, fill=col)

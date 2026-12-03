@@ -3,32 +3,264 @@
  "kind": "machine",
  "hook_text": "HOW DOES THIS HEAT FOOD?",
  "hook_until": 2.6,
- "lead": 0.05, "tail": 0.5, "speed": 1.08,
+ "lead": 0.05,
+ "tail": 0.5,
+ "speed": 1.08,
  "description": "How a microwave oven heats food: the magnetron, waves bouncing off the metal walls, water molecules flipping billions of times a second, hot spots, the turntable and the door mesh.",
- "tags": ["how it works", "microwave", "explained", "science", "engineering"],
- "sources": ["https://en.wikipedia.org/wiki/Microwave_oven", "https://en.wikipedia.org/wiki/Dielectric_heating"],
+ "tags": [
+  "how it works",
+  "microwave",
+  "explained",
+  "science",
+  "engineering"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Microwave_oven",
+  "https://en.wikipedia.org/wiki/Dielectric_heating"
+ ],
  "scenes": [
-  {"say": "This is what's actually happening inside your microwave.",
-   "diagram": {"kind": "microwave"}, "cam": [[0, 1.2, 0.5, 0.48], [1, 1.3, 0.5, 0.48]]},
-  {"say": "Hidden in the side is a part called a magnetron. It fires invisible waves into the box.",
-   "diagram": {"kind": "microwave", "magnetron": 0.25, "on": true, "waves": true,
-               "labels": [[0.3, "MAGNETRON", 760, 470, 880, 780]]},
-   "cam": [[0, 1.2, 0.5, 0.48], [0.4, 1.45, 0.65, 0.45], [1, 1.25, 0.5, 0.48]]},
-  {"say": "The metal walls bounce those waves around, over and over, right through your food.",
-   "diagram": {"kind": "microwave", "magnetron": 0.0, "on": true, "waves": true}, "cam": [[0, 1.25, 0.45, 0.48]]},
-  {"say": "Now zoom in. Food is full of water, and each water molecule has a plus end and a minus end.",
-   "diagram": {"kind": "molecules", "labels": [[0.4, "WATER", 540, 460, 540, 690]]}, "cam": [[0, 1.0, 0.5, 0.5], [1, 1.12, 0.5, 0.5]]},
-  {"say": "The waves flip back and forth about two and a half billion times a second, and the molecules try to spin along with them.",
-   "diagram": {"kind": "molecules", "flip": [[0.15, 0], [0.4, 1]], "field": true}, "cam": [[0, 1.12, 0.5, 0.5]]},
-  {"say": "All that twisting jostles the molecules around them, and that jostling is heat.",
-   "diagram": {"kind": "molecules", "flip": [[0, 1]], "heat": [[0, 0], [0.8, 1]], "field": true,
-               "tag": [0.75, "HEAT", "red"]}, "cam": [[0, 1.12, 0.5, 0.5]]},
-  {"say": "But the waves overlap, leaving hot spots and cold spots,",
-   "diagram": {"kind": "microwave", "on": true, "spots": true, "heat": [[0, 0.5]]}, "cam": [[0, 1.25, 0.45, 0.48]]},
-  {"say": "which is why the plate spins, to carry your food through them.",
-   "diagram": {"kind": "microwave", "on": true, "spots": true, "spin": true, "heat": [[0, 0.5], [1, 0.9]]}, "cam": [[0, 1.25, 0.45, 0.48]]},
-  {"say": "And those tiny holes in the door are too small for the waves to squeeze through, so they stay inside.",
-   "diagram": {"kind": "microwave", "mesh": true, "tag": [0.6, "WAVES STAY IN", "green"]},
-   "cam": [[0, 1.25, 0.45, 0.48], [1, 1.6, 0.42, 0.48]]}
+  {
+   "say": "This is what's actually happening inside your microwave.",
+   "diagram": {
+    "kind": "microwave"
+   },
+   "cam": [
+    [
+     0,
+     1.2,
+     0.5,
+     0.48
+    ],
+    [
+     1,
+     1.3,
+     0.5,
+     0.48
+    ]
+   ]
+  },
+  {
+   "say": "Hidden in the side is a part called a magnetron. It fires invisible waves into the box.",
+   "diagram": {
+    "kind": "microwave",
+    "magnetron": 0.25,
+    "on": true,
+    "waves": true,
+    "labels": [
+     [
+      0.3,
+      "MAGNETRON",
+      760,
+      470,
+      880,
+      780
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.2,
+     0.5,
+     0.48
+    ],
+    [
+     0.4,
+     1.45,
+     0.65,
+     0.45
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.48
+    ]
+   ]
+  },
+  {
+   "say": "The metal walls bounce those waves around, over and over, right through your food.",
+   "diagram": {
+    "kind": "microwave",
+    "magnetron": 0.0,
+    "on": true,
+    "waves": true
+   },
+   "cam": [
+    [
+     0,
+     1.25,
+     0.45,
+     0.48
+    ]
+   ]
+  },
+  {
+   "say": "Now zoom in. Food is full of water, and each water molecule has a plus end and a minus end.",
+   "diagram": {
+    "kind": "molecules",
+    "labels": [
+     [
+      0.4,
+      "WATER",
+      540,
+      1330,
+      540,
+      1120
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.12,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "The waves flip back and forth about two and a half billion times a second, and the molecules try to spin along with them.",
+   "diagram": {
+    "kind": "molecules",
+    "flip": [
+     [
+      0.15,
+      0
+     ],
+     [
+      0.4,
+      1
+     ]
+    ],
+    "field": true
+   },
+   "cam": [
+    [
+     0,
+     1.12,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "All that twisting jostles the molecules around them, and that jostling is heat.",
+   "diagram": {
+    "kind": "molecules",
+    "flip": [
+     [
+      0,
+      1
+     ]
+    ],
+    "heat": [
+     [
+      0,
+      0
+     ],
+     [
+      0.8,
+      1
+     ]
+    ],
+    "field": true,
+    "tag": [
+     0.75,
+     "HEAT",
+     "red",
+     1420
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.12,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "But the waves overlap, leaving hot spots and cold spots,",
+   "diagram": {
+    "kind": "microwave",
+    "on": true,
+    "spots": true,
+    "heat": [
+     [
+      0,
+      0.5
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.25,
+     0.45,
+     0.48
+    ]
+   ]
+  },
+  {
+   "say": "which is why the plate spins, to carry your food through them.",
+   "diagram": {
+    "kind": "microwave",
+    "on": true,
+    "spots": true,
+    "spin": true,
+    "heat": [
+     [
+      0,
+      0.5
+     ],
+     [
+      1,
+      0.9
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.25,
+     0.45,
+     0.48
+    ]
+   ]
+  },
+  {
+   "say": "And those tiny holes in the door are too small for the waves to squeeze through, so they stay inside.",
+   "diagram": {
+    "kind": "microwave",
+    "mesh": true,
+    "tag": [
+     0.6,
+     "WAVES STAY IN",
+     "green"
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.25,
+     0.45,
+     0.48
+    ],
+    [
+     1,
+     1.35,
+     0.45,
+     0.48
+    ]
+   ]
+  }
  ]
 }

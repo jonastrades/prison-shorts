@@ -1,0 +1,33 @@
+{
+ "title": "What Happens Inside Your Car's Engine",
+ "kind": "machine",
+ "hook_text": "WHAT'S INSIDE AN ENGINE?",
+ "hook_until": 2.6,
+ "lead": 0.05, "tail": 0.5, "speed": 1.08,
+ "description": "How a four-stroke car engine works: intake, compression, power and exhaust, and how the piston turns the crankshaft.",
+ "tags": ["how it works", "engine", "car", "explained", "engineering"],
+ "sources": ["https://en.wikipedia.org/wiki/Four-stroke_engine"],
+ "scenes": [
+  {"say": "This is what's happening inside your car's engine, thousands of times a minute.",
+   "diagram": {"kind": "engine", "fast": true}, "cam": [[0, 1.05, 0.5, 0.5], [1, 1.15, 0.5, 0.5]]},
+  {"say": "Each cylinder has a piston that slides up and down, and it spins a crankshaft, which turns the wheels.",
+   "diagram": {"kind": "engine", "crank": [[0, 0], [1, 360]],
+               "labels": [[0.15, "PISTON", 880, 760, 680, 900], [0.5, "CRANKSHAFT", 880, 1560, 640, 1330]]},
+   "cam": [[0, 1.1, 0.5, 0.5]]},
+  {"say": "First, the piston drops and sucks in air mixed with a mist of fuel.",
+   "diagram": {"kind": "engine", "crank": [[0.05, 0], [0.95, 180]], "strokes": true}, "cam": [[0, 1.1, 0.5, 0.5]]},
+  {"say": "Then it rises and squeezes that mixture into a tiny space.",
+   "diagram": {"kind": "engine", "crank": [[0.05, 180], [0.95, 360]], "strokes": true}, "cam": [[0, 1.1, 0.5, 0.5], [1, 1.3, 0.5, 0.4]]},
+  {"say": "Now the spark plug fires, the fuel explodes, and the blast slams the piston back down. That's the power.",
+   "diagram": {"kind": "engine", "crank": [[0, 360], [0.28, 360], [0.6, 540]], "spark": 0.25, "strokes": true,
+               "labels": [[0.1, "SPARK PLUG", 860, 420, 562, 500]]},
+   "flash": [0.27],
+   "cam": [[0, 1.3, 0.5, 0.4], [0.3, 1.3, 0.5, 0.4], [0.6, 1.1, 0.5, 0.5]]},
+  {"say": "Finally, it pushes the burnt gas out through the exhaust.",
+   "diagram": {"kind": "engine", "crank": [[0.05, 540], [0.95, 720]], "strokes": true}, "cam": [[0, 1.1, 0.5, 0.5]]},
+  {"say": "Suck, squeeze, bang, blow.",
+   "diagram": {"kind": "engine", "crank": [[0, 0], [1, 720]], "strokes": true}, "cam": [[0, 1.1, 0.5, 0.5]]},
+  {"say": "And on the highway, each cylinder does this about twenty-five times every second.",
+   "diagram": {"kind": "engine", "fast": true, "tag": [0.6, "25 TIMES A SECOND", "red"]}, "cam": [[0, 1.1, 0.5, 0.5]]}
+ ]
+}
