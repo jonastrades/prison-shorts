@@ -1,0 +1,536 @@
+{
+ "title": "What If Your Elevator's Cables Snapped?",
+ "kind": "machine",
+ "hook_text": "THE CABLES JUST SNAPPED",
+ "hook_until": 2.4,
+ "lead": 0.05,
+ "tail": 0.5,
+ "speed": 1.08,
+ "description": "What actually happens if every cable on an elevator breaks: the overspeed governor and safety brakes, and the 1945 Empire State Building elevator fall.",
+ "tags": [
+  "what if",
+  "elevator",
+  "how it works",
+  "explained",
+  "engineering"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Elevator#Safety",
+  "https://en.wikipedia.org/wiki/1945_Empire_State_Building_B-25_crash",
+  "https://en.wikipedia.org/wiki/Betty_Lou_Oliver"
+ ],
+ "scenes": [
+  {
+   "say": "You're riding an elevator, when you hear a loud snap.",
+   "diagram": {
+    "kind": "lift_inside",
+    "floor": [
+     [
+      0,
+      36
+     ],
+     [
+      0.8,
+      39
+     ]
+    ],
+    "arrow": "up"
+   },
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.45,
+     "scale": 0.95,
+     "mood": "neutral",
+     "pose": "hold",
+     "react": [
+      [
+       0,
+       "neutral",
+       "open",
+       "hold"
+      ],
+      [
+       0.82,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ],
+     "alert": [
+      [
+       0.82,
+       0.95
+      ]
+     ]
+    }
+   ],
+   "flash": [
+    0.82
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.8,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.45,
+     0.45
+    ]
+   ]
+  },
+  {
+   "say": "Every cable holding you up just broke.",
+   "diagram": {
+    "kind": "elevator",
+    "car": [
+     [
+      0,
+      700
+     ],
+     [
+      0.35,
+      700
+     ],
+     [
+      1,
+      900
+     ]
+    ],
+    "snap": 0.3,
+    "people": true
+   },
+   "flash": [
+    0.3
+   ],
+   "cam": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "You drop, and for a second, you're floating.",
+   "diagram": {
+    "kind": "lift_inside",
+    "floor": [
+     [
+      0,
+      39
+     ],
+     [
+      1,
+      31
+     ]
+    ],
+    "arrow": "down",
+    "red_light": true
+   },
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.45,
+     "scale": 0.95,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.45,
+       0.82
+      ],
+      [
+       0.5,
+       0.43,
+       0.72
+      ],
+      [
+       1,
+       0.48,
+       0.7
+      ]
+     ],
+     "freeze": [
+      [
+       0,
+       1
+      ]
+     ],
+     "mouth": "open"
+    }
+   ],
+   "scream": [
+    0.1
+   ],
+   "shake": true,
+   "shake_len": 99,
+   "cam": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "But up top, a wheel called the governor spins way too fast.",
+   "diagram": {
+    "kind": "elevator",
+    "car": [
+     [
+      0,
+      900
+     ],
+     [
+      1,
+      1050
+     ]
+    ],
+    "snap": 0.0,
+    "people": true,
+    "labels": [
+     [
+      0.3,
+      "GOVERNOR",
+      420,
+      240,
+      250,
+      330
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ],
+    [
+     0.4,
+     1.3,
+     0.35,
+     0.35
+    ],
+    [
+     1,
+     1.3,
+     0.35,
+     0.35
+    ]
+   ]
+  },
+  {
+   "say": "So it locks, yanks a rope, and slams steel wedges into the rails.",
+   "diagram": {
+    "kind": "elevator",
+    "car": [
+     [
+      0,
+      1050
+     ],
+     [
+      0.6,
+      1250
+     ],
+     [
+      1,
+      1290
+     ]
+    ],
+    "snap": 0.0,
+    "brake": 0.6,
+    "people": true
+   },
+   "cam": [
+    [
+     0,
+     1.05,
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     1.4,
+     0.45,
+     0.8
+    ],
+    [
+     1,
+     1.4,
+     0.45,
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "The car stops. You're fine.",
+   "diagram": {
+    "kind": "lift_inside",
+    "floor": [
+     [
+      0,
+      27
+     ],
+     [
+      0.3,
+      26
+     ]
+    ],
+    "arrow": "down"
+   },
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.45,
+     "scale": 0.95,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.48,
+       0.7
+      ],
+      [
+       0.3,
+       0.46,
+       0.82
+      ]
+     ],
+     "react": [
+      [
+       0,
+       "shock",
+       "wide",
+       "up"
+      ],
+      [
+       0.35,
+       "worried",
+       "open",
+       "down"
+      ],
+      [
+       0.6,
+       "sly",
+       "open",
+       "hips"
+      ]
+     ]
+    }
+   ],
+   "flash": [
+    0.3
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "But in 1945, a plane hit the Empire State Building and cut an elevator's cables.",
+   "diagram": {
+    "kind": "lift_inside",
+    "floor": [
+     [
+      0,
+      75
+     ],
+     [
+      0.3,
+      75
+     ],
+     [
+      1,
+      50
+     ]
+    ],
+    "arrow": "down",
+    "red_light": true,
+    "tag": [
+     0.15,
+     "1945",
+     "red",
+     340
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.45,
+     "scale": 0.95,
+     "mood": "neutral",
+     "pose": "hold",
+     "react": [
+      [
+       0,
+       "neutral",
+       "open",
+       "hold"
+      ],
+      [
+       0.3,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ],
+     "path": [
+      [
+       0,
+       0.45,
+       0.82
+      ],
+      [
+       0.3,
+       0.45,
+       0.82
+      ],
+      [
+       0.7,
+       0.43,
+       0.72
+      ],
+      [
+       1,
+       0.47,
+       0.7
+      ]
+     ],
+     "alert": [
+      [
+       0.3,
+       0.45
+      ]
+     ]
+    }
+   ],
+   "flash": [
+    0.3
+   ],
+   "shake": true,
+   "shake_len": 99,
+   "scream": [
+    0.32
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Betty Lou Oliver fell seventy-five floors, and survived.",
+   "diagram": {
+    "kind": "lift_inside",
+    "floor": [
+     [
+      0,
+      50
+     ],
+     [
+      0.55,
+      1
+     ]
+    ],
+    "arrow": "down",
+    "red_light": false,
+    "tag": [
+     0.65,
+     "SHE SURVIVED",
+     "green",
+     340
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.47,
+     "scale": 0.95,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.47,
+       0.7
+      ],
+      [
+       0.55,
+       0.45,
+       0.82
+      ]
+     ],
+     "react": [
+      [
+       0,
+       "shock",
+       "wide",
+       "up"
+      ],
+      [
+       0.58,
+       "worried",
+       "open",
+       "down"
+      ],
+      [
+       0.75,
+       "sly",
+       "open",
+       "hips"
+      ]
+     ]
+    }
+   ],
+   "flash": [
+    0.55
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.55,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.12,
+     0.5,
+     0.45
+    ]
+   ]
+  }
+ ]
+}

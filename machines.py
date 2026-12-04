@@ -265,6 +265,8 @@ def draw(sc, lt, dur):
         draw_teeth_closeup(d, g, f, lt)
     elif g["kind"] == "elevator":
         draw_elevator(d, im, g, f, lt)
+    elif g["kind"] == "lift_inside":
+        draw_lift_inside(d, im, g, f, lt)
     if g["kind"] == "toilet":
         dy = 110  # sit lower, clear of the hook text
         lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
@@ -784,3 +786,31 @@ def draw_elevator(d, im, g, f, t):
             for k in range(6):
                 a = math.radians(200 + k * 25) if side < 0 else math.radians(-20 - k * 25)
                 d.line([(P(x), P(cy_ + 390)), (P(x + 50 * math.cos(a)), P(cy_ + 390 - 50 * math.sin(a)))], fill=(255, 220, 60, 255), width=P(6))
+
+
+# ---------------------------------------------------------------- inside an elevator (for character scenes)
+def draw_lift_inside(d, im, g, f, t):
+    floor = kv(g.get("floor"), f, 1.0)
+    dark = g.get("red_light", False) and int(t * 4) % 2 == 0
+    wall = (120, 70, 60) if dark else (196, 178, 150)
+    d.rectangle([P(0), P(0), P(W), P(H)], fill=wall + (255,))
+    for x in range(60, W, 240):  # wall panels
+        d.rounded_rectangle([P(x), P(600), P(x + 200), P(1500)], radius=P(14), outline=(150, 132, 110, 255), width=P(5))
+    d.rectangle([P(0), P(1180), P(W), P(1210)], fill=(200, 200, 210, 255), outline=OUT, width=P(4))   # handrail
+    d.rectangle([P(0), P(1560), P(W), P(H)], fill=(110, 90, 80, 255))                                   # floor
+    d.line([(P(0), P(1560)), (P(W), P(1560))], fill=OUT + (255,), width=P(6))
+    # ceiling light
+    d.rectangle([P(240), P(90), P(840), P(150)], fill=((255, 90, 70) if dark else (255, 250, 220)) + (255,), outline=OUT, width=P(5))
+    # floor display
+    d.rounded_rectangle([P(380), P(440), P(700), P(550)], radius=P(16), fill=(20, 20, 26, 255), outline=OUT, width=P(6))
+    arrow = g.get("arrow", "up")
+    d.text((P(500), P(495)), str(int(round(floor))), font=_font(80), fill=(255, 80, 60, 255), anchor="mm")
+    if arrow == "up":
+        d.polygon([(P(620), P(525)), (P(680), P(525)), (P(650), P(465))], fill=(255, 80, 60, 255))
+    else:
+        d.polygon([(P(620), P(465)), (P(680), P(465)), (P(650), P(525))], fill=(255, 80, 60, 255))
+    # button panel
+    d.rounded_rectangle([P(900), P(700), P(1030), P(1150)], radius=P(14), fill=(170, 176, 190, 255), outline=OUT, width=P(5))
+    for k in range(6):
+        for j in range(2):
+            d.ellipse([P(925 + j * 55), P(730 + k * 68), P(965 + j * 55), P(770 + k * 68)], fill=(235, 235, 240, 255), outline=OUT, width=P(3))
