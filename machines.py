@@ -267,6 +267,8 @@ def draw(sc, lt, dur):
         draw_elevator(d, im, g, f, lt)
     elif g["kind"] == "lift_inside":
         draw_lift_inside(d, im, g, f, lt)
+    elif g["kind"] == "kitchen":
+        draw_kitchen(d, im, g, f, lt)
     if g["kind"] == "toilet":
         dy = 110  # sit lower, clear of the hook text
         lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
@@ -442,8 +444,19 @@ def draw_microwave(d, im, g, f, t):
     fx = (cx0 + cx1) / 2 + (120 * math.sin(math.radians(spin)) if g.get("spin") else 0)
     heat = kv(g.get("heat"), f, 0.0)
     food = (int(120 + 120 * heat), int(150 - 40 * heat), int(220 - 160 * heat))
-    d.rounded_rectangle([P(fx - 110), P(cy1 - 240), P(fx + 110), P(cy1 - 40)], radius=P(30), fill=food + (255,), outline=OUT, width=P(6))
-    if heat > 0.5:  # steam
+    if g.get("fork"):
+        sp = g.get("arc") is not None and f >= g["arc"]
+        d.ellipse([P(fx - 190), P(cy1 - 90), P(fx + 190), P(cy1 - 30)], fill=(250, 250, 252, 255), outline=OUT, width=P(5))
+        g["_tips"] = draw_fork(d, fx - 40, cy1 - 70, 1.0, t, spark=sp, fire=kv(g.get("fire"), f, 0.0))
+        if g.get("focus") is not None and f >= g["focus"]:   # charge piling onto the tips
+            for k, (tx, ty) in enumerate(g["_tips"]):
+                for j in range(3):
+                    ph = (t * 1.6 + j / 3 + k * 0.13) % 1
+                    rr = 120 * (1 - ph) + 10
+                    d.arc([P(tx - rr), P(ty - rr), P(tx + rr), P(ty + rr)], 120, 240, fill=(140, 90, 255, int(220 * ph)), width=P(5))
+    else:
+        d.rounded_rectangle([P(fx - 110), P(cy1 - 240), P(fx + 110), P(cy1 - 40)], radius=P(30), fill=food + (255,), outline=OUT, width=P(6))
+    if heat > 0.5 and not g.get("fork"):  # steam
         for k in range(3):
             yy = cy1 - 270 - ((t * 60 + k * 40) % 120)
             d.arc([P(fx - 60 + k * 50), P(yy - 30), P(fx - 20 + k * 50), P(yy + 30)], 100, 260, fill=(255, 255, 255, 220), width=P(7))
@@ -473,8 +486,103 @@ def draw_microwave(d, im, g, f, t):
         for xx in range(cx0 + 20, cx1 - 10, 44):
             for yy in range(cy0 + 20, cy1 - 10, 44):
                 d.ellipse([P(xx), P(yy), P(xx + 26), P(yy + 26)], fill=(255, 236, 170, 255))
+    if g.get("walls") is not None and f >= g["walls"]:
+        a = int(255 * min(1, (f - g["walls"]) / 0.15))
+        d.rectangle([P(cx0), P(cy0), P(cx1), P(cy1)], outline=(80, 210, 120, a), width=P(18))
     # handle
     d.rounded_rectangle([P(cx1 - 30), P(cy0 + 40), P(cx1 - 6), P(cy1 - 40)], radius=P(10), fill=(150, 156, 170, 255), outline=OUT, width=P(4))
+
+
+def _bolt(d, x0, y0, x1, y1, seed, w=6, col=(200, 220, 255, 255)):
+    """A jagged lightning arc from (x0, y0) to (x1, y1)."""
+    import random
+    r = random.Random(seed)
+    pts = [(x0, y0)]
+    n = 6
+    for i in range(1, n):
+        k = i / n
+        pts.append((x0 + (x1 - x0) * k + r.uniform(-22, 22), y0 + (y1 - y0) * k + r.uniform(-22, 22)))
+    pts.append((x1, y1))
+    pp = [(P(a), P(b)) for a, b in pts]
+    d.line(pp, fill=(120, 160, 255, 160), width=P(w * 3))
+    d.line(pp, fill=col, width=P(w))
+
+
+def draw_fork(d, cx, cy, sc, t, spark=False, fire=0.0):
+    """A fork lying flat, tines pointing right; returns the tine tip points."""
+    hx0 = cx - 170 * sc
+    d.rounded_rectangle([P(hx0), P(cy - 14 * sc), P(cx + 20 * sc), P(cy + 14 * sc)], radius=P(12 * sc),
+                        fill=(200, 206, 218, 255), outline=OUT, width=P(4))
+    d.rounded_rectangle([P(cx), P(cy - 46 * sc), P(cx + 50 * sc), P(cy + 46 * sc)], radius=P(14 * sc),
+                        fill=(200, 206, 218, 255), outline=OUT, width=P(4))
+    tips = []
+    for k in range(4):
+        yy = cy - 36 * sc + k * 24 * sc
+        d.polygon([(P(cx + 40 * sc), P(yy - 7 * sc)), (P(cx + 150 * sc), P(yy - 2 * sc)), (P(cx + 160 * sc), P(yy)),
+                   (P(cx + 150 * sc), P(yy + 2 * sc)), (P(cx + 40 * sc), P(yy + 7 * sc))],
+                  fill=(200, 206, 218, 255), outline=OUT)
+        tips.append((cx + 160 * sc, yy))
+    if spark:
+        fr = int(t * 14)
+        for k, (tx, ty) in enumerate(tips):
+            if (fr + k) % 3 == 0:
+                continue
+            ex = tx + 70 * sc + 40 * sc * math.sin(fr * 1.7 + k)
+            ey = ty + (k - 1.5) * 50 * sc + 30 * sc * math.cos(fr * 2.3 + k)
+            _bolt(d, tx, ty, ex, ey, fr * 10 + k, w=max(3, int(5 * sc)))
+            d.ellipse([P(tx - 12 * sc), P(ty - 12 * sc), P(tx + 12 * sc), P(ty + 12 * sc)], fill=(255, 255, 255, 255))
+    if fire > 0:
+        for k in range(3):
+            fx = cx + 60 * sc + k * 40 * sc
+            h = (70 + 30 * math.sin(t * 9 + k * 2)) * sc * fire
+            d.polygon([(P(fx - 24 * sc), P(cy - 20 * sc)), (P(fx), P(cy - 20 * sc - h)), (P(fx + 24 * sc), P(cy - 20 * sc))],
+                      fill=(255, 140, 40, 235))
+            d.polygon([(P(fx - 12 * sc), P(cy - 20 * sc)), (P(fx), P(cy - 20 * sc - h * 0.55)), (P(fx + 12 * sc), P(cy - 20 * sc))],
+                      fill=(255, 230, 90, 255))
+    return tips
+
+
+def draw_kitchen(d, im, g, f, t):
+    """A kitchen with a microwave on the counter (for the character scenes)."""
+    on = g.get("on", False) and not (g.get("off") is not None and f >= g["off"])
+    sp = g.get("spark") is not None and f >= g["spark"] and on
+    flick = sp and int(t * 14) % 2 == 0
+    d.rectangle([P(0), P(0), P(W), P(H)], fill=(238, 222, 196, 255))
+    for yy in range(700, 1300, 70):   # tiles
+        d.line([(P(0), P(yy)), (P(W), P(yy))], fill=(222, 204, 176, 255), width=P(3))
+    for xx in range(0, W, 120):
+        d.line([(P(xx), P(700)), (P(xx), P(1300))], fill=(222, 204, 176, 255), width=P(3))
+    for x in (40, 380, 720):          # upper cabinets
+        d.rounded_rectangle([P(x), P(430), P(x + 320), P(650)], radius=P(14), fill=(150, 104, 70, 255), outline=OUT, width=P(5))
+        d.rounded_rectangle([P(x + 140), P(600), P(x + 180), P(616)], radius=P(6), fill=(220, 220, 228, 255))
+    d.rectangle([P(0), P(1300), P(W), P(1360)], fill=(90, 96, 110, 255), outline=OUT, width=P(5))   # counter
+    d.rectangle([P(0), P(1360), P(W), P(H)], fill=(170, 120, 82, 255))
+    for x in (40, 380, 720):
+        d.rounded_rectangle([P(x), P(1400), P(x + 320), P(1880)], radius=P(14), outline=(120, 84, 56, 255), width=P(5))
+    # microwave
+    x0, y0, x1, y1 = 470, 880, 1050, 1300
+    d.rounded_rectangle([P(x0), P(y0), P(x1), P(y1)], radius=P(26), fill=(70, 76, 92, 255), outline=OUT, width=P(6))
+    win = (255, 236, 170) if on else (40, 44, 56)
+    if flick:
+        win = (215, 230, 255)
+    d.rectangle([P(x0 + 30), P(y0 + 40), P(x1 - 150), P(y1 - 40)], fill=win + (255,), outline=OUT, width=P(5))
+    d.rectangle([P(x1 - 130), P(y0 + 40), P(x1 - 30), P(y1 - 40)], fill=(52, 56, 70, 255), outline=OUT, width=P(4))
+    d.rectangle([P(x1 - 120), P(y0 + 60), P(x1 - 40), P(y0 + 120)], fill=(20, 24, 20, 255))
+    tm = g.get("timer")
+    if tm is not None:
+        sec = max(0, int(kv(tm, f, 0)))
+        d.text((P(x1 - 80), P(y0 + 90)), f"0:{sec:02d}", font=_font(34), fill=(90, 255, 120, 255), anchor="mm")
+    for k in range(3):
+        for j in range(2):
+            d.ellipse([P(x1 - 112 + j * 42), P(y0 + 150 + k * 50), P(x1 - 82 + j * 42), P(y0 + 180 + k * 50)], fill=(150, 156, 170, 255))
+    # plate + leftovers + fork inside the window
+    pcx, pcy = (x0 + x1 - 120) / 2, y1 - 110
+    d.ellipse([P(pcx - 150), P(pcy - 30), P(pcx + 150), P(pcy + 40)], fill=(250, 250, 252, 255), outline=OUT, width=P(4))
+    d.ellipse([P(pcx - 90), P(pcy - 40), P(pcx + 40), P(pcy + 15)], fill=(214, 120, 60, 255), outline=OUT, width=P(3))
+    if g.get("fork", True):
+        draw_fork(d, pcx - 20, pcy - 5, 0.8, t, spark=sp, fire=kv(g.get("fire"), f, 0.0))
+    if sp and flick:   # spark glow on the wall
+        d.ellipse([P(x0 - 40), P(y0 - 60), P(x1 - 100), P(y1 + 40)], outline=(200, 220, 255, 120), width=P(10))
 
 
 def draw_molecules(d, g, f, t):

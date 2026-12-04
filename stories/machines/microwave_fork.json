@@ -1,0 +1,356 @@
+{
+ "title": "What Happens If You Microwave a Fork?",
+ "kind": "machine",
+ "hook_text": "DON'T PUT A FORK IN HERE",
+ "hook_until": 2.4,
+ "lead": 0.05,
+ "tail": 0.5,
+ "speed": 1.08,
+ "description": "Why a fork sparks in the microwave: metal reflects the waves, charge piles up on sharp points until the air breaks down into a spark. And why the microwave's own metal walls don't spark.",
+ "tags": [
+  "what if",
+  "microwave",
+  "fork",
+  "science",
+  "explained"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Microwave_oven#Hazards",
+  "https://en.wikipedia.org/wiki/Corona_discharge",
+  "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation"
+ ],
+ "scenes": [
+  {
+   "say": "You heat up some leftovers, but you forgot there's a fork on the plate.",
+   "diagram": {
+    "kind": "kitchen",
+    "on": true,
+    "timer": [
+     [
+      0,
+      30
+     ],
+     [
+      1,
+      26
+     ]
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.2,
+     "scale": 0.95,
+     "mood": "neutral",
+     "pose": "point",
+     "react": [
+      [
+       0,
+       "neutral",
+       "open",
+       "point"
+      ],
+      [
+       0.55,
+       "sly",
+       "open",
+       "hips"
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.6,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.45,
+     0.62,
+     0.6
+    ]
+   ]
+  },
+  {
+   "say": "Three seconds in, it starts shooting sparks.",
+   "diagram": {
+    "kind": "kitchen",
+    "on": true,
+    "spark": 0.35,
+    "timer": [
+     [
+      0,
+      26
+     ],
+     [
+      1,
+      23
+     ]
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.2,
+     "scale": 0.95,
+     "mood": "sly",
+     "pose": "hips",
+     "react": [
+      [
+       0,
+       "sly",
+       "open",
+       "hips"
+      ],
+      [
+       0.38,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ],
+     "alert": [
+      [
+       0.38,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "flash": [
+    0.35
+   ],
+   "scream": [
+    0.4
+   ],
+   "shake": true,
+   "shake_len": 99,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.35,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.5,
+     1.2,
+     0.55,
+     0.55
+    ],
+    [
+     1,
+     1.2,
+     0.55,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "Here's why. Your microwave fills the box with invisible waves, and metal bounces them right back.",
+   "diagram": {
+    "kind": "microwave",
+    "on": true,
+    "waves": true,
+    "fork": true,
+    "magnetron": 0.0,
+    "labels": [
+     [
+      0.2,
+      "MAGNETRON",
+      760,
+      470,
+      880,
+      780
+     ],
+     [
+      0.6,
+      "METAL FORK",
+      330,
+      560,
+      330,
+      1110
+     ]
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.15,
+     0.5,
+     0.48
+    ],
+    [
+     1,
+     1.2,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "So electric charge piles up on the fork's sharp tips, until it rips right through the air.",
+   "diagram": {
+    "kind": "microwave",
+    "on": true,
+    "fork": true,
+    "focus": 0.05,
+    "arc": 0.78,
+    "labels": [
+     [
+      0.25,
+      "SHARP TIPS",
+      470,
+      860,
+      540,
+      1080
+     ]
+    ]
+   },
+   "flash": [
+    0.78
+   ],
+   "cam": [
+    [
+     0,
+     1.2,
+     0.5,
+     0.5
+    ],
+    [
+     0.4,
+     1.7,
+     0.52,
+     0.56
+    ],
+    [
+     1,
+     1.8,
+     0.53,
+     0.57
+    ]
+   ]
+  },
+  {
+   "say": "That's the spark, and it can start a fire or wreck your microwave.",
+   "diagram": {
+    "kind": "microwave",
+    "on": true,
+    "fork": true,
+    "arc": 0.0,
+    "fire": [
+     [
+      0,
+      0
+     ],
+     [
+      0.3,
+      0
+     ],
+     [
+      0.6,
+      1
+     ]
+    ],
+    "tag": [
+     0.45,
+     "FIRE RISK",
+     "red"
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.15,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "But wait. The walls of your microwave are metal too.",
+   "diagram": {
+    "kind": "kitchen",
+    "on": false,
+    "timer": [
+     [
+      0,
+      23
+     ],
+     [
+      1,
+      23
+     ]
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.2,
+     "scale": 0.95,
+     "mood": "worried",
+     "pose": "down",
+     "react": [
+      [
+       0,
+       "worried",
+       "open",
+       "down"
+      ],
+      [
+       0.45,
+       "shock",
+       "wide",
+       "point"
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "They don't spark because they're smooth. It was never the metal. It was the points.",
+   "diagram": {
+    "kind": "microwave",
+    "on": true,
+    "waves": true,
+    "walls": 0.05,
+    "tag": [
+     0.5,
+     "SMOOTH = SAFE",
+     "green"
+    ]
+   },
+   "cam": [
+    [
+     0,
+     1.15,
+     0.5,
+     0.48
+    ]
+   ]
+  }
+ ]
+}
