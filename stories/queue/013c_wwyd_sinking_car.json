@@ -1,0 +1,367 @@
+{
+ "kind": "machine",
+ "hook_text": "WHAT WOULD YOU DO?",
+ "hook_until": 4.5,
+ "lead": 0.05,
+ "tail": 0.5,
+ "speed": 1.08,
+ "series": "What would you do?",
+ "title": "Your Car Is Sinking. What Would You Do?",
+ "description": "What would you do if your car went into water? Researcher Gordon Giesbrecht, who has studied dozens of sinking cars, says you usually have about a minute while it floats: seatbelt off, window open, children out, then you. #whatwouldyoudo",
+ "tags": [
+  "what would you do",
+  "car underwater",
+  "survival",
+  "sinking car",
+  "safety"
+ ],
+ "sources": [],
+ "scenes": [
+  {
+   "say": "Your car skids off the road into a lake, and it starts to sink.",
+   "diagram": {
+    "kind": "car_water",
+    "water": [
+     [
+      0,
+      1400
+     ],
+     [
+      1,
+      1150
+     ]
+    ],
+    "bubbles": true
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "scale": 0.5,
+     "y": 0.589,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ],
+   "flash": [
+    0.1
+   ],
+   "shake": true,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Water's pouring in. What would you do?",
+   "diagram": {
+    "kind": "car_water",
+    "water": [
+     [
+      0,
+      1150
+     ],
+     [
+      1,
+      1060
+     ]
+    ],
+    "bubbles": true
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "scale": 0.5,
+     "y": 0.589,
+     "mood": "worried",
+     "pose": "hold"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.15,
+     0.55,
+     0.48
+    ],
+    [
+     1,
+     1.4,
+     0.62,
+     0.45
+    ]
+   ]
+  },
+  {
+   "say": "Call nine one one? By the time they answer, you could be underwater.",
+   "diagram": {
+    "kind": "car_water",
+    "water": [
+     [
+      0,
+      1060
+     ],
+     [
+      1,
+      1000
+     ]
+    ],
+    "tag": [
+     0.5,
+     "NO TIME",
+     "red",
+     400
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "scale": 0.5,
+     "y": 0.589,
+     "mood": "worried",
+     "pose": "point"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Push the door? The water presses on it so hard, it won't budge.",
+   "diagram": {
+    "kind": "car_water",
+    "water": [
+     [
+      0,
+      1000
+     ],
+     [
+      1,
+      960
+     ]
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "scale": 0.5,
+     "y": 0.589,
+     "mood": "angry",
+     "pose": "hold",
+     "path": [
+      [
+       0,
+       0.63,
+       0.589
+      ],
+      [
+       0.3,
+       0.65,
+       0.589
+      ],
+      [
+       0.4,
+       0.63,
+       0.589
+      ],
+      [
+       0.6,
+       0.65,
+       0.589
+      ],
+      [
+       0.7,
+       0.63,
+       0.589
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.15,
+     0.55,
+     0.48
+    ],
+    [
+     1,
+     1.4,
+     0.62,
+     0.45
+    ]
+   ]
+  },
+  {
+   "say": "A scientist who has sunk dozens of cars on purpose says you get about one minute while it floats.",
+   "diagram": {
+    "kind": "car_water",
+    "water": [
+     [
+      0,
+      960
+     ],
+     [
+      1,
+      930
+     ]
+    ],
+    "tag": [
+     0.6,
+     "~1 MINUTE",
+     "red",
+     400
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "scale": 0.5,
+     "y": 0.589,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.15,
+     0.55,
+     0.48
+    ],
+    [
+     1,
+     1.4,
+     0.62,
+     0.45
+    ]
+   ]
+  },
+  {
+   "say": "So, seatbelt off. Window open. Kids out first, then you.",
+   "diagram": {
+    "kind": "car_water",
+    "water": [
+     [
+      0,
+      930
+     ],
+     [
+      1,
+      915
+     ]
+    ],
+    "window_open": 0.2,
+    "tag": [
+     0.75,
+     "WINDOW, NOT DOOR",
+     "green",
+     400
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.63,
+     "scale": 0.5,
+     "y": 0.589,
+     "mood": "worried",
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.63,
+       0.589
+      ],
+      [
+       0.4,
+       0.63,
+       0.589
+      ],
+      [
+       1,
+       0.66,
+       0.44
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.15,
+     0.55,
+     0.48
+    ],
+    [
+     1,
+     1.4,
+     0.62,
+     0.45
+    ]
+   ]
+  },
+  {
+   "say": "Then swim for shore, and don't go back for your phone.",
+   "diagram": {
+    "kind": "car_water",
+    "water": [
+     [
+      0,
+      915
+     ],
+     [
+      1,
+      700
+     ]
+    ],
+    "window_open": 0.0,
+    "bubbles": true
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.66,
+     "scale": 0.5,
+     "y": 0.44,
+     "mood": "sly",
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.66,
+       0.44
+      ],
+      [
+       1,
+       0.9,
+       0.45
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ]
+}

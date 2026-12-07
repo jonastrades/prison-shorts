@@ -2034,6 +2034,11 @@ def draw_scene(sc, t, fi):
                                         fill=tuple(fr[4]) if len(fr) > 4 else (170, 186, 188),
                                         outline=None if len(fr) > 5 else INK, width=8)
     _draw_props(frame, [q for q in props_all if q.get("layer") == "front"], lt, dur, fdur, t, ox, oy)
+    if sc.get("diagram"):
+        import machines
+        ov = machines.overlay(sc, lt, dur)
+        if ov is not None:
+            frame.alpha_composite(ov)
     if dig_pt is not None and sc.get("dirt", True):
         draw_dirt(frame, dig_pt[0], dig_pt[1], t, 1.2)
     dm = sc.get("dim")  # fraction after which the scene goes dark (power cut)

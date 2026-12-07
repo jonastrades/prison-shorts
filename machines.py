@@ -269,6 +269,8 @@ def draw(sc, lt, dur):
         draw_lift_inside(d, im, g, f, lt)
     elif g["kind"] == "kitchen":
         draw_kitchen(d, im, g, f, lt)
+    elif g["kind"] == "car_water":
+        draw_car_water(d, im, g, f, lt)
     if g["kind"] == "toilet":
         dy = 110  # sit lower, clear of the hook text
         lay = Image.new("RGBA", im.size, (0, 0, 0, 0))
@@ -559,6 +561,9 @@ def draw_kitchen(d, im, g, f, t):
     d.rectangle([P(0), P(1360), P(W), P(H)], fill=(170, 120, 82, 255))
     for x in (40, 380, 720):
         d.rounded_rectangle([P(x), P(1400), P(x + 320), P(1880)], radius=P(14), outline=(120, 84, 56, 255), width=P(5))
+    if g.get("stove"):
+        draw_stove(d, g, f, t)
+        return
     # microwave
     x0, y0, x1, y1 = 470, 880, 1050, 1300
     d.rounded_rectangle([P(x0), P(y0), P(x1), P(y1)], radius=P(26), fill=(70, 76, 92, 255), outline=OUT, width=P(6))
@@ -583,6 +588,119 @@ def draw_kitchen(d, im, g, f, t):
         draw_fork(d, pcx - 20, pcy - 5, 0.8, t, spark=sp, fire=kv(g.get("fire"), f, 0.0))
     if sp and flick:   # spark glow on the wall
         d.ellipse([P(x0 - 40), P(y0 - 60), P(x1 - 100), P(y1 + 40)], outline=(200, 220, 255, 120), width=P(10))
+
+
+def _flames(d, cx, base, w, h, t, seed=0):
+    """A clump of cartoon flames centred on cx, standing on y=base."""
+    if h <= 4:
+        return
+    n = max(3, int(w / 60))
+    for k in range(n):
+        fx = cx - w / 2 + (k + 0.5) * w / n
+        hh = h * (0.7 + 0.3 * math.sin(t * 11 + k * 1.9 + seed))
+        ww = w / n * 0.75
+        d.polygon([(P(fx - ww), P(base)), (P(fx + ww * 0.2 * math.sin(t * 7 + k)), P(base - hh)), (P(fx + ww), P(base))], fill=(255, 120, 30, 235))
+        d.polygon([(P(fx - ww * 0.55), P(base)), (P(fx), P(base - hh * 0.6)), (P(fx + ww * 0.55), P(base))], fill=(255, 220, 80, 255))
+
+
+def draw_stove(d, g, f, t):
+    """Cooktop with a frying pan; keys: fire [[f, 0..1]], lid (frac), water (frac: fireball), heat_off (frac)."""
+    # range under the counter
+    d.rounded_rectangle([P(520), P(1360), P(1000), P(1880)], radius=P(10), fill=(200, 204, 214, 255), outline=OUT, width=P(5))
+    d.rounded_rectangle([P(570), P(1430), P(950), P(1700)], radius=P(14), fill=(40, 44, 56, 255), outline=OUT, width=P(5))
+    for k in range(4):
+        on = not (g.get("heat_off") is not None and f >= g["heat_off"])
+        d.ellipse([P(580 + k * 100), P(1385), P(620 + k * 100), P(1425)], fill=(250, 250, 252, 255), outline=OUT, width=P(3))
+        d.line([(P(600 + k * 100), P(1405)), (P(600 + k * 100 + (14 if (on or k) else 0)), P(1392 + (0 if (on or k) else 13)))], fill=OUT + (255,), width=P(4))
+    on = not (g.get("heat_off") is not None and f >= g["heat_off"])
+    if on:
+        d.ellipse([P(600), P(1286), P(900), P(1310)], fill=(255, 90, 40, 200))
+    # pan
+    d.rounded_rectangle([P(890), P(1222), P(1075), P(1244)], radius=P(10), fill=(40, 40, 46, 255), outline=OUT, width=P(4))
+    d.polygon([(P(590), P(1210)), (P(910), P(1210)), (P(880), P(1290)), (P(620), P(1290))], fill=(60, 62, 70, 255), outline=OUT)
+    d.ellipse([P(600), P(1196), P(900), P(1230)], fill=(196, 150, 50, 255), outline=OUT, width=P(4))
+    fire = kv(g.get("fire"), f, 0.0)
+    lid = g.get("lid")
+    lid_k = 0.0 if lid is None or f < lid else min(1.0, (f - lid) / 0.12)
+    if lid_k > 0:
+        fire *= max(0.0, 1 - (f - lid) / 0.08) if f > lid + 0.12 else 1.0
+    _flames(d, 750, 1212, 300, 330 * fire, t)
+    if fire > 0.6:   # smoke
+        for k in range(3):
+            yy = 800 - ((t * 120 + k * 120) % 360)
+            d.ellipse([P(640 + k * 80), P(yy), P(760 + k * 80), P(yy + 110)], fill=(90, 90, 96, 120))
+    if lid_k > 0:
+        ly = 900 + (1185 - 900) * lid_k
+        d.ellipse([P(590), P(ly), P(910), P(ly + 50)], fill=(170, 176, 190, 255), outline=OUT, width=P(5))
+        d.rounded_rectangle([P(720), P(ly - 26), P(780), P(ly + 6)], radius=P(10), fill=(40, 40, 46, 255), outline=OUT, width=P(4))
+    w = g.get("water")
+    if w is not None and f >= w:
+        k = min(1.0, (f - w) / 0.25)
+        if k < 1 or True:
+            r = 120 + 520 * k
+            a = int(235 * (1 - max(0, (f - w - 0.45) / 0.4))) if f - w > 0.45 else 235
+            a = max(0, a)
+            d.ellipse([P(750 - r), P(1150 - r * 1.1), P(750 + r), P(1150 + r * 0.6)], fill=(255, 120, 30, a))
+            d.ellipse([P(750 - r * 0.6), P(1150 - r * 0.75), P(750 + r * 0.6), P(1150 + r * 0.4)], fill=(255, 220, 80, a))
+
+
+def draw_car_water(d, im, g, f, t):
+    """Side view of a car sinking in a lake (background half: sky, far water, car interior behind the window)."""
+    wy = kv(g.get("water"), f, 1300.0)
+    d.rectangle([P(0), P(0), P(W), P(H)], fill=(160, 205, 235, 255))
+    d.polygon([(P(0), P(820)), (P(300), P(700)), (P(700), P(760)), (P(W), P(680)), (P(W), P(1000)), (P(0), P(1000))], fill=(90, 150, 90, 255))
+    d.rectangle([P(0), P(min(wy, 1000)), P(W), P(H)], fill=(60, 120, 190, 255))
+    # interior behind the windows
+    d.rectangle([P(260), P(730), P(840), P(905)], fill=(60, 56, 70, 255))
+
+
+def car_overlay(g, f, t):
+    wy = kv(g.get("water"), f, 1300.0)
+    lay = Image.new("RGBA", (P(W), P(H)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    body = (210, 60, 60, 255)
+    # roof and pillars
+    d.rounded_rectangle([P(230), P(680), P(870), P(735)], radius=P(30), fill=body, outline=OUT, width=P(6))
+    for x in (230, 530, 840):
+        d.rectangle([P(x), P(700), P(x + 30), P(905)], fill=body, outline=OUT, width=P(5))
+    # lower body
+    d.rounded_rectangle([P(110), P(900), P(990), P(1180)], radius=P(50), fill=body, outline=OUT, width=P(7))
+    d.line([(P(540), P(905)), (P(540), P(1170))], fill=OUT + (255,), width=P(5))
+    d.rounded_rectangle([P(430), P(960), P(500), P(985)], radius=P(8), fill=(240, 240, 244, 255), outline=OUT, width=P(3))
+    for x in (270, 830):
+        d.ellipse([P(x - 95), P(1110), P(x + 95), P(1300)], fill=(36, 36, 42, 255), outline=OUT, width=P(6))
+        d.ellipse([P(x - 40), P(1165), P(x + 40), P(1245)], fill=(170, 176, 190, 255))
+    win = g.get("window_open")
+    opened = win is not None and f >= win
+    k = 0.0 if not opened else min(1.0, (f - win) / 0.2)
+    gy0 = 735 + (905 - 735) * k     # front window glass slides down
+    if gy0 < 900:
+        d.rectangle([P(560), P(gy0), P(840), P(905)], fill=(190, 225, 245, 90), outline=OUT, width=P(4))
+    d.rectangle([P(260), P(735), P(530), P(905)], fill=(190, 225, 245, 90), outline=OUT, width=P(4))
+    # water in front
+    if wy < H:
+        d.rectangle([P(0), P(wy), P(W), P(H)], fill=(50, 110, 185, 245))
+        pts = [(P(x), P(wy + 10 * math.sin(x / 50 + t * 4))) for x in range(0, W + 20, 20)]
+        d.line(pts, fill=(230, 245, 255, 230), width=P(6))
+        if g.get("bubbles"):
+            for k2 in range(8):
+                bx = 200 + (k2 * 97) % 700
+                by = 1600 - ((t * 200 + k2 * 130) % max(60, 1600 - wy))
+                d.ellipse([P(bx - 12), P(by - 12), P(bx + 12), P(by + 12)], outline=(230, 245, 255, 220), width=P(4))
+    return lay
+
+
+def overlay(sc, lt, dur):
+    """Foreground layer drawn over the characters (None if the diagram has none)."""
+    g = sc["diagram"]
+    if g["kind"] != "car_water":
+        return None
+    f = lt / max(0.01, dur)
+    lay = car_overlay(g, f, lt)
+    small = lay.reduce(S)
+    world = Image.new("RGBA", WORLD, (0, 0, 0, 0))
+    world.paste(small, ((WORLD[0] - W) // 2, (WORLD[1] - H) // 2))
+    return world
 
 
 def draw_molecules(d, g, f, t):
@@ -917,6 +1035,14 @@ def draw_lift_inside(d, im, g, f, t):
         d.polygon([(P(620), P(525)), (P(680), P(525)), (P(650), P(465))], fill=(255, 80, 60, 255))
     else:
         d.polygon([(P(620), P(465)), (P(680), P(465)), (P(650), P(525))], fill=(255, 80, 60, 255))
+    if g.get("doors") is not None:   # [[f, 0..1]] how far the doors are pried open
+        k = kv(g.get("doors"), f, 0.0)
+        d.rectangle([P(420), P(620), P(880), P(1560)], fill=(120, 120, 124, 255))      # shaft wall behind
+        for yy in range(660, 1560, 90):
+            d.line([(P(420), P(yy)), (P(880), P(yy))], fill=(104, 104, 108, 255), width=P(3))
+        hw = 230 * (1 - 0.55 * k)
+        d.rectangle([P(420), P(620), P(420 + hw), P(1560)], fill=(176, 182, 192, 255), outline=OUT, width=P(5))
+        d.rectangle([P(880 - hw), P(620), P(880), P(1560)], fill=(176, 182, 192, 255), outline=OUT, width=P(5))
     # button panel
     d.rounded_rectangle([P(900), P(700), P(1030), P(1150)], radius=P(14), fill=(170, 176, 190, 255), outline=OUT, width=P(5))
     for k in range(6):

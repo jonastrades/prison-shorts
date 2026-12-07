@@ -1,0 +1,349 @@
+{
+ "kind": "machine",
+ "hook_text": "WHAT WOULD YOU DO?",
+ "hook_until": 4.5,
+ "lead": 0.05,
+ "tail": 0.5,
+ "speed": 1.08,
+ "series": "What would you do?",
+ "title": "Your Pan Catches Fire. What Would You Do?",
+ "description": "What would you do if a pan of oil caught fire? Never use water: it sinks under the oil, flashes into steam and throws burning oil everywhere. Turn off the heat and cover it with a lid. #whatwouldyoudo",
+ "tags": [
+  "what would you do",
+  "grease fire",
+  "kitchen safety",
+  "cooking",
+  "fire"
+ ],
+ "sources": [
+  "https://www.nfpa.org/education-and-research/home-fire-safety/cooking",
+  "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/"
+ ],
+ "scenes": [
+  {
+   "say": "You look away from the stove for one second, and your pan bursts into flames.",
+   "diagram": {
+    "kind": "kitchen",
+    "stove": true,
+    "fire": [
+     [
+      0,
+      0
+     ],
+     [
+      0.55,
+      0
+     ],
+     [
+      0.7,
+      1
+     ]
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.22,
+     "scale": 0.95,
+     "mood": "neutral",
+     "pose": "hold",
+     "facing": "left",
+     "react": [
+      [
+       0,
+       "neutral",
+       "open",
+       "hold"
+      ],
+      [
+       0.68,
+       "shock",
+       "wide",
+       "up"
+      ]
+     ],
+     "face_keys": [
+      [
+       0,
+       "left"
+      ],
+      [
+       0.62,
+       "right"
+      ]
+     ],
+     "alert": [
+      [
+       0.68,
+       0.9
+      ]
+     ]
+    }
+   ],
+   "flash": [
+    0.66
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "The flames are reaching for the cabinets. What would you do?",
+   "diagram": {
+    "kind": "kitchen",
+    "stove": true,
+    "fire": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1.3
+     ]
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.22,
+     "scale": 0.95,
+     "mood": "shock",
+     "eyes": "wide",
+     "pose": "up"
+    }
+   ],
+   "shake": true,
+   "shake_len": 99,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.6,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "Most people grab a cup of water and throw it on.",
+   "diagram": {
+    "kind": "kitchen",
+    "stove": true,
+    "fire": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "water": 0.75
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.22,
+     "scale": 0.95,
+     "mood": "angry",
+     "pose": "point",
+     "react": [
+      [
+       0,
+       "angry",
+       "open",
+       "hold"
+      ],
+      [
+       0.6,
+       "angry",
+       "open",
+       "point"
+      ],
+      [
+       0.8,
+       "shock",
+       "wide",
+       "cover"
+      ]
+     ]
+    }
+   ],
+   "flash": [
+    0.75
+   ],
+   "scream": [
+    0.8
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     0.75,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.1,
+     0.55,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Huge mistake. The water sinks under the oil, boils into steam instantly, and blasts burning oil into a fireball.",
+   "diagram": {
+    "kind": "kitchen",
+    "stove": true,
+    "fire": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "water": 0.35,
+    "tag": [
+     0.05,
+     "NEVER WATER",
+     "red",
+     340
+    ]
+   },
+   "flash": [
+    0.35
+   ],
+   "shake": true,
+   "shake_len": 99,
+   "cam": [
+    [
+     0,
+     1.2,
+     0.65,
+     0.62
+    ],
+    [
+     1,
+     1.05,
+     0.55,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Instead, turn off the heat and slide a lid over the pan. No air, no fire.",
+   "diagram": {
+    "kind": "kitchen",
+    "stove": true,
+    "fire": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "heat_off": 0.15,
+    "lid": 0.45,
+    "tag": [
+     0.7,
+     "LID ON",
+     "green",
+     340
+    ]
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "scale": 0.95,
+     "mood": "worried",
+     "pose": "point",
+     "react": [
+      [
+       0,
+       "worried",
+       "open",
+       "point"
+      ],
+      [
+       0.7,
+       "sly",
+       "open",
+       "hips"
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Then leave the lid on until the pan cools down.",
+   "diagram": {
+    "kind": "kitchen",
+    "stove": true,
+    "fire": [
+     [
+      0,
+      0
+     ]
+    ],
+    "heat_off": 0.0,
+    "lid": 0.0
+   },
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "scale": 0.95,
+     "mood": "sly",
+     "pose": "hips"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.1,
+     0.5,
+     0.5
+    ]
+   ]
+  }
+ ]
+}
