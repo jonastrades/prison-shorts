@@ -19,7 +19,7 @@ BASE = Path(__file__).resolve().parent
 sys.path.insert(0, str(BASE))
 POSTED, QUEUE = BASE / "posted", BASE / "upload_queue"
 STOP, LOG = BASE / "STOPPED.txt", BASE / "activity.log"
-MAX_PER_DAY = 3  # Jonas: 3 strong posts a day beats a flood
+MAX_PER_DAY = 5  # Jonas, 2026-12-08: up to 5 a day
 
 
 def log(msg):
@@ -35,8 +35,8 @@ def posted_today():
                if json.loads(p.read_text()).get("uploaded_at", "").startswith(today))
 
 
-SLOTS_UTC = (0, 16, 20)  # ~4 PM, 8 AM, 12 PM Pacific. Cron retries every 20 min in each slot's window.
-WINDOW_H = 3.5            # a slot can still post this long after it starts (GitHub often delays or skips cron runs)
+SLOTS_UTC = (0, 2, 16, 18, 20)  # ~4 PM, 6 PM, 8 AM, 10 AM, 12 PM Pacific (standard time). Cron retries every 20 min in each slot's window.
+WINDOW_H = 1.9            # a slot can still post this long after it starts (GitHub often delays or skips cron runs)
 
 
 def current_slot(now):
