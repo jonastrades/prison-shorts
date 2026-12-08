@@ -1,0 +1,263 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "043_reg_spiers_crate",
+ "title": "He Shipped Himself Home in a Crate",
+ "hook_text": "SHIPPED HIMSELF HOME?",
+ "description": "In 1964, Australian javelin thrower Reg Spiers, broke in London, had himself shipped home to Perth in a wooden crate as air cargo, a trip of about 63 hours.",
+ "tags": [
+  "reg spiers",
+  "australia",
+  "true story",
+  "airport",
+  "crate"
+ ],
+ "sources": [
+  "https://www.wikipedia.com/wiki/Reg_Spiers",
+  "https://bbc.in/1Fy0ksR"
+ ],
+ "scenes": [
+  {
+   "say": "In 1964, a man flew from London to Australia, packed inside a wooden crate.",
+   "bg": "airport_night",
+   "props": [
+    {
+     "kind": "crate",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.2,
+     0.5,
+     0.58
+    ]
+   ]
+  },
+  {
+   "say": "Reg Spiers, a javelin thrower, was stuck in London with no money.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.7,
+     "y": 0.4,
+     "scale": 0.4,
+     "at": 0.4,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.35,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ],
+   "stamp": "BROKE",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "And he wanted to be home for his daughter's birthday.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "BIRTHDAY"
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "So a friend built a crate and shipped him as air cargo, cash on delivery.",
+   "bg": "dock",
+   "props": [
+    {
+     "kind": "crate",
+     "x": 0.62,
+     "y": 0.6,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.25,
+     "mood": "sly",
+     "pose": "point"
+    }
+   ],
+   "stamp": "PAY ON DELIVERY",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "He squeezed in with a little food and water.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "crate_cut",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.3,
+     0.55,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "In Bombay, the crate sat on a baking hot runway for hours.",
+   "bg": "airport_night",
+   "props": [
+    {
+     "kind": "crate",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "rattle": true
+    }
+   ],
+   "stamp": "HOT",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Sixty-three hours later, he landed in Perth.",
+   "bg": "airport_night",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "HOUR 1"
+      ],
+      [
+       0.3,
+       "HOUR 30"
+      ],
+      [
+       0.7,
+       "HOUR 63"
+      ]
+     ]
+    },
+    {
+     "kind": "crate",
+     "x": 0.5,
+     "y": 0.68,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ]
+  },
+  {
+   "say": "He cut his way out and walked out of the airport.",
+   "bg": "airport_night",
+   "props": [
+    {
+     "kind": "crate",
+     "x": 0.3,
+     "y": 0.68,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "mood": "happy",
+     "path": [
+      [
+       0,
+       0.32
+      ],
+      [
+       1,
+       1.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He'd flown halfway around the world, and never bought a ticket.",
+   "bg": "cabin",
+   "props": [
+    {
+     "kind": "ticket",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "happy",
+     "pose": "up"
+    }
+   ],
+   "stamp": "NO TICKET",
+   "stamp_at": 0.4
+  }
+ ]
+}

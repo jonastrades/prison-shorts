@@ -1,0 +1,302 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "040_box_brown",
+ "title": "He Mailed Himself to Freedom",
+ "hook_text": "MAILED HIMSELF?",
+ "description": "In March 1849, Henry Brown escaped slavery in Virginia by having himself shipped in a wooden box to abolitionists in Philadelphia, a 27-hour journey.",
+ "tags": [
+  "henry box brown",
+  "history",
+  "escape",
+  "true story",
+  "underground railroad"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Henry_Box_Brown",
+  "Narrative of the Life of Henry Box Brown (1851)"
+ ],
+ "scenes": [
+  {
+   "say": "In 1849, a man escaped slavery by mailing himself in a box.",
+   "bg": "dock",
+   "props": [
+    {
+     "kind": "crate",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 1.0,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.2,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "Henry Brown was enslaved in Virginia, and he was getting out, whatever it took.",
+   "bg": "house_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "skin": 3,
+     "mood": "angry",
+     "pose": "hips"
+    }
+   ]
+  },
+  {
+   "say": "A friend nailed him into a box three feet long, and shipped it north as dry goods.",
+   "bg": "dock",
+   "props": [
+    {
+     "kind": "crate",
+     "x": 0.62,
+     "y": 0.6,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "nail",
+     "x": 0.3,
+     "y": 0.35,
+     "scale": 0.3,
+     "at": 0.3,
+     "bob": 0,
+     "wobble": 10
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.25,
+     "skin": 0,
+     "mood": "worried",
+     "pose": "hold"
+    }
+   ],
+   "stamp": "3 FEET",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "Inside: a little water, some biscuits, and one tiny air hole.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "crate_cut",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 1.4,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.3,
+     0.55,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "It was thrown onto wagons, a train, and a steamboat.",
+   "bg": "river_day",
+   "props": [
+    {
+     "kind": "ship",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.0,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.2,
+       0.6
+      ],
+      [
+       1,
+       0.8,
+       0.6
+      ]
+     ]
+    },
+    {
+     "kind": "crate",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 0.3,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.2,
+       0.45
+      ],
+      [
+       1,
+       0.8,
+       0.45
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Despite the label, it sat upside down for hours.",
+   "bg": "dock",
+   "props": [
+    {
+     "kind": "crate",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 1.0,
+     "at": 0.0,
+     "bob": 0,
+     "rot_keys": [
+      [
+       0,
+       0
+      ],
+      [
+       0.3,
+       180
+      ],
+      [
+       1,
+       180
+      ]
+     ]
+    }
+   ],
+   "stamp": "UPSIDE DOWN",
+   "stamp_at": 0.45,
+   "shake": true
+  },
+  {
+   "say": "Twenty-seven hours later, it reached Philadelphia.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "HOUR 1"
+      ],
+      [
+       0.25,
+       "HOUR 9"
+      ],
+      [
+       0.5,
+       "HOUR 18"
+      ],
+      [
+       0.75,
+       "HOUR 27"
+      ]
+     ]
+    },
+    {
+     "kind": "crate",
+     "x": 0.5,
+     "y": 0.65,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ]
+  },
+  {
+   "say": "They pried the lid off, and he stood up and said, How do you do, gentlemen?",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "crate",
+     "x": 0.62,
+     "y": 0.68,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.62,
+     "skin": 3,
+     "mood": "happy",
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.62,
+       0.95
+      ],
+      [
+       0.4,
+       0.62,
+       0.82
+      ]
+     ]
+    },
+    {
+     "outfit": "suit",
+     "x": 0.22,
+     "mood": "shock",
+     "eyes": "wide"
+    }
+   ],
+   "flash": [
+    0.35
+   ]
+  },
+  {
+   "say": "He was free. People called him Henry Box Brown for the rest of his life.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "skin": 3,
+     "mood": "happy",
+     "pose": "hips"
+    }
+   ],
+   "stamp": "FREE",
+   "stamp_at": 0.3
+  }
+ ]
+}

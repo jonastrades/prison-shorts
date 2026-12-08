@@ -1,0 +1,271 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "042_clauvino_mask",
+ "title": "He Tried to Leave Prison as His Daughter",
+ "hook_text": "DISGUISED AS HIS DAUGHTER?",
+ "description": "In August 2019, Rio de Janeiro gang leader Clauvino da Silva tried to walk out of prison wearing a silicone mask, a wig and his visiting daughter's clothes.",
+ "tags": [
+  "clauvino da silva",
+  "brazil",
+  "prison escape",
+  "disguise",
+  "true story"
+ ],
+ "sources": [
+  "https://www.npr.org/2019/08/06/748904131/brazilian-prisoner-who-tried-to-escape-in-female-disguise-found-dead-in-his-cell",
+  "https://www.cbsnews.com/news/brazil-gang-leader-disguise-clauvino-da-silva-dresses-up-as-daughter-failed-prison-escape"
+ ],
+ "scenes": [
+  {
+   "say": "In 2019, a gang boss in Brazil tried to walk out of prison disguised as his own daughter.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "mask",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.0,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.45
+    ]
+   ]
+  },
+  {
+   "say": "His teenage daughter came to visit him in a Rio de Janeiro prison.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.35,
+     "mood": "neutral"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.7,
+     "mood": "sly",
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "say": "The plan: she'd stay behind, and he'd walk out as her.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.3,
+     "mood": "worried"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.7,
+     "mood": "sly",
+     "pose": "point",
+     "facing": "left"
+    }
+   ],
+   "stamp": "THE SWAP",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "He pulled on a silicone mask, a long wig, and her clothes.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "mask",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.8,
+       0.3
+      ],
+      [
+       0.6,
+       0.5,
+       0.4
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "hips",
+     "show_at": 0.7
+    }
+   ],
+   "flash": [
+    0.7
+   ]
+  },
+  {
+   "say": "Then he walked toward the exit.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.2,
+     "mood": "worried",
+     "path": [
+      [
+       0,
+       0.2
+      ],
+      [
+       1,
+       0.7
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "But the guards noticed the visitor looked extremely nervous.",
+   "bg": "prison_gate",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.25,
+     "mood": "neutral",
+     "react": [
+      [
+       0,
+       "neutral",
+       "open",
+       "down"
+      ],
+      [
+       0.5,
+       "angry",
+       "open",
+       "point"
+      ]
+     ]
+    },
+    {
+     "outfit": "dress",
+     "x": 0.7,
+     "mood": "worried",
+     "freeze": [
+      [
+       0.4,
+       1
+      ]
+     ],
+     "facing": "left"
+    }
+   ],
+   "alert": [
+    [
+     0.5,
+     0.8
+    ]
+   ]
+  },
+  {
+   "say": "They stopped him and made him take the mask off.",
+   "bg": "prison_gate",
+   "props": [
+    {
+     "kind": "mask",
+     "x": 0.7,
+     "y": 0.4,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.7,
+       0.42
+      ],
+      [
+       0.6,
+       0.9,
+       0.2
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.25,
+     "mood": "angry",
+     "pose": "point"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.7,
+     "mood": "worried",
+     "facing": "left"
+    }
+   ],
+   "flash": [
+    0.3
+   ]
+  },
+  {
+   "say": "Underneath was Clauvino da Silva, a powerful gang leader.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "photo",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "CAUGHT",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "His escape lasted about as long as the walk to the gate.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "handcuffs",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ]
+  }
+ ]
+}

@@ -219,6 +219,10 @@ def character_sprite(outfit="prisoner", skin=0, hair="short", hair_color=(60, 40
 # Props
 # =====================================================================
 @lru_cache(maxsize=64)
+def _font_for_prop(px):
+    return font(F_XB, int(px))
+
+
 def prop_sprite(kind, scale=1.0):
     s = SS
     im = Image.new("RGBA", (500 * s, 500 * s), (0, 0, 0, 0))
@@ -641,6 +645,34 @@ def prop_sprite(kind, scale=1.0):
         d.polygon([P(190, 180), P(310, 180), P(340, 90), P(160, 90)], fill=(190, 160, 110), outline=INK)
         d.line([P(180, 175), P(320, 175)], fill=INK, width=10 * s)
         d.text(P(250, 330), "$", font=font(F_HEAVY, 170 * s), fill=(60, 110, 50), anchor="mm")
+    elif kind == "crate" or kind == "crate_cut":  # wooden shipping crate; crate_cut shows a person curled up inside
+        d.rectangle([P(40, 90), P(460, 460)], fill=(196, 150, 96), outline=INK, width=lw)
+        for y in (180, 270, 360):
+            d.line([P(40, y), P(460, y)], fill=(160, 116, 70), width=5 * s)
+        d.line([P(40, 90), P(460, 460)], fill=(150, 106, 62), width=14 * s)
+        d.line([P(460, 90), P(40, 460)], fill=(150, 106, 62), width=14 * s)
+        d.rectangle([P(40, 90), P(460, 460)], outline=INK, width=lw)
+        if kind == "crate_cut":
+            d.rectangle([P(80, 130), P(420, 420)], fill=(60, 44, 32), outline=INK, width=5 * s)
+            d.ellipse([P(250, 170), P(350, 270)], fill=(150, 104, 72), outline=INK, width=5 * s)      # head
+            d.ellipse([P(120, 230), P(330, 400)], fill=(90, 110, 150), outline=INK, width=5 * s)      # curled body
+            d.ellipse([P(285, 205), P(297, 217)], fill=INK)
+            d.ellipse([P(312, 205), P(324, 217)], fill=INK)
+        else:
+            d.polygon([P(250, 120), P(300, 175), P(270, 175), P(270, 230), P(230, 230), P(230, 175), P(200, 175)], fill=(40, 30, 24))
+            d.rectangle([P(120, 300), P(380, 350)], fill=(245, 236, 210), outline=INK, width=4 * s)
+            d.text(P(250, 325), "THIS SIDE UP", fill=INK, anchor="mm", font=_font_for_prop(26 * s))
+    elif kind == "mailbags":  # pile of grey canvas mail sacks on a pallet
+        d.rectangle([P(30, 420), P(470, 460)], fill=(170, 130, 80), outline=INK, width=lw)
+        for (x, y, w, h) in ((40, 300, 200, 130), (230, 300, 230, 130), (110, 190, 220, 130), (60, 110, 170, 110), (250, 120, 180, 100)):
+            d.rounded_rectangle([P(x, y), P(x + w, y + h)], 40 * s, fill=(176, 172, 160), outline=INK, width=lw)
+            d.line([P(x + w / 2 - 30, y + 20), P(x + w / 2 + 30, y + 20)], fill=INK, width=4 * s)
+    elif kind == "mask":  # thin silicone face mask with a long dark wig
+        d.ellipse([P(110, 60), P(390, 470)], fill=(40, 30, 26), outline=INK, width=lw)
+        d.ellipse([P(160, 110), P(340, 360)], fill=(236, 196, 170), outline=INK, width=lw)
+        for x in (215, 285):
+            d.ellipse([P(x - 22, 195), P(x + 22, 225)], fill=(60, 44, 40))
+        d.arc([P(210, 270), P(290, 320)], 20, 160, fill=(190, 80, 90), width=8 * s)
     elif kind == "suitcase":
         d.rounded_rectangle([P(50, 160), P(450, 440)], 30 * s, fill=(110, 70, 45), outline=INK, width=lw)
         d.rounded_rectangle([P(190, 100), P(310, 170)], 20 * s, outline=INK, width=14 * s)
@@ -1104,6 +1136,18 @@ def background(kind):
         d.rectangle([w * 0.77, h * 0.10, w * 0.97, h * 0.16], fill=(100, 90, 80), outline=INK, width=6 * SS)
         d.rectangle([0, h * 0.80, w, h], fill=(110, 110, 112))
         d.line([0, h * 0.90, w, h * 0.90], fill=(240, 220, 90), width=8 * SS)
+        return down(im)
+    if kind == "dock":  # plain wooden freight room (shipping office, loading dock)
+        im = vgrad(w, h, (196, 160, 116), (170, 132, 92))
+        d = ImageDraw.Draw(im)
+        for i in range(0, 40):
+            x = w * i / 18
+            d.line([x, 0, x, h * 0.78], fill=(150, 112, 76), width=5 * SS)
+        d.rectangle([0, h * 0.78, w, h], fill=(110, 84, 60))
+        d.line([0, h * 0.78, w, h * 0.78], fill=INK, width=6 * SS)
+        for (x0, y0, x1, y1) in ((0.04, 0.55, 0.2, 0.78), (0.82, 0.6, 0.97, 0.78), (0.86, 0.45, 0.96, 0.6)):
+            d.rectangle([w * x0, h * y0, w * x1, h * y1], fill=(186, 140, 90), outline=INK, width=5 * SS)
+            d.line([w * x0, h * y0, w * x1, h * y1], fill=(150, 106, 62), width=6 * SS)
         return down(im)
     if kind == "warehouse":  # big brick warehouse prison by day
         im = vgrad(w, h, (150, 175, 200), (205, 215, 222))

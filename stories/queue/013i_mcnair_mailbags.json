@@ -1,0 +1,274 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "041_mcnair_mailbags",
+ "title": "He Hid in the Mail. Then a Cop Let Him Go.",
+ "hook_text": "HID IN THE MAIL?",
+ "description": "In April 2006, Richard Lee McNair escaped a federal prison in Louisiana hidden in a pallet of mail bags. Hours later a police officer stopped him on camera and let him go.",
+ "tags": [
+  "richard mcnair",
+  "prison escape",
+  "louisiana",
+  "true story",
+  "dashcam"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Richard_Lee_McNair",
+  "https://www.nbcnews.com/id/21730724/ns/us_news-crime_and_courts/t/through-cunning-killer-escaped-time-again/"
+ ],
+ "scenes": [
+  {
+   "say": "In 2006, a prisoner smuggled himself out of a federal prison, and then a cop let him go.",
+   "bg": "prison_gate",
+   "props": [
+    {
+     "kind": "mailbags",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.2,
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "say": "Richard McNair's prison job was fixing mail bags.",
+   "bg": "dock",
+   "props": [
+    {
+     "kind": "mailbags",
+     "x": 0.65,
+     "y": 0.62,
+     "scale": 0.8,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "Under a huge pile of them, he built a hiding pod with a breathing tube.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "mailbags",
+     "x": 0.5,
+     "y": 0.58,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "HIDING POD",
+   "stamp_at": 0.55,
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.3,
+     0.5,
+     0.6
+    ]
+   ]
+  },
+  {
+   "say": "The pile was shrink-wrapped and trucked out to a warehouse.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "lorry",
+     "x": 0.5,
+     "y": 0.62,
+     "scale": 1.0,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       -0.2,
+       0.62
+      ],
+      [
+       1,
+       1.2,
+       0.62
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He cut his way out, and ran.",
+   "bg": "dock",
+   "props": [
+    {
+     "kind": "mailbags",
+     "x": 0.3,
+     "y": 0.62,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "run",
+     "path": [
+      [
+       0,
+       0.35
+      ],
+      [
+       1,
+       1.2
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Hours later, a police officer stopped him, with the dash camera rolling.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "police_car",
+     "x": 0.3,
+     "y": 0.66,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.55,
+     "mood": "neutral",
+     "pose": "point"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.8,
+     "mood": "worried",
+     "facing": "left"
+    }
+   ]
+  },
+  {
+   "say": "McNair gave a fake name, said he was jogging, and joked around.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "happy"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7,
+     "mood": "sly",
+     "pose": "hips",
+     "facing": "left"
+    }
+   ],
+   "stamp": "FAKE NAME",
+   "stamp_at": 0.3
+  },
+  {
+   "say": "The officer let him go.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "happy",
+     "pose": "point"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7,
+     "mood": "sly",
+     "path": [
+      [
+       0,
+       0.7
+      ],
+      [
+       1,
+       1.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He stayed free for a year and a half, until he was caught in Canada.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "APR 2006"
+      ],
+      [
+       0.3,
+       "DEC 2006"
+      ],
+      [
+       0.6,
+       "OCT 2007"
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.25,
+     "mood": "worried",
+     "pose": "hips"
+    }
+   ],
+   "stamp": "CAUGHT",
+   "stamp_at": 0.8
+  }
+ ]
+}
