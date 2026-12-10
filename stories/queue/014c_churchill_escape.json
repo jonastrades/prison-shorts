@@ -1,0 +1,204 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "046_churchill_escape",
+ "title": "Winston Churchill's Prison Escape",
+ "hook_text": "WINSTON CHURCHILL?",
+ "description": "In December 1899, during the Boer War, a 25-year-old Winston Churchill escaped a prisoner of war camp in Pretoria, hid on a train and in a coal mine, and was smuggled out in cargo bales. A reward of 25 pounds was offered for him, dead or alive.",
+ "tags": [
+  "winston churchill",
+  "boer war",
+  "escape",
+  "true story",
+  "history"
+ ],
+ "sources": [
+  "https://winstonchurchill.org/the-life-of-churchill/young-soldier/1896-1900/autumn-1899-age-24/",
+  "https://en.wikipedia.org/wiki/Staats_Model_School"
+ ],
+ "scenes": [
+  {
+   "say": "In 1899, a young prisoner of war escaped, and became famous. His name was Winston Churchill.",
+   "bg": "prison_gate",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "sly"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "He was a war reporter, captured in the Boer War and locked up in a school in Pretoria.",
+   "bg": "compound",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "angry",
+     "pose": "down"
+    },
+    {
+     "outfit": "soldier",
+     "x": 0.8,
+     "mood": "neutral"
+    }
+   ]
+  },
+  {
+   "say": "One night, he climbed out a bathroom window, and over the wall.",
+   "bg": "yard",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.4,
+     "mood": "worried",
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.3,
+       0.7
+      ],
+      [
+       1,
+       0.6,
+       0.5
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He waited for the others for an hour and a half. Then he walked into the city, alone.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.3,
+     "mood": "worried",
+     "path": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1,
+       0.8
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "The Boers offered a reward. Twenty-five pounds, dead or alive.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "newspaper",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "DEAD OR ALIVE",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "He jumped onto a train, and hid under empty coal sacks.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "train",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.25,
+     "mood": "worried",
+     "pose": "run"
+    }
+   ]
+  },
+  {
+   "say": "Seventy-five miles away, an English coal mine manager hid him down in the mine.",
+   "bg": "shaft",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ],
+   "stamp": "75 MILES",
+   "stamp_at": 0.3
+  },
+  {
+   "say": "Then he was smuggled out by train, hidden in bales of cargo, all the way to safety.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "crate_cut",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.3,
+     0.55,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "The next year, he was elected to Parliament. And in 1940, Prime Minister.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "happy",
+     "pose": "up"
+    }
+   ],
+   "stamp": "PRIME MINISTER",
+   "stamp_at": 0.6
+  }
+ ]
+}

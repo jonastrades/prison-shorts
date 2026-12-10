@@ -1,0 +1,239 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "044_giles_soldier",
+ "title": "He Left Alcatraz Dressed as a Soldier",
+ "hook_text": "DRESSED AS A SOLDIER?",
+ "description": "On July 31, 1945, Alcatraz inmate John Giles boarded an Army ferry wearing a stolen Army uniform from the prison laundry. A fake pass got him caught on Angel Island within about 20 minutes.",
+ "tags": [
+  "alcatraz",
+  "john giles",
+  "escape",
+  "true story",
+  "prison"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/John_K._Giles",
+  "https://www.nps.gov/museum/exhibits/alca/escapes.html"
+ ],
+ "scenes": [
+  {
+   "say": "In 1945, a prisoner walked off Alcatraz dressed as a soldier.",
+   "bg": "island_night",
+   "chars": [
+    {
+     "outfit": "soldier",
+     "x": 0.5,
+     "mood": "sly"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "John Giles worked in the prison laundry, which washed Army uniforms.",
+   "bg": "cell_block",
+   "props": [
+    {
+     "kind": "blanket",
+     "x": 0.7,
+     "y": 0.62,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.35,
+     "mood": "neutral",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "So he stole one, and hid it.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "blanket",
+     "x": 0.6,
+     "y": 0.7,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.4,
+     "mood": "sly",
+     "pose": "point"
+    }
+   ],
+   "stamp": "STOLEN",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "When the Army ferry docked at the island, he put it on and slipped aboard through a cargo hatch.",
+   "bg": "dock",
+   "props": [
+    {
+     "kind": "ship",
+     "x": 0.7,
+     "y": 0.55,
+     "scale": 0.8,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "soldier",
+     "x": 0.2,
+     "mood": "sly",
+     "path": [
+      [
+       0,
+       0.2
+      ],
+      [
+       1,
+       0.62
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Then a headcount found one extra soldier, and one missing prisoner.",
+   "bg": "cell_block",
+   "props": [
+    {
+     "kind": "exclaim",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.6,
+     "at": 0.3,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "shock",
+     "alert": [
+      [
+       0.3,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "stamp": "+1 SOLDIER",
+   "stamp_at": 0.45
+  },
+  {
+   "say": "A guard raced after the ferry in a speedboat, to Angel Island.",
+   "bg": "bay_night",
+   "props": [
+    {
+     "kind": "rowboat",
+     "x": 0.4,
+     "y": 0.65,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.1,
+       0.65
+      ],
+      [
+       1,
+       0.8,
+       0.65
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.3,
+     "mood": "angry",
+     "pose": "run"
+    }
+   ]
+  },
+  {
+   "say": "Giles showed a pass and said he was there to fix the cables.",
+   "bg": "dock",
+   "props": [
+    {
+     "kind": "letter",
+     "x": 0.65,
+     "y": 0.45,
+     "scale": 0.45,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "soldier",
+     "x": 0.4,
+     "mood": "sly",
+     "pose": "hold"
+    },
+    {
+     "outfit": "police",
+     "x": 0.8,
+     "mood": "neutral"
+    }
+   ]
+  },
+  {
+   "say": "But the pass was a bad fake. Twenty minutes after he left, he was headed back to Alcatraz.",
+   "bg": "island_night",
+   "props": [
+    {
+     "kind": "handcuffs",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ],
+   "stamp": "FAKE",
+   "stamp_at": 0.2
+  }
+ ]
+}

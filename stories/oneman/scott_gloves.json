@@ -1,0 +1,222 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "045_scott_gloves",
+ "title": "He Escaped Alcatraz With Rubber Gloves",
+ "hook_text": "RUBBER GLOVES?",
+ "description": "On December 16, 1962, John Paul Scott escaped Alcatraz through a window and floated about three miles to Fort Point, under the Golden Gate Bridge, using inflated rubber gloves. Teenagers found him there unconscious with hypothermia.",
+ "tags": [
+  "alcatraz",
+  "john paul scott",
+  "escape",
+  "true story",
+  "golden gate"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/John_Paul_Scott",
+  "https://www.bop.gov/about/history/alcatraz.jsp"
+ ],
+ "scenes": [
+  {
+   "say": "In 1962, a man floated from Alcatraz to the Golden Gate Bridge, on rubber gloves.",
+   "bg": "bay_night",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "up"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "John Paul Scott worked below the prison kitchen, and he stole rubber gloves.",
+   "bg": "cellar",
+   "props": [
+    {
+     "kind": "plate",
+     "x": 0.7,
+     "y": 0.6,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.35,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "He and another prisoner bent the bars of a window, and climbed down a rope to the water.",
+   "bg": "island_night",
+   "props": [
+    {
+     "kind": "ladder_rope",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "They blew the gloves up, and used them as water wings.",
+   "bg": "black",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "happy",
+     "pose": "up"
+    }
+   ],
+   "stamp": "WATER WINGS",
+   "stamp_at": 0.4
+  },
+  {
+   "say": "His partner broke an ankle and was caught within twenty minutes.",
+   "bg": "island_night",
+   "props": [
+    {
+     "kind": "handcuffs",
+     "x": 0.6,
+     "y": 0.4,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.4,
+     "mood": "worried",
+     "pose": "down"
+    },
+    {
+     "outfit": "guard",
+     "x": 0.75,
+     "mood": "angry",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "say": "Scott kept going, into the freezing bay.",
+   "bg": "sea_storm",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1,
+       0.7
+      ]
+     ]
+    }
+   ],
+   "stamp": "FREEZING",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "The Coast Guard searched, and missed him.",
+   "bg": "bay_night",
+   "props": [
+    {
+     "kind": "rowboat",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.3,
+     "scale": 0.5,
+     "at": 0.4,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.5,
+     "mood": "worried"
+    }
+   ]
+  },
+  {
+   "say": "Two hours later, teenagers found him passed out at Fort Point, under the Golden Gate Bridge.",
+   "bg": "bay_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.35,
+     "mood": "shock"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.65,
+     "mood": "neutral",
+     "pose": "down",
+     "eyes": "closed"
+    }
+   ],
+   "stamp": "3 MILES",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "He'd made it all the way. They took him to the hospital, then straight back to Alcatraz.",
+   "bg": "hospital",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ],
+   "stamp": "BACK TO ALCATRAZ",
+   "stamp_at": 0.6
+  }
+ ]
+}
