@@ -1,0 +1,9 @@
+Stopped 2026-12-10 20:38Z (safety rule: stop after any failure).
+
+What happened: the watchdog dispatched a run at 20:31Z and the 20:27 cron retry was queued at 20:32Z.
+The queued run checked out the old commit (from before the first run saved its receipt), so it
+did not see that the 20Z slot was already posted. It uploaded 014b_scott_gloves a second time
+(duplicate: https://youtu.be/oUDFkoWqzbo, original: https://youtu.be/2PEpzJsdIKI), then failed to save.
+
+Fix: post.yml now checks out main and pulls the latest receipts before deciding to post.
+Re-enable only with Jonas's OK: delete this file and enable the workflow.

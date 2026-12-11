@@ -21,10 +21,14 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # always the newest main, not the commit from when the run was queued
 
       - name: Skip if the safety stop is on
         id: gate
         run: |
+          # A queued run can start after another run posted this slot, so read the latest receipts first.
+          git pull -q --ff-only origin main
           if [ -f STOPPED.txt ]; then
             echo "STOPPED.txt exists, not posting."; echo "skip=1" >> "$GITHUB_OUTPUT"
           elif [ "$(python3 ci_post.py --check)" != "1" ]; then
