@@ -1,0 +1,264 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "048_balloon_escape",
+ "title": "They Flew Over the Border in a Homemade Balloon",
+ "hook_text": "A HOMEMADE BALLOON?",
+ "description": "On 16 September 1979, the Strelzyk and Wetzel families, eight people in all, escaped East Germany in a hot air balloon they sewed themselves. It flew for about 28 minutes, up to 2,500 m, and landed near Naila in West Germany.",
+ "tags": [
+  "east germany",
+  "balloon escape",
+  "cold war",
+  "true story",
+  "history"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/East_Germany_balloon_escape",
+  "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/themenbeitraege/spektakulaere-fluchtversuche/"
+ ],
+ "scenes": [
+  {
+   "say": "In 1979, two families flew out of East Germany, in a balloon they sewed themselves.",
+   "bg": "sky_night",
+   "props": [
+    {
+     "kind": "parachute",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 2.0,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.4,
+       0.6
+      ],
+      [
+       1,
+       0.6,
+       0.35
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "East Germany didn't let people leave. The border was fenced, mined and guarded.",
+   "bg": "snow_prison",
+   "props": [
+    {
+     "kind": "tower",
+     "x": 0.75,
+     "y": 0.5,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.35,
+     "mood": "angry"
+    }
+   ],
+   "stamp": "NO WAY OUT",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "So the Strelzyks and the Wetzels secretly sewed a giant balloon out of cloth.",
+   "bg": "house_night",
+   "props": [
+    {
+     "kind": "blanket",
+     "x": 0.5,
+     "y": 0.65,
+     "scale": 0.8,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.25,
+     "mood": "sly",
+     "pose": "hold"
+    },
+    {
+     "outfit": "dress",
+     "x": 0.75,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "The gondola was an iron frame, a metal floor, and clothesline for railings.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "board",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 0.8,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "CLOTHESLINE",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Their first try failed. The balloon got soaked in a cloud, and came down just short of the border.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "parachute",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 1.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "shock"
+    }
+   ],
+   "stamp": "180 M SHORT",
+   "stamp_at": 0.55
+  },
+  {
+   "say": "So they started again, and sewed a new one, from about 800 meters of fabric.",
+   "bg": "house_night",
+   "props": [
+    {
+     "kind": "blanket",
+     "x": 0.5,
+     "y": 0.65,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "mood": "angry",
+     "pose": "hold"
+    },
+    {
+     "outfit": "dress",
+     "x": 0.7,
+     "mood": "worried",
+     "pose": "hold"
+    }
+   ],
+   "stamp": "800 M",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "At 2 a.m., eight people climbed in, four adults and four kids, and lifted off.",
+   "bg": "sky_night",
+   "props": [
+    {
+     "kind": "parachute",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 2.0,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.5,
+       0.7
+      ],
+      [
+       1,
+       0.5,
+       0.35
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "They rose to 2,500 meters. Then the balloon tore, and they had to keep burning fuel.",
+   "bg": "sky_night",
+   "props": [
+    {
+     "kind": "parachute",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 2.0,
+     "at": 0.0,
+     "bob": 0,
+     "rattle": true
+    },
+    {
+     "kind": "fire",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 0.4,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "2,500 M",
+   "stamp_at": 0.3
+  },
+  {
+   "say": "Twenty-eight minutes later, they landed in a field. They were in West Germany.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "parachute",
+     "x": 0.65,
+     "y": 0.55,
+     "scale": 1.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "mood": "happy",
+     "pose": "up"
+    },
+    {
+     "outfit": "dress",
+     "x": 0.45,
+     "mood": "happy",
+     "pose": "up"
+    }
+   ],
+   "stamp": "FREE",
+   "stamp_at": 0.6
+  }
+ ]
+}

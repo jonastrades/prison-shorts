@@ -1,0 +1,250 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "050_deterling_train",
+ "title": "He Drove a Train Through the Iron Curtain",
+ "hook_text": "DROVE A TRAIN THROUGH?",
+ "description": "On 5 December 1961, East German train driver Harry Deterling drove a passenger train across the border into West Berlin with his wife and four children aboard. 25 passengers stayed in the West; the line was closed the next day.",
+ "tags": [
+  "berlin wall",
+  "harry deterling",
+  "train",
+  "cold war",
+  "true story"
+ ],
+ "sources": [
+  "https://the60sat50.blogspot.com/2011/12/tuesday-december-5-1961-escape-from.html",
+  "https://www.history.com/articles/berlin-wall-crossings-east-germany"
+ ],
+ "scenes": [
+  {
+   "say": "In 1961, a train driver escaped East Germany, by driving his train through the border.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "train_plain",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.0,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.2,
+       0.6
+      ],
+      [
+       1,
+       0.8,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "Harry Deterling drove trains near the brand new Berlin Wall.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "train_plain",
+     "x": 0.6,
+     "y": 0.6,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "captain",
+     "x": 0.25,
+     "mood": "neutral"
+    }
+   ]
+  },
+  {
+   "say": "His route ended at the last station, right by West Berlin.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "train_plain",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "LAST TRACK",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "So he planned one last run. His wife and four kids got on board.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "train_plain",
+     "x": 0.6,
+     "y": 0.6,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.25,
+     "mood": "worried"
+    },
+    {
+     "outfit": "captain",
+     "x": 0.45,
+     "mood": "sly",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "say": "He even told friends: the last train to freedom leaves tonight at 7:33.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "time",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "7:33 PM"
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "captain",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "say": "At the last station before the border, instead of stopping, he sped up.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "train_plain",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0,
+     "rattle": true,
+     "path": [
+      [
+       0,
+       0.3,
+       0.6
+      ],
+      [
+       1,
+       0.7,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "stamp": "FULL SPEED",
+   "stamp_at": 0.4
+  },
+  {
+   "say": "The train rolled across the border, into West Berlin.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "train_plain",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 1.0,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.1,
+       0.6
+      ],
+      [
+       1,
+       0.6,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "stamp": "WEST BERLIN",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "Twenty-five people on board stayed in the West. Seven chose to go back.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "mood": "happy",
+     "pose": "up"
+    },
+    {
+     "outfit": "dress",
+     "x": 0.5,
+     "mood": "happy",
+     "pose": "up"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.7,
+     "mood": "worried"
+    }
+   ],
+   "stamp": "25 FREE",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "The next day, East Germany ripped up that track. No train ever broke through again.",
+   "bg": "snow_prison",
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "angry"
+    }
+   ],
+   "stamp": "CLOSED",
+   "stamp_at": 0.5
+  }
+ ]
+}

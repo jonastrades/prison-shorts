@@ -747,9 +747,9 @@ def prop_sprite(kind, scale=1.0):
         for y in range(30, 500, 55):
             d.line([P(190, y), P(310, y)], fill=(140, 100, 60), width=12 * s)
         d.ellipse([P(170, -10), P(330, 30)], fill=(120, 90, 60))
-    elif kind == "train":  # old mail train: engine plus one carriage, facing left
+    elif kind in ("train", "train_plain"):  # old train: engine plus one carriage, facing left ("train" says MAIL)
         d.rectangle([P(250, 180), P(490, 380)], fill=(160, 40, 40), outline=INK, width=lw)
-        d.text(P(370, 270), "MAIL", font=font(F_HEAVY, 60 * s), fill=(250, 230, 160), anchor="mm")
+        if kind == "train": d.text(P(370, 270), "MAIL", font=font(F_HEAVY, 60 * s), fill=(250, 230, 160), anchor="mm")
         d.rounded_rectangle([P(10, 220), P(240, 380)], 20 * s, fill=(40, 90, 60), outline=INK, width=lw)
         d.rectangle([P(150, 140), P(240, 240)], fill=(40, 90, 60), outline=INK, width=lw)
         d.rectangle([P(40, 160), P(80, 220)], fill=(30, 30, 36), outline=INK, width=5 * s)

@@ -1,0 +1,202 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "049_schumann_leap",
+ "title": "The Guard Who Jumped the Berlin Wall",
+ "hook_text": "A GUARD JUMPED?",
+ "description": "On 15 August 1961, the third day of the Berlin Wall, 19-year-old East German border guard Conrad Schumann jumped the barbed wire into West Berlin. Peter Leibing's photo of the jump became famous.",
+ "tags": [
+  "berlin wall",
+  "conrad schumann",
+  "cold war",
+  "true story",
+  "history"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Conrad_Schumann"
+ ],
+ "scenes": [
+  {
+   "say": "In 1961, a soldier guarding the Berlin Wall, jumped over it.",
+   "bg": "concrete",
+   "chars": [
+    {
+     "outfit": "soldier",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "up"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "Conrad Schumann was 19, an East German border guard.",
+   "bg": "concrete",
+   "chars": [
+    {
+     "outfit": "soldier",
+     "x": 0.5,
+     "mood": "neutral",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "It was the third day of the wall. At his corner, it was still just barbed wire.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "soldier",
+     "x": 0.3,
+     "mood": "worried"
+    }
+   ],
+   "stamp": "BARBED WIRE",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "West Berlin was just a few steps away.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.7,
+     "mood": "happy",
+     "pose": "point"
+    },
+    {
+     "outfit": "soldier",
+     "x": 0.3,
+     "mood": "worried"
+    }
+   ]
+  },
+  {
+   "say": "He stamped the wire down flat.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "soldier",
+     "x": 0.45,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ]
+  },
+  {
+   "say": "Then, when the other police looked away, he ran, and jumped.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "soldier",
+     "x": 0.5,
+     "mood": "shock",
+     "pose": "run",
+     "path": [
+      [
+       0,
+       0.2
+      ],
+      [
+       1,
+       0.85
+      ]
+     ]
+    }
+   ],
+   "stamp": "JUMP",
+   "stamp_at": 0.55
+  },
+  {
+   "say": "Mid-air, he let go of his gun.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "rifle",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.5,
+       0.4
+      ],
+      [
+       1,
+       0.5,
+       0.75
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "He jumped into a West Berlin police van, and was free.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "police_car",
+     "x": 0.6,
+     "y": 0.65,
+     "scale": 0.8,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "soldier",
+     "x": 0.3,
+     "mood": "happy",
+     "pose": "run",
+     "path": [
+      [
+       0,
+       0.2
+      ],
+      [
+       1,
+       0.55
+      ]
+     ]
+    }
+   ],
+   "stamp": "FREE",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "A photographer caught the jump. Today, that photo is in the UNESCO Memory of the World.",
+   "bg": "museum_empty",
+   "props": [
+    {
+     "kind": "photo",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.8,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "LEAP INTO FREEDOM",
+   "stamp_at": 0.5
+  }
+ ]
+}

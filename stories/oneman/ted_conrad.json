@@ -1,0 +1,237 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "051_ted_conrad",
+ "title": "He Robbed His Own Bank and Vanished",
+ "hook_text": "WALKED OUT WITH $215,000?",
+ "description": "On 11 July 1969, Ted Conrad, a vault worker at Society National Bank in Cleveland, walked out with $215,000 in a paper bag. He lived for decades in Massachusetts as Thomas Randele, and was identified only after he died in 2021.",
+ "tags": [
+  "ted conrad",
+  "bank theft",
+  "cleveland",
+  "true story",
+  "cold case"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Ted_Conrad"
+ ],
+ "scenes": [
+  {
+   "say": "In 1969, a bank worker walked out with $215,000, in a paper bag.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "moneybag",
+     "x": 0.6,
+     "y": 0.6,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.35,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "Ted Conrad worked in the cash vault, at a bank in Cleveland.",
+   "bg": "vault",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "neutral"
+    }
+   ]
+  },
+  {
+   "say": "On a Friday, he filled a paper bag with cash, and just walked out.",
+   "bg": "vault",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.6,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.4,
+     "mood": "sly",
+     "pose": "hold",
+     "path": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1,
+       0.9
+      ]
+     ]
+    }
+   ],
+   "stamp": "$215,000",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Nobody noticed until Monday. By then, he was gone.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "FRIDAY"
+      ],
+      [
+       0.5,
+       "MONDAY"
+      ]
+     ]
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.5,
+     "mood": "shock"
+    }
+   ],
+   "stamp": "GONE",
+   "stamp_at": 0.7
+  },
+  {
+   "say": "Investigators hunted him for decades. Nothing.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "photo",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "question",
+     "x": 0.75,
+     "y": 0.3,
+     "scale": 0.5,
+     "at": 0.4,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "agent",
+     "x": 0.3,
+     "mood": "angry"
+    }
+   ]
+  },
+  {
+   "say": "He'd moved to Massachusetts with a new name: Thomas Randele.",
+   "bg": "house_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "happy"
+    }
+   ],
+   "stamp": "NEW NAME",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "He sold cars, coached golf, and lived a normal life for fifty years.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "car",
+     "x": 0.6,
+     "y": 0.65,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "mood": "happy",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "say": "He was only found in 2021, after he died, when an investigator's son read his obituary.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "newspaper",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "shock"
+    }
+   ],
+   "stamp": "FOUND",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "He was never caught alive.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ]
+  }
+ ]
+}
