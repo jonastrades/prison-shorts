@@ -72,3 +72,5 @@
 2026-12-25T20:54:34+00:00  STOPPED: AttributeError: module 'torch.jit' has no attribute 'script'. Did you mean: '_script'?
 2026-12-26T00:25:42+00:00  Uploading 014c_churchill_escape.mp4: Winston Churchill's Prison Escape
 2026-12-26T00:25:44+00:00  Posted https://youtu.be/Z-UXa5xzkrI (public)
+2026-12-26T02:26:30+00:00  Uploading 014d_grotius_book_chest.mp4: He Escaped Prison in a Box of Books
+2026-12-26T02:26:32+00:00  Posted https://youtu.be/XCEZqYdQahc (public)
