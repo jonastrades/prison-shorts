@@ -1,14 +1,14 @@
 {
- "checked_at": "2026-12-08T22:32:41.320406Z",
+ "checked_at": "2026-12-26T20:27:36.828207Z",
  "videos": [
   {
    "file": "001_alcatraz_1962.receipt.json",
    "id": "_Kx-Hir6BBw",
    "title": "3 Men Vanished From Alcatraz. Then a Letter Came.",
    "uploaded_at": "2026-11-30T05:23:49+00:00",
-   "views": 139,
+   "views": 141,
    "likes": 5,
-   "seconds": 62
+   "seconds": null
   },
   {
    "file": "002_el_chapo_tunnel_2015.receipt.json",
@@ -16,15 +16,15 @@
    "title": "He Stepped Into the Shower... and Vanished",
    "uploaded_at": "2026-11-30T16:33:49+00:00",
    "views": 1348,
-   "likes": 629,
-   "seconds": 24
+   "likes": 49,
+   "seconds": null
   },
   {
    "file": "003_pascal_payet_helicopters.receipt.json",
    "id": "jchGEdMUgdo",
    "title": "Why France Keeps Moving This Prisoner Around",
    "uploaded_at": "2026-11-30T20:38:56.497935+00:00",
-   "views": 1283,
+   "views": 1286,
    "likes": 21,
    "seconds": 30
   },
@@ -33,7 +33,7 @@
    "id": "AY_8nDY9RDE",
    "title": "He Asked Police for Honest Advice. Big Mistake.",
    "uploaded_at": "2026-12-01T00:24:02.790161+00:00",
-   "views": 1954,
+   "views": 1955,
    "likes": 75,
    "seconds": null
   },
@@ -43,7 +43,7 @@
    "title": "A Half-Eaten Sandwich Ruined a $100M Heist",
    "uploaded_at": "2026-12-01T17:43:23.635089+00:00",
    "views": 1208,
-   "likes": 23,
+   "likes": 22,
    "seconds": null
   },
   {
@@ -60,7 +60,7 @@
    "id": "roGV3MdHdb4",
    "title": "76 Men Escaped a Nazi Camp. Only 3 Made It Home.",
    "uploaded_at": "2026-12-02T00:26:02.628145+00:00",
-   "views": 297,
+   "views": 300,
    "likes": 11,
    "seconds": null
   },
@@ -69,9 +69,9 @@
    "id": "OpLH2vnHEWA",
    "title": "New York's Biggest Manhunt Came Down to a Parking Ticket",
    "uploaded_at": "2026-12-02T16:28:09.313067+00:00",
-   "views": 40,
+   "views": 48,
    "likes": 2,
-   "seconds": null
+   "seconds": 58
   },
   {
    "file": "006_hatton_garden_2015.receipt.json",
@@ -87,7 +87,7 @@
    "id": "STNotxOaw_Y",
    "title": "He Escaped Jail With a Wooden Gun",
    "uploaded_at": "2026-12-03T00:26:27.385691+00:00",
-   "views": 1116,
+   "views": 1118,
    "likes": 20,
    "seconds": null
   },
@@ -123,7 +123,7 @@
    "id": "FPtdJwcPHUo",
    "title": "What Happens If You Microwave a Fork?",
    "uploaded_at": "2026-12-04T16:26:18.131870+00:00",
-   "views": 1295,
+   "views": 1297,
    "likes": 17,
    "seconds": null
   },
@@ -132,7 +132,7 @@
    "id": "--d_XJxa8uM",
    "title": "What If Your Elevator's Cables Snapped?",
    "uploaded_at": "2026-12-04T20:26:21.330305+00:00",
-   "views": 1407,
+   "views": 1409,
    "likes": 16,
    "seconds": null
   },
@@ -141,7 +141,7 @@
    "id": "cpCxJh_qjHE",
    "title": "How Thieves Robbed the Louvre in 7 Minutes",
    "uploaded_at": "2026-12-05T00:25:15.722522+00:00",
-   "views": 1446,
+   "views": 1449,
    "likes": 17,
    "seconds": null
   },
@@ -150,7 +150,7 @@
    "id": "3lUZ04dlqQk",
    "title": "How Escobar Built His Own Prison",
    "uploaded_at": "2026-12-05T16:25:17.763404+00:00",
-   "views": 1229,
+   "views": 1232,
    "likes": 18,
    "seconds": null
   },
@@ -159,7 +159,7 @@
    "id": "io3MS7TFI9I",
    "title": "How D.B. Cooper Vanished Mid-Flight",
    "uploaded_at": "2026-12-05T20:25:19.880015+00:00",
-   "views": 1102,
+   "views": 1104,
    "likes": 16,
    "seconds": null
   },
@@ -168,7 +168,7 @@
    "id": "mIz3pNFtj6k",
    "title": "How One Man Stole the Mona Lisa",
    "uploaded_at": "2026-12-06T00:25:54.065883+00:00",
-   "views": 1091,
+   "views": 1093,
    "likes": 11,
    "seconds": null
   },
@@ -177,7 +177,7 @@
    "id": "sOHSaABJF4I",
    "title": "38 Prisoners Escaped in a Food Truck",
    "uploaded_at": "2026-12-06T16:25:49.497729+00:00",
-   "views": 1112,
+   "views": 1139,
    "likes": 22,
    "seconds": null
   },
@@ -186,7 +186,7 @@
    "id": "CNbocX7UsXo",
    "title": "109 Men Escaped Through Rat Hell",
    "uploaded_at": "2026-12-06T20:25:46.952241+00:00",
-   "views": 810,
+   "views": 814,
    "likes": 19,
    "seconds": null
   },
@@ -195,7 +195,7 @@
    "id": "Q8gJEZgCDto",
    "title": "Two Killers, Tools Hidden in Meat",
    "uploaded_at": "2026-12-07T00:25:31.197115+00:00",
-   "views": 990,
+   "views": 991,
    "likes": 21,
    "seconds": null
   },
@@ -204,8 +204,8 @@
    "id": "XdBRA5PFBi4",
    "title": "He Faked His Own Death to Escape",
    "uploaded_at": "2026-12-07T16:25:59.514180+00:00",
-   "views": 299,
-   "likes": 6,
+   "views": 525,
+   "likes": 14,
    "seconds": null
   },
   {
@@ -213,8 +213,8 @@
    "id": "JB5vVEQdwGs",
    "title": "He Escaped Through the Food Slot",
    "uploaded_at": "2026-12-07T20:24:29.752417+00:00",
-   "views": 11917,
-   "likes": 217,
+   "views": 17126,
+   "likes": 219,
    "seconds": null
   },
   {
@@ -222,8 +222,8 @@
    "id": "keJv_aJu_2c",
    "title": "Stuck in an Elevator. What Would You Do?",
    "uploaded_at": "2026-12-08T00:25:48.592543+00:00",
-   "views": 1028,
-   "likes": 11,
+   "views": 1050,
+   "likes": 12,
    "seconds": null
   },
   {
@@ -231,8 +231,8 @@
    "id": "Ik4HoKt58tQ",
    "title": "Your Pan Catches Fire. What Would You Do?",
    "uploaded_at": "2026-12-08T16:26:17.889700+00:00",
-   "views": 637,
-   "likes": 11,
+   "views": 1073,
+   "likes": 17,
    "seconds": null
   },
   {
@@ -240,8 +240,149 @@
    "id": "6qkEH5eW-kU",
    "title": "Your Car Is Sinking. What Would You Do?",
    "uploaded_at": "2026-12-08T20:26:57.011274+00:00",
-   "views": 314,
-   "likes": 3,
+   "views": 988,
+   "likes": 12,
+   "seconds": null
+  },
+  {
+   "file": "013d_yoshie_shiratori_miso.receipt.json",
+   "id": "OESbUJqIBeA",
+   "title": "He Escaped Prison With Miso Soup",
+   "uploaded_at": "2026-12-09T00:26:00.965612+00:00",
+   "views": 732,
+   "likes": 18,
+   "seconds": null
+  },
+  {
+   "file": "013e_jack_sheppard_newgate.receipt.json",
+   "id": "iegLkxI5Kc0",
+   "title": "Chained to the Floor. Still Escaped.",
+   "uploaded_at": "2026-12-09T02:26:10.908511+00:00",
+   "views": 1006,
+   "likes": 20,
+   "seconds": null
+  },
+  {
+   "file": "013f_paleokostas_helicopter_twice.receipt.json",
+   "id": "dvEmNaWuMyo",
+   "title": "Same Prison, Same Helicopter Escape, Twice",
+   "uploaded_at": "2026-12-09T16:26:35.220655+00:00",
+   "views": 388,
+   "likes": 8,
+   "seconds": null
+  },
+  {
+   "file": "013g_colditz_glider.receipt.json",
+   "id": "uegypijooww",
+   "title": "Prisoners Built a Plane in the Attic",
+   "uploaded_at": "2026-12-09T18:26:42.089939+00:00",
+   "views": 2,
+   "likes": null,
+   "likes_raw": null,
+   "seconds": null
+  },
+  {
+   "file": "013h_clauvino_mask.receipt.json",
+   "id": "kNmVn-5_QoY",
+   "title": "He Tried to Leave Prison as His Daughter",
+   "uploaded_at": "2026-12-09T20:26:42.394891+00:00",
+   "views": 43,
+   "likes": null,
+   "likes_raw": null,
+   "seconds": null
+  },
+  {
+   "file": "013i_mcnair_mailbags.receipt.json",
+   "id": "1PA7R-b4Kw4",
+   "title": "He Hid in the Mail. Then a Cop Let Him Go.",
+   "uploaded_at": "2026-12-10T00:26:05.503167+00:00",
+   "views": 1023,
+   "likes": 21,
+   "seconds": null
+  },
+  {
+   "file": "013j_box_brown.receipt.json",
+   "id": "8QhFi0lzVLQ",
+   "title": "He Mailed Himself to Freedom",
+   "uploaded_at": "2026-12-10T02:26:29.169486+00:00",
+   "views": 309,
+   "likes": 9,
+   "seconds": null
+  },
+  {
+   "file": "013k_reg_spiers_crate.receipt.json",
+   "id": "bCm8wMdgidg",
+   "title": "He Shipped Himself Home in a Crate",
+   "uploaded_at": "2026-12-10T16:25:50.746866+00:00",
+   "views": 49,
+   "likes": 2,
+   "seconds": null
+  },
+  {
+   "file": "014a_giles_soldier.receipt.json",
+   "id": "2-y3K3d9RVg",
+   "title": "He Left Alcatraz Dressed as a Soldier",
+   "uploaded_at": "2026-12-10T19:01:25.970764+00:00",
+   "views": 13,
+   "likes": null,
+   "likes_raw": null,
+   "seconds": null
+  },
+  {
+   "file": "014b_scott_gloves.receipt.json",
+   "id": "2PEpzJsdIKI",
+   "title": "He Escaped Alcatraz With Rubber Gloves",
+   "uploaded_at": "2026-12-10T20:35:05.715272+00:00",
+   "views": null,
+   "likes": null,
+   "likes_raw": null,
+   "seconds": null
+  },
+  {
+   "file": "014c_churchill_escape.receipt.json",
+   "id": "Z-UXa5xzkrI",
+   "title": "Winston Churchill's Prison Escape",
+   "uploaded_at": "2026-12-26T00:25:44.849848+00:00",
+   "views": 1253,
+   "likes": 33,
+   "seconds": null
+  },
+  {
+   "file": "014d_grotius_book_chest.receipt.json",
+   "id": "XCEZqYdQahc",
+   "title": "He Escaped Prison in a Box of Books",
+   "uploaded_at": "2026-12-26T02:26:32.906272+00:00",
+   "views": 972,
+   "likes": 11,
+   "seconds": null
+  },
+  {
+   "file": "014e_balloon_escape.receipt.json",
+   "id": "sOtfKlUkm7M",
+   "title": "They Flew Over the Border in a Homemade Balloon",
+   "uploaded_at": "2026-12-26T16:25:51.877263+00:00",
+   "views": 352,
+   "likes": 5,
+   "seconds": null
+  },
+  {
+   "file": "014f_schumann_leap.receipt.json",
+   "id": "bn1STehi0ok",
+   "title": "The Guard Who Jumped the Berlin Wall",
+   "uploaded_at": "2026-12-26T18:25:52.692437+00:00",
+   "views": null,
+   "likes": null,
+   "likes_raw": null,
+   "seconds": null
+  },
+  {
+   "file": "014g_deterling_train.receipt.json",
+   "id": "GP0V8iYJ_hA",
+   "title": "He Drove a Train Through the Iron Curtain",
+   "uploaded_at": "2026-12-26T20:26:32.141743+00:00",
+   "views": null,
+   "likes": null,
+   "likes_raw": null,
    "seconds": null
   }
  ]
