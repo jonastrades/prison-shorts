@@ -1,0 +1,209 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "054_cavalcante_walls",
+ "title": "He Climbed Out Between Two Walls",
+ "hook_text": "BETWEEN TWO WALLS?",
+ "description": "On 31 August 2023, Danilo Cavalcante escaped Chester County Prison in Pennsylvania by bracing himself between two walls in the exercise yard and climbing to the roof. He was caught 13 September 2023, found by a Border Patrol dog named Yoda.",
+ "tags": [
+  "cavalcante",
+  "manhunt",
+  "prison escape",
+  "true story",
+  "pennsylvania"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Danelo_Cavalcante"
+ ],
+ "scenes": [
+  {
+   "say": "In 2023, a prisoner in Pennsylvania escaped by climbing straight up between two walls.",
+   "bg": "yard",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "up"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "Danilo Cavalcante was serving life, for murder.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "angry",
+     "pose": "down"
+    }
+   ],
+   "stamp": "LIFE",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "In the exercise yard, two walls stood close together.",
+   "bg": "yard",
+   "stamp": "TWO WALLS",
+   "stamp_at": 0.4
+  },
+  {
+   "say": "He pressed his hands and feet against both walls, and pushed himself up.",
+   "bg": "yard",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "up",
+     "path": [
+      [
+       0,
+       0.5,
+       0.78
+      ],
+      [
+       1,
+       0.5,
+       0.58
+      ]
+     ]
+    }
+   ],
+   "stamp": "CHIMNEY CLIMB",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Then he crossed the roof, got past razor wire, and dropped down outside.",
+   "bg": "roof",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "run",
+     "path": [
+      [
+       0,
+       0.2
+      ],
+      [
+       1,
+       0.85
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Here's the crazy part. Months earlier, another prisoner had tried the same trick there, and been caught in minutes.",
+   "bg": "yard",
+   "props": [
+    {
+     "kind": "exclaim",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.6,
+     "at": 0.4,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.5,
+     "mood": "shock"
+    }
+   ],
+   "stamp": "SAME TRICK",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Police hunted him through the woods, for two weeks.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "helicopter",
+     "x": 0.7,
+     "y": 0.25,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.3,
+     "mood": "angry",
+     "pose": "point"
+    }
+   ],
+   "stamp": "14 DAYS",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "In the end, a Border Patrol dog named Yoda found him, asleep.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "dog",
+     "x": 0.4,
+     "y": 0.7,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.7,
+     "mood": "shock",
+     "pose": "down"
+    }
+   ],
+   "stamp": "YODA",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "He went back to prison, for life.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "handcuffs",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ]
+  }
+ ]
+}

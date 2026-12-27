@@ -1,0 +1,194 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "052_blake_spy",
+ "title": "A Spy Escaped During Movie Night",
+ "hook_text": "DURING MOVIE NIGHT?",
+ "description": "On 22 October 1966, Soviet double agent George Blake, serving a 42-year sentence, escaped Wormwood Scrubs prison in London during the weekly film show, over a rope ladder thrown by Sean Bourke, and later left Britain hidden in a camper van.",
+ "tags": [
+  "george blake",
+  "spy",
+  "prison escape",
+  "true story",
+  "cold war"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/George_Blake"
+ ],
+ "scenes": [
+  {
+   "say": "In 1966, a spy escaped a London prison, while the other prisoners watched a movie.",
+   "bg": "cell_block",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "George Blake had secretly worked for the Soviets. His sentence: 42 years.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "newspaper",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "42 YEARS",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "A former prisoner, Sean Bourke, smuggled him a walkie-talkie.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "walkie",
+     "x": 0.6,
+     "y": 0.5,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.35,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "On movie night, while everyone watched the film, Blake broke a window in the corridor.",
+   "bg": "corridor",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "up"
+    }
+   ],
+   "stamp": "MOVIE NIGHT",
+   "stamp_at": 0.4
+  },
+  {
+   "say": "Outside, Bourke threw a rope ladder over the wall.",
+   "bg": "yard",
+   "props": [
+    {
+     "kind": "ladder_rope",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "Blake climbed over and jumped. He broke his wrist.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "shock",
+     "pose": "down"
+    }
+   ],
+   "stamp": "OUCH",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "He hid in safe houses around London while police searched everywhere.",
+   "bg": "house_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "worried"
+    }
+   ]
+  },
+  {
+   "say": "Then he was driven out of Britain, hidden in a camper van, all the way to East Germany.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "car",
+     "x": 0.5,
+     "y": 0.65,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0,
+     "path": [
+      [
+       0,
+       0.2,
+       0.65
+      ],
+      [
+       1,
+       0.8,
+       0.65
+      ]
+     ]
+    }
+   ],
+   "stamp": "GONE",
+   "stamp_at": 0.7
+  },
+  {
+   "say": "He served about five years, of forty-two.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "calendar",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0,
+     "text_keys": [
+      [
+       0,
+       "5 / 42"
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

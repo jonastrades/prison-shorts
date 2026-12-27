@@ -1,0 +1,218 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "053_casanova_roof",
+ "title": "Casanova Escaped Prison Through the Roof",
+ "hook_text": "CASANOVA?",
+ "description": "Giacomo Casanova was jailed under the lead roof of the Doge's Palace in Venice in 1755. With a spike he sharpened from an iron bar and smuggled to another prisoner inside a Bible, he and Father Balbi broke out through the roof and escaped.",
+ "tags": [
+  "casanova",
+  "venice",
+  "prison escape",
+  "true story",
+  "history"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Giacomo_Casanova"
+ ],
+ "scenes": [
+  {
+   "say": "The most famous lover in history once broke out of prison, through the roof.",
+   "bg": "castle",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "sly"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.55
+    ]
+   ]
+  },
+  {
+   "say": "In 1755, Giacomo Casanova was locked in a cell under the lead roof of a palace in Venice.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "angry",
+     "pose": "down"
+    }
+   ],
+   "stamp": "5 YEARS",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "He found an iron bar, hid it in his armchair, and sharpened it into a spike.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "nail",
+     "x": 0.6,
+     "y": 0.5,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.35,
+     "mood": "sly",
+     "pose": "hold"
+    }
+   ]
+  },
+  {
+   "say": "He passed the spike to another prisoner, a priest named Balbi.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "nail",
+     "x": 0.5,
+     "y": 0.45,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "point"
+    },
+    {
+     "outfit": "smock",
+     "x": 0.7,
+     "mood": "neutral"
+    }
+   ]
+  },
+  {
+   "say": "How? Hidden inside a big Bible.",
+   "bg": "black",
+   "props": [
+    {
+     "kind": "letter",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 0.8,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "IN A BIBLE",
+   "stamp_at": 0.4
+  },
+  {
+   "say": "Balbi dug through the ceiling, and pulled Casanova up.",
+   "bg": "roof",
+   "chars": [
+    {
+     "outfit": "smock",
+     "x": 0.4,
+     "mood": "worried",
+     "pose": "up"
+    },
+    {
+     "outfit": "suit",
+     "x": 0.6,
+     "mood": "worried",
+     "pose": "up"
+    }
+   ]
+  },
+  {
+   "say": "They crawled across the lead roof, broke a window, and climbed down on a rope of bedsheets.",
+   "bg": "roof",
+   "props": [
+    {
+     "kind": "ladder_rope",
+     "x": 0.5,
+     "y": 0.5,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "up"
+    }
+   ],
+   "stamp": "BEDSHEETS",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "Then they walked out through a palace door, and got away.",
+   "bg": "castle",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.4,
+     "mood": "happy",
+     "path": [
+      [
+       0,
+       0.3
+      ],
+      [
+       1,
+       0.85
+      ]
+     ]
+    },
+    {
+     "outfit": "smock",
+     "x": 0.3,
+     "mood": "happy",
+     "path": [
+      [
+       0,
+       0.15
+      ],
+      [
+       1,
+       0.7
+      ]
+     ]
+    }
+   ],
+   "stamp": "FREE",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "Weeks later, Casanova was safe in Paris.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "happy",
+     "pose": "point"
+    }
+   ]
+  }
+ ]
+}
