@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-26T20:27:36.828207Z",
+ "checked_at": "2026-12-28T22:38:38.113904Z",
  "videos": [
   {
    "file": "001_alcatraz_1962.receipt.json",
@@ -26,7 +26,7 @@
    "uploaded_at": "2026-11-30T20:38:56.497935+00:00",
    "views": 1286,
    "likes": 21,
-   "seconds": 30
+   "seconds": null
   },
   {
    "file": "003b_m01_btk.receipt.json",
@@ -52,7 +52,7 @@
    "title": "He Escaped Across the Ocean. A Telegram Was Faster.",
    "uploaded_at": "2026-12-01T20:21:23.438041+00:00",
    "views": 1199,
-   "likes": 39,
+   "likes": 38,
    "seconds": null
   },
   {
@@ -71,7 +71,7 @@
    "uploaded_at": "2026-12-02T16:28:09.313067+00:00",
    "views": 48,
    "likes": 2,
-   "seconds": 58
+   "seconds": null
   },
   {
    "file": "006_hatton_garden_2015.receipt.json",
@@ -89,7 +89,7 @@
    "uploaded_at": "2026-12-03T00:26:27.385691+00:00",
    "views": 1118,
    "likes": 20,
-   "seconds": null
+   "seconds": 28
   },
   {
    "file": "008_gardner_museum_heist.receipt.json",
@@ -143,7 +143,7 @@
    "uploaded_at": "2026-12-05T00:25:15.722522+00:00",
    "views": 1449,
    "likes": 17,
-   "seconds": null
+   "seconds": 24
   },
   {
    "file": "008d_escobar_la_catedral.receipt.json",
@@ -161,7 +161,7 @@
    "uploaded_at": "2026-12-05T20:25:19.880015+00:00",
    "views": 1104,
    "likes": 16,
-   "seconds": null
+   "seconds": 28
   },
   {
    "file": "008f_mona_lisa_theft_1911.receipt.json",
@@ -213,7 +213,7 @@
    "id": "JB5vVEQdwGs",
    "title": "He Escaped Through the Food Slot",
    "uploaded_at": "2026-12-07T20:24:29.752417+00:00",
-   "views": 17126,
+   "views": 17130,
    "likes": 219,
    "seconds": null
   },
@@ -231,7 +231,7 @@
    "id": "Ik4HoKt58tQ",
    "title": "Your Pan Catches Fire. What Would You Do?",
    "uploaded_at": "2026-12-08T16:26:17.889700+00:00",
-   "views": 1073,
+   "views": 1076,
    "likes": 17,
    "seconds": null
   },
@@ -267,7 +267,7 @@
    "id": "dvEmNaWuMyo",
    "title": "Same Prison, Same Helicopter Escape, Twice",
    "uploaded_at": "2026-12-09T16:26:35.220655+00:00",
-   "views": 388,
+   "views": 390,
    "likes": 8,
    "seconds": null
   },
@@ -278,15 +278,15 @@
    "uploaded_at": "2026-12-09T18:26:42.089939+00:00",
    "views": 2,
    "likes": null,
-   "likes_raw": null,
-   "seconds": null
+   "likes_raw": 0,
+   "seconds": 30
   },
   {
    "file": "013h_clauvino_mask.receipt.json",
    "id": "kNmVn-5_QoY",
    "title": "He Tried to Leave Prison as His Daughter",
    "uploaded_at": "2026-12-09T20:26:42.394891+00:00",
-   "views": 43,
+   "views": 44,
    "likes": null,
    "likes_raw": null,
    "seconds": null
@@ -307,7 +307,7 @@
    "uploaded_at": "2026-12-10T02:26:29.169486+00:00",
    "views": 309,
    "likes": 9,
-   "seconds": null
+   "seconds": 35
   },
   {
    "file": "013k_reg_spiers_crate.receipt.json",
@@ -333,7 +333,7 @@
    "id": "2PEpzJsdIKI",
    "title": "He Escaped Alcatraz With Rubber Gloves",
    "uploaded_at": "2026-12-10T20:35:05.715272+00:00",
-   "views": null,
+   "views": 1,
    "likes": null,
    "likes_raw": null,
    "seconds": null
@@ -343,7 +343,7 @@
    "id": "Z-UXa5xzkrI",
    "title": "Winston Churchill's Prison Escape",
    "uploaded_at": "2026-12-26T00:25:44.849848+00:00",
-   "views": 1253,
+   "views": 1305,
    "likes": 33,
    "seconds": null
   },
@@ -352,37 +352,91 @@
    "id": "XCEZqYdQahc",
    "title": "He Escaped Prison in a Box of Books",
    "uploaded_at": "2026-12-26T02:26:32.906272+00:00",
-   "views": 972,
-   "likes": 11,
-   "seconds": null
+   "views": 1183,
+   "likes": 14,
+   "seconds": 34
   },
   {
    "file": "014e_balloon_escape.receipt.json",
    "id": "sOtfKlUkm7M",
    "title": "They Flew Over the Border in a Homemade Balloon",
    "uploaded_at": "2026-12-26T16:25:51.877263+00:00",
-   "views": 352,
+   "views": 478,
    "likes": 5,
-   "seconds": null
+   "seconds": 44
   },
   {
    "file": "014f_schumann_leap.receipt.json",
    "id": "bn1STehi0ok",
    "title": "The Guard Who Jumped the Berlin Wall",
    "uploaded_at": "2026-12-26T18:25:52.692437+00:00",
-   "views": null,
+   "views": 5,
    "likes": null,
-   "likes_raw": null,
-   "seconds": null
+   "likes_raw": 0,
+   "seconds": 30
   },
   {
    "file": "014g_deterling_train.receipt.json",
    "id": "GP0V8iYJ_hA",
    "title": "He Drove a Train Through the Iron Curtain",
    "uploaded_at": "2026-12-26T20:26:32.141743+00:00",
-   "views": null,
+   "views": 3,
    "likes": null,
    "likes_raw": null,
+   "seconds": null
+  },
+  {
+   "file": "014h_ted_conrad.receipt.json",
+   "id": "mbqZ6pv8nZE",
+   "title": "He Robbed His Own Bank and Vanished",
+   "uploaded_at": "2026-12-27T00:25:21.724742+00:00",
+   "views": 1107,
+   "likes": 27,
+   "seconds": null
+  },
+  {
+   "file": "015_lufthansa_heist_1978.receipt.json",
+   "id": "4PXzm0e3g9o",
+   "title": "After the $5 Million Heist, People Vanished",
+   "uploaded_at": "2026-12-27T02:27:10.786060+00:00",
+   "views": 1031,
+   "likes": 11,
+   "seconds": null
+  },
+  {
+   "file": "016_baker_street_robbery.receipt.json",
+   "id": "6MJdXfHb8dk",
+   "title": "He Heard a Bank Robbery on His Radio",
+   "uploaded_at": "2026-12-27T16:26:46.235100+00:00",
+   "views": 1181,
+   "likes": 15,
+   "seconds": null
+  },
+  {
+   "file": "016a_blake_spy.receipt.json",
+   "id": "slp3UzjMOeo",
+   "title": "A Spy Escaped During Movie Night",
+   "uploaded_at": "2026-12-28T00:26:36.220488+00:00",
+   "views": 820,
+   "likes": 19,
+   "seconds": null
+  },
+  {
+   "file": "016b_casanova_roof.receipt.json",
+   "id": "upvWLAgZLNI",
+   "title": "Casanova Escaped Prison Through the Roof",
+   "uploaded_at": "2026-12-28T16:26:32.209013+00:00",
+   "views": 843,
+   "likes": 13,
+   "seconds": null
+  },
+  {
+   "file": "016c_cavalcante_walls.receipt.json",
+   "id": "Y6TJu5kig-k",
+   "title": "He Climbed Out Between Two Walls",
+   "uploaded_at": "2026-12-28T20:26:16.495606+00:00",
+   "views": 524,
+   "likes": 15,
    "seconds": null
   }
  ]
