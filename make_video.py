@@ -111,14 +111,15 @@ def to_timeline(story, spans, words, voice_file):
         dur = e - s
         out = {k: v for k, v in sc.items() if k != "say"}
         out["start"], out["end"] = round(s, 3), round(e, 3)
-        for obj in [out, out.get("bubble") or {}] + out.get("chars", []) + out.get("props", []):
+        for obj in ([] if str(story.get("visuals", "")).startswith("v7") else
+                    [out, out.get("bubble") or {}] + out.get("chars", []) + out.get("props", [])):
             for k in FRACTION_KEYS:
                 if k in obj:
                     obj[k] = obj[k] * dur
         scenes.append(out)
     scenes[0]["start"] = 0.0
     tl = {"voice": voice_file, "words": words, "tail": story.get("tail", 1.2), "scenes": scenes}
-    for k in ("hook_text", "hook_until"):
+    for k in ("hook_text", "hook_until", "accent"):
         if k in story:
             tl[k] = story[k]
     return tl
@@ -159,7 +160,11 @@ def make_one(test=False):
     tl = to_timeline(story, spans, words, "voice.wav")
     (work / "timeline.json").write_text(json.dumps(tl, indent=1))
     video = OUT / f"{sid}.mp4"
-    cartoon.render(work / "timeline.json", video)
+    if str(story.get("visuals", "")).startswith("v7"):
+        import noir
+        noir.render(work / "timeline.json", video)
+    else:
+        cartoon.render(work / "timeline.json", video)
     if not video.exists() or video.stat().st_size < 100_000:
         raise RuntimeError(f"render produced no usable video for {sid}")
     (OUT / f"{sid}.json").write_text(json.dumps(metadata(story), indent=1))

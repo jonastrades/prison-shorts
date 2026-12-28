@@ -1,0 +1,243 @@
+{
+ "visuals": "v7-noir",
+ "accent": [
+  255,
+  128,
+  32
+ ],
+ "hook_until": 2.6,
+ "lead": 0.05,
+ "tail": 0.6,
+ "id": "055_food_slot_v7",
+ "title": "He Escaped Through a 15 cm Slot",
+ "hook_text": "THROUGH THIS?",
+ "description": "In September 2012, Choi Gap-bok greased himself with skin ointment and slipped out of a South Korean police cell through the food slot, about 15 cm tall. He was caught six days later.",
+ "tags": [
+  "choi gap-bok",
+  "prison escape",
+  "true story",
+  "south korea",
+  "food slot"
+ ],
+ "sources": [
+  "The Korea Herald, September 2012",
+  "BBC News: Korean suspect escapes through food slot"
+ ],
+ "scenes": [
+  {
+   "say": "This slot is fifteen centimeters tall. A grown man escaped through it.",
+   "shot": "big",
+   "count": [
+    0,
+    15
+   ],
+   "post": " CM",
+   "sub": "a police cell food slot",
+   "hit": true
+  },
+  {
+   "say": "South Korea, 2012. Choi Gap-bok is locked in a police cell.",
+   "set": "cell",
+   "figs": [
+    {
+     "pose": "stand",
+     "x": 0.45
+    }
+   ],
+   "objs": [
+    {
+     "kind": "slot",
+     "x": 0.75,
+     "y": 0.62,
+     "s": 1.1
+    }
+   ]
+  },
+  {
+   "say": "The only gap in his door is a slot for meal trays.",
+   "set": "cell",
+   "objs": [
+    {
+     "kind": "slot",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 1.9
+    },
+    {
+     "kind": "tray",
+     "x": 0.5,
+     "y": 0.62,
+     "s": 0.8,
+     "at": 0.3,
+     "path": [
+      [
+       0.3,
+       0.9,
+       0.62
+      ],
+      [
+       0.8,
+       0.5,
+       0.62
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Nobody thought a person could fit. But Choi did yoga, and he was very flexible.",
+   "set": "cell",
+   "figs": [
+    {
+     "pose": "crouch",
+     "x": 0.35
+    },
+    {
+     "pose": "stand",
+     "x": 0.68
+    }
+   ],
+   "stamp": "YOGA",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "He covered his body in skin ointment.",
+   "set": "cell",
+   "figs": [
+    {
+     "pose": "stand",
+     "x": 0.4
+    }
+   ],
+   "objs": [
+    {
+     "kind": "bottle",
+     "x": 0.7,
+     "y": 0.55,
+     "s": 0.8,
+     "at": 0.1,
+     "float": true
+    }
+   ]
+  },
+  {
+   "say": "He waited until the officers dozed off.",
+   "set": "room",
+   "figs": [
+    {
+     "pose": "sit",
+     "x": 0.45,
+     "kind": "guard"
+    }
+   ],
+   "objs": [
+    {
+     "kind": "zzz",
+     "x": 0.62,
+     "y": 0.36,
+     "s": 0.6,
+     "at": 0.3,
+     "float": true
+    },
+    {
+     "kind": "clock",
+     "x": 0.2,
+     "y": 0.3,
+     "s": 0.4
+    }
+   ]
+  },
+  {
+   "say": "Then, head first, he slowly squeezed through.",
+   "set": "cell",
+   "objs": [
+    {
+     "kind": "slot",
+     "x": 0.5,
+     "y": 0.55,
+     "s": 1.9
+    }
+   ],
+   "figs": [
+    {
+     "pose": "squeeze",
+     "x": 0.85,
+     "y": 0.665,
+     "s": 1.0,
+     "path": [
+      [
+       0,
+       0.9,
+       0.665
+      ],
+      [
+       1,
+       0.5,
+       0.665
+      ]
+     ]
+    }
+   ],
+   "stamp": "15 CM",
+   "stamp_at": 0.55
+  },
+  {
+   "say": "He stood up, and walked straight out of the station.",
+   "shot": "route",
+   "walls": [
+    [
+     0.05,
+     0.05,
+     0.35,
+     0.35
+    ],
+    [
+     0.35,
+     0.15,
+     0.95,
+     0.25
+    ],
+    [
+     0.75,
+     0.25,
+     0.95,
+     0.95
+    ]
+   ],
+   "path": [
+    [
+     0.2,
+     0.2
+    ],
+    [
+     0.4,
+     0.2
+    ],
+    [
+     0.85,
+     0.2
+    ],
+    [
+     0.85,
+     0.6
+    ],
+    [
+     0.85,
+     0.95
+    ]
+   ],
+   "sub": "out the front door"
+  },
+  {
+   "say": "It took police six days to catch him.",
+   "shot": "big",
+   "count": [
+    0,
+    6
+   ],
+   "post": " DAYS",
+   "sub": "on the run",
+   "hit": true
+  }
+ ]
+}
