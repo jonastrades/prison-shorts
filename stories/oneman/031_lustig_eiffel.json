@@ -1,0 +1,310 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "031_lustig_eiffel",
+ "title": "He Sold the Eiffel Tower. Twice.",
+ "hook_text": "SOLD THE EIFFEL TOWER?",
+ "description": "In 1925, con man Victor Lustig posed as a French government official and sold the Eiffel Tower as scrap to dealer André Poisson for around 70,000 francs. Poisson was too ashamed to go to the police, so Lustig came back and tried again.",
+ "tags": [
+  "victor lustig",
+  "eiffel tower",
+  "con man",
+  "true story",
+  "paris"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Victor_Lustig"
+ ],
+ "scenes": [
+  {
+   "say": "In 1925, a con man sold the Eiffel Tower, to a scrap metal dealer.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "eiffel",
+     "x": 0.68,
+     "y": 0.45,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.25,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Victor Lustig pretended to be a top government official, using fake government letters.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "letter",
+     "x": 0.7,
+     "y": 0.45,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.35,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "stamp": "FAKE OFFICIAL",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "He invited scrap dealers to a fancy hotel, and offered them the tower, as scrap metal.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "eiffel",
+     "x": 0.7,
+     "y": 0.45,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.25,
+     "mood": "sly",
+     "pose": "point"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.25,
+     "mood": "shock",
+     "pose": "down"
+    }
+   ],
+   "stamp": "FOR SCRAP",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "One dealer, André Poisson, really wanted it.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "eiffel",
+     "x": 0.68,
+     "y": 0.45,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.25,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ]
+  },
+  {
+   "say": "So Lustig hinted he was a crooked official, and Poisson paid him a bribe too.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.4,
+     "scale": 0.6,
+     "at": 0.3,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.25,
+     "mood": "sly",
+     "pose": "down"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.75,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ],
+   "stamp": "BRIBE",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Lustig took around seventy thousand francs, and fled to Austria.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "moneybag",
+     "x": 0.3,
+     "y": 0.6,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    },
+    {
+     "kind": "train_plain",
+     "x": 0.65,
+     "y": 0.55,
+     "scale": 0.8,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "run",
+     "path": [
+      [
+       0,
+       0.2
+      ],
+      [
+       1,
+       0.6
+      ]
+     ]
+    }
+   ],
+   "stamp": "70,000 FRANCS",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Here's the crazy part. Poisson was too embarrassed to go to the police.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.5,
+     "at": 0.3,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ],
+   "stamp": "NO POLICE",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "So Lustig came back to Paris, and tried to sell it again.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "eiffel",
+     "x": 0.7,
+     "y": 0.45,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.25,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "stamp": "AGAIN?",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "This time, the police were told, and he fled to America.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "police_car",
+     "x": 0.7,
+     "y": 0.62,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.3,
+     "mood": "shock",
+     "pose": "run",
+     "path": [
+      [
+       0,
+       0.4
+      ],
+      [
+       1,
+       0.1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Years later, he was locked up on Alcatraz.",
+   "bg": "island_night",
+   "props": [
+    {
+     "kind": "handcuffs",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ],
+   "stamp": "ALCATRAZ",
+   "stamp_at": 0.5
+  }
+ ]
+}

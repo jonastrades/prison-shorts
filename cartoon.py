@@ -415,6 +415,34 @@ def prop_sprite(kind, scale=1.0):
         d.rectangle([P(120, 70), P(380, 170)], fill=(130, 96, 66), outline=INK, width=lw)
         d.polygon([P(100, 75), P(250, 10), P(400, 75)], fill=(80, 60, 44), outline=INK)
         d.rectangle([P(150, 95), P(350, 145)], fill=(40, 44, 70))
+    elif kind == "eiffel":  # iron lattice tower
+        IRON = (120, 92, 70)
+        d.polygon([P(250, 0), P(270, 60), P(230, 60)], fill=IRON, outline=INK)
+        d.polygon([P(230, 60), P(270, 60), P(310, 230), P(190, 230)], fill=IRON, outline=INK)
+        d.rectangle([P(180, 222), P(320, 244)], fill=IRON, outline=INK, width=4 * s)
+        d.polygon([P(190, 244), P(310, 244), P(420, 490), P(345, 490), P(250, 330), P(155, 490), P(80, 490)], fill=IRON, outline=INK)
+        d.rectangle([P(150, 330), P(350, 352)], fill=IRON, outline=INK, width=4 * s)
+        for y in range(80, 230, 30):
+            d.line([P(238 - (y - 60) * 0.25, y), P(262 + (y - 60) * 0.25, y + 25)], fill=INK, width=3 * s)
+            d.line([P(262 + (y - 60) * 0.25, y), P(238 - (y - 60) * 0.25, y + 25)], fill=INK, width=3 * s)
+    elif kind == "apc":  # army armoured personnel carrier facing right
+        OLV, OLD = (92, 110, 62), (70, 86, 46)
+        d.polygon([P(20, 170), P(360, 170), P(470, 260), P(480, 370), P(20, 370)], fill=OLV, outline=INK)
+        d.polygon([P(360, 170), P(470, 260), P(380, 260)], fill=OLD, outline=INK)
+        d.rectangle([P(390, 270), P(450, 300)], fill=(40, 44, 50), outline=INK, width=4 * s)
+        for x in (60, 150, 240):
+            d.rectangle([P(x, 200), P(x + 60, 225)], fill=(40, 44, 50))
+        d.polygon([P(180 + (38 if i % 2 == 0 else 16) * math.sin(i * math.pi / 5), 295 - (38 if i % 2 == 0 else 16) * math.cos(i * math.pi / 5)) for i in range(10)], fill=(220, 40, 40))
+        for cx in (90, 230, 390):
+            d.ellipse([P(cx - 55, 320), P(cx + 55, 430)], fill=(40, 40, 46), outline=INK, width=lw)
+            d.ellipse([P(cx - 20, 355), P(cx + 20, 395)], fill=(150, 155, 120))
+    elif kind == "padlock":
+        d.arc([P(160, 60), P(340, 260)], 180, 360, fill=(150, 155, 165), width=34 * s)
+        d.line([P(176, 160), P(176, 240)], fill=(150, 155, 165), width=34 * s)
+        d.line([P(324, 160), P(324, 240)], fill=(150, 155, 165), width=34 * s)
+        d.rounded_rectangle([P(120, 220), P(380, 450)], 30 * s, fill=(220, 175, 60), outline=INK, width=lw)
+        d.ellipse([P(230, 300), P(270, 340)], fill=INK)
+        d.rectangle([P(242, 330), P(258, 390)], fill=INK)
     elif kind == "cabinet":  # heavy steel cabinet, bolted down
         d.rectangle([P(100, 20), P(400, 480)], fill=(120, 128, 138), outline=INK, width=lw)
         for y in (40, 150, 260, 370):

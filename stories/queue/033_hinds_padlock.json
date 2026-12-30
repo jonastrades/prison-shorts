@@ -1,0 +1,252 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "033_hinds_padlock",
+ "title": "He Locked the Guards in the Toilet",
+ "hook_text": "LOCKED IN THE TOILET?",
+ "description": "Alfred Hinds, jailed for 12 years for a 1953 jewellery robbery he said he didn't do, escaped Nottingham prison in 1955, then locked two guards in a toilet at the Law Courts in London with a smuggled padlock. He escaped again from Chelmsford and hid in Ireland.",
+ "tags": [
+  "alfred hinds",
+  "prison escape",
+  "london",
+  "true story",
+  "houdini"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Alfred_George_Hinds"
+ ],
+ "scenes": [
+  {
+   "say": "In London, a prisoner locked two guards in a toilet, and walked out of court.",
+   "bg": "corridor",
+   "props": [
+    {
+     "kind": "padlock",
+     "x": 0.72,
+     "y": 0.42,
+     "scale": 0.9,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.25,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Alfred Hinds got twelve years for a jewelry robbery, and swore he didn't do it.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "angry",
+     "pose": "down"
+    }
+   ],
+   "stamp": "12 YEARS",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "In 1955, he got through locked doors, and over a twenty-foot prison wall.",
+   "bg": "roof",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "run",
+     "path": [
+      [
+       0,
+       0.2
+      ],
+      [
+       1,
+       0.85
+      ]
+     ]
+    }
+   ],
+   "stamp": "20 FT WALL",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "He stayed free for 248 days. The papers called him Houdini.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "newspaper",
+     "x": 0.5,
+     "y": 0.38,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "HOUDINI",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Later, at the Law Courts, someone smuggled him a padlock.",
+   "bg": "corridor",
+   "props": [
+    {
+     "kind": "padlock",
+     "x": 0.72,
+     "y": 0.42,
+     "scale": 0.9,
+     "at": 0.3,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.25,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "stamp": "PADLOCK",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "He got two guards into a toilet, and snapped the padlock shut on the door.",
+   "bg": "corridor",
+   "props": [
+    {
+     "kind": "padlock",
+     "x": 0.72,
+     "y": 0.42,
+     "scale": 0.9,
+     "at": 0.5,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "guard",
+     "x": 0.3,
+     "mood": "shock",
+     "pose": "down"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.25,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "stamp": "LOCKED IN",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "Then he ran out, into the crowds on Fleet Street.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "run",
+     "path": [
+      [
+       0,
+       0.15
+      ],
+      [
+       1,
+       0.85
+      ]
+     ]
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.8,
+     "mood": "neutral",
+     "pose": "down"
+    }
+   ]
+  },
+  {
+   "say": "Five hours later, he was caught at an airport.",
+   "bg": "airport_night",
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.35,
+     "mood": "angry",
+     "pose": "point"
+    },
+    {
+     "outfit": "prisoner",
+     "x": 0.7,
+     "mood": "shock",
+     "pose": "down"
+    }
+   ],
+   "stamp": "5 HOURS",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Less than a year later, he escaped again, and hid in Ireland, under a fake name.",
+   "bg": "woods_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "stamp": "AGAIN",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "He was caught, driving a car with no registration.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "police_car",
+     "x": 0.7,
+     "y": 0.62,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "mood": "shock",
+     "pose": "down"
+    }
+   ],
+   "stamp": "CAUGHT",
+   "stamp_at": 0.5
+  }
+ ]
+}

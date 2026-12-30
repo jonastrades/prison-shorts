@@ -1,0 +1,277 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "032_engels_wall",
+ "title": "He Rammed the Berlin Wall",
+ "hook_text": "THROUGH THE WALL?",
+ "description": "On 17 April 1963, Wolfgang Engels, a young East German, took an armoured personnel carrier while its crew was at lunch and rammed the Berlin Wall. It got stuck, he was shot twice in the barbed wire, and West Berliners pulled him to safety. He later became a teacher in West Germany.",
+ "tags": [
+  "berlin wall",
+  "wolfgang engels",
+  "escape",
+  "true story",
+  "cold war"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Wolfgang_Engels"
+ ],
+ "scenes": [
+  {
+   "say": "In 1963, a young man crashed an army vehicle into the Berlin Wall.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "apc",
+     "x": 0.6,
+     "y": 0.66,
+     "scale": 1.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.25,
+     "mood": "shock",
+     "pose": "down"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Wolfgang Engels lived in East Germany, and wanted to get to the West.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.5,
+     "at": 0.3,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ]
+  },
+  {
+   "say": "One day, the crew of an armored vehicle went to lunch.",
+   "bg": "compound",
+   "props": [
+    {
+     "kind": "apc",
+     "x": 0.6,
+     "y": 0.66,
+     "scale": 1.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "LUNCH BREAK",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "So he climbed in, and drove off.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "apc",
+     "x": 0.6,
+     "y": 0.66,
+     "scale": 1.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.2,
+     "mood": "sly",
+     "pose": "run",
+     "path": [
+      [
+       0,
+       0.05
+      ],
+      [
+       1,
+       0.25
+      ]
+     ]
+    }
+   ],
+   "stamp": "STOLEN",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "East German police even stopped traffic, to let him through.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "apc",
+     "x": 0.7,
+     "y": 0.66,
+     "scale": 1.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "police",
+     "x": 0.25,
+     "mood": "neutral",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "say": "He offered some young people a ride. They said no.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "apc",
+     "x": 0.72,
+     "y": 0.66,
+     "scale": 1.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.25,
+     "mood": "shock",
+     "pose": "down"
+    },
+    {
+     "outfit": "dress",
+     "x": 0.25,
+     "mood": "shock",
+     "pose": "down"
+    }
+   ]
+  },
+  {
+   "say": "Then he rammed the Wall.",
+   "bg": "concrete",
+   "props": [
+    {
+     "kind": "apc",
+     "x": 0.6,
+     "y": 0.66,
+     "scale": 1.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "CRASH",
+   "stamp_at": 0.4,
+   "flash": [
+    0.4
+   ]
+  },
+  {
+   "say": "But the vehicle got stuck, halfway through.",
+   "bg": "concrete",
+   "props": [
+    {
+     "kind": "apc",
+     "x": 0.6,
+     "y": 0.66,
+     "scale": 1.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "STUCK",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "He climbed out, got caught in the barbed wire, and the guards shot him, twice.",
+   "bg": "concrete",
+   "props": [
+    {
+     "kind": "exclaim",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.5,
+     "at": 0.3,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "shock",
+     "pose": "up"
+    }
+   ],
+   "stamp": "SHOT TWICE",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "People from West Berlin pulled him over to safety.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.3,
+     "mood": "worried",
+     "pose": "down"
+    },
+    {
+     "outfit": "civilian",
+     "x": 0.6,
+     "mood": "shock",
+     "pose": "down"
+    },
+    {
+     "outfit": "police",
+     "x": 0.8,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ]
+  },
+  {
+   "say": "He survived, and became a teacher in West Germany.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "stamp": "FREE",
+   "stamp_at": 0.6
+  }
+ ]
+}
