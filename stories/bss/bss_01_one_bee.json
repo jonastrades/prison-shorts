@@ -1,0 +1,235 @@
+{
+ "visuals": "v7-bss",
+ "kind": "game",
+ "accent": [
+  255,
+  200,
+  30
+ ],
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.6,
+ "id": "bss_01_one_bee",
+ "title": "From One Bee to Beating the King Beetle",
+ "hook_text": "ONE BEE TO A SWARM?",
+ "description": "A beginner's run in Bee Swarm Simulator on Roblox: collecting pollen with one bee, making honey at the hive, doing Black Bear's and Panda Bear's quests, hatching new bees, and taking on King Beetle. Fan-made cartoon, not affiliated with Roblox or Onett.",
+ "tags": [
+  "bee swarm simulator",
+  "roblox",
+  "bss",
+  "king beetle",
+  "gaming"
+ ],
+ "sources": [],
+ "scenes": [
+  {
+   "say": "In this game, you're a beekeeper. You start with one bee, and a tiny pouch.",
+   "shot": "field",
+   "field": "sunflower",
+   "bees": 1,
+   "pollen": [
+    0,
+    0
+   ],
+   "cap": 200,
+   "pops": false
+  },
+  {
+   "say": "You run through the flowers, and your bee collects pollen.",
+   "shot": "field",
+   "field": "sunflower",
+   "bees": 1,
+   "player": {
+    "path": [
+     [
+      0,
+      0.25
+     ],
+     [
+      1,
+      0.75
+     ]
+    ]
+   },
+   "pollen": [
+    0,
+    200
+   ],
+   "cap": 200
+  },
+  {
+   "say": "But the pouch only holds 200. So it fills up, fast.",
+   "shot": "field",
+   "field": "sunflower",
+   "bees": 1,
+   "pollen": [
+    200,
+    200
+   ],
+   "cap": 200,
+   "pops": false,
+   "stamp": "BAG FULL",
+   "stamp_at": 0.45,
+   "hit": true
+  },
+  {
+   "say": "So you run back to your hive, and turn that pollen into honey.",
+   "shot": "hive",
+   "slots": 25,
+   "bees": 1,
+   "pollen": [
+    200,
+    0
+   ],
+   "cap": 200,
+   "honey": [
+    0,
+    200
+   ]
+  },
+  {
+   "say": "Black Bear gives you your first quest.",
+   "shot": "bear",
+   "bear": "black",
+   "bees": 1,
+   "quest": "Sunflower Start",
+   "task": "Collect 100 pollen from the Sunflower Field",
+   "reward": "200 Honey"
+  },
+  {
+   "say": "Finish it, and you get more honey.",
+   "shot": "bear",
+   "bear": "black",
+   "bees": 1,
+   "quest": "Sunflower Start",
+   "task": "Collect 100 pollen from the Sunflower Field",
+   "reward": "200 Honey",
+   "done": 0.35,
+   "honey": [
+    200,
+    400
+   ]
+  },
+  {
+   "say": "Now you can buy a Jar. It holds 750 pollen.",
+   "shot": "shop",
+   "icon": "jar",
+   "item": "Jar",
+   "line1": "HOLDS 750 POLLEN",
+   "price": "650 HONEY",
+   "bought": 0.6
+  },
+  {
+   "say": "Then you hatch eggs, and get more bees.",
+   "shot": "egg",
+   "egg": "basic",
+   "bee": "Basic Bee",
+   "rarity": "NEW BEE!",
+   "hatch_at": 0.4
+  },
+  {
+   "say": "More bees means more pollen. More pollen means more honey.",
+   "shot": "field",
+   "field": "dandelion",
+   "bees": 5,
+   "player": {
+    "path": [
+     [
+      0,
+      0.7
+     ],
+     [
+      1,
+      0.3
+     ]
+    ]
+   },
+   "pollen": [
+    0,
+    750
+   ],
+   "cap": 750,
+   "honey": [
+    400,
+    3000
+   ]
+  },
+  {
+   "say": "With five bees, Panda Bear sends you to fight bugs.",
+   "shot": "bear",
+   "bear": "panda",
+   "field": "clover",
+   "bees": 5,
+   "quest": "Final Showdown",
+   "task": "Defeat 20 Ladybugs, 20 Rhino Beetles and 10 Spiders",
+   "reward": "1 Silver Egg"
+  },
+  {
+   "say": "And your bees do the fighting for you.",
+   "shot": "field",
+   "field": "clover",
+   "bees": 5,
+   "mobs": [
+    {
+     "kind": "ladybug",
+     "x": 0.72,
+     "y": 0.64,
+     "die": 0.6
+    }
+   ],
+   "pops": false,
+   "stamp": "DEFEATED",
+   "stamp_at": 0.65
+  },
+  {
+   "say": "Then comes the big one. King Beetle, with 2,500 health.",
+   "shot": "boss",
+   "boss": "king_beetle",
+   "field": "clover",
+   "bees": 0,
+   "hp": [
+    1,
+    1
+   ],
+   "dmg": false,
+   "label": "KING BEETLE 2,500 HP",
+   "hit": true
+  },
+  {
+   "say": "Your whole swarm attacks, until it goes down.",
+   "shot": "boss",
+   "boss": "king_beetle",
+   "field": "clover",
+   "bees": 12,
+   "hp": [
+    1,
+    0
+   ],
+   "label": "KING BEETLE"
+  },
+  {
+   "say": "Your reward? A million honey.",
+   "shot": "big",
+   "text": "1,000,000",
+   "count": [
+    0,
+    1000000
+   ],
+   "post": "",
+   "sub": "HONEY",
+   "hit": true
+  },
+  {
+   "say": "And that's just the start of your swarm.",
+   "shot": "hive",
+   "slots": 25,
+   "bees": 12,
+   "pose": "cheer",
+   "honey": [
+    1000000,
+    1000000
+   ]
+  }
+ ],
+ "caption_y": 0.36
+}

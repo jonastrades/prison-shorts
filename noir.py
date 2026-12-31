@@ -574,7 +574,7 @@ def caption_img(words, active, accent):
     return im.resize((im.width // 2, im.height // 2), Image.LANCZOS)
 
 
-def draw_captions(img, groups, t, accent):
+def draw_captions(img, groups, t, accent, y=0.70):
     for gi, g in enumerate(groups):
         s = g[0]["s"]
         e = g[-1]["e"] + 0.12
@@ -588,7 +588,7 @@ def draw_captions(img, groups, t, accent):
             words = tuple(x["w"].upper().strip(".,;:\"") for x in g)
             sp = fit(caption_img(words, act, tuple(accent)), W - 70)
             k = back_out((t - s) / 0.09, 1.4) if t - s < 0.09 else 1.0
-            paste_c(img, sp, W / 2, H * 0.70, max(0.6, k))
+            paste_c(img, sp, W / 2, H * y, max(0.6, k))
             return
 
 
@@ -714,7 +714,8 @@ def render(story_path, out_path):
             fl = Image.new("RGBA", (W, H), (255, 255, 255, int(150 * (1 - lt / 0.06))))
             img.alpha_composite(fl)
         draw_hook(img, st, t, accent)
-        draw_captions(img, groups, t, accent)
+        cy_ = 0.70 if sc.get("shot", "figure") == "big" else st.get("caption_y", 0.70)
+        draw_captions(img, groups, t, accent, sc.get("cap_y", cy_))
         draw_progress(img, t, duration, accent)
         ff.stdin.write(img.convert("RGB").tobytes())
         if fi % 300 == 0:

@@ -119,7 +119,7 @@ def to_timeline(story, spans, words, voice_file):
         scenes.append(out)
     scenes[0]["start"] = 0.0
     tl = {"voice": voice_file, "words": words, "tail": story.get("tail", 1.2), "scenes": scenes}
-    for k in ("hook_text", "hook_until", "accent"):
+    for k in ("hook_text", "hook_until", "accent", "caption_y"):
         if k in story:
             tl[k] = story[k]
     return tl
@@ -128,14 +128,15 @@ def to_timeline(story, spans, words, voice_file):
 def metadata(story):
     desc = story.get("description", "").strip()
     src = story.get("sources", [])
-    body = desc + ("" if story.get("kind") == "machine" else "\n\nA cartoon retelling of real events.")
+    body = desc + ("" if story.get("kind") in ("machine", "game") else "\n\nA cartoon retelling of real events.")
     if src:
         body += "\n\nSources:\n" + "\n".join(f"- {s}" for s in src)
     tags_ = {"murder": "#shorts #truecrime #solvedcase #truestory",
-             "machine": "#shorts #howitworks #engineering #explained"}
+             "machine": "#shorts #howitworks #engineering #explained",
+             "game": "#shorts #roblox #beeswarmsimulator #gaming"}
     body += "\n\n" + tags_.get(story.get("kind"), "#shorts #prisonbreak #truestory #history")
     return {"title": story["title"][:100], "description": body[:4900], "tags": story.get("tags", []),
-            "privacy": story.get("privacy", "public"), "category_id": "27", "made_for_kids": False}
+            "privacy": story.get("privacy", "public"), "category_id": "20" if story.get("kind") == "game" else "27", "made_for_kids": False}
 
 
 def next_story():
@@ -162,6 +163,8 @@ def make_one(test=False):
     video = OUT / f"{sid}.mp4"
     if str(story.get("visuals", "")).startswith("v7"):
         import noir
+        if str(story.get("visuals", "")).startswith("v7-bss"):
+            import bss  # registers the Bee Swarm shot types
         noir.render(work / "timeline.json", video)
     else:
         cartoon.render(work / "timeline.json", video)
