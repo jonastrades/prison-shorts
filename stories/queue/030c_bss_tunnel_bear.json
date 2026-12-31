@@ -1,0 +1,190 @@
+{
+ "visuals": "v7-bss",
+ "kind": "game",
+ "accent": [
+  255,
+  200,
+  30
+ ],
+ "caption_y": 0.36,
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.6,
+ "sources": [],
+ "id": "bss_02_tunnel_bear",
+ "title": "The Bear That Wins in One Hit",
+ "hook_text": "ONE HIT AND YOU'RE OUT?",
+ "description": "Tunnel Bear in Bee Swarm Simulator: 10,000 health, one touch knocks you out, and you only get two and a half minutes. Beat it for 5 million honey. Fan-made cartoon, not affiliated with Roblox or Onett.",
+ "tags": [
+  "bee swarm simulator",
+  "roblox",
+  "tunnel bear",
+  "bss",
+  "boss fight"
+ ],
+ "scenes": [
+  {
+   "say": "In this game, there's a bear that beats you, in one hit.",
+   "shot": "boss",
+   "boss": "tunnel_bear",
+   "field": "pine",
+   "bees": 0,
+   "hp": [
+    1,
+    1
+   ],
+   "dmg": false,
+   "label": "TUNNEL BEAR",
+   "hit": true
+  },
+  {
+   "say": "Most of the time, you're just a beekeeper. Your bees collect pollen, and you make honey.",
+   "shot": "field",
+   "field": "sunflower",
+   "bees": 10,
+   "player": {
+    "path": [
+     [
+      0,
+      0.3
+     ],
+     [
+      1,
+      0.7
+     ]
+    ]
+   },
+   "pollen": [
+    0,
+    3500
+   ],
+   "cap": 3500
+  },
+  {
+   "say": "But hidden in a dark tunnel, lives Tunnel Bear.",
+   "shot": "boss",
+   "boss": "tunnel_bear",
+   "field": "pine",
+   "bees": 0,
+   "hp": [
+    1,
+    1
+   ],
+   "dmg": false,
+   "label": "TUNNEL BEAR"
+  },
+  {
+   "say": "It has ten thousand health.",
+   "shot": "big",
+   "text": "10,000",
+   "count": [
+    0,
+    10000
+   ],
+   "sub": "HEALTH"
+  },
+  {
+   "say": "If it touches you, even once, you're knocked out.",
+   "shot": "boss",
+   "boss": "tunnel_bear",
+   "field": "pine",
+   "bees": 3,
+   "hp": [
+    1,
+    1
+   ],
+   "dmg": false,
+   "label": "TUNNEL BEAR",
+   "stamp": "ONE HIT",
+   "stamp_at": 0.45
+  },
+  {
+   "say": "And you only get two and a half minutes to beat it.",
+   "shot": "big",
+   "text": "2:30",
+   "sub": "TO WIN",
+   "hit": true
+  },
+  {
+   "say": "So you run. And run. While your bees do the fighting.",
+   "shot": "field",
+   "field": "pine",
+   "bees": 14,
+   "player": {
+    "path": [
+     [
+      0,
+      0.2
+     ],
+     [
+      0.5,
+      0.8
+     ],
+     [
+      1,
+      0.25
+     ]
+    ]
+   },
+   "mobs": [
+    {
+     "kind": "tunnel_bear",
+     "x": 0.75,
+     "y": 0.55,
+     "s": 0.5
+    }
+   ],
+   "pops": false
+  },
+  {
+   "say": "Its health drops. Five thousand. One thousand.",
+   "shot": "boss",
+   "boss": "tunnel_bear",
+   "field": "pine",
+   "bees": 16,
+   "hp": [
+    1,
+    0.1
+   ],
+   "label": "TUNNEL BEAR"
+  },
+  {
+   "say": "Then, it goes down.",
+   "shot": "boss",
+   "boss": "tunnel_bear",
+   "field": "pine",
+   "bees": 16,
+   "hp": [
+    0.1,
+    0
+   ],
+   "label": "TUNNEL BEAR",
+   "stamp": "DEFEATED",
+   "stamp_at": 0.7
+  },
+  {
+   "say": "Your reward? Five million honey.",
+   "shot": "big",
+   "text": "5,000,000",
+   "count": [
+    0,
+    5000000
+   ],
+   "sub": "HONEY",
+   "hit": true
+  },
+  {
+   "say": "And two days later, it's back.",
+   "shot": "boss",
+   "boss": "tunnel_bear",
+   "field": "pine",
+   "bees": 0,
+   "hp": [
+    0,
+    1
+   ],
+   "dmg": false,
+   "label": "TUNNEL BEAR"
+  }
+ ]
+}

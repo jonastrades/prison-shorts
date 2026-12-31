@@ -1,0 +1,147 @@
+{
+ "visuals": "v7-bss",
+ "kind": "game",
+ "accent": [
+  255,
+  200,
+  30
+ ],
+ "caption_y": 0.36,
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.6,
+ "sources": [],
+ "id": "bss_04_royal_jelly",
+ "title": "A 1 in 25,000 Bee",
+ "hook_text": "1 IN 25,000?",
+ "description": "Royal Jelly in Bee Swarm Simulator turns one of your bees into a random new bee. Legendary bees come about 3% of the time, Mythic bees about 1 in 25,000. Fan-made cartoon, not affiliated with Roblox or Onett.",
+ "tags": [
+  "bee swarm simulator",
+  "roblox",
+  "royal jelly",
+  "mythic bee",
+  "bss"
+ ],
+ "scenes": [
+  {
+   "say": "In this game, one jar of jelly can give you a bee that's one in twenty-five thousand.",
+   "shot": "big",
+   "text": "1 IN 25,000",
+   "sub": "MYTHIC BEE",
+   "hit": true
+  },
+  {
+   "say": "You're a beekeeper. Your hive holds your bees, and each one collects pollen for you.",
+   "shot": "hive",
+   "slots": 25,
+   "bees": 14
+  },
+  {
+   "say": "Royal Jelly turns one of your bees, into a random new bee.",
+   "shot": "shop",
+   "icon": "jelly",
+   "item": "Royal Jelly",
+   "line1": "RANDOM NEW BEE"
+  },
+  {
+   "say": "You get it from bear quests, or buy it with honey.",
+   "shot": "bear",
+   "bear": "brown",
+   "field": "clover",
+   "bees": 6,
+   "quest": "Brown Bear",
+   "task": "Collect pollen from a random field",
+   "reward": "1 Ticket, 1 Royal Jelly"
+  },
+  {
+   "say": "Most of the time, you get a rare bee. Around seventy percent.",
+   "shot": "egg",
+   "egg": "silver",
+   "bee": "Rare Bee",
+   "rarity": "RARE",
+   "rarity_color": [
+    200,
+    205,
+    215
+   ],
+   "color": [
+    210,
+    210,
+    220
+   ],
+   "hatch_at": 0.3
+  },
+  {
+   "say": "Sometimes, an epic one.",
+   "shot": "egg",
+   "egg": "gold",
+   "bee": "Epic Bee",
+   "rarity": "EPIC",
+   "rarity_color": [
+    255,
+    214,
+    40
+   ],
+   "color": [
+    255,
+    200,
+    40
+   ],
+   "hatch_at": 0.3
+  },
+  {
+   "say": "Legendary? Only about three percent.",
+   "shot": "egg",
+   "egg": "diamond",
+   "bee": "Legendary Bee",
+   "rarity": "LEGENDARY",
+   "rarity_color": [
+    120,
+    220,
+    255
+   ],
+   "color": [
+    140,
+    220,
+    250
+   ],
+   "hatch_at": 0.3,
+   "stamp": "3%",
+   "stamp_at": 0.7
+  },
+  {
+   "say": "And a Mythic bee? One in twenty-five thousand.",
+   "shot": "big",
+   "text": "0.004%",
+   "sub": "MYTHIC CHANCE",
+   "hit": true
+  },
+  {
+   "say": "So players use jelly after jelly, hoping.",
+   "shot": "hive",
+   "slots": 25,
+   "bees": 14,
+   "hatch": 7,
+   "hatch_at": 0.5,
+   "egg": "mythic"
+  },
+  {
+   "say": "Most never see one. But one jar, is all it takes.",
+   "shot": "egg",
+   "egg": "mythic",
+   "bee": "Mythic Bee",
+   "rarity": "MYTHIC!",
+   "rarity_color": [
+    200,
+    120,
+    255
+   ],
+   "color": [
+    190,
+    110,
+    240
+   ],
+   "hatch_at": 0.45
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "visuals": "v7-bss",
+ "kind": "game",
+ "accent": [
+  255,
+  200,
+  30
+ ],
+ "caption_y": 0.36,
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.6,
+ "sources": [],
+ "id": "bss_03_stump_snail",
+ "title": "This Snail Has 30 Million Health",
+ "hook_text": "30 MILLION HEALTH?",
+ "description": "Stump Snail in Bee Swarm Simulator has 30,000,000 health, keeps its damage between sessions, and comes back every 96 hours. It drops Glue and a Shell Amulet. Fan-made cartoon, not affiliated with Roblox or Onett.",
+ "tags": [
+  "bee swarm simulator",
+  "roblox",
+  "stump snail",
+  "bss",
+  "boss"
+ ],
+ "scenes": [
+  {
+   "say": "In this game, there's a snail, with thirty million health.",
+   "shot": "big",
+   "text": "30,000,000",
+   "count": [
+    0,
+    30000000
+   ],
+   "sub": "HEALTH",
+   "hit": true
+  },
+  {
+   "say": "It lives on a giant stump, in Stump Field.",
+   "shot": "boss",
+   "boss": "stump_snail",
+   "field": "stump",
+   "bees": 0,
+   "hp": [
+    1,
+    1
+   ],
+   "dmg": false,
+   "label": "STUMP SNAIL"
+  },
+  {
+   "say": "And here's the weird part. It doesn't fight back, unless you stand right in front of it.",
+   "shot": "boss",
+   "boss": "stump_snail",
+   "field": "stump",
+   "bees": 0,
+   "hp": [
+    1,
+    1
+   ],
+   "dmg": false,
+   "label": "STUMP SNAIL",
+   "stamp": "PEACEFUL?",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "So you just keep collecting pollen, while your bees chip away.",
+   "shot": "field",
+   "field": "stump",
+   "bees": 18,
+   "player": {
+    "path": [
+     [
+      0,
+      0.3
+     ],
+     [
+      1,
+      0.6
+     ]
+    ]
+   },
+   "mobs": [
+    {
+     "kind": "stump_snail",
+     "x": 0.72,
+     "y": 0.58,
+     "s": 0.55
+    }
+   ],
+   "pollen": [
+    0,
+    250000
+   ],
+   "cap": 250000,
+   "pops": false
+  },
+  {
+   "say": "A big swarm hits hard. But thirty million takes forever.",
+   "shot": "boss",
+   "boss": "stump_snail",
+   "field": "stump",
+   "bees": 20,
+   "hp": [
+    1,
+    0.8
+   ],
+   "label": "STUMP SNAIL",
+   "dmg_value": 2500
+  },
+  {
+   "say": "You log off, with the snail still alive.",
+   "shot": "boss",
+   "boss": "stump_snail",
+   "field": "stump",
+   "bees": 0,
+   "hp": [
+    0.8,
+    0.8
+   ],
+   "dmg": false,
+   "label": "STUMP SNAIL"
+  },
+  {
+   "say": "But when you come back, its health is still where you left it.",
+   "shot": "boss",
+   "boss": "stump_snail",
+   "field": "stump",
+   "bees": 20,
+   "hp": [
+    0.8,
+    0.8
+   ],
+   "dmg": false,
+   "label": "STUMP SNAIL",
+   "stamp": "SAVED",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "So you keep going. Day after day.",
+   "shot": "boss",
+   "boss": "stump_snail",
+   "field": "stump",
+   "bees": 22,
+   "hp": [
+    0.8,
+    0.05
+   ],
+   "label": "STUMP SNAIL",
+   "dmg_value": 2500
+  },
+  {
+   "say": "Until finally, it's done.",
+   "shot": "boss",
+   "boss": "stump_snail",
+   "field": "stump",
+   "bees": 22,
+   "hp": [
+    0.05,
+    0
+   ],
+   "label": "STUMP SNAIL",
+   "stamp": "DEFEATED",
+   "stamp_at": 0.7
+  },
+  {
+   "say": "You always get Glue, and a Shell Amulet.",
+   "shot": "shop",
+   "icon": "jelly",
+   "item": "Shell Amulet",
+   "line1": "PLUS GLUE",
+   "price": "GUARANTEED"
+  },
+  {
+   "say": "Then the snail comes back, four days later.",
+   "shot": "big",
+   "text": "96",
+   "sub": "HOURS TO RESPAWN"
+  }
+ ]
+}
