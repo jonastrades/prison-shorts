@@ -1,0 +1,224 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "036_piechowski_car",
+ "title": "They Drove Out of Auschwitz in an SS Car",
+ "hook_text": "IN SS UNIFORMS?",
+ "description": "On 20 June 1942, Polish prisoner Kazimierz Piechowski and three others broke into an SS store room at Auschwitz, put on SS uniforms, took an SS officer's Steyr 220 car and drove out through the main gate. Piechowski later joined the Polish Home Army.",
+ "tags": [
+  "kazimierz piechowski",
+  "auschwitz",
+  "escape",
+  "true story",
+  "ww2"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Kazimierz_Piechowski"
+ ],
+ "scenes": [
+  {
+   "say": "In 1942, four prisoners drove out of Auschwitz, in an SS officer's car.",
+   "bg": "prison_gate",
+   "props": [
+    {
+     "kind": "car",
+     "x": 0.66,
+     "y": 0.62,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "soldier",
+     "x": 0.25,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Kazimierz Piechowski had been a prisoner there for two years.",
+   "bg": "snow_prison",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ],
+   "stamp": "2 YEARS",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "He and three friends pretended to be a work crew, pulling a cart.",
+   "bg": "yard",
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.3,
+     "mood": "neutral",
+     "pose": "down"
+    },
+    {
+     "outfit": "striped",
+     "x": 0.55,
+     "mood": "worried",
+     "pose": "down"
+    },
+    {
+     "outfit": "striped",
+     "x": 0.8,
+     "mood": "neutral",
+     "pose": "down"
+    }
+   ]
+  },
+  {
+   "say": "They got into a store room through a coal chute.",
+   "bg": "cellar",
+   "props": [
+    {
+     "kind": "hole",
+     "x": 0.5,
+     "y": 0.55,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "COAL CHUTE",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Inside, they found SS uniforms, and guns.",
+   "bg": "cellar",
+   "props": [
+    {
+     "kind": "rifle",
+     "x": 0.7,
+     "y": 0.45,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "striped",
+     "x": 0.3,
+     "mood": "shock",
+     "pose": "down"
+    }
+   ],
+   "stamp": "UNIFORMS",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "They put them on, and took an SS officer's car.",
+   "bg": "snow_prison",
+   "props": [
+    {
+     "kind": "car",
+     "x": 0.66,
+     "y": 0.62,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "soldier",
+     "x": 0.25,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "stamp": "STEYR 220",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "At the main gate, it stayed shut.",
+   "bg": "prison_gate",
+   "props": [
+    {
+     "kind": "car",
+     "x": 0.66,
+     "y": 0.62,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "CLOSED",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "So Piechowski leaned out, showed his rank, and ordered the guard to open it.",
+   "bg": "prison_gate",
+   "chars": [
+    {
+     "outfit": "soldier",
+     "x": 0.3,
+     "mood": "angry",
+     "pose": "point"
+    },
+    {
+     "outfit": "guard",
+     "x": 0.75,
+     "mood": "shock",
+     "pose": "down"
+    }
+   ],
+   "stamp": "OPEN IT",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "The gate opened, and they drove away.",
+   "bg": "woods_night",
+   "props": [
+    {
+     "kind": "car",
+     "x": 0.66,
+     "y": 0.62,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "OUT",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "Piechowski survived the war, and lived to be 98.",
+   "bg": "office",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "034_douglass_sailor",
+ "title": "He Escaped Slavery Dressed as a Sailor",
+ "hook_text": "DRESSED AS A SAILOR?",
+ "description": "On 3 September 1838, Frederick Douglass escaped slavery in Baltimore wearing a sailor's uniform from Anna Murray and carrying a free Black seaman's papers. By train, ferry and steamboat he reached New York in less than 24 hours.",
+ "tags": [
+  "frederick douglass",
+  "escape",
+  "history",
+  "true story",
+  "baltimore"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Frederick_Douglass"
+ ],
+ "scenes": [
+  {
+   "say": "In 1838, an enslaved young man escaped to freedom, dressed as a sailor.",
+   "bg": "dock",
+   "props": [
+    {
+     "kind": "ship",
+     "x": 0.72,
+     "y": 0.5,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "captain",
+     "x": 0.28,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Frederick Douglass was enslaved in Baltimore, and he was planning to run.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "civilian",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ]
+  },
+  {
+   "say": "Anna Murray, a free Black woman, gave him a sailor's uniform, and part of her savings.",
+   "bg": "house_night",
+   "props": [
+    {
+     "kind": "money",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.5,
+     "at": 0.4,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "dress",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "down"
+    },
+    {
+     "outfit": "captain",
+     "x": 0.7,
+     "mood": "neutral",
+     "pose": "down"
+    }
+   ],
+   "stamp": "SAILOR",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "He also got papers from a free Black seaman.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "letter",
+     "x": 0.6,
+     "y": 0.4,
+     "scale": 0.7,
+     "at": 0.2,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "captain",
+     "x": 0.28,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "stamp": "PAPERS",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "On September 3rd, he boarded a train heading north.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "train_plain",
+     "x": 0.66,
+     "y": 0.55,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "captain",
+     "x": 0.2,
+     "mood": "worried",
+     "pose": "run",
+     "path": [
+      [
+       0,
+       0.05
+      ],
+      [
+       1,
+       0.3
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "Every stop was a risk. If anyone checked closely, it was over.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "question",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.5,
+     "at": 0.3,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "captain",
+     "x": 0.4,
+     "mood": "worried",
+     "pose": "down"
+    },
+    {
+     "outfit": "police",
+     "x": 0.75,
+     "mood": "neutral",
+     "pose": "down"
+    }
+   ],
+   "stamp": "DON'T LOOK",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "He rode a ferry across a river, then another train, then a steamboat.",
+   "bg": "river_day",
+   "props": [
+    {
+     "kind": "ship",
+     "x": 0.66,
+     "y": 0.55,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "TRAIN. FERRY. BOAT.",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "In less than 24 hours, he was in New York, free.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "captain",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "up"
+    }
+   ],
+   "stamp": "FREE",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "He became one of the most famous voices against slavery, in American history.",
+   "bg": "office",
+   "props": [
+    {
+     "kind": "newspaper",
+     "x": 0.7,
+     "y": 0.4,
+     "scale": 0.6,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ]
+  }
+ ]
+}

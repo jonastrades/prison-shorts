@@ -1,0 +1,248 @@
+{
+ "visuals": "v6-oneman",
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.5,
+ "id": "035_russell_fbi",
+ "title": "He Faked a Heart Attack, Then Called as the FBI",
+ "hook_text": "CALLED AS THE FBI?",
+ "description": "In March 1998, con man Steven Jay Russell faked a heart attack when police were called over a bank loan scam, then phoned the hospital pretending to be an FBI agent so he could leave. Marshals caught him in Florida on 5 April 1998. He got 144 years and was released in 2024.",
+ "tags": [
+  "steven russell",
+  "con man",
+  "escape",
+  "true story",
+  "texas"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Steven_Jay_Russell"
+ ],
+ "scenes": [
+  {
+   "say": "In 1998, a con man got out of police custody, by calling the hospital as the FBI.",
+   "bg": "hospital",
+   "props": [
+    {
+     "kind": "phone",
+     "x": 0.7,
+     "y": 0.42,
+     "scale": 0.8,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "scrubs",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "cam": [
+    [
+     0,
+     1.0,
+     0.5,
+     0.5
+    ],
+    [
+     1,
+     1.25,
+     0.5,
+     0.5
+    ]
+   ]
+  },
+  {
+   "say": "Steven Russell had escaped before, and kept running scams.",
+   "bg": "cell",
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "stamp": "CON MAN",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "In Dallas, he pretended to be a rich man from Virginia, to get a seventy-five thousand dollar loan.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "moneybag",
+     "x": 0.7,
+     "y": 0.5,
+     "scale": 0.8,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "stamp": "$75,000",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "But the bank got suspicious, and called the police.",
+   "bg": "desk",
+   "props": [
+    {
+     "kind": "exclaim",
+     "x": 0.5,
+     "y": 0.25,
+     "scale": 0.5,
+     "at": 0.3,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.3,
+     "mood": "shock",
+     "pose": "down"
+    },
+    {
+     "outfit": "police",
+     "x": 0.75,
+     "mood": "angry",
+     "pose": "point"
+    }
+   ]
+  },
+  {
+   "say": "So he faked a heart attack.",
+   "bg": "desk",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "shock",
+     "pose": "down"
+    }
+   ],
+   "stamp": "HEART ATTACK?",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "They rushed him to the hospital.",
+   "bg": "hospital",
+   "props": [
+    {
+     "kind": "van",
+     "x": 0.66,
+     "y": 0.6,
+     "scale": 1.3,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "stamp": "HOSPITAL",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Then he picked up the phone, pretended to be an FBI agent, and said he could be released.",
+   "bg": "hospital",
+   "props": [
+    {
+     "kind": "phone",
+     "x": 0.7,
+     "y": 0.42,
+     "scale": 0.8,
+     "at": 0.2,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "scrubs",
+     "x": 0.3,
+     "mood": "sly",
+     "pose": "down"
+    }
+   ],
+   "stamp": "\"FBI\"",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "And he walked right out.",
+   "bg": "street_night",
+   "chars": [
+    {
+     "outfit": "suit",
+     "x": 0.5,
+     "mood": "sly",
+     "pose": "run",
+     "path": [
+      [
+       0,
+       0.2
+      ],
+      [
+       1,
+       0.85
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "say": "About two weeks later, marshals caught him in Florida, picking up a fax.",
+   "bg": "street_night",
+   "props": [
+    {
+     "kind": "police_car",
+     "x": 0.7,
+     "y": 0.62,
+     "scale": 0.7,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "agent",
+     "x": 0.3,
+     "mood": "angry",
+     "pose": "point"
+    }
+   ],
+   "stamp": "CAUGHT",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "He got 144 years in total.",
+   "bg": "cell",
+   "props": [
+    {
+     "kind": "handcuffs",
+     "x": 0.5,
+     "y": 0.35,
+     "scale": 0.5,
+     "at": 0.0,
+     "bob": 0
+    }
+   ],
+   "chars": [
+    {
+     "outfit": "prisoner",
+     "x": 0.5,
+     "mood": "worried",
+     "pose": "down"
+    }
+   ],
+   "stamp": "144 YEARS",
+   "stamp_at": 0.5
+  }
+ ]
+}
