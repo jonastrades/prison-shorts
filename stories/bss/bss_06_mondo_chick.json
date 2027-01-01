@@ -1,0 +1,176 @@
+{
+ "visuals": "v7-bss",
+ "kind": "game",
+ "accent": [
+  255,
+  200,
+  30
+ ],
+ "caption_y": 0.36,
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.6,
+ "sources": [],
+ "id": "bss_06_mondo_chick",
+ "title": "A Giant Chick Shows Up Every Hour",
+ "hook_text": "EVERY HOUR?",
+ "description": "Mondo Chick in Bee Swarm Simulator appears on the Mountain Top Field every hour with 300,000 health. Its health drains on its own, about 333 every second, so players race to beat it. Fan-made cartoon, not affiliated with Roblox or Onett.",
+ "tags": [
+  "bee swarm simulator",
+  "roblox",
+  "mondo chick",
+  "bss",
+  "boss"
+ ],
+ "scenes": [
+  {
+   "say": "In this game, a giant chick drops in, every single hour.",
+   "shot": "boss",
+   "boss": "mondo_chick",
+   "field": "mountain",
+   "bees": 0,
+   "hp": [
+    1,
+    1
+   ],
+   "dmg": false,
+   "label": "MONDO CHICK",
+   "hit": true
+  },
+  {
+   "say": "You're a beekeeper. You spend most of your time, collecting pollen with your bees.",
+   "shot": "field",
+   "field": "dandelion",
+   "bees": 20,
+   "player": {
+    "path": [
+     [
+      0,
+      0.3
+     ],
+     [
+      1,
+      0.7
+     ]
+    ]
+   },
+   "pollen": [
+    0,
+    125000
+   ],
+   "cap": 125000
+  },
+  {
+   "say": "But at the top of the hour, everyone runs up the mountain.",
+   "shot": "field",
+   "field": "mountain",
+   "bees": 20,
+   "player": {
+    "path": [
+     [
+      0,
+      0.15
+     ],
+     [
+      1,
+      0.6
+     ]
+    ]
+   },
+   "pops": false,
+   "stamp": ":00",
+   "stamp_at": 0.5
+  },
+  {
+   "say": "Because Mondo Chick lands on Mountain Top Field.",
+   "shot": "boss",
+   "boss": "mondo_chick",
+   "field": "mountain",
+   "bees": 0,
+   "hp": [
+    1,
+    1
+   ],
+   "dmg": false,
+   "label": "MONDO CHICK"
+  },
+  {
+   "say": "It has three hundred thousand health.",
+   "shot": "big",
+   "text": "300,000",
+   "count": [
+    0,
+    300000
+   ],
+   "sub": "HEALTH"
+  },
+  {
+   "say": "And here's the twist. Its health drains on its own, about three hundred thirty-three every second.",
+   "shot": "boss",
+   "boss": "mondo_chick",
+   "field": "mountain",
+   "bees": 0,
+   "hp": [
+    1,
+    0.9
+   ],
+   "dmg": false,
+   "label": "MONDO CHICK",
+   "stamp": "-333/SEC",
+   "stamp_at": 0.6
+  },
+  {
+   "say": "So it won't stay forever. You have to hit it fast.",
+   "shot": "boss",
+   "boss": "mondo_chick",
+   "field": "mountain",
+   "bees": 24,
+   "hp": [
+    0.9,
+    0.5
+   ],
+   "label": "MONDO CHICK",
+   "dmg_value": 900
+  },
+  {
+   "say": "Your whole swarm dives in.",
+   "shot": "boss",
+   "boss": "mondo_chick",
+   "field": "mountain",
+   "bees": 30,
+   "hp": [
+    0.5,
+    0.05
+   ],
+   "label": "MONDO CHICK",
+   "dmg_value": 1500
+  },
+  {
+   "say": "And it goes down.",
+   "shot": "boss",
+   "boss": "mondo_chick",
+   "field": "mountain",
+   "bees": 30,
+   "hp": [
+    0.05,
+    0
+   ],
+   "label": "MONDO CHICK",
+   "stamp": "DEFEATED",
+   "stamp_at": 0.7
+  },
+  {
+   "say": "Then an hour later, it's back. And so is everyone else.",
+   "shot": "boss",
+   "boss": "mondo_chick",
+   "field": "mountain",
+   "bees": 0,
+   "hp": [
+    0,
+    1
+   ],
+   "dmg": false,
+   "label": "MONDO CHICK"
+  }
+ ]
+}

@@ -520,6 +520,13 @@ def shot_egg(sc, f, t, accent):
     if f < ha:
         shake = 14 * math.sin(t * 50) * (f / ha)
         paste_c(img, egg_sprite(sc.get("egg", "basic")), WW / 2 + shake, WH * 0.47, 1.0 + 0.1 * f / ha, 1.0, shake * 0.4)
+        if ha >= 0.99:  # egg reward card: no hatch, show labels right away
+            u = min(1, f / 0.15)
+            if sc.get("rarity"):
+                rc = tuple(sc.get("rarity_color", (255, 214, 40)))
+                paste_c(img, fit(text_sprite(sc["rarity"], 110, rc, 8), WW - 120), WW / 2, WH * 0.70, back_out(u))
+            if sc.get("bee"):
+                paste_c(img, fit(text_sprite(sc["bee"].upper(), 90, WHITE, 7), WW - 120), WW / 2, WH * 0.78, back_out(u))
     else:
         u = min(1, (f - ha) / 0.15)
         col = sc.get("color")

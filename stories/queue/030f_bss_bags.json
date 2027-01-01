@@ -1,0 +1,163 @@
+{
+ "visuals": "v7-bss",
+ "kind": "game",
+ "accent": [
+  255,
+  200,
+  30
+ ],
+ "caption_y": 0.36,
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.6,
+ "sources": [],
+ "id": "bss_05_bags",
+ "title": "From a 200 Pollen Pouch to a 1 Million Bag",
+ "hook_text": "25 BILLION HONEY?",
+ "description": "Bag upgrades in Bee Swarm Simulator: the free Pouch holds 200 pollen, then the Jar, Backpack, Canister and more, all the way to the Coconut Canister, which holds 1,000,000 pollen and costs 25 billion honey plus materials. Fan-made cartoon, not affiliated with Roblox or Onett.",
+ "tags": [
+  "bee swarm simulator",
+  "roblox",
+  "coconut canister",
+  "bss",
+  "upgrades"
+ ],
+ "scenes": [
+  {
+   "say": "In this game, one bag costs twenty-five billion honey.",
+   "shot": "big",
+   "text": "25,000,000,000",
+   "sub": "HONEY",
+   "hit": true
+  },
+  {
+   "say": "You collect pollen with your bees. But your bag decides how much you can carry.",
+   "shot": "field",
+   "field": "sunflower",
+   "bees": 2,
+   "player": {
+    "path": [
+     [
+      0,
+      0.3
+     ],
+     [
+      1,
+      0.7
+     ]
+    ]
+   },
+   "pollen": [
+    0,
+    200
+   ],
+   "cap": 200
+  },
+  {
+   "say": "You start with a Pouch. It holds just two hundred.",
+   "shot": "shop",
+   "icon": "pouch",
+   "item": "Pouch",
+   "line1": "HOLDS 200 POLLEN",
+   "price": "FREE"
+  },
+  {
+   "say": "So you make honey, and upgrade. A Jar holds seven hundred fifty.",
+   "shot": "shop",
+   "icon": "jar",
+   "item": "Jar",
+   "line1": "HOLDS 750 POLLEN",
+   "price": "650 HONEY",
+   "bought": 0.6
+  },
+  {
+   "say": "A Backpack holds three thousand five hundred.",
+   "shot": "shop",
+   "icon": "backpack",
+   "item": "Backpack",
+   "line1": "HOLDS 3,500 POLLEN",
+   "price": "5,500 HONEY",
+   "bought": 0.6
+  },
+  {
+   "say": "A Canister holds ten thousand, and turns some pollen into honey, right away.",
+   "shot": "shop",
+   "icon": "canister",
+   "item": "Canister",
+   "line1": "HOLDS 10,000 POLLEN",
+   "price": "22,000 HONEY",
+   "bought": 0.6
+  },
+  {
+   "say": "Every bag means longer trips, and more honey.",
+   "shot": "field",
+   "field": "clover",
+   "bees": 12,
+   "player": {
+    "path": [
+     [
+      0,
+      0.7
+     ],
+     [
+      1,
+      0.3
+     ]
+    ]
+   },
+   "pollen": [
+    0,
+    10000
+   ],
+   "cap": 10000,
+   "honey": [
+    22000,
+    400000
+   ]
+  },
+  {
+   "say": "Then the prices get crazy. Millions. Then hundreds of millions.",
+   "shot": "big",
+   "text": "250,000,000",
+   "count": [
+    1000000,
+    250000000
+   ],
+   "sub": "HONEY",
+   "hit": true
+  },
+  {
+   "say": "And at the very end, is the Coconut Canister.",
+   "shot": "shop",
+   "icon": "canister",
+   "item": "Coconut Canister",
+   "line1": "HOLDS 1,000,000 POLLEN",
+   "price": "25B HONEY"
+  },
+  {
+   "say": "It holds one million pollen. Five thousand times more than your first pouch.",
+   "shot": "field",
+   "field": "coconut",
+   "bees": 40,
+   "player": {
+    "path": [
+     [
+      0,
+      0.3
+     ],
+     [
+      1,
+      0.7
+     ]
+    ]
+   },
+   "pollen": [
+    0,
+    1000000
+   ],
+   "cap": 1000000,
+   "stamp": "x5,000",
+   "stamp_at": 0.6
+  }
+ ]
+}

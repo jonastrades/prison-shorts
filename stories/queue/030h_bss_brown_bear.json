@@ -1,0 +1,150 @@
+{
+ "visuals": "v7-bss",
+ "kind": "game",
+ "accent": [
+  255,
+  200,
+  30
+ ],
+ "caption_y": 0.36,
+ "hook_until": 3.0,
+ "lead": 0.05,
+ "tail": 0.6,
+ "sources": [],
+ "id": "bss_07_brown_bear",
+ "title": "What 1,000 Quests Gets You",
+ "hook_text": "1,000 QUESTS?",
+ "description": "Brown Bear in Bee Swarm Simulator gives a new repeatable quest about every hour, each paying a Ticket, a Royal Jelly and honey. Milestones: Silver Egg at 25, Gold at 50, Diamond at 75, Mythic Egg at 100, Brown Cub at 300 and 5 Star Treats at 1,000. Fan-made cartoon, not affiliated with Roblox or Onett.",
+ "tags": [
+  "bee swarm simulator",
+  "roblox",
+  "brown bear",
+  "bss",
+  "quests"
+ ],
+ "scenes": [
+  {
+   "say": "In this game, one bear has quests that never end.",
+   "shot": "bear",
+   "bear": "brown",
+   "field": "clover",
+   "bees": 4
+  },
+  {
+   "say": "You're a beekeeper, and bears give you quests. Collect pollen, beat bugs, get rewards.",
+   "shot": "field",
+   "field": "clover",
+   "bees": 8,
+   "player": {
+    "path": [
+     [
+      0,
+      0.3
+     ],
+     [
+      1,
+      0.7
+     ]
+    ]
+   },
+   "pollen": [
+    0,
+    10000
+   ],
+   "cap": 10000
+  },
+  {
+   "say": "Brown Bear gives you a new quest, about every hour.",
+   "shot": "bear",
+   "bear": "brown",
+   "field": "clover",
+   "bees": 8,
+   "quest": "Brown Bear",
+   "task": "Collect pollen from a random field",
+   "reward": "1 Ticket, 1 Royal Jelly, Honey"
+  },
+  {
+   "say": "Each one pays a ticket, a royal jelly, and honey.",
+   "shot": "bear",
+   "bear": "brown",
+   "field": "clover",
+   "bees": 8,
+   "quest": "Brown Bear",
+   "task": "Collect pollen from a random field",
+   "reward": "1 Ticket, 1 Royal Jelly, Honey",
+   "done": 0.4
+  },
+  {
+   "say": "Do twenty-five, and you get a Silver Egg.",
+   "shot": "egg",
+   "egg": "silver",
+   "bee": "Silver Egg",
+   "rarity": "25 QUESTS",
+   "rarity_color": [
+    200,
+    205,
+    215
+   ],
+   "hatch_at": 0.99
+  },
+  {
+   "say": "Fifty, a Gold Egg. Seventy-five, a Diamond Egg.",
+   "shot": "egg",
+   "egg": "diamond",
+   "bee": "Diamond Egg",
+   "rarity": "75 QUESTS",
+   "rarity_color": [
+    140,
+    220,
+    250
+   ],
+   "hatch_at": 0.99
+  },
+  {
+   "say": "At one hundred, a Mythic Egg.",
+   "shot": "egg",
+   "egg": "mythic",
+   "bee": "Mythic Bee",
+   "rarity": "100 QUESTS",
+   "rarity_color": [
+    200,
+    120,
+    255
+   ],
+   "color": [
+    190,
+    110,
+    240
+   ],
+   "hatch_at": 0.45
+  },
+  {
+   "say": "But players keep going. Three hundred quests gets you a Brown Cub.",
+   "shot": "big",
+   "text": "300",
+   "count": [
+    100,
+    300
+   ],
+   "sub": "QUESTS: BROWN CUB"
+  },
+  {
+   "say": "And a thousand? Five Star Treats. Each one makes a bee Gifted, guaranteed.",
+   "shot": "big",
+   "text": "1,000",
+   "count": [
+    300,
+    1000
+   ],
+   "sub": "5 STAR TREATS",
+   "hit": true
+  },
+  {
+   "say": "At one quest an hour, that's a very long time.",
+   "shot": "hive",
+   "slots": 50,
+   "bees": 50,
+   "pose": "cheer"
+  }
+ ]
+}
