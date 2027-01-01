@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-28T22:38:38.113904Z",
+ "checked_at": "2027-01-01T16:27:25.350362Z",
  "videos": [
   {
    "file": "001_alcatraz_1962.receipt.json",
@@ -35,7 +35,7 @@
    "uploaded_at": "2026-12-01T00:24:02.790161+00:00",
    "views": 1955,
    "likes": 75,
-   "seconds": null
+   "seconds": 86
   },
   {
    "file": "004_antwerp_diamond_heist.receipt.json",
@@ -51,7 +51,7 @@
    "id": "m2sGQpyEGG8",
    "title": "He Escaped Across the Ocean. A Telegram Was Faster.",
    "uploaded_at": "2026-12-01T20:21:23.438041+00:00",
-   "views": 1199,
+   "views": 1200,
    "likes": 38,
    "seconds": null
   },
@@ -89,7 +89,7 @@
    "uploaded_at": "2026-12-03T00:26:27.385691+00:00",
    "views": 1118,
    "likes": 20,
-   "seconds": 28
+   "seconds": null
   },
   {
    "file": "008_gardner_museum_heist.receipt.json",
@@ -123,7 +123,7 @@
    "id": "FPtdJwcPHUo",
    "title": "What Happens If You Microwave a Fork?",
    "uploaded_at": "2026-12-04T16:26:18.131870+00:00",
-   "views": 1297,
+   "views": 1298,
    "likes": 17,
    "seconds": null
   },
@@ -143,7 +143,7 @@
    "uploaded_at": "2026-12-05T00:25:15.722522+00:00",
    "views": 1449,
    "likes": 17,
-   "seconds": 24
+   "seconds": null
   },
   {
    "file": "008d_escobar_la_catedral.receipt.json",
@@ -161,7 +161,7 @@
    "uploaded_at": "2026-12-05T20:25:19.880015+00:00",
    "views": 1104,
    "likes": 16,
-   "seconds": 28
+   "seconds": null
   },
   {
    "file": "008f_mona_lisa_theft_1911.receipt.json",
@@ -213,7 +213,7 @@
    "id": "JB5vVEQdwGs",
    "title": "He Escaped Through the Food Slot",
    "uploaded_at": "2026-12-07T20:24:29.752417+00:00",
-   "views": 17130,
+   "views": 17137,
    "likes": 219,
    "seconds": null
   },
@@ -231,9 +231,9 @@
    "id": "Ik4HoKt58tQ",
    "title": "Your Pan Catches Fire. What Would You Do?",
    "uploaded_at": "2026-12-08T16:26:17.889700+00:00",
-   "views": 1076,
+   "views": 1077,
    "likes": 17,
-   "seconds": null
+   "seconds": 24
   },
   {
    "file": "013c_wwyd_sinking_car.receipt.json",
@@ -267,7 +267,7 @@
    "id": "dvEmNaWuMyo",
    "title": "Same Prison, Same Helicopter Escape, Twice",
    "uploaded_at": "2026-12-09T16:26:35.220655+00:00",
-   "views": 390,
+   "views": 391,
    "likes": 8,
    "seconds": null
   },
@@ -278,18 +278,18 @@
    "uploaded_at": "2026-12-09T18:26:42.089939+00:00",
    "views": 2,
    "likes": null,
-   "likes_raw": 0,
-   "seconds": 30
+   "likes_raw": null,
+   "seconds": null
   },
   {
    "file": "013h_clauvino_mask.receipt.json",
    "id": "kNmVn-5_QoY",
    "title": "He Tried to Leave Prison as His Daughter",
    "uploaded_at": "2026-12-09T20:26:42.394891+00:00",
-   "views": 44,
+   "views": 46,
    "likes": null,
-   "likes_raw": null,
-   "seconds": null
+   "likes_raw": 0,
+   "seconds": 32
   },
   {
    "file": "013i_mcnair_mailbags.receipt.json",
@@ -307,7 +307,7 @@
    "uploaded_at": "2026-12-10T02:26:29.169486+00:00",
    "views": 309,
    "likes": 9,
-   "seconds": 35
+   "seconds": null
   },
   {
    "file": "013k_reg_spiers_crate.receipt.json",
@@ -316,7 +316,7 @@
    "uploaded_at": "2026-12-10T16:25:50.746866+00:00",
    "views": 49,
    "likes": 2,
-   "seconds": null
+   "seconds": 32
   },
   {
    "file": "014a_giles_soldier.receipt.json",
@@ -343,7 +343,7 @@
    "id": "Z-UXa5xzkrI",
    "title": "Winston Churchill's Prison Escape",
    "uploaded_at": "2026-12-26T00:25:44.849848+00:00",
-   "views": 1305,
+   "views": 1310,
    "likes": 33,
    "seconds": null
   },
@@ -352,9 +352,9 @@
    "id": "XCEZqYdQahc",
    "title": "He Escaped Prison in a Box of Books",
    "uploaded_at": "2026-12-26T02:26:32.906272+00:00",
-   "views": 1183,
+   "views": 1186,
    "likes": 14,
-   "seconds": 34
+   "seconds": null
   },
   {
    "file": "014e_balloon_escape.receipt.json",
@@ -363,7 +363,7 @@
    "uploaded_at": "2026-12-26T16:25:51.877263+00:00",
    "views": 478,
    "likes": 5,
-   "seconds": 44
+   "seconds": null
   },
   {
    "file": "014f_schumann_leap.receipt.json",
@@ -372,25 +372,24 @@
    "uploaded_at": "2026-12-26T18:25:52.692437+00:00",
    "views": 5,
    "likes": null,
-   "likes_raw": 0,
-   "seconds": 30
+   "likes_raw": null,
+   "seconds": null
   },
   {
    "file": "014g_deterling_train.receipt.json",
    "id": "GP0V8iYJ_hA",
    "title": "He Drove a Train Through the Iron Curtain",
    "uploaded_at": "2026-12-26T20:26:32.141743+00:00",
-   "views": 3,
-   "likes": null,
-   "likes_raw": null,
-   "seconds": null
+   "views": 4,
+   "likes": 137,
+   "seconds": 37
   },
   {
    "file": "014h_ted_conrad.receipt.json",
    "id": "mbqZ6pv8nZE",
    "title": "He Robbed His Own Bank and Vanished",
    "uploaded_at": "2026-12-27T00:25:21.724742+00:00",
-   "views": 1107,
+   "views": 1111,
    "likes": 27,
    "seconds": null
   },
@@ -399,7 +398,7 @@
    "id": "4PXzm0e3g9o",
    "title": "After the $5 Million Heist, People Vanished",
    "uploaded_at": "2026-12-27T02:27:10.786060+00:00",
-   "views": 1031,
+   "views": 1042,
    "likes": 11,
    "seconds": null
   },
@@ -408,7 +407,7 @@
    "id": "6MJdXfHb8dk",
    "title": "He Heard a Bank Robbery on His Radio",
    "uploaded_at": "2026-12-27T16:26:46.235100+00:00",
-   "views": 1181,
+   "views": 1209,
    "likes": 15,
    "seconds": null
   },
@@ -417,8 +416,8 @@
    "id": "slp3UzjMOeo",
    "title": "A Spy Escaped During Movie Night",
    "uploaded_at": "2026-12-28T00:26:36.220488+00:00",
-   "views": 820,
-   "likes": 19,
+   "views": 1015,
+   "likes": 22,
    "seconds": null
   },
   {
@@ -426,8 +425,8 @@
    "id": "upvWLAgZLNI",
    "title": "Casanova Escaped Prison Through the Roof",
    "uploaded_at": "2026-12-28T16:26:32.209013+00:00",
-   "views": 843,
-   "likes": 13,
+   "views": 1044,
+   "likes": 15,
    "seconds": null
   },
   {
@@ -435,8 +434,108 @@
    "id": "Y6TJu5kig-k",
    "title": "He Climbed Out Between Two Walls",
    "uploaded_at": "2026-12-28T20:26:16.495606+00:00",
-   "views": 524,
-   "likes": 15,
+   "views": 1148,
+   "likes": 24,
+   "seconds": null
+  },
+  {
+   "file": "017_securitas_depot_2006.receipt.json",
+   "id": "cWSXKBMVGSk",
+   "title": "Fake Cops, One Traffic Stop, \u00a353 Million",
+   "uploaded_at": "2026-12-29T00:26:42.233061+00:00",
+   "views": 810,
+   "likes": 11,
+   "seconds": null
+  },
+  {
+   "file": "019_brinks_mat_gold.receipt.json",
+   "id": "NVdHmZ3a8Os",
+   "title": "They Came for Cash. They Found Gold.",
+   "uploaded_at": "2026-12-29T16:26:01.339547+00:00",
+   "views": 1160,
+   "likes": 13,
+   "seconds": null
+  },
+  {
+   "file": "020_ronnie_biggs_escape.receipt.json",
+   "id": "nbjmWwvuRnc",
+   "title": "36 Years on the Run. Then He Came Back.",
+   "uploaded_at": "2026-12-29T20:26:45.455614+00:00",
+   "views": 1011,
+   "likes": 10,
+   "seconds": null
+  },
+  {
+   "file": "021_fortaleza_bank_tunnel.receipt.json",
+   "id": "zi7aMneL8j0",
+   "title": "A Fake Lawn Company Robbed a Bank",
+   "uploaded_at": "2026-12-30T00:26:59.876498+00:00",
+   "views": 1069,
+   "likes": 11,
+   "seconds": null
+  },
+  {
+   "file": "023_billy_hayes_imrali.receipt.json",
+   "id": "IMr9b6Pt7fU",
+   "title": "He Rowed Out of Prison in a Storm",
+   "uploaded_at": "2026-12-30T16:25:12.423976+00:00",
+   "views": 370,
+   "likes": 2,
+   "seconds": 24
+  },
+  {
+   "file": "024_dresden_green_vault.receipt.json",
+   "id": "0KFC6SgEtcg",
+   "title": "Thieves Cut the Lights, Took the Jewels",
+   "uploaded_at": "2026-12-30T20:26:47.681314+00:00",
+   "views": 697,
+   "likes": 7,
+   "seconds": null
+  },
+  {
+   "file": "030_harry_winston_disguise.receipt.json",
+   "id": "GdLKUJ_Eqh0",
+   "title": "Robbers in Dresses Knew Every Name",
+   "uploaded_at": "2026-12-31T00:26:29.874641+00:00",
+   "views": 1003,
+   "likes": 10,
+   "seconds": null
+  },
+  {
+   "file": "030b_bss_one_bee.receipt.json",
+   "id": "f2QkOqrmG8w",
+   "title": "From One Bee to Beating the King Beetle",
+   "uploaded_at": "2026-12-31T20:27:01.522006+00:00",
+   "views": 913,
+   "likes": 9,
+   "seconds": null
+  },
+  {
+   "file": "030c_bss_tunnel_bear.receipt.json",
+   "id": "IS7G5kTzt7A",
+   "title": "The Bear That Wins in One Hit",
+   "uploaded_at": "2027-01-01T00:26:17.977576+00:00",
+   "views": 991,
+   "likes": 3,
+   "seconds": null
+  },
+  {
+   "file": "030d_bss_stump_snail.receipt.json",
+   "id": "dNJ_k5gd6fc",
+   "title": "This Snail Has 30 Million Health",
+   "uploaded_at": "2027-01-01T16:26:23.307768+00:00",
+   "views": null,
+   "likes": null,
+   "likes_raw": null,
+   "seconds": null
+  },
+  {
+   "file": "031_lustig_eiffel.receipt.json",
+   "id": "Iy6AXa41PAE",
+   "title": "He Sold the Eiffel Tower. Twice.",
+   "uploaded_at": "2026-12-31T16:27:19.988927+00:00",
+   "views": 283,
+   "likes": 5,
    "seconds": null
   }
  ]
